@@ -213,18 +213,23 @@ const arsiv = rd(path.join(DATA, 'arsiv.json'), {});
 const sorgular = rd(path.join(DATA, 'sorgular.json'), {});
 const elle = Array.isArray(kullanici.elle) ? kullanici.elle : [];
 const ozet = { ilan: 0, ilanAlan: {}, arsa: 0, sonuc: [], basliklar: {} };
-const gunDosya = m => path.join(GUN, `${TODAY}_${m}.json`);
-const varMi = m => fs.existsSync(gunDosya(m));
+// DENEME=true: her bölümü yeniden üretir ama data/ yerine _deneme/ klasörüne yazar (yayınlanmaz).
+const DENEME = /^(true|1)$/i.test(process.env.DENEME || '');
+const CIKTI = DENEME ? path.join(R, '_deneme') : DATA;
+const gunDosya = m => path.join(CIKTI, 'gunluk', `${TODAY}_${m}.json`);
+const varMi = m => !DENEME && fs.existsSync(gunDosya(m));
 function gunYaz(modul, veri) {
   wr(gunDosya(modul), { tarih: TODAY, modul, kaynak: 'zamanlanmis', olusturma: new Date().toISOString(), veri });
   (arsiv[modul] = arsiv[modul] || []).push(veri.baslik);
   ozet.basliklar[modul] = veri.baslik;
   log(`  ✓ ${modul}: ${veri.baslik}`);
+  if (DENEME) log('    ' + JSON.stringify({ ...veri, gorsel: veri.gorsel ? `[SVG ${veri.gorsel.svg.length} bayt]` : undefined }).slice(0, 2500));
 }
 
 /* ---------------- 1) başvuru sonuçları ---------------- */
 async function sonucTara() {
   const basvuru = Object.entries(kullanici.ilan || {}).filter(([, v]) => v === 'basvurdum').map(([id]) => id);
+  if (DENEME && !basvuru.length) basvuru.push('tpao-172-daimi-isci-2026-12');
   if (!basvuru.length) { log('Başvuru işaretli ilan yok.'); return; }
   for (const id of basvuru) {
     const j = ilanlar.find(x => x.id === id) || elle.find(x => x.id === id);
@@ -530,20 +535,20 @@ async function adim(ad, fn) {
   if (calis('arsa')) await adim('Malatya arsa', arsaTara);
   ilanTemizle(); arsaTemizle();
 
-  wr(path.join(DATA, 'ilanlar.json'), ilanlar);
-  wr(path.join(DATA, 'sonuclar.json'), sonuclar);
-  wr(path.join(DATA, 'arsalar.json'), arsalar);
-  wr(path.join(DATA, 'arsiv.json'), arsiv);
-  wr(path.join(DATA, 'sorgular.json'), sorgular);
+  wr(path.join(CIKTI, 'ilanlar.json'), ilanlar);
+  wr(path.join(CIKTI, 'sonuclar.json'), sonuclar);
+  wr(path.join(CIKTI, 'arsalar.json'), arsalar);
+  wr(path.join(CIKTI, 'arsiv.json'), arsiv);
+  wr(path.join(CIKTI, 'sorgular.json'), sorgular);
   const alanAd = { enerji: 'enerji', veteriner: 'veteriner', sismik: 'navigatör', isci: 'işçi/kura' };
   const ilanMetni = ozet.ilan ? `${ozet.ilan} yeni iş ilanı (${Object.entries(ozet.ilanAlan).map(([k, n]) => `${n} ${alanAd[k]}`).join(', ')})` : 'Yeni iş ilanı yok';
-  wr(path.join(DATA, 'durum.json'), { sonTarama: new Date().toISOString(), sonOzet: `${ilanMetni}, ${ozet.arsa} yeni arsa ilanı, ${ozet.sonuc.length} başvuru sonucu; günlük içerikler hazır${hatalar.length ? '. Sorunlar: ' + hatalar.join('; ') : ''}`, yapayZeka: { model: MODELLER?.[0] || null, cagri: aiSayisi }, arama: say });
+  wr(path.join(CIKTI, 'durum.json'), { sonTarama: new Date().toISOString(), sonOzet: `${ilanMetni}, ${ozet.arsa} yeni arsa ilanı, ${ozet.sonuc.length} başvuru sonucu; günlük içerikler hazır${hatalar.length ? '. Sorunlar: ' + hatalar.join('; ') : ''}`, yapayZeka: { model: MODELLER?.[0] || null, cagri: aiSayisi }, arama: say });
 
   const parcalar = [];
   if (ozet.sonuc.length) parcalar.push(`Başvurduğun ilanda gelişme var: ${ozet.sonuc.join('; ')}!`);
   parcalar.push(ilanMetni + (ozet.arsa ? `, ${ozet.arsa} Malatya arsa ihalesi` : '') + '.');
   if (ozet.basliklar.gundem) parcalar.push(`Gündem: ${ozet.basliklar.gundem}.`);
   if (ozet.basliklar.vet) parcalar.push(`Ders: ${ozet.basliklar.vet}.`);
-  if (process.env.NTFY_TOPIC) fs.writeFileSync(path.join(R, '_bildirim.json'), JSON.stringify({ topic: process.env.NTFY_TOPIC, title: `Tarayıcım · ${+TODAY.slice(8, 10)} ${AY}`, message: kisalt(parcalar.join(' '), 240), priority: ozet.sonuc.length ? 4 : 3, tags: [ozet.sonuc.length ? 'tada' : 'sunrise'], click: process.env.APP_URL || '' }));
+  if (process.env.NTFY_TOPIC && !DENEME) fs.writeFileSync(path.join(R, '_bildirim.json'), JSON.stringify({ topic: process.env.NTFY_TOPIC, title: `Tarayıcım · ${+TODAY.slice(8, 10)} ${AY}`, message: kisalt(parcalar.join(' '), 240), priority: ozet.sonuc.length ? 4 : 3, tags: [ozet.sonuc.length ? 'tada' : 'sunrise'], click: process.env.APP_URL || '' }));
   log(`\nBitti. Yapay zekâ çağrısı: ${aiSayisi}, arama: ${JSON.stringify(say)}, sorunlar: ${hatalar.join(' | ') || 'yok'}`);
 })();
