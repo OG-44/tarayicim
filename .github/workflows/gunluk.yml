@@ -1,7 +1,10 @@
 name: Günlük tarama
 on:
   schedule:
-    - cron: '40 6 * * *'   # 09:40 Türkiye saati; içerikler 10:00 civarı hazır olur
+    - cron: '40 6 * * *'    # 09:40 TR: dersler + haberler + ilanlar (10:00 civarı hazır)
+    - cron: '40 10 * * *'   # 13:40 TR: haber ve ilan yenileme
+    - cron: '40 14 * * *'   # 17:40 TR
+    - cron: '40 18 * * *'   # 21:40 TR
   workflow_dispatch:
     inputs:
       deneme:
