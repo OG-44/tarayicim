@@ -3,6 +3,11 @@ on:
   schedule:
     - cron: '40 6 * * *'   # 09:40 Türkiye saati; içerikler 10:00 civarı hazır olur
   workflow_dispatch:
+    inputs:
+      deneme:
+        description: 'Deneme: her şeyi yeniden üret ama kaydetme ve yayınlama'
+        type: boolean
+        default: false
 permissions:
   contents: write
   pages: write
@@ -28,7 +33,9 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           NTFY_TOPIC: tarayicim-vm72yywk5k6t
           APP_URL: https://og-44.github.io/tarayicim/
+          DENEME: ${{ inputs.deneme }}
       - name: Kaydet
+        if: ${{ !inputs.deneme }}
         run: |
           git config user.name "tarayicim-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -37,14 +44,18 @@ jobs:
           git commit -m "Günlük tarama $(TZ=Europe/Istanbul date +%F) [skip ci]"
           for i in 1 2 3; do git pull --rebase origin main && git push origin main && exit 0; sleep 10; done
           exit 1
-      - run: node build.js
-      - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
+      - if: ${{ !inputs.deneme }}
+        run: node build.js
+      - if: ${{ !inputs.deneme }}
+        uses: actions/configure-pages@v5
+      - if: ${{ !inputs.deneme }}
+        uses: actions/upload-pages-artifact@v3
         with:
           path: _site
       - id: dagit
+        if: ${{ !inputs.deneme }}
         uses: actions/deploy-pages@v4
       - name: Bildirim
-        if: always()
+        if: ${{ always() && !inputs.deneme }}
         run: |
           if [ -f _bildirim.json ]; then curl -s -H "Content-Type: application/json; charset=utf-8" --data-binary @_bildirim.json https://ntfy.sh/; fi
