@@ -1,0 +1,53 @@
+{
+ "tarih": "2026-12-25",
+ "modul": "sismik",
+ "kaynak": "zamanlanmis",
+ "olusturma": "2026-12-24T21:54:25.977Z",
+ "veri": {
+  "baslik": "Deniz Sismiği Sektöründe Varlık Satışları ve Akdeniz'deki Sörvey Faaliyetleri Öne Çıkıyor",
+  "giris": "25 Aralık 2026 itibarıyla deniz sismiği pazarında filolar küçülürken, Akdeniz'de hidrokarbon arama sörveyleri hız kesmeden devam ediyor. Bölgesel deprem hareketliliği ve sondaj hamleleri de gündemdeki yerini koruyor.",
+  "haberler": [
+   {
+    "kategori": "Deniz sismiği",
+    "onemli": true,
+    "baslik": "Shearwater, Bekleyen İki Sismik Gemisini Sektör Dışına Sattı",
+    "ozet": "Oslo borsasında işlem gören Shearwater Geoservices, uzun süredir bekleyen iki sismik araştırma gemisinin satışını gerçekleştirdi. Gemiler uzmanlık alanı olan sismik sektörünün dışında faaliyet göstermek üzere elden çıkarıldı.",
+    "kaynak": "TradeWinds",
+    "zaman": "24 Aralık 02:24",
+    "url": "https://www.tradewindsnews.com/offshore/rasmussen-backed-shearwater-sells-laid-up-ships-out-of-the-seismic-sector/2-1-2093281"
+   },
+   {
+    "kategori": "Deniz sismiği",
+    "onemli": true,
+    "baslik": "Yunanistan'da 'Blok A2' Sörveyleri Tamamlandı",
+    "ozet": "Yunanistan'daki hidrokarbon potansiyelini belirlemek amacıyla yürütülen sismik araştırmalarda 'Blok A2' tamamlandı. Operasyonlar şimdi Mora Yarımadası'nın güneyine kaydırılıyor.",
+    "kaynak": "Proto Thema",
+    "zaman": "23 Aralık 08:36",
+    "url": "https://en.protothema.gr/2026/12/23/papastavrou-seismic-surveys-completed-in-block-a2-operations-now-moving-south-of-the-peloponnese/"
+   },
+   {
+    "kategori": "Deniz sismiği",
+    "onemli": true,
+    "baslik": "Türkiye'nin Sondaj ve Enerji Hamlelerinde Yeni Dönem",
+    "ozet": "Türkiye sondaj çalışmalarına devam ederken, Karadeniz'deki faaliyetlerin yanı sıra Somali ve Pakistan'daki enerji hamleleri dikkat çekiyor.",
+    "kaynak": "Türkgün",
+    "zaman": "24 Aralık 14:15",
+    "url": "https://www.turkgun.com/ekonomi/sondaj-hamlesinde-yeni-donem-karadeniz-somali-pakistan-2027/429285"
+   },
+   {
+    "kategori": "Depremler",
+    "baslik": "M4.0 deprem: Ege Denizi, Midilli Adası (Lesvos) - [28.42 km] Dikili (İzmir)",
+    "ozet": "16 km derinlikte, 23 Aralık 06:49 (TSİ). Veri: AFAD.",
+    "kaynak": "AFAD",
+    "zaman": "23 Aralık 06:49",
+    "url": "https://deprem.afad.gov.tr/last-earthquakes"
+   }
+  ],
+  "ipucu": "Sektördeki gemi satışları filo optimizasyonuna işaret ederken, Akdeniz'deki sörvey faaliyetleri bölgesel arama stratejilerinin hız kazandığını gösteriyor.",
+  "kaynaklar": [],
+  "gorsel": {
+   "aciklama": "Son 3 günde dünyada M6 ve üzeri, Türkiye çevresinde M4 ve üzeri depremler (USGS, AFAD)",
+   "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 300' font-family='Segoe UI, Arial, sans-serif'><rect width='800' height='300' fill='#ffffff'/><rect width='800' height='8' fill='#0e6e86'/><text x='30' y='48' font-size='22' font-weight='700' fill='#1d2b3a'>Son 3 günün önemli depremleri</text><text x='30' y='98' font-size='14' fill='#1d2b3a'>Ege Denizi, Midilli Adası (Lesvos) -…</text><rect x='380' y='80' width='147' height='26' rx='6' fill='#0e6e86'/><text x='535' y='99' font-size='15' font-weight='700' fill='#1d2b3a'>M4.0</text><text x='30' y='115' font-size='13' fill='#5a6470'>23 Aralık 06:49 · 16 km</text></svg>"
+  }
+ }
+}

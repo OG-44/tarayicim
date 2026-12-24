@@ -1,0 +1,125 @@
+{
+ "tarih": "2026-12-25",
+ "modul": "ingilizce",
+ "kaynak": "zamanlanmis",
+ "olusturma": "2026-12-24T21:53:53.787Z",
+ "veri": {
+  "baslik": "Gemi Hayatı ve Denizcilikte Günlük İletişim",
+  "giris": "Bu derste gemideki günlük operasyonlar ve denizcilik terimleriyle etkili iletişim kurmayı öğreneceksiniz.",
+  "gorsel": {
+   "aciklama": "Gemi İletişimi Adımları",
+   "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 370' font-family='Segoe UI, Arial, sans-serif'><rect width='800' height='370' fill='#ffffff'/><rect width='800' height='8' fill='#2a55cc'/><text x='40' y='50' font-size='22' font-weight='700' fill='#2a55cc'>Gemi İletişimi Adımları</text><rect x='100' y='78' width='640' height='46' rx='12' fill='#f3f6f8' stroke='#2a55cc' stroke-width='2'/><circle cx='62' cy='101' r='19' fill='#2a55cc'/><text x='62' y='107' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>1</text><text x='120' y='107' font-size='16' fill='#1d2b3a'>Acil durumları net bir şekilde rapor edin</text><line x1='420' y1='126' x2='420' y2='142' stroke='#2a55cc' stroke-width='3'/><polygon points='412,140 428,140 420,150' fill='#2a55cc'/><rect x='100' y='152' width='640' height='46' rx='12' fill='#ffffff' stroke='#2a55cc' stroke-width='2'/><circle cx='62' cy='175' r='19' fill='#2a55cc'/><text x='62' y='181' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>2</text><text x='120' y='181' font-size='16' fill='#1d2b3a'>Vardiya değişiminde bilgi paylaşımı yapın</text><line x1='420' y1='200' x2='420' y2='216' stroke='#2a55cc' stroke-width='3'/><polygon points='412,214 428,214 420,224' fill='#2a55cc'/><rect x='100' y='226' width='640' height='46' rx='12' fill='#f3f6f8' stroke='#2a55cc' stroke-width='2'/><circle cx='62' cy='249' r='19' fill='#2a55cc'/><text x='62' y='255' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>3</text><text x='120' y='255' font-size='16' fill='#1d2b3a'>Güverte talimatlarını dikkatle uygulayın</text><line x1='420' y1='274' x2='420' y2='290' stroke='#2a55cc' stroke-width='3'/><polygon points='412,288 428,288 420,298' fill='#2a55cc'/><rect x='100' y='300' width='640' height='46' rx='12' fill='#ffffff' stroke='#2a55cc' stroke-width='2'/><circle cx='62' cy='323' r='19' fill='#2a55cc'/><text x='62' y='329' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>4</text><text x='120' y='329' font-size='16' fill='#1d2b3a'>Hava durumu raporlarını takip edin</text></svg>"
+  },
+  "kelimeler": [
+   {
+    "kelime": "vessel",
+    "okunus": "/ˈvesəl/",
+    "tur": "isim",
+    "anlam": "gemi, deniz taşıtı",
+    "ornek": "The cargo vessel is approaching the port.",
+    "ornek_tr": "Yük gemisi limana yaklaşıyor."
+   },
+   {
+    "kelime": "crew",
+    "okunus": "/kruː/",
+    "tur": "isim",
+    "anlam": "mürettebat, gemi personeli",
+    "ornek": "All crew members must attend the safety briefing.",
+    "ornek_tr": "Tüm mürettebat güvenlik toplantısına katılmalı."
+   },
+   {
+    "kelime": "depart",
+    "okunus": "/dɪˈpɑːt/",
+    "tur": "fiil",
+    "anlam": "hareket etmek, ayrılmak",
+    "ornek": "The ship will depart as soon as the weather clears.",
+    "ornek_tr": "Hava düzelir düzmez gemi hareket edecek."
+   },
+   {
+    "kelime": "urgent",
+    "okunus": "/ˈɜːdʒənt/",
+    "tur": "sıfat",
+    "anlam": "acil, acele",
+    "ornek": "There is an urgent message from the engine room.",
+    "ornek_tr": "Makine dairesinden acil bir mesaj var."
+   },
+   {
+    "kelime": "safely",
+    "okunus": "/ˈseɪfli/",
+    "tur": "zarf",
+    "anlam": "güvenli bir şekilde",
+    "ornek": "We arrived at the destination safely.",
+    "ornek_tr": "Varış noktasına güvenli bir şekilde ulaştık."
+   }
+  ],
+  "cumleler": [
+   {
+    "en": "Prepare the vessel for departure.",
+    "tr": "Gemiyi kalkış için hazırlayın.",
+    "not": "Gemi operasyonlarında doğrudan emir vermek için kullanılır."
+   },
+   {
+    "en": "What is the status of the cargo?",
+    "tr": "Yükün durumu nedir?",
+    "not": "Kargo durumunu sormak için standart bir sorudur."
+   },
+   {
+    "en": "Report any unusual noise immediately.",
+    "tr": "Herhangi olağandışı bir sesi hemen bildirin.",
+    "not": "Güvenlik prosedürlerinde uyarı amacıyla kullanılır."
+   },
+   {
+    "en": "The sea is too rough for small boats.",
+    "tr": "Deniz küçük tekneler için çok dalgalı.",
+    "not": "Hava ve deniz koşullarını değerlendirirken söylenir."
+   },
+   {
+    "en": "Please check the engine room logs.",
+    "tr": "Lütfen makine dairesi kayıtlarını kontrol edin.",
+    "not": "Rutin kontrolleri istemek için kullanılır."
+   }
+  ],
+  "alistirma": [
+   {
+    "tip": "bosluk",
+    "soru": "The cargo ___ is approaching the port.",
+    "cevap": "vessel"
+   },
+   {
+    "tip": "bosluk",
+    "soru": "All ___ members must attend the safety briefing.",
+    "cevap": "crew"
+   },
+   {
+    "tip": "bosluk",
+    "soru": "There is an ___ message from the engine room.",
+    "cevap": "urgent"
+   },
+   {
+    "tip": "ceviri",
+    "soru": "Çevir: Gemi limandan ayrılmak üzere.",
+    "cevap": "The vessel is about to depart from the port."
+   },
+   {
+    "tip": "ceviri",
+    "soru": "Çevir: Mürettebat güvenli bir şekilde çalışıyor.",
+    "cevap": "The crew is working safely."
+   },
+   {
+    "tip": "ceviri",
+    "soru": "Çevir: Acil durumu derhal kaptana bildirin.",
+    "cevap": "Report the urgent situation to the captain immediately."
+   }
+  ],
+  "kaynaklar": [
+   {
+    "ad": "Cambridge Dictionary",
+    "url": "https://dictionary.cambridge.org/"
+   },
+   {
+    "ad": "Oxford Learner's Dictionaries",
+    "url": "https://www.oxfordlearnersdictionaries.com/"
+   }
+  ]
+ }
+}

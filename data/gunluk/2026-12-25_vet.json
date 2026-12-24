@@ -1,0 +1,120 @@
+{
+ "tarih": "2026-12-25",
+ "modul": "vet",
+ "kaynak": "zamanlanmis",
+ "olusturma": "2026-12-24T21:53:50.361Z",
+ "veri": {
+  "baslik": "Eritrosit parametreleri ve anemi yaklaşımı",
+  "giris": "Yeni mezun veteriner hekimler için eritrosit parametrelerinin yorumlanması ve anemilere pratik yaklaşım, hemogramın klinik korelasyonu açısından hayati önem taşır. Anemi bir hastalık değil, altta yatan bir patolojinin (yenilenme veya yetersizlik) hematolojik yansımasıdır.",
+  "gorsel": {
+   "aciklama": "Anemiye Pratik Yaklaşım Algoritması",
+   "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 444' font-family='Segoe UI, Arial, sans-serif'><rect width='800' height='444' fill='#ffffff'/><rect width='800' height='8' fill='#0b7f82'/><text x='40' y='50' font-size='22' font-weight='700' fill='#0b7f82'>Anemiye Pratik Yaklaşım Algoritması</text><rect x='100' y='78' width='640' height='46' rx='12' fill='#f3f6f8' stroke='#0b7f82' stroke-width='2'/><circle cx='62' cy='101' r='19' fill='#0b7f82'/><text x='62' y='107' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>1</text><text x='120' y='107' font-size='16' fill='#1d2b3a'>1. Hct ve Hb ile aneminin şiddetini belirle</text><line x1='420' y1='126' x2='420' y2='142' stroke='#0b7f82' stroke-width='3'/><polygon points='412,140 428,140 420,150' fill='#0b7f82'/><rect x='100' y='152' width='640' height='46' rx='12' fill='#ffffff' stroke='#0b7f82' stroke-width='2'/><circle cx='62' cy='175' r='19' fill='#0b7f82'/><text x='62' y='181' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>2</text><text x='120' y='181' font-size='16' fill='#1d2b3a'>2. MCV ve MCHC ile morfolojik sınıflandırma yap</text><line x1='420' y1='200' x2='420' y2='216' stroke='#0b7f82' stroke-width='3'/><polygon points='412,214 428,214 420,224' fill='#0b7f82'/><rect x='100' y='226' width='640' height='46' rx='12' fill='#f3f6f8' stroke='#0b7f82' stroke-width='2'/><circle cx='62' cy='249' r='19' fill='#0b7f82'/><text x='62' y='255' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>3</text><text x='120' y='255' font-size='16' fill='#1d2b3a'>3. Retikülosit sayımı ile rejenerasyon yanıtına bak</text><line x1='420' y1='274' x2='420' y2='290' stroke='#0b7f82' stroke-width='3'/><polygon points='412,288 428,288 420,298' fill='#0b7f82'/><rect x='100' y='300' width='640' height='46' rx='12' fill='#ffffff' stroke='#0b7f82' stroke-width='2'/><circle cx='62' cy='323' r='19' fill='#0b7f82'/><text x='62' y='329' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>4</text><text x='120' y='329' font-size='16' fill='#1d2b3a'>4. Kan yayması ile regenerasyon bulgularını doğrula</text><line x1='420' y1='348' x2='420' y2='364' stroke='#0b7f82' stroke-width='3'/><polygon points='412,362 428,362 420,372' fill='#0b7f82'/><rect x='100' y='374' width='640' height='46' rx='12' fill='#f3f6f8' stroke='#0b7f82' stroke-width='2'/><circle cx='62' cy='397' r='19' fill='#0b7f82'/><text x='62' y='403' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>5</text><text x='120' y='403' font-size='16' fill='#1d2b3a'>5. Pre-renal/renal/sistemik nedenleri ayırt et</text></svg>"
+  },
+  "bolumler": [
+   {
+    "baslik": "Parametrelerin Klinik Anlamları",
+    "maddeler": [
+     "Hct (Hematokrit): Kanın hücresel hacim oranını gösterir; akut kan kaybında ilk başta normal kalabilir.",
+     "MCV (Ortalama Eritrosit Hacmi): Hücre boyutunu belirtir; mikroster, normositer veya makrositer olarak sınıflandırılır.",
+     "MCHC (Ortalama Eritrosit Hemoglobin Konsantrasyonu): Hücre içi hemoglobin yoğunluğunu verir; düşükse hipokromazi düşündürür.",
+     "Retikülosit Sayımı: Kemik iliğinin anemiyE yanıtını gösterir; köpek ve kedilerde rejeneratif anemiyi ayırmada altın standarttır."
+    ]
+   },
+   {
+    "baslik": "Anemi Ayırıcı Tanısı ve Nedenleri",
+    "maddeler": [
+     "Rejeneratif Anemiler: Hemoraji (kanama) ve hemoliz (immün mediyatörlü, enfeksiyöz, toksik) nedenli görülür.",
+     "Non-Rejeneratif Anemiler: Kronik böbrek hastalığı (EPO eksikliği), demir eksikliği, kronik inflamasyon anemisi ve kemik iliği hastalıkları.",
+     "Kedi Anemileri: Genellikle FeLV, FIV, Mycoplasma haemofelis ve Heinz cisimcikli anemiler (parasetamol toksisitesi) önceliklidir.",
+     "Köpek Anemileri: İmmün mediyatörlü hemolitik anemi (İMHA), paraziter etkenler (Babesia) ve kan kayıpları sık görülür."
+    ]
+   }
+  ],
+  "tablo": {
+   "ad": "Türlere Göre Temel Eritrosit Referans Aralıkları",
+   "basliklar": [
+    "Parametre",
+    "Köpek",
+    "Kedi"
+   ],
+   "satirlar": [
+    [
+     "Eritrosit (RBC) [x10^6/uL]",
+     "5.5 - 8.5",
+     "5.0 - 10.0"
+    ],
+    [
+     "Hemoglobin (Hgb) [g/dL]",
+     "12.0 - 18.0",
+     "8.0 - 15.0"
+    ],
+    [
+     "Hematokrit (Hct) [%]",
+     "37.0 - 55.0",
+     "24.0 - 45.0"
+    ],
+    [
+     "MCV [fL]",
+     "60.0 - 77.0",
+     "39.0 - 55.0"
+    ],
+    [
+     "MCHC [g/dL]",
+     "32.0 - 38.0",
+     "30.0 - 36.0"
+    ]
+   ]
+  },
+  "vaka": {
+   "soru": "3 yaşında, Doping adlı erkek köpek iştahsızlık ve halsizlik şikayetiyle getirildi. Hemogram sonuçlarında Hct: %18, MCV: 70 fL, MCHC: 34 g/dL ve belirgin retikülositoz saptandı. Kan yaymasında sferositler görüldü. Olası yaklaşımınız nedir?",
+   "cevap": "Bulgular (düşük Hct, normal MCV/MCHC ve yüksek retikülosit + sferositler) akut gelişen rejeneratif bir anemiyi, özellikle İmmün Mediyatörlü Hemolitik Anemiye (İMHA) işaret eder. Coombs testi ve ileri tetkikler yapılmalı, immünosupresif tedavi planlanmalıdır."
+  },
+  "sorular": [
+   {
+    "soru": "Aşağıdakilerden hangisi non-rejeneratif aneminin en yaygın nedenlerinden biridir?",
+    "secenekler": [
+     "İzole immun mediyatörlü hemoliz",
+     "Akut travmatik kanama",
+     "Kronik böbrek hastalığı (Eritropoietin eksikliği)",
+     "Babeziyozis"
+    ],
+    "dogru": 2,
+    "aciklama": "Kronik böbrek hastalığında böbrekler tarafından üretilen eritropoietin (EPO) miktarının azalması non-rejeneratif aneminin başlıca nedenidir."
+   },
+   {
+    "soru": "Kedilerde Heinz cisimciklerinin (denatüre hemoglobin) eritrositlerde görülmesinin en yaygın toksik nedeni nedir?",
+    "secenekler": [
+     "Asetaminofen (Parasetamol) zehirlenmesi",
+     "Sodyum klorür eksikliği",
+     "Kalsiyum fazlalığı",
+     "B vitamini toksisitesi"
+    ],
+    "dogru": 0,
+    "aciklama": "Kediler glukuronil transferaz enzim eksikliği nedeniyle parasetamole karşı son derece hassastır ve eritrositlerinde Heinz cisimcikleri ile hemolitik anemi gelişir."
+   },
+   {
+    "soru": "Köpeklerde kan yaymasında sferositlerin görülmesi en çok hangi durumu düşündürür?",
+    "secenekler": [
+     "Demir eksikliği anemisi",
+     "İmmün mediyatörlü hemolitik anemi (İMHA)",
+     "B12 vitamini eksikliği",
+     "Akut demir zehirlenmesi"
+    ],
+    "dogru": 1,
+    "aciklama": "Sferositler, makrofajlar tarafından eritrosit zarının bir kısmının koparılması sonucu oluşur ve köpeklerde İMHA için oldukça karakteristiktir."
+   }
+  ],
+  "ipucu": "Anemi olgularında her zaman laboratuvar sonuçlarını hasta anabelgesi ve kan yayması bulguları ile birlikte değerlendirin.",
+  "gorev": null,
+  "kaynaklar": [
+   {
+    "ad": "Merck Veterinary Manual",
+    "url": "https://www.merckvetmanual.com/"
+   },
+   {
+    "ad": "Plumb's Veterinary Drug Handbook"
+   }
+  ],
+  "uyari": "Referans aralıkları ve parametreler kullanılan laboratuvar cihazına ve yönteme göre değişiklik gösterebilir; her zaman ilgili laboratuvarın kılavuzunu baz alınız."
+ }
+}

@@ -1,0 +1,84 @@
+{
+ "tarih": "2026-12-25",
+ "modul": "kisisel",
+ "kaynak": "zamanlanmis",
+ "olusturma": "2026-12-24T21:54:03.643Z",
+ "veri": {
+  "baslik": "Kişisel gelişim: küçük alışkanlıkların bileşik etkisi",
+  "giris": "Denizde geçen uzun haftalar, büyük değişimlerin aniden değil, her gün atılan mikro adımlarla gerçekleştiğini anlamak için mükemmel bir laboratuvardır. Sismik araştırmalarda veri kalitesini milimetrik ayarlar belirlediği gibi, kişisel gelişim de günlük %1'lik minik iyileştirmelerin zamanla yarattığı devasa bileşik etkiye dayanır.",
+  "gorsel": {
+   "aciklama": "Mikro Alışkanlık Uygulama Adımları",
+   "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 370' font-family='Segoe UI, Arial, sans-serif'><rect width='800' height='370' fill='#ffffff'/><rect width='800' height='8' fill='#2f8a4a'/><text x='40' y='50' font-size='22' font-weight='700' fill='#2f8a4a'>Mikro Alışkanlık Uygulama Adımları</text><rect x='100' y='78' width='640' height='46' rx='12' fill='#f3f6f8' stroke='#2f8a4a' stroke-width='2'/><circle cx='62' cy='101' r='19' fill='#2f8a4a'/><text x='62' y='107' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>1</text><text x='120' y='107' font-size='16' fill='#1d2b3a'>Hedefi belirle ve günlük ufak bir parçaya böl</text><line x1='420' y1='126' x2='420' y2='142' stroke='#2f8a4a' stroke-width='3'/><polygon points='412,140 428,140 420,150' fill='#2f8a4a'/><rect x='100' y='152' width='640' height='46' rx='12' fill='#ffffff' stroke='#2f8a4a' stroke-width='2'/><circle cx='62' cy='175' r='19' fill='#2f8a4a'/><text x='62' y='181' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>2</text><text x='120' y='181' font-size='16' fill='#1d2b3a'>Vardiya rutinine bu adımı entegre et</text><line x1='420' y1='200' x2='420' y2='216' stroke='#2f8a4a' stroke-width='3'/><polygon points='412,214 428,214 420,224' fill='#2f8a4a'/><rect x='100' y='226' width='640' height='46' rx='12' fill='#f3f6f8' stroke='#2f8a4a' stroke-width='2'/><circle cx='62' cy='249' r='19' fill='#2f8a4a'/><text x='62' y='255' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>3</text><text x='120' y='255' font-size='16' fill='#1d2b3a'>İlerlemeni günlük olarak takip et</text><line x1='420' y1='274' x2='420' y2='290' stroke='#2f8a4a' stroke-width='3'/><polygon points='412,288 428,288 420,298' fill='#2f8a4a'/><rect x='100' y='300' width='640' height='46' rx='12' fill='#ffffff' stroke='#2f8a4a' stroke-width='2'/><circle cx='62' cy='323' r='19' fill='#2f8a4a'/><text x='62' y='329' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>4</text><text x='120' y='329' font-size='16' fill='#1d2b3a'>Küçük başarıları kutla ve süreci sürdür</text></svg>"
+  },
+  "bolumler": [
+   {
+    "baslik": "Bilimsel Gerçekler ve Mitlerin Düzeltilmesi",
+    "maddeler": [
+     "Mit: Büyük başarılar sadece devasa ve yorucu atılımlarla elde edilir.",
+     "Gerçek: James Clear'ın araştırmalarına göre her gün %1 iyileşme, bir yılda 37 kat gelişim sağlar.",
+     "Mit: Motivasyon önce gelir, sonra eylem başlar.",
+     "Gerçek: Eylem motivasyonu tetikler; küçük bir adım atmak devamını getirir.",
+     "Gemi Hayatı: Navigasyon ekranında yapılan 0.1 derecelik sürekli minik rota düzeltmeleri, bin mil sonra hedefi buldurur."
+    ]
+   },
+   {
+    "baslik": "İş Yeri ve Sismik Araştırma Örnekleri",
+    "maddeler": [
+     "Vardiya Değişimi: Her nöbet değişiminde 5 dakika erken gelip son logları incelemek kariyerde güven inşa eder.",
+     "Mülakat Hazırlığı: Günde sadece 10 dakika mesleki makale okumak, bir yılda 60 saatlik bilgi birikimi yapar.",
+     "Fiziksel Sağlık: Köprü üstünde uzun saatler otururken her saat başı 2 dakikalık esneme, kronik yorgunluğu önler."
+    ]
+   }
+  ],
+  "tablo": {
+   "ad": "Alışkanlık Yönetimi: Yap / Yapma",
+   "basliklar": [
+    "Durum",
+    "Yap",
+    "Yapma"
+   ],
+   "satirlar": [
+    [
+     "Hedef Koyma",
+     "Günde 1 sayfa oku veya 10 satır kod yaz",
+     "Yılbaşında devasa kararlar alıp 3 günde bırak"
+    ],
+    [
+     "Vardiya Öncesi",
+     "Sistemi gözden geçirmek için 5 dk erken gel",
+     "Son saniye koşarak gelip masaya otur"
+    ],
+    [
+     "Zorluk Anı",
+     "Görevi 2 dakikalık küçük parçalara ayır",
+     "İşin büyüklüğüne bakıp hiç başlama"
+    ]
+   ]
+  },
+  "vaka": {
+   "soru": "Online navigatör olarak 4 aydır gemidesin ve İngilizceni geliştirmek istiyorsun. Geceleri 3 saat çalışmaya çalışıp yorgunluktan bırakıyorsun. Ne yapmalısın?",
+   "cevap": "Büyük ve yorucu bloklar yerine, her gün vardiya öncesi sadece 15 dakika mesleki podcast dinlemeli veya makale okumalısın; bileşik etki uzun vadede kalıcı öğrenme sağlayacaktır."
+  },
+  "sorular": [
+   {
+    "soru": "James Clear'ın 'Atomik Alışkanlıklar' kitabına göre her gün %1 iyileşmenin bir yıldaki katlanma oranı nedir?",
+    "secenekler": [
+     "37 kat",
+     "10 kat",
+     "365 kat",
+     "2 kat"
+    ],
+    "dogru": 0,
+    "aciklama": "1.01'in 365. kuvveti yaklaşık 37.7 yapar, yani küçük adımlar katlanarak büyür."
+   }
+  ],
+  "ipucu": "Küçük bir alışkanlığa başlarken onu o kadar kolay hale getir ki, 'hayır' diyemeyesin.",
+  "gorev": "Bugün vardiyandan önce veya sonra, kişisel gelişim veya mesleki İngilizce için sadece 10 dakikanı ayır ve bunu bir yere not et.",
+  "kaynaklar": [
+   {
+    "ad": "Atomik Alışkanlıklar - James Clear"
+   }
+  ],
+  "uyari": null
+ }
+}
