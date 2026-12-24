@@ -457,6 +457,64 @@ async function api(p, opt = {}) {
   throw new Error('yok');
 }
 
+/* ================= şimdi tara =================
+   Anahtarda "Actions: Read and write" izni varsa GitHub'daki tarama iş akışı telefondan başlatılır
+   ve bitene kadar durumu izlenir. */
+const WF = () => `https://api.github.com/repos/${REPO}/actions/workflows/gunluk.yml`;
+const ghH = () => ({ Authorization: 'Bearer ' + ghTok(), Accept: 'application/vnd.github+json' });
+const taraSuruyor = () => ['basladi', 'suruyor'].includes(S.tara?.durum);
+let taraT = null;
+function taraIzle() {
+  if (taraT) return;
+  taraT = setInterval(() => { if (!taraSuruyor()) { clearInterval(taraT); taraT = null; return; } taraDurum(); }, 30000);
+}
+function taraCiz() { const el = $('taraKart'); if (el) el.outerHTML = taraKart(); }
+async function taraDurum() {
+  if (!REPO || !ghTok()) return;
+  try {
+    const r = await fetch(WF() + '/runs?per_page=1&t=' + Date.now(), { headers: ghH(), cache: 'no-store' });
+    if (!r.ok) { if (r.status === 403 || r.status === 404) S.tara = { ...(S.tara || {}), yetki: false }; return taraCiz(); }
+    const run = (await r.json()).workflow_runs?.[0];
+    const once = S.tara || {};
+    if (once.durum === 'basladi' && (!run || Date.parse(run.created_at) < once.istek - 120000)) {
+      // istek gönderildi ama çalışma henüz listede yok
+      if (Date.now() - once.istek > 5 * 60000) { S.tara = { durum: 'hata', yetki: true }; toast('Tarama başlamadı. Biraz sonra yeniden dene.'); }
+      return taraCiz();
+    }
+    if (!run) return;
+    const surer = run.status !== 'completed';
+    S.tara = { durum: surer ? 'suruyor' : run.conclusion === 'success' ? 'bitti' : 'hata', basla: run.run_started_at || run.created_at, sira: run.status === 'queued', yetki: true };
+    if (taraSuruyor()) taraIzle();
+    else if (once.durum === 'basladi' || once.durum === 'suruyor') { toast(run.conclusion === 'success' ? 'Tarama bitti, haberler ve ilanlar güncellendi.' : 'Tarama bir sorunla bitti.'); load(); }
+  } catch { }
+  taraCiz();
+}
+async function taraBaslat() {
+  if (taraSuruyor()) return;
+  try {
+    const r = await fetch(WF() + '/dispatches', { method: 'POST', headers: { ...ghH(), 'Content-Type': 'application/json' }, body: JSON.stringify({ ref: 'main' }) });
+    if (r.status === 401 || r.status === 403 || r.status === 404) { S.tara = { yetki: false }; return taraCiz(); }
+    if (!r.ok) throw new Error(String(r.status));
+    S.tara = { durum: 'basladi', istek: Date.now(), yetki: true };
+    taraCiz(); taraIzle();
+    toast('Tarama başlatıldı. Yaklaşık 10-15 dakika sonra yeni haberler gelir.');
+  } catch { toast('Tarama başlatılamadı. İnternet bağlantını kontrol et.'); }
+}
+function taraKart() {
+  const d = S.ozet?.durum || {}, t = S.tara || {};
+  const son = d.sonTarama ? new Date(d.sonTarama).toLocaleString('tr-TR', { day: 'numeric', month: 'long', hour: '2-digit', minute: '2-digit' }) : 'henüz yok';
+  const dk = t.basla ? Math.max(0, Math.round((Date.now() - Date.parse(t.basla)) / 60000)) : 0;
+  let durum = '', dugme = '';
+  if (!ghTok() || S.esit === 'anahtar') durum = `<p class="meta" style="margin:8px 0 0">İstediğin an taramak için aşağıdaki Eşitleme bölümüne ${ghTok() ? 'çalışan bir' : ''} GitHub anahtarı gir.</p>`;
+  else if (t.yetki === false) durum = '<p class="meta" style="margin:8px 0 0"><b>Anahtarın tarama başlatma izni yok.</b> GitHub\'da anahtarını düzenleyip Repository permissions → <b>Actions: Read and write</b> iznini ekle.</p>';
+  else if (t.durum === 'basladi') durum = '<p style="margin:8px 0 0"><b>Tarama isteği gönderildi.</b> Başlaması bekleniyor…</p>';
+  else if (t.durum === 'suruyor') durum = `<p style="margin:8px 0 0"><b>${t.sira ? 'Tarama sırada bekliyor' : `Tarama sürüyor · ${dk ? dk + ' dk önce başladı' : 'yeni başladı'}`}.</b> Genelde 10-15 dakika sürer; bitince içerikler kendiliğinden yenilenir.</p>`;
+  else if (t.durum === 'hata') durum = '<p class="meta" style="margin:8px 0 0">Son tarama bir sorunla bitti. Yeniden deneyebilirsin.</p>';
+  if (ghTok() && S.esit !== 'anahtar' && t.yetki !== false) dugme = `<button class="btn" id="taraBtn" type="button" style="margin-top:10px"${taraSuruyor() ? ' disabled' : ''}>${taraSuruyor() ? 'Taranıyor…' : 'Şimdi tara'}</button>`;
+  return `<div class="card" id="taraKart"><p style="margin:0"><b>Son tarama:</b> ${esc(son)}</p>${d.sonOzet ? `<p class="meta" style="margin:4px 0 0">${esc(d.sonOzet)}</p>` : ''}
+    <p class="meta" style="margin:6px 0 0">Haberler ve ilanlar günde dört kez (10:00, 14:00, 18:00, 22:00 civarı) kendiliğinden yenilenir; dersler her sabah gelir.</p>${durum}${dugme}</div>`;
+}
+
 function elleBirlestir(o) { // telefondan eklenen başvurular ve bulunan sonuçlar listeye katılır
   const ids = new Set((o.ilanlar || []).map(j => j.id));
   for (const j of elleListe()) if (!ids.has(j.id)) o.ilanlar.push({ ...j, ...(o.sonuclar?.[j.id] ? { sonuc: o.sonuclar[j.id] } : {}) });
@@ -467,6 +525,9 @@ async function load() {
     const o = await api('/api/ozet');
     const first = !S.ozet;
     if (first) S.user = o.kullanici || {};
+    // gün içinde yeniden yazılan haberlerin eski kopyasını unut
+    for (const g of o.gunluk || []) { const c = S.entries.get(g.id); if (c && g.saat && c.olusturma && c.olusturma !== g.saat) S.entries.delete(g.id); }
+    if (ghTok() && !taraSuruyor()) setTimeout(taraDurum, first ? 1500 : 0);
     elleBirlestir(o);
     const sig = JSON.stringify([o.durum, o.gunluk.length, o.ilanlar.length, o.moduller, S.esit, S.cevrimdisi]);
     S.ozet = o; S.pin = false;
@@ -536,7 +597,7 @@ function renderHome() {
   const acik = ilanlar.filter(isOpen);
   const yeni = ilanlar.filter(isNew).length;
   const due = dueWords();
-  hero(HOME.renk, `<div class="kick">${selam}</div><h1>${esc(trDate(today(), { day: 'numeric', month: 'long', weekday: 'long' }))}</h1><p>Bugünün dersleri, kelimelerin ve kamu ilanları burada. Yeni içerikler her sabah 10:00'da gelir.</p>`, true);
+  hero(HOME.renk, `<div class="kick">${selam}</div><h1>${esc(trDate(today(), { day: 'numeric', month: 'long', weekday: 'long' }))}</h1><p>Bugünün dersleri, kelimelerin ve kamu ilanları burada. Dersler her sabah 10:00'da gelir; haberler ve ilanlar gün içinde dört kez yenilenir.</p>`, true);
   const cards = dailyMods().map(m => {
     const g = listOf(m.id).find(x => x.tarih === today());
     const e = g ? getEntry(g.id) : null;
@@ -571,11 +632,12 @@ function renderHome() {
       return `<a class="mod" href="#${esc(m.id)}" style="--k:${esc(m.renk)};grid-template-columns:1fr;min-height:0"><div><span class="meta">${esc(m.ad)}</span><b>${esc(g?.baslik || 'Bugünün haberleri 10:00\'da gelecek')}</b></div></a>`;
     }).join('')}</div>
     <h2>Yaklaşan son başvurular</h2>
-    ${yak.length ? yak.map(j => `<a href="#ilan" class="card" style="display:block;text-decoration:none"><span class="meta">${esc(j.kurum)}</span><h3>${esc(j.baslik)}</h3>${dueHtml(j)}</a>`).join('') : '<p class="meta">Şu an son başvuru tarihi yaklaşan açık ilan yok. Tarama her sabah yeniden yapılır.</p>'}
+    ${yak.length ? yak.map(j => `<a href="#ilan" class="card" style="display:block;text-decoration:none"><span class="meta">${esc(j.kurum)}</span><h3>${esc(j.baslik)}</h3>${dueHtml(j)}</a>`).join('') : '<p class="meta">Şu an son başvuru tarihi yaklaşan açık ilan yok. İlanlar gün içinde dört kez taranır.</p>'}
     ${(() => { const a = (S.ozet?.arsalar || []).filter(arsaOpen).filter(x => x.ihaleTarihi).sort((x, y) => x.ihaleTarihi < y.ihaleTarihi ? -1 : 1).slice(0, 3); return a.length ? `<h2>Yaklaşan arsa ihaleleri</h2>${a.map(x => `<a href="#arsa" class="card" style="display:block;text-decoration:none"><span class="meta">${esc(x.kurum)} · ${esc(x.ilce || '')}</span><h3>${esc(x.baslik)}</h3>${ihaleHtml(x)}</a>`).join('')}` : ''; })()}
+    <h2>Tarama</h2>
+    ${taraKart()}
     <h2>Eşitleme</h2>
-    ${esitKart()}
-    <p class="meta">Son tarama: ${esc(son)}${d.sonOzet ? ' · ' + esc(d.sonOzet) : ''}</p>`;
+    ${esitKart()}`;
 }
 function esitKart() {
   const t = ghTok(), s = S.esit;
@@ -586,7 +648,7 @@ function esitKart() {
     <details style="margin:0 0 10px"><summary>Anahtar nasıl alınır?</summary><ol class="meta" style="margin:8px 0 0;padding-left:18px">
       <li>github.com'da Settings → Developer settings → Personal access tokens → <b>Fine-grained tokens</b> → Generate new token.</li>
       <li>Repository access: <b>Only select repositories</b> → ${esc(REPO ? REPO.split('/')[1] : 'uygulamanın deposu')}.</li>
-      <li>Permissions → Repository permissions → <b>Contents: Read and write</b>. Süreyi en uzun seç.</li>
+      <li>Permissions → Repository permissions → <b>Contents: Read and write</b> ve <b>Actions: Read and write</b> (Şimdi tara düğmesi için). Süreyi en uzun seç.</li>
       <li>Oluşan anahtarı kopyala ve aşağıya yapıştır. Anahtar yalnızca bu telefonda saklanır.</li></ol></details>
     <div class="f"><label for="ghTok">Erişim anahtarı</label><input id="ghTok" type="password" autocomplete="off" placeholder="github_pat_…" required></div>
     <button class="btn" type="submit">Kaydet</button></form>`;
@@ -606,7 +668,7 @@ function sonucHtml(j, s) {
     const u = link(j.sonuc.url);
     return `<div class="sonuc${s === 'basvurdum' && unseen(j) ? ' yanip' : ''}"><b>Sonuç açıklandı${j.sonuc.tur ? ' · ' + esc(j.sonuc.tur) : ''}${j.sonuc.tarih ? ' · ' + esc(trDate(j.sonuc.tarih, { day: 'numeric', month: 'long' })) : ''}</b>${j.sonuc.ozet ? `<p style="margin:4px 0 0">${esc(j.sonuc.ozet)}</p>` : ''}${u ? `<a class="go" href="${u}" target="_blank" rel="noopener">Sonuca git →</a>` : ''}</div>`;
   }
-  return s === 'basvurdum' ? `<div class="bekle"><b>Sonuç bekleniyor</b>${j.sonucBeklenen ? `<br><span class="meta">${esc(j.sonucBeklenen)}</span>` : ''}<br><span class="meta">Her sabah 10:00'da kontrol ediliyor. Açıklanınca ana ekranda uyarı çıkar.</span></div>` : '';
+  return s === 'basvurdum' ? `<div class="bekle"><b>Sonuç bekleniyor</b>${j.sonucBeklenen ? `<br><span class="meta">${esc(j.sonucBeklenen)}</span>` : ''}<br><span class="meta">Günde dört kez kontrol ediliyor. Açıklanınca ana ekranda uyarı çıkar.</span></div>` : '';
 }
 function dueHtml(j) {
   if (!j.sonBasvuru) return '<span class="due">Son başvuru tarihi belirtilmemiş</span>';
@@ -630,7 +692,7 @@ function renderIlan() {
   const son = d.sonTarama ? new Date(d.sonTarama).toLocaleString('tr-TR', { day: 'numeric', month: 'long', hour: '2-digit', minute: '2-digit' }) : 'henüz yok';
   hero(m.renk, `<div class="kick">Enerji sistemleri · Veteriner hekim · Sismik navigatör · Kamu işçi ve kura</div>
     <div class="row" style="gap:14px;margin:8px 0 10px"${R(`${acik.length} başvurusu açık kamu ilanı var.`)}><span class="big">${acik.length}</span><span><b>başvurusu açık ilan</b><br>${all.filter(isNew).length || 'Yeni ilan yok'}${all.filter(isNew).length ? ' yeni ilan' : ''}</span></div>
-    <p>Son tarama: ${esc(son)}. Tarama her sabah 10:00'da yapılır.</p>`);
+    <p>Son tarama: ${esc(son)}. Tarama günde dört kez (10:00, 14:00, 18:00, 22:00 civarı) yapılır.</p>`);
   $('view').innerHTML = `
     <div class="chips" role="group" aria-label="Filtre">${FILT.map(([k, t]) => `<button class="chip" data-f="${k}" aria-pressed="${k === f}">${t}</button>`).join('')}</div>
     ${list.length ? list.map(j => job(j, st[j.id])).join('') : `<div class="empty">Bu filtrede ilan yok.</div>`}
@@ -691,7 +753,7 @@ function renderArsa() {
   const toplam = acik.reduce((s, a) => s + (typeof a.bedel === 'number' ? a.bedel : 0), 0);
   hero(m.renk, `<div class="kick">Malatya · belediye, Milli Emlak ve icra satışları</div>
     <div class="row" style="gap:14px;margin:8px 0 10px"${R(`Malatya'da ${acik.length} açık arsa ve arazi ihalesi var.`)}><span class="big">${acik.length}</span><span><b>açık arsa / arazi ihalesi</b><br>${toplam ? 'Toplam muhammen bedel ' + esc(TL(toplam)) : ''}</span></div>
-    <p>Kaynaklar: ilan.gov.tr, Malatya Büyükşehir ve ilçe belediyeleri, icra satış ilanları. Tarama her sabah 10:00'da.</p>`);
+    <p>Kaynaklar: ilan.gov.tr, Malatya Büyükşehir ve ilçe belediyeleri, icra satış ilanları. Tarama günde dört kez.</p>`);
   $('view').innerHTML = `
     <div class="chips" role="group" aria-label="Filtre">${AFILT.map(([k, t]) => `<button class="chip" data-af="${esc(k)}" aria-pressed="${k === f}">${t}</button>`).join('')}</div>
     ${list.length ? list.map(a => arsaCard(a, st[a.id])).join('') : '<div class="empty">Bu filtrede ilan yok.</div>'}
@@ -724,11 +786,12 @@ function renderHaberler(id) {
   const chips = `<div class="chips" role="group" aria-label="Haber türü">${newsMods.map(n => `<button class="chip" data-news="${esc(n.id)}" aria-pressed="${n.id === m.id}">${esc(n.ad)}</button>`).join('')}</div>`;
   renderDaily(m, chips);
 }
-function news(v) {
+function news(v, e) {
   const list = Array.isArray(v.haberler) ? v.haberler : [];
   const groups = [];
   for (const h of list) { const k = h.kategori || ''; let g = groups.find(x => x.k === k); if (!g) groups.push(g = { k, items: [] }); g.items.push(h); }
-  return `${figure(v)}
+  const gs = e?.olusturma ? new Date(e.olusturma).toLocaleTimeString('tr-TR', { hour: '2-digit', minute: '2-digit' }) : '';
+  return `${gs ? `<p class="meta">Son güncelleme: ${esc(gs)}</p>` : ''}${figure(v)}
     ${groups.map(g => `${g.k ? `<h2${R()}>${esc(g.k)}</h2>` : ''}${g.items.map(h => { const u = link(h.url); return `<article class="card"${R(`${h.baslik}. ${h.ozet || ''}`)}>
       ${h.onemli ? '<div class="tags"><span class="tag on">Öne çıkan</span></div>' : ''}
       <h3>${esc(h.baslik)}</h3>
@@ -752,7 +815,7 @@ function renderDaily(m, pre = '') {
   let body;
   if (!g) body = `<div class="empty">${day === today() ? 'Bugünün içeriği her sabah 10:00\'da hazırlanır. O zamana kadar ‹ ile önceki günleri okuyabilirsin.' : 'Bu gün için içerik yok.'}</div>`;
   else if (!e) body = '<p class="status">Yükleniyor…</p>';
-  else body = (m.tip === 'ingilizce' ? english(v, e) : m.tip === 'haber' ? news(v) : general(v, e)) + extras(v, e);
+  else body = (m.tip === 'ingilizce' ? english(v, e) : m.tip === 'haber' ? news(v, e) : general(v, e)) + extras(v, e);
   $('view').innerHTML = (S.err ? `<p class="status err">${esc(S.err)}</p>` : '') + pre + nav + body;
 }
 function figure(v) {
@@ -902,7 +965,8 @@ document.addEventListener('click', ev => {
   const t = ev.target.closest('button'); if (!t) return;
   const id = curId();
   if (t.id === 'dinleBtn') { dinle(); return; }
-  if (t.id === 'anahtarSil') { store.set('ghToken', ''); S.esit = ''; render(); return; }
+  if (t.id === 'anahtarSil') { store.set('ghToken', ''); S.esit = ''; S.tara = null; render(); return; }
+  if (t.id === 'taraBtn') { taraBaslat(); return; }
   if (t.id === 'bultenBtn') { bulten(); return; }
   if (t.dataset.t) {
     const a = t.dataset.t;
@@ -1020,7 +1084,7 @@ document.addEventListener('submit', async ev => {
       S.user = u; await api('/api/kullanici', { method: 'POST', body: JSON.stringify(u) });
       S.esit = 'tamam'; toast('Anahtar kaydedildi, işaretlerin eşitlendi.');
     } catch (e) { S.esit = /40[134]/.test(e.message) ? 'anahtar' : 'hata'; }
-    render();
+    S.tara = null; render(); taraDurum();
   }
   if (f.id === 'pinf') { store.set('pin', $('pin').value); S.pin = false; load(); }
 });

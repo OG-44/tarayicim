@@ -1,5 +1,5 @@
 // Çevrimdışı çalışma: önce internetten dener, olmazsa son kaydedilen kopyayı verir.
-const C = 'tarayicim-v2';
+const C = 'tarayicim-v3';
 const KABUK = ['./', 'index.html', 'app.css', 'app.js', 'manifest.webmanifest', 'ikon.svg', 'ikon-192.png', 'ikon-512.png'];
 self.addEventListener('install', e => { self.skipWaiting(); e.waitUntil(caches.open(C).then(c => c.addAll(KABUK)).catch(() => {})); });
 self.addEventListener('activate', e => e.waitUntil(caches.keys().then(k => Promise.all(k.filter(x => x !== C).map(x => caches.delete(x)))).then(() => self.clients.claim())));
