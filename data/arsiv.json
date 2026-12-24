@@ -1,0 +1,30 @@
+{
+    "vet":  [
+                "Tam kan sayımı (hemogram) temelleri ve yorumu"
+            ],
+    "kisisel":  [
+                    "Beden dili: ilk izlenimin ilk saniyeleri"
+                ],
+    "ingilizce":  [
+                      "İş başvurusu ve mülakat"
+                  ],
+    "ingilizce_kelimeler":  [
+                                "eligible",
+                                "thorough",
+                                "commitment",
+                                "outline",
+                                "reliable"
+                            ],
+    "gundem":  [
+                   "2027 asgari ücreti açıklandı, benzine zam bekleniyor"
+               ],
+    "enerji":  [
+                   "Hürmüz\u0027de tanker saldırısı petrolü sarstı, Avustralya\u0027dan ilk Scarborough LNG kargosu yola çıktı"
+               ],
+    "sismik":  [
+                   "TGS 2027 iş yükünü doldururken Shearwater Angola\u0027da 4D\u0027ye başladı"
+               ],
+    "malatya":  [
+                    "Malatya\u0027da sis ve buzlanma uyarısı, 7 ilçede planlı elektrik kesintisi"
+                ]
+}
