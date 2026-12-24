@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0c4a6e">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Tarayıcım">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="ikon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="ikon-192.png">
+<title>Tarayıcım</title>
+<link rel="stylesheet" href="app.css?v=7">
+</head>
+<body>
+<header class="top">
+  <a href="#bugun" class="brand"><img src="ikon.svg" alt="" width="34" height="34"><span>Tarayıcım<small id="tarih"></small></span></a>
+  <button class="ic dinle" id="dinleBtn" aria-pressed="false" aria-label="Bu sayfayı sesli dinle"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M4 9.5h4l5-4.5v14l-5-4.5H4z"/><path d="M16 8.5a4.5 4.5 0 0 1 0 7M18.6 6a8 8 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>Dinle</button>
+  <button class="ic" id="araBtn" aria-label="Ara">Ara</button>
+  <button class="ic" id="geceBtn" aria-pressed="false" aria-label="Gece modu">Gece</button>
+</header>
+<div id="hero" class="hero"><div><div class="kick">Bağlanıyor</div><h1>Tarayıcım</h1></div></div>
+<main id="view"><p class="status">Yükleniyor…</p></main>
+<div id="player" class="player" hidden aria-live="polite"></div>
+<div id="sesSheet" class="sheet" hidden></div>
+<nav class="tabs"><div id="tabs"></div></nav>
+<script src="app.js?v=7"></script>
+</body>
+</html>
