@@ -1,21 +1,73 @@
 {
  "tarih": "2026-12-24",
  "modul": "gundem",
- "kaynak": "ilk-kurulum",
- "olusturma": "2026-12-24T03:30:00+03:00",
+ "kaynak": "zamanlanmis",
+ "olusturma": "2026-12-24T08:14:44.520Z",
  "veri": {
-  "baslik": "2027 asgari ücreti açıklandı, benzine zam bekleniyor",
-  "giris": "Dün gündemde asgari ücret, benzine beklenen zam, Konya'daki bina çökmesi ve casusluk davasındaki kararlar vardı.",
+  "baslik": "Kalkınma Yolu Projesi'nde İmzalar Atıldı, BM ve ABD'de Kritik Kararlar Alındı",
+  "giris": "24 Aralık 2026 itibarıyla Türkiye'de Kalkınma Yolu Projesi'nde imzalar atılırken TBMM yılbaşı arasına girdi. Dünya gündeminde ise Birleşmiş Milletler'deki yeni liderlik süreci ve ABD'de onaylanan dev tarım yasası öne çıkıyor.",
   "haberler": [
-   { "kategori": "Türkiye", "onemli": true, "baslik": "2027 asgari ücreti belli oldu", "ozet": "2027'de geçerli olacak asgari ücret açıklandı. Ticaret Bakanlığı ekipleri ardından fahiş fiyat denetimlerine ağırlık verdi.", "kaynak": "Yeni Ankara", "zaman": "23 Aralık", "url": "https://www.yeniankara.com.tr/guncel/23-aralik-2026da-turkiyede-ve-dunyada-neler-oldu-gunun-one-cikan-haberleri-194932" },
-   { "kategori": "Türkiye", "baslik": "Konya'daki bina çökmesinde ölü sayısı 3'e yükseldi", "ozet": "Sağlık Bakanı Kemal Memişoğlu, Konya'da çöken binada hayatını kaybedenlerin sayısının 3'e çıktığını açıkladı.", "kaynak": "CNN Türk", "zaman": "23 Aralık", "url": "https://www.cnnturk.com/turkiye/23-aralik-2026-carsamba-gununun-son-dakika-onemli-gelismeleri-cnn-turk-11-30-bulteni-3511061" },
-   { "kategori": "Türkiye", "baslik": "Siyasi casusluk davasında tahliye ve tutukluluk kararları", "ozet": "Ağır Ceza Mahkemesi, Merdan Yanardağ'ın ev hapsiyle tahliyesine, Ekrem İmamoğlu, Necati Özkan ve Hüseyin Gün'ün tutukluluğunun devamına karar verdi.", "kaynak": "Medyascope", "zaman": "23 Aralık", "url": "https://medyascope.tv/2026/12/23/23-aralik-2026-gunun-en-onemli-haberleri/" },
-   { "kategori": "Türkiye", "baslik": "Şanlıurfa'da 113 kaymakamla Terörsüz Türkiye toplantısı", "ozet": "İçişleri Bakanı Mustafa Çiftçi, Terörsüz Türkiye süreciyle ilgili Şanlıurfa'da kaymakamlarla bir araya geliyor.", "kaynak": "Memurlar.net", "zaman": "23 Aralık", "url": "https://www.memurlar.net/haber/1188099/23-aralik-2026-dan-onemli-gundem-basliklari.html" },
-   { "kategori": "Ekonomi", "onemli": true, "baslik": "Benzine 2 lira 30 kuruş zam bekleniyor", "ozet": "Benzinin litre fiyatına 24 Aralık'tan itibaren 2,30 TL zam gelmesi bekleniyor. Akaryakıt fiyatları bölgeye göre değişir.", "kaynak": "Yeni Ankara", "zaman": "23 Aralık", "url": "https://www.yeniankara.com.tr/guncel/23-aralik-2026da-turkiyede-ve-dunyada-neler-oldu-gunun-one-cikan-haberleri-194932" },
-   { "kategori": "Spor", "baslik": "Türkiye Kupası'nda Son 16 kurası 25 Aralık'ta", "ozet": "Galatasaray Ziraat Türkiye Kupası 5. turunda sahaya çıktı. Son 16 turunun kurası 25 Aralık'ta çekilecek.", "kaynak": "CNN Türk", "zaman": "23 Aralık", "url": "https://www.cnnturk.com/turkiye/23-aralik-2026-carsamba-gununun-son-dakika-onemli-gelismeleri-cnn-turk-11-30-bulteni-3511061" },
-   { "kategori": "Dünya", "onemli": true, "baslik": "Clint Eastwood 96 yaşında hayatını kaybetti", "ozet": "Dört Oscar sahibi yönetmen ve oyuncu, ailesinin açıklamasına göre 22 Aralık'ta Kaliforniya'nın Carmel kentindeki evinde doğal nedenlerle öldü.", "kaynak": "Yeni Ankara", "zaman": "23 Aralık", "url": "https://www.yeniankara.com.tr/guncel/23-aralik-2026da-turkiyede-ve-dunyada-neler-oldu-gunun-one-cikan-haberleri-194932" }
+   {
+    "kategori": "Dünya",
+    "onemli": true,
+    "baslik": "BM Genel Sekreterliği İçin Yeni Gelişme",
+    "ozet": "Birleşmiş Milletler'de mevcut Genel Sekreter Guterres'in yerine gelecek isim belli oldu.",
+    "kaynak": "Hürriyet",
+    "zaman": "24 Aralık 07:31",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSjNvcmZsTEgxbmxjSmFkdFVsb3hFM1g5RGE2NlZEVkpGRXp4bHh2MVNic1ZyR2NWWEZYZjhoQ1ZzOVNlVEQtSEhQcDVYeXJYTmktZU9vbmJKS1Utd01NNjhwN1lHZkJQVjZrc0M1YW1yc3U4ZEZYVXoxUFc2V2ZsaTRKVW1GZlh4bDdpRHFKdmRMd2l0QkFPVQ?oc=5"
+   },
+   {
+    "kategori": "Ekonomi",
+    "onemli": true,
+    "baslik": "Kalkınma Yolu Projesi'nde İmzalar Atıldı",
+    "ozet": "Bölgesel ve ekonomik açıdan büyük önem taşıyan Kalkınma Yolu Projesi kapsamında resmi anlaşmalar imzalandı.",
+    "kaynak": "NTV Haber",
+    "zaman": "24 Aralık 10:21",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVWI3VzBRZ2NveERhUzRfTFpKbThTajdwRENFcHhqbnBQcnBlSVZEN3h5X29PcjdxLXFENjZCRXlQRkNCdnBuaEFaUEx5aEQyYm1UcW5rMWRPeHc2ZzFnUU1kTjhpVGM0M0M4Vi1HalhzdjF0OGxsZFVsbTlZYmdXWm9tQ2TSAYoBQVVfeXFMUERPRWl5M2VFYk1aMWR4RzEzbzZvaVRCQVNwd2c0TU9UYzhkMEp3SzhoSnZ2eTFvR1g1YmlMLVlKa2NWOFBOVk9OZVV5RzZKNWg4U1FDR3hNNE9tQklFbTdWbWZTOVFvODhqbFFkUTViNDBkUEViMVU1LUNVVHB1dzlvMi1Jb3p0T1lR?oc=5"
+   },
+   {
+    "kategori": "Dünya",
+    "onemli": true,
+    "baslik": "ABD'de 1,4 Trilyon Dolarlık Tarım Yasası Yürürlüğe Girdi",
+    "ozet": "ABD Başkanı Donald Trump, 1,4 trilyon dolar değerindeki 5 yıllık tarım yasasını imzaladı.",
+    "kaynak": "Sözcü Gazetesi",
+    "zaman": "24 Aralık 02:27",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPeDh6el9ZQkNVN3AwYlRwRDV0bmpYSnY4VV9EV2dtQXYteE9uSUJ2OUU4Z2Rpd1NsUzNtbkhSeUNOSEdjY0VBRFpwRmFETTczb040Wm4zV2JBNG9QQzFFdjJHaFdmOFA5NHNGRW9HOHpiWWZUYzZfVTFyUXozNzBNcGRlUW9WRThIYXpz?oc=5"
+   },
+   {
+    "kategori": "Spor",
+    "baslik": "Galatasaray Türkiye Kupası'nda Son 16 Turuna Yükseldi",
+    "ozet": "Galatasaray, Ziraat Türkiye Kupası 5. eleme turunda Muş Spor Kulübü'nü 7-0 mağlup ederek adını son 16 turuna yazdırdı.",
+    "kaynak": "Hürriyet",
+    "zaman": "23 Aralık 17:26",
+    "url": "https://www.hurriyet.com.tr/sporarena/galatasaray-7-0-mus-spor-kulubu-ziraat-turkiye-kupasi-5-eleme-turu-43423652"
+   },
+   {
+    "kategori": "Türkiye",
+    "baslik": "İmar Yönetmeliği Değişti: Cam Balkonlara Yeni Şartlar",
+    "ozet": "Yayımlanan yeni imar yönetmeliği ile birlikte cam balkon uygulamalarına dört yeni şart getirildi.",
+    "kaynak": "Gazete Oksijen",
+    "zaman": "24 Aralık 09:54",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPS0dhbXJ4X2V2QTVISFI3azFvWVJnN0R0Vnc1eGFSMGFHblo1RGJ4RHl5OEsyN0VLX1B4cVFXbHZ4RG1faTFZeVluMzhyS1RVOE4wMENUdFk2UW1WVm52UllpaDZwOU5palNDMTlLemFzNTBfUThzdjQzSWk5ZjJ3SnZfSWkwMUdFd29mWEhpYjFUa2Zpd3BESXgtRQ?oc=5"
+   },
+   {
+    "kategori": "Türkiye",
+    "baslik": "TBMM Genel Kurulu Yılbaşı Arasına Girdi",
+    "ozet": "TBMM Genel Kurulu, birleşimlerini 5 Ocak Salı gününe kadar kapatarak yılbaşı arasına girdi.",
+    "kaynak": "En Son Haber",
+    "zaman": "23 Aralık 19:30",
+    "url": "https://www.ensonhaber.com/tbmm-genel-kurulunda-5-ocaka-kadar-yilbasi-arasi-h1593806"
+   },
+   {
+    "kategori": "Bilim ve teknoloji",
+    "baslik": "Windows 11'de RAM Kullanımı Azaltılıyor",
+    "ozet": "Microsoft, Windows 11 işletim sisteminin RAM kullanımını bir kez daha düşürmek için çalışma başlattı.",
+    "kaynak": "DonanımHaber",
+    "zaman": "23 Aralık 23:46",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYlVtZ0tQcHdkUGVwQ0d1VnpHQ3RnUkVtUG16aHVuS04zRzlnSkRDX1pzSmFHVTZxZHo1YlcyLS1HeFhDWXZBMGc0T3JPbFYwZ0JFNWxuWEdVTGc2QWVEZmttUGk3bjNYR2Y3TnY1Q2kzalI1UXltSzlNZWRfcWU0ODZUdGFSSVdvU2d5aUprQnJLMXhkNUwya1U2SGI4SFRL?oc=5"
+   }
   ],
-  "ipucu": "Benzin zammı yakıt maliyetini, asgari ücret ise kira ve hizmet fiyatlarını etkiler. Ocak ayında fiyat güncellemelerini takip etmek bütçe planı için faydalı olur.",
+  "ipucu": "Kalkınma Yolu Projesi ve küresel ölçekteki dev bütçeli yasalar hem bölgesel ticareti hem de uluslararası ekonomi politikalarını doğrudan etkilemektedir.",
   "kaynaklar": []
  }
 }
