@@ -398,7 +398,17 @@ async function ghReq(file, put, tries = 2) {
 }
 let ghChain = Promise.resolve();
 const ghPut = (f, o) => (ghChain = ghChain.catch(() => {}).then(() => ghReq(f, o)));
-const getJ = async p => { const r = await fetch(p + (p.includes('?') ? '&' : '?') + 't=' + Date.now(), { cache: 'no-store' }); if (!r.ok) throw new Error(String(r.status)); return r.json(); };
+const getJ = async (p, deneme = 2) => {
+  try {
+    const r = await fetch(p + (p.includes('?') ? '&' : '?') + 't=' + Date.now(), { cache: 'no-store' });
+    if (!r.ok) throw new Error('HTTP ' + r.status);
+    const t = await r.text();
+    try { return JSON.parse(t); } catch { throw new Error('veri bozuk geldi: ' + t.slice(0, 60).replace(/\s+/g, ' ')); }
+  } catch (e) {
+    if (deneme > 1) { await new Promise(r => setTimeout(r, 1500)); return getJ(p, deneme - 1); }
+    throw e;
+  }
+};
 let araIdx = null;
 const elleListe = () => Array.isArray(S.user.elle) ? S.user.elle : [];
 
@@ -464,7 +474,7 @@ async function load() {
     if (first || sig !== S.sig) { S.sig = sig; S.words = null; if (!busyTyping()) render(); }
     if (first) setTimeout(() => store.set('seenAt', new Date().toISOString()), 5000);
   } catch (e) {
-    S.err = 'İçeriklere ulaşılamadı. İnternet bağlantını kontrol et.';
+    S.err = 'İçeriklere ulaşılamadı. İnternet bağlantını kontrol et. (Ayrıntı: ' + String(e && (e.message || e.name) || e).slice(0, 120) + ')';
     render();
   }
 }
