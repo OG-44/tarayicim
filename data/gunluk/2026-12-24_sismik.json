@@ -2,16 +2,16 @@
  "tarih": "2026-12-24",
  "modul": "sismik",
  "kaynak": "zamanlanmis",
- "olusturma": "2026-12-24T11:36:27.871Z",
+ "olusturma": "2026-12-24T15:30:58.453Z",
  "veri": {
-  "baslik": "Deniz Sismiğinde Filo Dönüşümü ve Ege'de Deprem Hareketliliği",
-  "giris": "Deniz sismiği sektöründe Shearwater'ın atıl gemilerini satması ve Blok A2'deki 3B sismik çalışmaların tamamlanması öne çıkarken, Ege Denizi ve Marmaris'te hafif şiddetli sarsıntılar kaydedildi. Küresel hidrokarbon arama projeleri ve filo optimizasyonu sektörün gündemini belirlemeyi sürdürüyor.",
+  "baslik": "Deniz Sismik Sektöründe Filo Düzenlemeleri ve Bölgesel Depremler Öne Çıkıyor",
+  "giris": "Shearwater Geoservices iki sismik sörvey gemisini sektör dışına satma kararı alırken, A2 Blokundaki 3D sismik arama çalışmaları tamamlandı. Deprem tarafında ise Ege Denizi ve Marmaris'te hafif ve orta şiddette sarsıntılar kaydedildi.",
   "haberler": [
    {
     "kategori": "Deniz sismiği",
     "onemli": true,
     "baslik": "Shearwater İki Sismik Araştırma Gemisini Sektör Dışına Satıyor",
-    "ozet": "Oslo merkezli Shearwater Geoservices, uzun süredir beklemede olan iki sismik araştırma gemisinin satışı için anlaşma sağladı. Gemilerin sismik sektörü dışındaki operasyonlarda kullanılacağı açıklandı.",
+    "ozet": "Oslo borsasında işlem gören Bergen merkezli Shearwater Geoservices, kızakta bekleyen (cold-stacked) iki sismik sörvey gemisini satmak üzere anlaştı. Gemilerin uzmanlık sektörü dışındaki alanlarda operasyonlarına devam edeceği bildirildi.",
     "kaynak": "TradeWinds",
     "zaman": "23 Aralık 19:00",
     "url": "https://www.tradewindsnews.com/offshore/rasmussen-backed-shearwater-sells-laid-up-ships-out-of-the-seismic-sector/2-1-2093281"
@@ -19,19 +19,11 @@
    {
     "kategori": "Deniz sismiği",
     "onemli": true,
-    "baslik": "Blok A2'de 3 Boyutlu Sismik Araştırmalar Tamamlandı",
-    "ozet": "Araştırma gemisi Blok A2 sahasındaki 3 boyutlu sismik çalışmaları tamamlayarak bir sonraki çalışma alanına intikal etti. Ayrıca Blok 10 verilerinin yeniden işlenmesi sürecinin devam ettiği bildirildi.",
+    "baslik": "A2 Blokunda 3D Sismik Sörvey Çalışmaları Tamamlandı",
+    "ozet": "Araştırma gemisi A2 Blokundaki 3D sismik sörvey çalışmalarını tamamlayarak bir sonraki arama blokuna geçti. Ayrıca 10. Bloktan elde edilen verilerin yeniden işlenmesi sürecinin devam ettiği açıklandı.",
     "kaynak": "Euro2day",
     "zaman": "22 Aralık 19:01",
     "url": "https://www.euro2day.gr/en/article/2386211/-hydrocarbons-3d-seismic-surveys-completed-in-bloc"
-   },
-   {
-    "kategori": "Depremler",
-    "baslik": "M5.3 deprem: 32 km ESE of Erciş, Turkey",
-    "ozet": "10 km derinlikte, 21 Aralık 15:40 (TSİ). Veri: USGS.",
-    "kaynak": "USGS",
-    "zaman": "21 Aralık 15:40",
-    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7lg"
    },
    {
     "kategori": "Depremler",
@@ -42,11 +34,11 @@
     "url": "https://deprem.afad.gov.tr/last-earthquakes"
    }
   ],
-  "ipucu": "Sismik gemilerin sektör dışına devredilmesi küresel arz fazlasını dengelerken, tamamlanan 3B sörveyler ve devam eden veri işleme adımları hidrokarbon arama takvimlerinin ilerlemesi açısından kritik önem taşıyor.",
+  "ipucu": "Sismik gemi filolarının sektör dışına aktarılması küresel arama kapasitesindeki dengeleri gösterirken, tamamlanan 3D sörveyler hidrokarbon potansiyeli yüksek yeni alanların veri işleme süreçlerini hızlandırmaktadır.",
   "kaynaklar": [],
   "gorsel": {
    "aciklama": "Son 3 günde dünyada M6 ve üzeri, Türkiye çevresinde M4 ve üzeri depremler (USGS, AFAD)",
-   "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 300' font-family='Segoe UI, Arial, sans-serif'><rect width='800' height='300' fill='#ffffff'/><rect width='800' height='8' fill='#0e6e86'/><text x='30' y='48' font-size='22' font-weight='700' fill='#1d2b3a'>Son 3 günün önemli depremleri</text><text x='30' y='98' font-size='14' fill='#1d2b3a'>32 km ESE of Erciş, Turkey</text><rect x='380' y='80' width='194' height='26' rx='6' fill='#0e6e86'/><text x='582' y='99' font-size='15' font-weight='700' fill='#1d2b3a'>M5.3</text><text x='30' y='115' font-size='13' fill='#5a6470'>21 Aralık 15:40 · 10 km</text><text x='30' y='144' font-size='14' fill='#1d2b3a'>Ege Denizi, Midilli Adası (Lesvos) -…</text><rect x='380' y='126' width='147' height='26' rx='6' fill='#0e6e86'/><text x='535' y='145' font-size='15' font-weight='700' fill='#1d2b3a'>M4.0</text><text x='30' y='161' font-size='13' fill='#5a6470'>23 Aralık 06:49 · 16 km</text></svg>"
+   "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 300' font-family='Segoe UI, Arial, sans-serif'><rect width='800' height='300' fill='#ffffff'/><rect width='800' height='8' fill='#0e6e86'/><text x='30' y='48' font-size='22' font-weight='700' fill='#1d2b3a'>Son 3 günün önemli depremleri</text><text x='30' y='98' font-size='14' fill='#1d2b3a'>Ege Denizi, Midilli Adası (Lesvos) -…</text><rect x='380' y='80' width='147' height='26' rx='6' fill='#0e6e86'/><text x='535' y='99' font-size='15' font-weight='700' fill='#1d2b3a'>M4.0</text><text x='30' y='115' font-size='13' fill='#5a6470'>23 Aralık 06:49 · 16 km</text></svg>"
   }
  }
 }

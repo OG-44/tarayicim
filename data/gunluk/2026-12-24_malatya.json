@@ -2,63 +2,80 @@
  "tarih": "2026-12-24",
  "modul": "malatya",
  "kaynak": "zamanlanmis",
- "olusturma": "2026-12-24T11:39:49.599Z",
+ "olusturma": "2026-12-24T15:31:35.037Z",
  "veri": {
-  "baslik": "Malatya'da Geniş Kapsamlı Elektrik Kesintisi ve İmar Çalışmaları Gündemde",
-  "giris": "Malatya'da 24 Aralık günü 7 ilçeyi kapsayan planlı elektrik kesintileri uygulanırken, deprem sonrası kentin inşa ve yeşillendirme çalışmaları sürüyor. Şehirde ayrıca bölgesel iş birliği görüşmeleri ve belediye hizmetlerine dair adımlar öne çıkıyor.",
+  "baslik": "Malatya'da TOKİ Kura Heyecanı ve Altyapı Kesintileri Gündemde",
+  "giris": "Malatya'da Hekimhan ilçesindeki sosyal konutlar için kura çekimi yapılırken, kent genelindeki 7 ilçede planlı elektrik kesintileri uygulanıyor. Emniyet ekiplerinin asayiş operasyonları ve sosyal hizmetlerin Meclis gündemine taşınması da günün öne çıkan gelişmeleri arasında yer alıyor.",
   "haberler": [
+   {
+    "kategori": "Gündem",
+    "onemli": true,
+    "baslik": "Malatya'da Fuhuş Operasyonu: 4 Şüpheli Gözaltında",
+    "ozet": "İl Emniyet Müdürlüğü ekiplerince düzenlenen operasyonda 4 şüpheli gözaltına alındı, 6 mağdur kadın kurtarıldı.",
+    "kaynak": "Milliyet on MSN",
+    "zaman": "24 Aralık 08:54",
+    "url": "https://www.msn.com/tr-tr/haber/gundem/malatya-da-fuhu%C5%9F-operasyonu-6-kad%C4%B1n-kurtar%C4%B1ld%C4%B1-4-%C5%9F%C3%BCpheli-g%C3%B6zalt%C4%B1nda/ar-AA2kgG6R"
+   },
+   {
+    "kategori": "Ekonomi ve kent",
+    "onemli": true,
+    "baslik": "TOKİ Hekimhan Konut Belirleme Kurası Çekiliyor",
+    "ozet": "Sosyal Konut Projesi kapsamında Malatya Hekimhan Fatih Mahallesi'nde inşa edilen 104 konut için kura çekimi gerçekleştiriliyor.",
+    "kaynak": "Milli Gazete",
+    "zaman": "23 Aralık 21:48",
+    "url": "https://www.milligazete.com.tr/toki-malatya-hekimhan-kura-sonuclari-2026-104-konut-isim-listesi-nereden-sorgulanir-sozlesmeler-ne-zaman"
+   },
    {
     "kategori": "Hava ve hizmetler",
     "onemli": true,
-    "baslik": "7 İlçede 96 Mahalleyi Kapsayan Elektrik Kesintisi",
-    "ozet": "Bakım ve işletme çalışmaları nedeniyle Malatya'nın 7 ilçesinde sabah saatlerinde başlayan ve bazı bölgelerde 8 saat sürecek planlı elektrik kesintileri uygulanıyor.",
+    "baslik": "Malatya'da 7 İlçede Planlı Elektrik Kesintisi",
+    "ozet": "Bakım ve işletme çalışmaları nedeniyle 7 ilçedeki 96 mahallede 8 saate varan elektrik kesintileri uygulanacak.",
     "kaynak": "Malatya Güncel",
     "zaman": "23 Aralık 07:13",
     "url": "https://www.malatyaguncel.com/malatya-nin-7-ilcesinde-96-mahalleyi-kapsayan-elek-3130068h.htm"
    },
    {
     "kategori": "Gündem",
-    "onemli": true,
-    "baslik": "Deprem Sonrası İnşa ve İmar Sürecine Dair Açıklamalar",
-    "ozet": "Büyükşehir Belediye Başkanı, bir televizyon programında 6 Şubat depremlerinin ardından Malatya'daki inşaat ve yeniden yapılanma süreçlerine ilişkin değerlendirmelerde bulundu.",
-    "kaynak": "malatyanethaber",
-    "zaman": "23 Aralık 17:53",
-    "url": "https://www.malatyanethaber.com.tr/belediye-baskanlari-malatya-ya-1-5-yil-kaybettirdi/118822/"
-   },
-   {
-    "kategori": "Yaşam",
-    "baslik": "İki Konteyner ve Bir Araçta Yangın Çıktı",
-    "ozet": "Malatya'da meydana gelen iki ayrı konteyner ve bir araç yangınında maddi hasar oluştu.",
-    "kaynak": "İhlas Haber Ajansı on MSN",
-    "zaman": "24 Aralık 05:25",
-    "url": "https://www.msn.com/tr-tr/haber/other/malatya-da-iki-konteyner-ve-bir-ara%C3%A7-yang%C4%B1n%C4%B1/ar-AA2kfT6b"
-   },
-   {
-    "kategori": "Ekonomi ve kent",
-    "baslik": "Yeşil Alanlar Belediye Fidanlarıyla Yenileniyor",
-    "ozet": "Büyükşehir Belediyesi, deprem sonrası yıpranan park, cadde, orta refüj ve kavşakları TİGEM Fidan Sahası'nda yetiştirdiği fidanlarla yeşillendiriyor.",
-    "kaynak": "Alparslan Diyarı Gazetesi",
-    "zaman": "23 Aralık 11:52",
-    "url": "https://www.alparslandiyari.com/haber/malatya-da-yesil-alanlar-belediye-fidanlariyla-yenileniyor_86878/"
+    "baslik": "Malatya'daki Bakım Merkezleri Meclis Gündeminde",
+    "ozet": "Uşak Milletvekili, Malatya'daki resmi ve özel sosyal hizmet kuruluşlarının deprem sonrası durumuna dair Türkiye Büyük Millet Meclisi'ne soru önergesi sundu.",
+    "kaynak": "Busabah Malatya",
+    "zaman": "23 Aralık 21:20",
+    "url": "https://www.busabahmalatya.com/malatyadaki-bakim-merkezleri-meclis-gundeminde-bakan-goktasa-9-kritik-soru"
    },
    {
     "kategori": "Gündem",
-    "baslik": "Komşu Şehir Valisinden Malatya'ya Ziyaret",
-    "ozet": "Tunceli Valisi, Malatya Valisi'ne hayırlı olsun ziyaretinde bulunarak iki şehir arasındaki iş birliği ve bölgesel turizm konularını görüştü.",
+    "baslik": "Tunceli Valisi'nden Malatya Valisi'ne Ziyaret",
+    "ozet": "Tunceli Valisi, Malatya Valisi'ne ziyarette bulunarak iki şehir arasındaki iş birliği ve bölgesel turizm konularını görüştü.",
     "kaynak": "Malatya Sonsöz Haber",
     "zaman": "23 Aralık 13:41",
     "url": "https://malatyasonsoz.com.tr/haber/29387402/tunceli-valisi-aygolden-malatya-valisi-erine-ziyaret"
    },
    {
-    "kategori": "Ekonomi ve kent",
-    "baslik": "Büyükşehir Belediyesi İş Yeri Hekimi Hizmeti Alacak",
-    "ozet": "Personel sağlığı ve güvenliğini sağlamak amacıyla 12 ay süreli iş yeri hekimi hizmeti alımı için ihale takvimi belirlendi.",
-    "kaynak": "Malatya Sonsöz Haber",
-    "zaman": "23 Aralık 12:08",
-    "url": "https://malatyasonsoz.com.tr/haber/29387002/malatya-buyuksehir-belediyesi-doktor-alacak"
+    "kategori": "Yaşam",
+    "baslik": "Malatya Valisi Şehitliği Ziyaret Etti",
+    "ozet": "Malatya Valisi, şehir şehitliğini ziyaret ederek kabirler başında dua etti.",
+    "kaynak": "Malatya Yeni Ses",
+    "zaman": "23 Aralık 23:04",
+    "url": "https://malatyayenises.com/vali-abdullah-erin-malatya-sehitligini-ziyaret-etti"
+   },
+   {
+    "kategori": "Gündem",
+    "baslik": "AFAD Bölgedeki Sismik Hareketliliği Duyurdu",
+    "ozet": "AFAD verilerine göre Van Erciş merkezli 1,4 büyüklüğündeki sarsıntının yanı sıra bölgede çeşitli depremler kaydedildi.",
+    "kaynak": "yeniankara",
+    "zaman": "23 Aralık 23:14",
+    "url": "https://www.yeniankara.com.tr/guncel/son-dakika-ankara-van-elazig-ve-malatyada-pes-pese-depremler-afad-duyurdu-195008"
+   },
+   {
+    "kategori": "Yaşam",
+    "baslik": "Malatya'nın Şehir Simgeleri ve Değerleri Derlendi",
+    "ozet": "Kayısısı, Arslantepe Ören Yeri ve yöresel mutfağıyla Malatya'nın öne çıkan kültürel simgeleri paylaşıldı.",
+    "kaynak": "Malatya Pencere",
+    "zaman": "23 Aralık 22:10",
+    "url": "https://malatyapencere.com/malatya-deyince-akla-ne-gelir/"
    }
   ],
-  "ipucu": "Kapsamlı altyapı kesintileri günlük yaşamı ve ticareti etkilerken, deprem sonrası yürütülen fiziki imar ve çevre düzenleme çalışmaları kentin toparlanma süreci açısından önem arz ediyor.",
+  "ipucu": "TOKİ kuraları ve geniş kapsamlı elektrik kesintileri doğrudan kent yaşamını ilgilendirirken, güvenlik operasyonları ve sosyal hizmet kuruluşlarına dair gelişmeler Malatya'nın gündemini şekillendiriyor.",
   "kaynaklar": []
  }
 }
