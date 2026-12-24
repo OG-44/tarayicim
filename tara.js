@@ -105,6 +105,7 @@ const kayitListesi = xs => xs.map((x, i) => `[${i + 1}] ${x.baslik} | ${x.kaynak
 /* ---------------- Gemini ---------------- */
 const BASE = process.env.GEMINI_BASE || 'https://generativelanguage.googleapis.com/v1beta';
 let MODELLER = null, aiSayisi = 0, aiSon = 0, aiKapali = !KEY;
+const hata5xx = {};
 async function modelListesi() {
   if (process.env.GEMINI_MODEL) return [process.env.GEMINI_MODEL];
   try {
@@ -150,7 +151,13 @@ async function ai(istem, { sicaklik = 0.4 } = {}) {
       if (/PerDay|per day|daily/i.test(hs)) { log(`  ${MODELLER[0]} günlük kotası doldu`); MODELLER.shift(); if (!MODELLER.length) { aiKapali = true; hatalar.push('Gemini günlük kotası doldu'); } continue; }
       const d = (j.error?.details || []).find(x => x.retryDelay)?.retryDelay; log(`  ${MODELLER[0]} hız sınırı, ${d || '30s'} bekleniyor: ${(j.error?.message || '').slice(0, 160)}`); await sleep(Math.min(d ? parseFloat(d) * 1000 + 1500 : 30000, 70000)); continue;
     }
-    if (r.status >= 500) { log(`  ${MODELLER[0]} sunucu hatası ${r.status}, yeniden deneniyor`); await sleep(15000); continue; }
+    if (r.status >= 500) {
+      const m = MODELLER[0]; hata5xx[m] = (hata5xx[m] || 0) + 1;
+      log(`  ${m} sunucu hatası ${r.status}: ${(j.error?.message || '').slice(0, 160)}`);
+      if (hata5xx[m] >= 2 && MODELLER.length > 1) { MODELLER.shift(); log(`  sıradaki modele geçiliyor: ${MODELLER[0]}`); } else await sleep(10000);
+      continue;
+    }
+    hata5xx[MODELLER[0]] = 0;
     if (r.status === 404 || r.status === 400 && /not found|not supported/i.test(hs)) { log(`  ${MODELLER[0]} kullanılamıyor (${r.status})`); MODELLER.shift(); continue; }
     if (r.status === 401 || r.status === 403) { aiKapali = true; hatalar.push('Gemini anahtarı kabul edilmedi'); log('  AI yetki hatası:', hs.slice(0, 300)); return null; }
     if (!r.ok) { log('  AI hata', r.status, hs.slice(0, 400)); return null; }
