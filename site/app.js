@@ -506,7 +506,7 @@ function taraKart() {
   const dk = t.basla ? Math.max(0, Math.round((Date.now() - Date.parse(t.basla)) / 60000)) : 0;
   let durum = '', dugme = '';
   if (!ghTok() || S.esit === 'anahtar') durum = `<p class="meta" style="margin:8px 0 0">İstediğin an taramak için aşağıdaki Eşitleme bölümüne ${ghTok() ? 'çalışan bir' : ''} GitHub anahtarı gir.</p>`;
-  else if (t.yetki === false) durum = '<p class="meta" style="margin:8px 0 0"><b>Anahtarın tarama başlatma izni yok.</b> GitHub\'da anahtarını düzenleyip Repository permissions → <b>Actions: Read and write</b> iznini ekle.</p>';
+  else if (t.yetki === false) durum = '<p class="meta" style="margin:8px 0 0"><b>Anahtarın tarama başlatma izni yok.</b> GitHub\'da anahtarını düzenleyip Repository permissions → <b>Actions: Read and write</b> iznini ekle, ya da anahtarı bu telefondan kaldırıp Eşitleme bölümündeki <b>Anahtar oluştur</b> düğmesiyle yenisini al.</p>';
   else if (t.durum === 'basladi') durum = '<p style="margin:8px 0 0"><b>Tarama isteği gönderildi.</b> Başlaması bekleniyor…</p>';
   else if (t.durum === 'suruyor') durum = `<p style="margin:8px 0 0"><b>${t.sira ? 'Tarama sırada bekliyor' : `Tarama sürüyor · ${dk ? dk + ' dk önce başladı' : 'yeni başladı'}`}.</b> Genelde 10-15 dakika sürer; bitince içerikler kendiliğinden yenilenir.</p>`;
   else if (t.durum === 'hata') durum = '<p class="meta" style="margin:8px 0 0">Son tarama bir sorunla bitti. Yeniden deneyebilirsin.</p>';
@@ -639,17 +639,21 @@ function renderHome() {
     <h2>Eşitleme</h2>
     ${esitKart()}`;
 }
+// GitHub'ın anahtar formunu ad, süre ve izinler dolu olarak açan bağlantı
+const anahtarUrl = () => 'https://github.com/settings/personal-access-tokens/new?' + new URLSearchParams({ name: 'Tarayicim telefon', description: 'Günlük Tarayıcım uygulaması', expires_in: '365', contents: 'write', actions: 'write' });
 function esitKart() {
   const t = ghTok(), s = S.esit;
   if (t && s !== 'anahtar') return `<div class="card"><p style="margin:0 0 8px"><b>${s === 'hata' ? 'GitHub\'a şu an ulaşılamadı.' : 'Başvuru işaretlerin GitHub\'a kaydediliyor.'}</b> Sabah taraması başvurduğun ilanların sonucunu buradan takip eder.</p>
     <div class="meta" style="margin:0 0 8px">Depo: ${esc(REPO || '?')}</div><button class="btn ghost" id="anahtarSil" type="button">Anahtarı bu telefondan kaldır</button></div>`;
   return `<form id="anahtar" class="card">
     <p style="margin:0 0 8px">${s === 'anahtar' ? '<b>Kayıtlı anahtar çalışmıyor.</b> Süresi dolmuş ya da yetkisi eksik olabilir. ' : ''}İşaretlerin şu an yalnızca bu telefonda duruyor. Başvuru sonuçlarının takip edilmesi ve yeni tarayıcı ekleyebilmen için GitHub erişim anahtarını bir kez gir.</p>
-    <details style="margin:0 0 10px"><summary>Anahtar nasıl alınır?</summary><ol class="meta" style="margin:8px 0 0;padding-left:18px">
-      <li>github.com'da Settings → Developer settings → Personal access tokens → <b>Fine-grained tokens</b> → Generate new token.</li>
-      <li>Repository access: <b>Only select repositories</b> → ${esc(REPO ? REPO.split('/')[1] : 'uygulamanın deposu')}.</li>
-      <li>Permissions → Repository permissions → <b>Contents: Read and write</b> ve <b>Actions: Read and write</b> (Şimdi tara düğmesi için). Süreyi en uzun seç.</li>
-      <li>Oluşan anahtarı kopyala ve aşağıya yapıştır. Anahtar yalnızca bu telefonda saklanır.</li></ol></details>
+    <ol class="meta" style="margin:0 0 10px;padding-left:18px">
+      <li>Aşağıdaki <b>Anahtar oluştur</b> düğmesine bas. GitHub açılır; ad, süre (1 yıl) ve izinler hazır gelir. Giriş istenirse GitHub hesabınla gir.</li>
+      <li><b>Repository access</b> bölümünde <b>Only select repositories</b> seç ve listeden <b>${esc(REPO ? REPO.split('/')[1] : 'uygulamanın deposu')}</b> deposunu işaretle.</li>
+      <li>En alttaki <b>Generate token</b> düğmesine bas, çıkan anahtarı kopyala.</li>
+      <li>Bu sayfaya dön, anahtarı aşağıya yapıştır ve Kaydet'e bas. Anahtar yalnızca bu telefonda saklanır.</li></ol>
+    <a class="btn ghost" href="${esc(anahtarUrl())}" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;text-decoration:none;margin:0 0 12px">Anahtar oluştur</a>
+    <details style="margin:0 0 10px"><summary>Düğme formu doldurmazsa</summary><p class="meta" style="margin:8px 0 0">github.com → Settings → Developer settings → Personal access tokens → Fine-grained tokens → Generate new token. Repository permissions: <b>Contents: Read and write</b> ve <b>Actions: Read and write</b>. Süreyi en uzun seç.</p></details>
     <div class="f"><label for="ghTok">Erişim anahtarı</label><input id="ghTok" type="password" autocomplete="off" placeholder="github_pat_…" required></div>
     <button class="btn" type="submit">Kaydet</button></form>`;
 }
