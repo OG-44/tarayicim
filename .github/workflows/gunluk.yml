@@ -1,0 +1,50 @@
+name: Günlük tarama
+on:
+  schedule:
+    - cron: '40 6 * * *'   # 09:40 Türkiye saati; içerikler 10:00 civarı hazır olur
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: gunluk
+  cancel-in-progress: false
+jobs:
+  tara:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    environment:
+      name: github-pages
+      url: ${{ steps.dagit.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Tara
+        run: node tara.js
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          NTFY_TOPIC: tarayicim-vm72yywk5k6t
+          APP_URL: https://og-44.github.io/tarayicim/
+      - name: Kaydet
+        run: |
+          git config user.name "tarayicim-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          if git diff --cached --quiet; then echo "Değişiklik yok"; exit 0; fi
+          git commit -m "Günlük tarama $(TZ=Europe/Istanbul date +%F) [skip ci]"
+          for i in 1 2 3; do git pull --rebase origin main && git push origin main && exit 0; sleep 10; done
+          exit 1
+      - run: node build.js
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - id: dagit
+        uses: actions/deploy-pages@v4
+      - name: Bildirim
+        if: always()
+        run: |
+          if [ -f _bildirim.json ]; then curl -s -H "Content-Type: application/json; charset=utf-8" --data-binary @_bildirim.json https://ntfy.sh/; fi
