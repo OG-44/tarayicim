@@ -1,0 +1,49 @@
+{
+ "tarih": "2026-12-24",
+ "modul": "kisisel",
+ "kaynak": "ilk-kurulum",
+ "olusturma": "2026-12-24T02:10:00+03:00",
+ "veri": {
+  "baslik": "Beden dili: ilk izlenimin ilk saniyeleri",
+  "giris": "İnsanlar biriyle tanıştıktan çok kısa süre sonra, çoğu zaman farkında olmadan güvenilirlik ve yetkinlik hakkında bir yargıya varır. Bu ilk sinyallerin çoğunu sen kontrol edebilirsin.",
+  "gorsel": {
+   "aciklama": "Tanışmanın ilk saniyeleri: hangi sinyal ne zaman okunuyor ve sen ne yapabilirsin?",
+   "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 470' font-family='Segoe UI, Arial, sans-serif'><rect width='800' height='470' fill='#ffffff'/><text x='400' y='40' text-anchor='middle' font-size='26' font-weight='700' fill='#173d24'>İlk saniyelerde ne okunur?</text><line x1='60' y1='150' x2='750' y2='150' stroke='#2f8a4a' stroke-width='6' stroke-linecap='round'/><g font-size='15' fill='#173d24' text-anchor='middle'><circle cx='90' cy='150' r='18' fill='#2f8a4a'/><text x='90' y='156' fill='#fff' font-weight='700' font-size='13'>0,1</text><text x='90' y='110' font-weight='700'>Yüz</text><text x='90' y='196'>Güvenilirlik</text><text x='90' y='216'>yargısı</text><circle cx='250' cy='150' r='18' fill='#2f8a4a'/><text x='250' y='156' fill='#fff' font-weight='700' font-size='13'>1</text><text x='250' y='110' font-weight='700'>Yürüyüş</text><text x='250' y='196'>Duruş, tempo,</text><text x='250' y='216'>omuzlar</text><circle cx='410' cy='150' r='18' fill='#2f8a4a'/><text x='410' y='156' fill='#fff' font-weight='700' font-size='13'>2</text><text x='410' y='110' font-weight='700'>Göz teması</text><text x='410' y='196'>2-3 saniyelik</text><text x='410' y='216'>doğrudan bakış</text><circle cx='570' cy='150' r='18' fill='#2f8a4a'/><text x='570' y='156' fill='#fff' font-weight='700' font-size='13'>3</text><text x='570' y='110' font-weight='700'>Gülümseme</text><text x='570' y='196'>Göz kenarına</text><text x='570' y='216'>ulaşan, doğal</text><circle cx='720' cy='150' r='18' fill='#2f8a4a'/><text x='720' y='156' fill='#fff' font-weight='700' font-size='13'>5</text><text x='720' y='110' font-weight='700'>Tokalaşma</text><text x='720' y='196'>Tam avuç,</text><text x='720' y='216'>2-3 saniye</text></g><text x='405' y='76' text-anchor='middle' font-size='14' fill='#5b6b60'>saniye</text><g transform='translate(170 262)'><circle cx='60' cy='22' r='20' fill='#2f8a4a'/><path d='M60 44v74M60 62l-34 30M60 62l46 22M60 118l-24 56M60 118l24 56' stroke='#2f8a4a' stroke-width='9' stroke-linecap='round' fill='none'/></g><g transform='translate(470 262)'><circle cx='100' cy='22' r='20' fill='#1d5e33'/><path d='M100 44v74M100 62l34 30M100 62l-46 22M100 118l-24 56M100 118l24 56' stroke='#1d5e33' stroke-width='9' stroke-linecap='round' fill='none'/></g><path d='M276 346 C330 330 390 330 470 346' stroke='#e2a62c' stroke-width='4' stroke-dasharray='8 8' fill='none'/><text x='400' y='322' text-anchor='middle' font-size='15' fill='#7a5a12' font-weight='700'>önce göz, sonra gülümseme, sonra söz</text><rect x='60' y='448' width='680' height='4' rx='2' fill='#e3efe6'/></svg>"
+  },
+  "bolumler": [
+   { "baslik": "Bilim ne diyor?", "maddeler": [
+    "Princeton'daki araştırmalar (Willis ve Todorov, 2006) insanların bir yüze yalnızca 100 milisaniye bakarak güvenilirlik yargısı oluşturduğunu gösterdi. Daha uzun bakınca yargı pek değişmiyor, sadece kişi kendinden daha emin oluyor.",
+    "İlk izlenim kalıcıdır ama değişmez değildir. Sonraki tutarlı davranışlar onu zamanla düzeltir.",
+    "Yaygın bir efsane: \"İletişimin yüzde 55'i beden dili, yüzde 38'i ses tonu, yüzde 7'si sözlerdir.\" Mehrabian'ın bu bulgusu yalnızca söz ile beden dilinin çeliştiği duygusal mesajlar için geçerlidir, tüm iletişim için değil. Mülakatta söylediklerin hâlâ çok önemli."
+   ]},
+   { "baslik": "İlk saniyelerde ne okunur?", "maddeler": [
+    "Yürüyüş ve duruş: dik ama gergin olmayan omuzlar, rahat bir tempo.",
+    "Yüz ifadesi: göz kenarlarına ulaşan doğal bir gülümseme (Duchenne gülümsemesi) sıcaklık mesajı verir.",
+    "Eller: görünür ve sakin eller güven verir. Cepte ya da arkada saklanmış eller mesafe yaratır.",
+    "Göz teması: tanışma anında 2-3 saniyelik kısa ve doğrudan bir bakış yeterlidir. Sürekli bakmak rahatsız eder."
+   ]},
+   { "baslik": "Mülakat odasına girerken", "maddeler": [
+    "Kapıdan girmeden önce bir kez derin nefes al ve omuzlarını gevşet.",
+    "Odaya girince önce göz teması kur, sonra gülümse, sonra selamlaş.",
+    "Tokalaşmada avucun tam temas etsin, sıkılığını karşındakine uydur ve 2-3 saniyede bırak.",
+    "Oturmadan önce yer gösterilmesini bekle. Sandalyenin ortasına otur ve hafifçe öne eğil: ilgiyi gösterir."
+   ]},
+   { "baslik": "Gemide ve vardiyada", "maddeler": [
+    "Vardiya devirlerinde göz temasıyla ve net bir sesle bilgi vermek güven oluşturur.",
+    "Kısa ve yoğun ekiplerde ilk izlenim hızla yayılır. Yeni katılanlara adıyla hitap etmek ilişkiyi hızla ısıtır.",
+    "Yorgunken yüz ifaden istemeden sert görünebilir. Kısa bir gülümseme yanlış anlaşılmayı önler."
+   ]}
+  ],
+  "sorular": [
+   { "soru": "Araştırmalara göre bir yüze bakarak güvenilirlik yargısı ne kadar sürede oluşur?", "secenekler": ["Yaklaşık 100 milisaniye", "Yaklaşık 10 saniye", "1 dakika", "İlk konuşmanın sonunda"], "dogru": 0, "aciklama": "Willis ve Todorov (2006): 100 ms'lik bakış, uzun süreli bakışla çok benzer yargılar üretiyor." },
+   { "soru": "\"İletişimin yalnızca yüzde 7'si sözlerdir\" iddiası için hangisi doğrudur?", "secenekler": ["Tüm iletişim için kanıtlanmış bir kuraldır", "Sadece söz ile beden dilinin çeliştiği duygusal mesajlarla ilgili bir bulgudur", "Yalnızca yazılı iletişim için geçerlidir", "Hiçbir araştırmaya dayanmaz"], "dogru": 1, "aciklama": "Mehrabian'ın deneyleri tek kelimelik duygusal mesajlar ve çelişkili sinyallerle sınırlıdır." }
+  ],
+  "ipucu": "Gergin anlarda ellerini ne yapacağını bilemiyorsan yanında bir dosya ya da not defteri taşı. Ellerine doğal bir iş verir ve hazırlıklı görünmeni sağlar.",
+  "gorev": "Bugün selamlaştığın üç kişiyle önce göz teması kur, sonra gülümse, sonra konuş. Bu sırayı bilinçli olarak uygula ve karşındakinin tepkisini gözle.",
+  "kaynaklar": [
+   { "ad": "Willis, J. ve Todorov, A. (2006). First impressions: Making up your mind after a 100-ms exposure to a face. Psychological Science, 17(7)", "url": "https://journals.sagepub.com/doi/10.1111/j.1467-9280.2006.01750.x" },
+   { "ad": "Mehrabian, A. (1971). Silent Messages. Wadsworth (7-38-55 bulgusunun kaynağı)" }
+  ],
+  "uyari": null
+ }
+}

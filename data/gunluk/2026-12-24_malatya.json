@@ -1,0 +1,22 @@
+{
+ "tarih": "2026-12-24",
+ "modul": "malatya",
+ "kaynak": "ilk-kurulum",
+ "olusturma": "2026-12-24T03:30:00+03:00",
+ "veri": {
+  "baslik": "Malatya'da sis ve buzlanma uyarısı, 7 ilçede planlı elektrik kesintisi",
+  "giris": "Soğuk hava dalgası sürerken Meteoroloji uyardı. Fırat EDAŞ bugün yedi ilçede planlı kesinti yapacak. Ayrıca Pütürge FM'in stüdyosunda yangın çıktı.",
+  "haberler": [
+   { "kategori": "Hava ve hizmetler", "onemli": true, "baslik": "Meteorolojiden sis, don ve buzlanma uyarısı", "ozet": "Soğuk hava dalgası nedeniyle Malatya genelinde sis, don ve buzlanma bekleniyor. Sabah ve gece saatlerinde yollarda dikkatli olunmalı.", "kaynak": "Malatya Pencere", "zaman": "23 Aralık", "url": "https://malatyapencere.com/malatya-gunun-haberleri-23-aralik-2026/" },
+   { "kategori": "Hava ve hizmetler", "onemli": true, "baslik": "Fırat EDAŞ'tan 24 Aralık'ta 7 ilçede planlı kesinti", "ozet": "Akçadağ, Battalgazi, Darende, Doğanşehir, Hekimhan, Kuluncak ve Yeşilyurt'ta bakım çalışması nedeniyle elektrik kesintileri planlandı.", "kaynak": "Malatya Pencere", "zaman": "23 Aralık", "url": "https://malatyapencere.com/malatya-gunun-haberleri-23-aralik-2026/" },
+   { "kategori": "Hava ve hizmetler", "baslik": "Nöbetçi eczaneler", "ozet": "Battalgazi, Yeşilyurt ve Eski Malatya için nöbetçi eczane listesi yayımlandı.", "kaynak": "Malatya Sonsöz", "zaman": "23 Aralık", "url": "https://malatyasonsoz.com.tr/haber/29382455/malatya-uyurken-onlar-nobette-olacak-iste-23-aralik-2026-eczane-adresleri" },
+   { "kategori": "Gündem", "baslik": "Pütürge FM'in stüdyosunda yangın", "ozet": "Battalgazi Tandoğan Mahallesi Buhara Caddesi'ndeki konteyner stüdyo alevlere teslim oldu.", "kaynak": "Malatya Haber", "zaman": "23 Aralık", "url": "https://malatyahaberi.com/puturge-fmin-malatya-studyosu-alevlere-teslim-oldu/" },
+   { "kategori": "Gündem", "baslik": "10 ilde ihale operasyonu: 28 tutuklama", "ozet": "Malatya'nın da aralarında olduğu 10 ilde yürütülen ihaleye fesat soruşturmasında 28 kişi tutuklandı.", "kaynak": "Malatya Pencere", "zaman": "23 Aralık", "url": "https://malatyapencere.com/malatya-gunun-haberleri-23-aralik-2026/" },
+   { "kategori": "Yaşam", "baslik": "İki vaşak güvenlik kamerasına yansıdı", "ozet": "Nesli koruma altındaki vaşaklar Malatya'da bir güvenlik kamerasına yakalandı.", "kaynak": "Malatya Haber", "zaman": "23 Aralık", "url": "https://malatyahaberi.com/malatyada-iki-vasak-guvenlik-kamerasina-yansidi/" },
+   { "kategori": "Yaşam", "baslik": "10.226 kişiye pestisit uygulayıcı belgesi", "ozet": "İl genelinde tarım ilacı uygulayıcı eğitimini tamamlayan 10.226 kişi sertifika aldı.", "kaynak": "Malatya Pencere", "zaman": "23 Aralık", "url": "https://malatyapencere.com/malatya-gunun-haberleri-23-aralik-2026/" },
+   { "kategori": "Yaşam", "baslik": "Gençler için tiyatro seçmeleri başladı", "ozet": "Tiyatro topluluğuna katılmak isteyen gençler için seçmeler açıldı.", "kaynak": "Malatya Pencere", "zaman": "23 Aralık", "url": "https://malatyapencere.com/malatya-gunun-haberleri-23-aralik-2026/" }
+  ],
+  "ipucu": "Arsa ihaleleri için Arsa sekmesine bak: Büyükşehir'in Bahçebaşı ve Yakınca arsaları 29 Aralık'ta, Darende'nin 10 taşınmazı bugün ihalede.",
+  "kaynaklar": []
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "tarih": "2026-12-24",
+ "modul": "gundem",
+ "kaynak": "ilk-kurulum",
+ "olusturma": "2026-12-24T03:30:00+03:00",
+ "veri": {
+  "baslik": "2027 asgari ücreti açıklandı, benzine zam bekleniyor",
+  "giris": "Dün gündemde asgari ücret, benzine beklenen zam, Konya'daki bina çökmesi ve casusluk davasındaki kararlar vardı.",
+  "haberler": [
+   { "kategori": "Türkiye", "onemli": true, "baslik": "2027 asgari ücreti belli oldu", "ozet": "2027'de geçerli olacak asgari ücret açıklandı. Ticaret Bakanlığı ekipleri ardından fahiş fiyat denetimlerine ağırlık verdi.", "kaynak": "Yeni Ankara", "zaman": "23 Aralık", "url": "https://www.yeniankara.com.tr/guncel/23-aralik-2026da-turkiyede-ve-dunyada-neler-oldu-gunun-one-cikan-haberleri-194932" },
+   { "kategori": "Türkiye", "baslik": "Konya'daki bina çökmesinde ölü sayısı 3'e yükseldi", "ozet": "Sağlık Bakanı Kemal Memişoğlu, Konya'da çöken binada hayatını kaybedenlerin sayısının 3'e çıktığını açıkladı.", "kaynak": "CNN Türk", "zaman": "23 Aralık", "url": "https://www.cnnturk.com/turkiye/23-aralik-2026-carsamba-gununun-son-dakika-onemli-gelismeleri-cnn-turk-11-30-bulteni-3511061" },
+   { "kategori": "Türkiye", "baslik": "Siyasi casusluk davasında tahliye ve tutukluluk kararları", "ozet": "Ağır Ceza Mahkemesi, Merdan Yanardağ'ın ev hapsiyle tahliyesine, Ekrem İmamoğlu, Necati Özkan ve Hüseyin Gün'ün tutukluluğunun devamına karar verdi.", "kaynak": "Medyascope", "zaman": "23 Aralık", "url": "https://medyascope.tv/2026/12/23/23-aralik-2026-gunun-en-onemli-haberleri/" },
+   { "kategori": "Türkiye", "baslik": "Şanlıurfa'da 113 kaymakamla Terörsüz Türkiye toplantısı", "ozet": "İçişleri Bakanı Mustafa Çiftçi, Terörsüz Türkiye süreciyle ilgili Şanlıurfa'da kaymakamlarla bir araya geliyor.", "kaynak": "Memurlar.net", "zaman": "23 Aralık", "url": "https://www.memurlar.net/haber/1188099/23-aralik-2026-dan-onemli-gundem-basliklari.html" },
+   { "kategori": "Ekonomi", "onemli": true, "baslik": "Benzine 2 lira 30 kuruş zam bekleniyor", "ozet": "Benzinin litre fiyatına 24 Aralık'tan itibaren 2,30 TL zam gelmesi bekleniyor. Akaryakıt fiyatları bölgeye göre değişir.", "kaynak": "Yeni Ankara", "zaman": "23 Aralık", "url": "https://www.yeniankara.com.tr/guncel/23-aralik-2026da-turkiyede-ve-dunyada-neler-oldu-gunun-one-cikan-haberleri-194932" },
+   { "kategori": "Spor", "baslik": "Türkiye Kupası'nda Son 16 kurası 25 Aralık'ta", "ozet": "Galatasaray Ziraat Türkiye Kupası 5. turunda sahaya çıktı. Son 16 turunun kurası 25 Aralık'ta çekilecek.", "kaynak": "CNN Türk", "zaman": "23 Aralık", "url": "https://www.cnnturk.com/turkiye/23-aralik-2026-carsamba-gununun-son-dakika-onemli-gelismeleri-cnn-turk-11-30-bulteni-3511061" },
+   { "kategori": "Dünya", "onemli": true, "baslik": "Clint Eastwood 96 yaşında hayatını kaybetti", "ozet": "Dört Oscar sahibi yönetmen ve oyuncu, ailesinin açıklamasına göre 22 Aralık'ta Kaliforniya'nın Carmel kentindeki evinde doğal nedenlerle öldü.", "kaynak": "Yeni Ankara", "zaman": "23 Aralık", "url": "https://www.yeniankara.com.tr/guncel/23-aralik-2026da-turkiyede-ve-dunyada-neler-oldu-gunun-one-cikan-haberleri-194932" }
+  ],
+  "ipucu": "Benzin zammı yakıt maliyetini, asgari ücret ise kira ve hizmet fiyatlarını etkiler. Ocak ayında fiyat güncellemelerini takip etmek bütçe planı için faydalı olur.",
+  "kaynaklar": []
+ }
+}

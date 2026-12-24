@@ -1,0 +1,41 @@
+{
+ "tarih": "2026-12-24",
+ "modul": "ingilizce",
+ "kaynak": "ilk-kurulum",
+ "olusturma": "2026-12-24T02:10:00+03:00",
+ "veri": {
+  "baslik": "İş başvurusu ve mülakat",
+  "giris": "Bugün iş başvurusu yaparken ve mülakatta işine yarayacak kelimeler ve kalıplar var.",
+  "gorsel": {
+   "aciklama": "Başvurudan işe dört adım ve her adımda kullanacağın bir kalıp.",
+   "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 420' font-family='Segoe UI, Arial, sans-serif'><rect width='800' height='420' fill='#ffffff'/><text x='400' y='42' text-anchor='middle' font-size='26' font-weight='700' fill='#162c66'>Başvurudan işe: 4 adım, 4 kalıp</text><path d='M110 140 C230 60 330 220 400 140 S570 60 690 140' stroke='#c9d5f5' stroke-width='14' fill='none' stroke-linecap='round'/><g text-anchor='middle'><circle cx='110' cy='140' r='34' fill='#2a55cc'/><text x='110' y='149' font-size='26' font-weight='700' fill='#fff'>1</text><circle cx='303' cy='150' r='34' fill='#2a55cc'/><text x='303' y='159' font-size='26' font-weight='700' fill='#fff'>2</text><circle cx='497' cy='130' r='34' fill='#2a55cc'/><text x='497' y='139' font-size='26' font-weight='700' fill='#fff'>3</text><circle cx='690' cy='140' r='34' fill='#e2563a'/><text x='690' y='149' font-size='26' font-weight='700' fill='#fff'>4</text></g><g font-size='15' text-anchor='middle'><rect x='20' y='210' width='180' height='170' rx='16' fill='#eef2fd'/><text x='110' y='244' font-weight='700' fill='#162c66' font-size='18'>Başvuru</text><text x='110' y='280' fill='#162c66' font-style='italic'>I am eligible</text><text x='110' y='302' fill='#162c66' font-style='italic'>to apply for</text><text x='110' y='324' fill='#162c66' font-style='italic'>this position.</text><text x='110' y='360' fill='#56627f' font-size='13'>eligible = uygun</text><rect x='213' y='210' width='180' height='170' rx='16' fill='#eef2fd'/><text x='303' y='244' font-weight='700' fill='#162c66' font-size='18'>Takip</text><text x='303' y='280' fill='#162c66' font-style='italic'>I would like to</text><text x='303' y='302' fill='#162c66' font-style='italic'>follow up on my</text><text x='303' y='324' fill='#162c66' font-style='italic'>application.</text><text x='303' y='360' fill='#56627f' font-size='13'>follow up on = takip etmek</text><rect x='407' y='210' width='180' height='170' rx='16' fill='#eef2fd'/><text x='497' y='244' font-weight='700' fill='#162c66' font-size='18'>Mülakat</text><text x='497' y='280' fill='#162c66' font-style='italic'>Could you walk</text><text x='497' y='302' fill='#162c66' font-style='italic'>me through</text><text x='497' y='324' fill='#162c66' font-style='italic'>the process?</text><text x='497' y='360' fill='#56627f' font-size='13'>walk through = adım adım</text><rect x='600' y='210' width='180' height='170' rx='16' fill='#fdf0ec'/><text x='690' y='244' font-weight='700' fill='#7a2414' font-size='18'>Kapanış</text><text x='690' y='280' fill='#7a2414' font-style='italic'>I look forward</text><text x='690' y='302' fill='#7a2414' font-style='italic'>to hearing</text><text x='690' y='324' fill='#7a2414' font-style='italic'>from you.</text><text x='690' y='360' fill='#7a5a50' font-size='13'>look forward to + -ing</text></g></svg>"
+  },
+  "kelimeler": [
+   { "kelime": "eligible", "okunus": "/ˈelɪdʒəbl/", "tur": "sıfat", "anlam": "uygun, hak sahibi (başvuru şartlarını taşıyan)", "ornek": "Only graduates with a valid KPSS score are eligible to apply.", "ornek_tr": "Yalnızca geçerli KPSS puanı olan mezunlar başvurmaya uygundur." },
+   { "kelime": "thorough", "okunus": "/ˈθʌrə/", "tur": "sıfat", "anlam": "titiz, ayrıntılı, kapsamlı", "ornek": "She did a thorough examination before making a diagnosis.", "ornek_tr": "Teşhis koymadan önce ayrıntılı bir muayene yaptı." },
+   { "kelime": "commitment", "okunus": "/kəˈmɪtmənt/", "tur": "isim", "anlam": "bağlılık, adanmışlık", "ornek": "The job requires a long-term commitment to public service.", "ornek_tr": "Bu iş, kamu hizmetine uzun vadeli bir bağlılık gerektiriyor." },
+   { "kelime": "outline", "okunus": "/ˈaʊtlaɪn/", "tur": "fiil / isim", "anlam": "ana hatlarıyla anlatmak; taslak", "ornek": "Could you briefly outline your previous experience?", "ornek_tr": "Önceki deneyimini kısaca ana hatlarıyla anlatır mısın?" },
+   { "kelime": "reliable", "okunus": "/rɪˈlaɪəbl/", "tur": "sıfat", "anlam": "güvenilir", "ornek": "We need a reliable engineer who can work under pressure.", "ornek_tr": "Baskı altında çalışabilen güvenilir bir mühendise ihtiyacımız var." }
+  ],
+  "cumleler": [
+   { "en": "I'm looking forward to hearing from you.", "tr": "Sizden haber almayı dört gözle bekliyorum.", "not": "look forward to + -ing: bir şeyi sabırsızlıkla beklemek. Buradaki \"to\" bir edattır, ardından fiil -ing alır." },
+   { "en": "I'd like to follow up on my application.", "tr": "Başvurumun durumunu sormak istiyorum.", "not": "follow up on something: bir konunun takibini yapmak, durumunu sormak." },
+   { "en": "Could you walk me through the selection process?", "tr": "Seçim sürecini adım adım anlatır mısınız?", "not": "walk someone through something: birine bir süreci adım adım anlatmak." },
+   { "en": "I'm keen to take on new challenges.", "tr": "Yeni zorluklar üstlenmeye istekliyim.", "not": "be keen to: bir şeyi yapmaya hevesli olmak. take on: bir sorumluluğu üstlenmek." },
+   { "en": "It's worth applying even if you don't meet every requirement.", "tr": "Her şartı karşılamasan bile başvurmaya değer.", "not": "it's worth + -ing: yapmaya değer. meet a requirement: bir şartı karşılamak." }
+  ],
+  "alistirma": [
+   { "tip": "bosluk", "soru": "You must be a veterinary graduate to be ___ for this position.", "cevap": "eligible" },
+   { "tip": "bosluk", "soru": "He is very ___; he always arrives on time and finishes his work.", "cevap": "reliable" },
+   { "tip": "bosluk", "soru": "In the interview, they asked me to ___ my main responsibilities in my last job.", "cevap": "outline" },
+   { "tip": "ceviri", "soru": "Çevir: Mülakat sonucunu dört gözle bekliyorum.", "cevap": "I'm looking forward to the result of the interview." },
+   { "tip": "ceviri", "soru": "Çevir: Bu işe başvurmaya değer.", "cevap": "It's worth applying for this job." },
+   { "tip": "ceviri", "soru": "Çevir: Bana başvuru sürecini adım adım anlatır mısınız?", "cevap": "Could you walk me through the application process?" }
+  ],
+  "kaynaklar": [
+   { "ad": "Cambridge Dictionary: eligible", "url": "https://dictionary.cambridge.org/dictionary/english/eligible" },
+   { "ad": "Cambridge Dictionary: walk someone through something", "url": "https://dictionary.cambridge.org/dictionary/english/walk-through" },
+   { "ad": "Cambridge Dictionary: look forward to", "url": "https://dictionary.cambridge.org/dictionary/english/look-forward-to" }
+  ]
+ }
+}

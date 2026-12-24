@@ -1,0 +1,83 @@
+{
+ "tarih": "2026-12-24",
+ "modul": "vet",
+ "kaynak": "ilk-kurulum",
+ "olusturma": "2026-12-24T02:10:00+03:00",
+ "veri": {
+  "baslik": "Tam kan sayımı (hemogram) temelleri ve yorumu",
+  "giris": "Hemogram, kliniğe gelen hastaların çoğunda ilk istenen testtir. Doğru numune almak ve sonucu her seferinde aynı sırayla okumak tanıya giden yolu kısaltır.",
+  "gorsel": {
+   "aciklama": "Anemiye sistematik yaklaşım: önce rejeneratif mi değil mi, sonra total protein ve MCV ile ayrım.",
+   "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 590' font-family='Segoe UI, Arial, sans-serif'><rect width='800' height='590' fill='#ffffff'/><text x='400' y='38' text-anchor='middle' font-size='26' font-weight='700' fill='#0b3b3c'>Anemiye sistematik yaklaşım</text><defs><marker id='a' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto'><path d='M0 0L10 5L0 10z' fill='#0b3b3c'/></marker></defs><g stroke='#0b3b3c' stroke-width='2.5' fill='none' marker-end='url(#a)'><path d='M400 112V146'/><path d='M400 202V224H200V250'/><path d='M400 224H600V250'/><path d='M200 318V336H115V356'/><path d='M200 336H285V356'/><path d='M600 318V336H515V356'/><path d='M600 336H685V356'/></g><rect x='250' y='58' width='300' height='54' rx='14' fill='#0b7f82'/><text x='400' y='92' text-anchor='middle' font-size='19' font-weight='700' fill='#fff'>Anemi: PCV / Hb düşük</text><rect x='250' y='148' width='300' height='54' rx='14' fill='#e7f4f4' stroke='#0b7f82' stroke-width='2'/><text x='400' y='181' text-anchor='middle' font-size='18' font-weight='700' fill='#0b3b3c'>Mutlak retikülosit sayısı</text><rect x='40' y='252' width='320' height='66' rx='14' fill='#1f8a4c'/><text x='200' y='280' text-anchor='middle' font-size='19' font-weight='700' fill='#fff'>Rejeneratif</text><text x='200' y='304' text-anchor='middle' font-size='14' fill='#fff'>Köpek &gt; 60.000/µL · Kedi &gt; 50.000/µL</text><rect x='440' y='252' width='320' height='66' rx='14' fill='#c0392b'/><text x='600' y='280' text-anchor='middle' font-size='19' font-weight='700' fill='#fff'>Rejeneratif değil</text><text x='600' y='304' text-anchor='middle' font-size='14' fill='#fff'>Kemik iliği yanıtı yetersiz</text><g font-size='15' fill='#0b3b3c'><rect x='40' y='358' width='150' height='150' rx='12' fill='#eef7f0' stroke='#1f8a4c' stroke-width='2'/><text x='115' y='386' text-anchor='middle' font-weight='700'>TP düşük</text><text x='115' y='410' text-anchor='middle' font-weight='700' fill='#1f8a4c'>Kan kaybı</text><text x='115' y='440' text-anchor='middle'>Melena, parazit</text><text x='115' y='462' text-anchor='middle'>travma, kanama</text><text x='115' y='484' text-anchor='middle'>bozukluğu</text><rect x='210' y='358' width='150' height='150' rx='12' fill='#eef7f0' stroke='#1f8a4c' stroke-width='2'/><text x='285' y='386' text-anchor='middle' font-weight='700'>TP normal</text><text x='285' y='410' text-anchor='middle' font-weight='700' fill='#1f8a4c'>Hemoliz</text><text x='285' y='440' text-anchor='middle'>Sferosit, ikter</text><text x='285' y='462' text-anchor='middle'>IMHA, Babesia</text><text x='285' y='484' text-anchor='middle'>Heinz cisimciği</text><rect x='440' y='358' width='150' height='150' rx='12' fill='#fbeeec' stroke='#c0392b' stroke-width='2'/><text x='515' y='386' text-anchor='middle' font-weight='700'>MCV düşük</text><text x='515' y='410' text-anchor='middle' font-weight='700' fill='#c0392b'>Demir eksikliği</text><text x='515' y='440' text-anchor='middle'>Kronik kan</text><text x='515' y='462' text-anchor='middle'>kaybı (GI, pire)</text><rect x='610' y='358' width='150' height='150' rx='12' fill='#fbeeec' stroke='#c0392b' stroke-width='2'/><text x='685' y='386' text-anchor='middle' font-weight='700'>MCV normal</text><text x='685' y='410' text-anchor='middle' font-weight='700' fill='#c0392b'>Üretim azlığı</text><text x='685' y='440' text-anchor='middle'>Kronik böbrek</text><text x='685' y='462' text-anchor='middle'>kronik yangı</text><text x='685' y='484' text-anchor='middle'>kemik iliği</text></g><rect x='40' y='526' width='720' height='44' rx='10' fill='#fff7e0' stroke='#e0b84a'/><text x='400' y='554' text-anchor='middle' font-size='15' fill='#5a4300'>Dikkat: akut kanamada ilk 3-5 gün yanıt henüz oluşmadığı için anemi rejeneratif görünmeyebilir.</text></svg>"
+  },
+  "fotograflar": [
+   { "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Stethoscope_examination_of_a_white_dog_in_Newark,_New_Jersey.jpg?width=800", "aciklama": "Klinik muayene: kan almadan önce genel durum, mukozalar ve kapiller dolum zamanı", "kaynak": "Wikimedia Commons" },
+   { "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ear_examination_of_a_white_dog_in_Newark,_New_Jersey.jpg?width=800", "aciklama": "Fizik muayene bulguları hemogram yorumunun yarısıdır", "kaynak": "Wikimedia Commons" }
+  ],
+  "bolumler": [
+   { "baslik": "Numune: hataların çoğu burada başlar", "maddeler": [
+    "EDTA'lı (mor kapaklı) tüp kullan ve tüpü işaret çizgisine kadar doldur. Az kan fazla EDTA demektir. Fazla EDTA hücreleri büzer ve PCV'yi yalancı düşük gösterir.",
+    "Tüpü çalkalama. 8-10 kez nazikçe ters düz et. Pıhtı varsa trombosit ve lökosit sayımı güvenilmez olur.",
+    "Mümkünse 1 saat içinde çalış. Bekleyecekse buzdolabında (4 °C) sakla, en geç 24 saat içinde analiz et.",
+    "Her numuneden mutlaka bir kan yayması hazırla. Cihaz morfolojiyi göremez.",
+    "Kedilerde trombositler kolayca kümelenir ve yalancı trombositopeniye yol açar. Düşük sayıyı yaymanın kenarında ve kuyruğunda küme arayarak doğrula."
+   ]},
+   { "baslik": "Eritrosit serisi: PCV, Hb, RBC ve indeksler", "maddeler": [
+    "Anemi, eritrosit kitlesinde mutlak azalmadır: RBC, hemoglobin ve/veya PCV düşüklüğüyle ölçülür.",
+    "PCV'yi her zaman total protein (TP) ile birlikte yorumla. İkisi birlikte yüksekse dehidrasyon, ikisi birlikte düşükse kan kaybı düşün.",
+    "MCV hücre boyutudur. Yüksek MCV (makrositoz) genellikle rejeneratif anemiye eşlik eder. Düşük MCV (mikrositoz) demir eksikliği anemisinin işaretidir.",
+    "Anemi saptanırsa ilk soru şudur: rejeneratif mi, değil mi? Cevabı mutlak retikülosit sayısı verir (RBC × retikülosit yüzdesi).",
+    "Düzeltilmiş retikülosit yüzdesi = gözlenen % × (hastanın PCV'si ÷ türün normal PCV'si). Köpek ve kedide %1'in üzeri rejenerasyon gösterir."
+   ]},
+   { "baslik": "Lökosit serisi", "maddeler": [
+    "Toplam WBC'ye değil, mutlak değerlere bak: yüzde değil, hücre/µL.",
+    "Nötrofili, lenfopeni, eozinopeni ve (köpekte) monositoz birlikteyse bu tipik stres (kortizol) lökogramıdır. Enfeksiyonla karıştırma.",
+    "Sola kayma, yani çomak nötrofil artışı, aktif yangı demektir. Çomaklar segmentlerden fazlaysa dejeneratif sola kaymadır ve prognoz ağırdır.",
+    "Toksik değişimler (sitoplazmik bazofili, vakuolizasyon, Döhle cisimcikleri) sistemik yangı ve sepsiste görülür.",
+    "Genç ve heyecanlı kedilerde adrenalinle (epinefrin) fizyolojik lenfositoz ve nötrofili görülebilir."
+   ]},
+   { "baslik": "Sistematik okuma sırası", "maddeler": [
+    "1. Hastanın türü, yaşı ve klinik bulguları",
+    "2. PCV ve TP birlikte (ve plazmanın rengi)",
+    "3. Eritrosit indeksleri ve retikülosit",
+    "4. Mutlak lökosit dağılımı",
+    "5. Trombosit sayısı (yayma ile doğrula)",
+    "6. Yaymada morfoloji: sferosit, şistosit, Heinz cisimciği, toksik değişim, kan paraziti"
+   ]}
+  ],
+  "tablo": {
+   "ad": "Yaklaşık referans aralıkları (laboratuvara ve cihaza göre değişir)",
+   "basliklar": ["Parametre", "Köpek", "Kedi"],
+   "satirlar": [
+    ["PCV / Hct (%)", "35-57", "30-45"],
+    ["Hemoglobin (g/dL)", "12-19", "9-15"],
+    ["RBC (×10⁶/µL)", "5,5-8,5", "5-10"],
+    ["MCV (fL)", "66-77", "39-55"],
+    ["MCHC (g/dL)", "32-36", "30-36"],
+    ["WBC (×10³/µL)", "6-17", "5,5-19,5"],
+    ["Segment nötrofil (×10³/µL)", "3-11,5", "2,5-12,5"],
+    ["Lenfosit (×10³/µL)", "1-4,8", "1,5-7"],
+    ["Trombosit (×10³/µL)", "200-500", "300-800"],
+    ["Rejeneratif yanıt: retikülosit", "> 60.000/µL", "> 50.000/µL (agregat)"]
+   ]
+  },
+  "vaka": {
+   "soru": "6 yaşında kısır dişi bir köpek halsizlik ve solgun mukozalarla geliyor. PCV %22, TP 4,2 g/dL (düşük), mutlak retikülosit 180.000/µL, MCV hafif yüksek. Dışkı koyu ve yapışkan. Nasıl yorumlarsın, ilk adımın ne olur?",
+   "cevap": "Retikülosit 60.000/µL'nin çok üzerinde olduğu için anemi rejeneratif. TP'nin de düşük olması hemolizden çok kan kaybını düşündürür. Koyu ve yapışkan dışkı (melena) üst gastrointestinal kanamaya işaret eder. NSAİİ veya kortikosteroid kullanımı, ülser, tümör ve çengelli kurt gibi parazitleri araştır. Dışkı muayenesi, biyokimya (BUN/kreatinin oranı GI kanamada sıklıkla artar), koagülasyon profili ve abdominal görüntüleme planla. Hasta stabil değilse önce sıvı ve gerekirse kan transfüzyonu ile stabilize et."
+  },
+  "sorular": [
+   { "soru": "PCV ve total protein birlikte yüksekse ilk düşünmen gereken nedir?", "secenekler": ["Polisitemia vera", "Dehidrasyon", "Hemoliz", "Kan kaybı"], "dogru": 1, "aciklama": "PCV ve TP'nin birlikte artması en sık hemokonsantrasyona, yani dehidrasyona bağlıdır." },
+   { "soru": "Köpekte rejeneratif anemiyi gösteren mutlak retikülosit eşiği hangisidir?", "secenekler": ["> 10.000/µL", "> 30.000/µL", "> 60.000/µL", "> 200.000/µL"], "dogru": 2, "aciklama": "Merck Veteriner El Kitabı'na göre köpekte > 60.000/µL, kedide > 50.000/µL rejeneratif kabul edilir." },
+   { "soru": "Kedide hemogramda trombosit sayısı düşük çıktı, hasta klinik olarak kanamıyor. İlk ne yaparsın?", "secenekler": ["Hemen trombosit transfüzyonu", "Kortikosteroid başlarım", "Yaymada trombosit kümelerini kontrol ederim", "Kemik iliği biyopsisi"], "dogru": 2, "aciklama": "Kedilerde trombosit kümeleşmesi çok sık görülür ve yalancı trombositopeni yapar. Önce yaymayla doğrulanır." }
+  ],
+  "ipucu": "Klinikte bir mikrohematokrit tüpü ve refraktometre, cihazdan önce sana PCV ve TP'yi 5 dakikada verir. Plazmanın rengine de bak: sarıysa ikter, pembeyse hemoliz, beyaz bulanıksa lipemi vardır ve bunlar biyokimya sonuçlarını da etkiler.",
+  "gorev": null,
+  "kaynaklar": [
+   { "ad": "Merck Veterinary Manual: Hematoloji referans aralıkları", "url": "https://www.merckvetmanual.com/multimedia/table/hematology-complete-blood-count-reference-ranges" },
+   { "ad": "Merck Veterinary Manual: Hayvanlarda anemiye genel bakış", "url": "https://www.merckvetmanual.com/circulatory-system/anemia/overview-of-anemia-in-animals" },
+   { "ad": "Cornell AHDC: Hematoloji referans aralıkları (Advia 2120)", "url": "https://www.vet.cornell.edu/animal-health-diagnostic-center/laboratories/clinical-pathology/reference-intervals/hematology" },
+   { "ad": "Veterinary Clinical Pathology (USask açık ders kitabı): Eritrosit değerleri", "url": "https://openpress.usask.ca/vet-clinical-pathology-intro/?p=2976" }
+  ],
+  "uyari": "Referans aralıkları kullandığın cihaza ve laboratuvara göre değişir (örneğin Cornell'in Advia cihazında köpek PCV aralığı %42-54'tür). Klinik karar verirken o laboratuvarın kendi aralıklarını kullan."
+ }
+}
