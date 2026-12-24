@@ -309,7 +309,8 @@ Sadece şu JSON: {"secilen":[{"no": kayıt numarası, "alan": "enerji"|"veterine
 
 ADAYLAR:
 ${kayitListesi(aday)}`, { sicaklik: 0.1 });
-  const sec = (s1?.secilen || []).map(s => ({ ...aday[(s.no | 0) - 1], alan: PROFIL[s.alan] ? s.alan : aday[(s.no | 0) - 1]?.alan })).filter(x => x.url).slice(0, 10);
+  if (DENEME) log('    seçim: ' + JSON.stringify(s1).slice(0, 600));
+  const sec = (s1?.secilen || []).map(s => { const no = (typeof s === 'object' ? +s.no : +s) | 0, k = aday[no - 1]; return k && { ...k, alan: PROFIL[s?.alan] ? s.alan : k.alan }; }).filter(x => x && x.url).slice(0, 10);
   if (!sec.length) { log('  uygun yeni ilan seçilmedi'); return; }
   for (const x of sec) x.metin = await sayfaMetni(x.url, 3200);
   const s2 = await ai(`Bugün ${TODAY}. Aşağıdaki ilan sayfalarından iş ilanı kaydı çıkar. Profiller:
@@ -359,7 +360,8 @@ ${mevcut || '(yok)'}
 Uygun kayıtları seç (en fazla 6). Sadece JSON: {"secilen":[numara, ...]}
 ADAYLAR:
 ${kayitListesi(aday)}`, { sicaklik: 0.1 });
-  const sec = (s1?.secilen || []).map(n => aday[(+n | 0) - 1]).filter(Boolean).slice(0, 6);
+  if (DENEME) log('    seçim: ' + JSON.stringify(s1).slice(0, 600));
+  const sec = (s1?.secilen || []).map(n => aday[((typeof n === 'object' ? +n?.no : +n) | 0) - 1]).filter(Boolean).slice(0, 6);
   if (!sec.length) return;
   for (const x of sec) x.metin = await sayfaMetni(x.url, 3500);
   const s2 = await ai(`Bugün ${TODAY}. Aşağıdaki sayfalardan Malatya arsa/arazi satış ihalesi kaydı çıkar. Büyük ihalelerde parsel başına bir kayıt, çok sayıda küçük parselde tek toplu kayıt. İhale tarihi geçmişse ya da Malatya'da değilse "gecerli": false.
@@ -419,7 +421,7 @@ async function haberModulu(id, c) {
   const dep = c.deprem ? await depremler() : [];
   if (!kayit.length && !dep.length) { hatalar.push(`${c.ad} haberleri bulunamadı`); return; }
   const o = kayit.length ? await ai(`"${c.ad}" haber bülteni hazırlıyorsun. Bugün ${GUNTR}. ${c.tarif}
-Aşağıdaki numaralı kayıtlardan en önemli 6-10 haberi seç (aynı olayı anlatan kayıtlardan sadece birini al; reklam, magazin ve tekrarları alma). SADECE kayıtlardaki bilgileri kullan. Her biri için sade, tarafsız Türkçe başlık ve 1-2 cümlelik özet yaz. Kategori sadece şunlardan biri: ${c.kat.join(', ')}. En fazla 3 habere "onemli": true ver.
+Aşağıdaki numaralı kayıtlardan en önemli 6-10 haberi seç (aynı olayı anlatan kayıtlardan sadece birini, EN YENİ tarihli olanı al; yeni bir kayıt eskisini geçersiz kılıyorsa, örneğin "görüşülüyor" yerine "açıklandı", yenisini al; son 24 saatin haberlerini öne çıkar; reklam, magazin, "son dakika listesi" gibi genel sayfaları ve tekrarları alma). SADECE kayıtlardaki bilgileri kullan. Her biri için sade, tarafsız Türkçe başlık ve 1-2 cümlelik özet yaz. Kategori sadece şunlardan biri: ${c.kat.join(', ')}. En fazla 3 habere "onemli": true ver.
 Sadece JSON: {"baslik": "günün en önemli manşeti (kendi cümlen)", "giris": "2 cümlelik günün özeti", "haberler": [{"no": kayıt numarası, "kategori": "", "onemli": false, "baslik": "", "ozet": ""}], "ipucu": "1-2 cümle: bu gelişmeler neden önemli?"${c.pano ? ', "gostergeler": [{"etiket": "örn. Brent petrol", "deger": "örn. 74,2 $/varil", "not": "kısa açıklama"}] (sadece kayıtlarda AÇIKÇA geçen güncel rakamlar, 2-6 tane; yoksa [])' : ''}}
 ${KURAL}
 
