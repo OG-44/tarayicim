@@ -113,7 +113,7 @@ async function modelListesi() {
     if (r.status === 400 || r.status === 401 || r.status === 403) { hatalar.push('Gemini anahtarı kabul edilmedi'); aiKapali = true; log('Model listesi:', r.status, JSON.stringify(j).slice(0, 300)); return []; }
     const ad = m => m.name.replace(/^models\//, '');
     const sur = m => parseFloat(ad(m).match(/gemini-(\d+(?:\.\d+)?)/)?.[1] || '0');
-    const uygun = (j.models || []).filter(m => (m.supportedGenerationMethods || []).includes('generateContent') && /^gemini-/.test(ad(m)) && /flash/.test(ad(m)));
+    const uygun = (j.models || []).filter(m => (m.supportedGenerationMethods || []).includes('generateContent') && /^gemini-/.test(ad(m)) && /flash/.test(ad(m)) && !/omni/.test(ad(m)));
     const temiz = uygun.filter(m => !/lite|live|image|tts|audio|transcri|embed|vision|thinking|exp|robot|computer|native|preview|latest|\d{3}$/.test(ad(m)));
     const yedek = uygun.filter(m => !temiz.includes(m) && !/live|image|tts|audio|transcri|embed|robot|computer|native/.test(ad(m)));
     const s = [...temiz.sort((a, b) => sur(b) - sur(a)), ...yedek.sort((a, b) => sur(b) - sur(a) || (/lite/.test(ad(a)) - /lite/.test(ad(b))))].map(ad);
@@ -135,6 +135,7 @@ async function ai(istem, { sicaklik = 0.4 } = {}) {
   for (let deneme = 0; deneme < 5 && MODELLER.length; deneme++) {
     const bekle = aiSon + 7000 - Date.now(); if (bekle > 0) await sleep(bekle);
     aiSon = Date.now();
+    log(`  yapay zekâ isteği → ${MODELLER[0]} (${Math.round(istem.length / 1000)} bin karakter)`);
     let r, j;
     try {
       r = await fetch(`${BASE}/models/${MODELLER[0]}:generateContent`, {
@@ -147,12 +148,13 @@ async function ai(istem, { sicaklik = 0.4 } = {}) {
     if (r.status === 429) {
       if (/limit: 0\b|"limit":\s*"?0\b/.test(hs)) { log(`  ${MODELLER[0]} ücretsiz değil, sıradakine geçiliyor`); MODELLER.shift(); continue; }
       if (/PerDay|per day|daily/i.test(hs)) { log(`  ${MODELLER[0]} günlük kotası doldu`); MODELLER.shift(); if (!MODELLER.length) { aiKapali = true; hatalar.push('Gemini günlük kotası doldu'); } continue; }
-      const d = (j.error?.details || []).find(x => x.retryDelay)?.retryDelay; await sleep(Math.min(d ? parseFloat(d) * 1000 + 1500 : 30000, 70000)); continue;
+      const d = (j.error?.details || []).find(x => x.retryDelay)?.retryDelay; log(`  ${MODELLER[0]} hız sınırı, ${d || '30s'} bekleniyor: ${(j.error?.message || '').slice(0, 160)}`); await sleep(Math.min(d ? parseFloat(d) * 1000 + 1500 : 30000, 70000)); continue;
     }
-    if (r.status >= 500) { await sleep(15000); continue; }
+    if (r.status >= 500) { log(`  ${MODELLER[0]} sunucu hatası ${r.status}, yeniden deneniyor`); await sleep(15000); continue; }
     if (r.status === 404 || r.status === 400 && /not found|not supported/i.test(hs)) { log(`  ${MODELLER[0]} kullanılamıyor (${r.status})`); MODELLER.shift(); continue; }
     if (r.status === 401 || r.status === 403) { aiKapali = true; hatalar.push('Gemini anahtarı kabul edilmedi'); log('  AI yetki hatası:', hs.slice(0, 300)); return null; }
     if (!r.ok) { log('  AI hata', r.status, hs.slice(0, 400)); return null; }
+    log(`  ← cevap geldi (${Math.round((Date.now() - aiSon) / 1000)} sn)`);
     aiSayisi++;
     const txt = (j.candidates?.[0]?.content?.parts || []).filter(p => !p.thought).map(p => p.text || '').join('');
     const o = jsonAl(txt);
