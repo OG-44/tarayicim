@@ -2,25 +2,25 @@
  "tarih": "2026-12-24",
  "modul": "enerji",
  "kaynak": "zamanlanmis",
- "olusturma": "2026-12-24T15:30:01.182Z",
+ "olusturma": "2026-12-24T19:30:14.442Z",
  "veri": {
-  "baslik": "Küresel Piyasalarda Gaz Fiyatları Gerilerken Türkiye Akaryakıt ve Temiz Enerjide Yeni Döneme Giriyor",
-  "giris": "24 Aralık 2026 itibarıyla Orta Doğu'da gerilimin yumuşaması ve ABD'den artan LNG arzı Avrupa'da gaz fiyatlarını son 4 ayın dip seviyesine çekti. Türkiye piyasasında ise akaryakıt zamları tabelaya yansırken, EPDK elektrik piyasasında mahsuplaşma ve lisans şartlarını yeniden düzenledi.",
+  "baslik": "Küresel Enerjide Düşüş Eğilimi: Petrol ve Doğal Gaz Fiyatları Geriledi",
+  "giris": "24 Aralık 2026 itibarıyla Brent petrol 90 doların altına inerken, Avrupa doğal gaz fiyatları da artan LNG arzı ve ılıman hava beklentileriyle 4 ayın dip seviyesine geriledi. Türkiye'de ise akaryakıt fiyatlarındaki artışlar devam ederken yenilenebilir enerji kurulu gücü 45 bin megavatı aştı.",
   "haberler": [
    {
     "kategori": "Petrol",
     "onemli": true,
-    "baslik": "Trump'ın İran Açıklamaları Sonrası Brent Petrol Geriledi",
-    "ozet": "ABD Başkanı Donald Trump'ın İran ile yeni bir askeri gerilim yaşanmayacağına yönelik açıklamaları sonrasında petrol fiyatları düşüşe geçti. Jeopolitik risk endişelerinin hafiflemesiyle piyasalarda kâr satışları öne çıktı.",
-    "kaynak": "Ekonomim.com",
-    "zaman": "24 Aralık 03:17",
-    "url": "https://www.ekonomim.com/sektorler/enerji/brent-petrol-trumpin-aciklamasiyla-geriledi-fiyatlari-dusuren-iran-mesaji-haberi-939495"
+    "baslik": "Brent Petrol Trump'ın Açıklamalarının Ardından 90 Doların Altına İndi",
+    "ozet": "ABD Başkanı Donald Trump'ın İran'a yönelik açıklamaları ve ABD ham petrol stoklarının etkisiyle Brent petrolün varil fiyatı 89,51 dolara, WTI ise 80,59 dolara geriledi.",
+    "kaynak": "forbes",
+    "zaman": "24 Aralık 05:47",
+    "url": "https://www.forbes.com.tr/haberler/brent-petrol-90-dolarin-altina-indi-trump-in-iran-aciklamasi-ve-abd-stoklari-fiyatlari-baskiliyor"
    },
    {
     "kategori": "Doğal gaz ve LNG",
     "onemli": true,
-    "baslik": "Avrupa'da Doğal Gaz Fiyatları TTF'de 66 Avro İle 4 Ayın En Düşüğünde",
-    "ozet": "Orta Doğu'da gerilimin azalması, ABD'den artan LNG sevkiyatı ve mevsim normallerinin üzerinde seyreden hava sıcaklıkları Avrupa gaz fiyatlarını düşürdü. TTF vadeli kontratlarda fiyat 66,03 avro seviyesine kadar çekildi.",
+    "baslik": "Avrupa'da Doğal Gaz Fiyatları TTF'de 4 Ayın En Düşük Seviyesine Geriledi",
+    "ozet": "Avrupa'da vadeli doğal gaz fiyatları ABD'den artan LNG arzı ve mevsim normallerinin üzerindeki hava sıcaklığı beklentileriyle 66,03 avro seviyesine düştü.",
     "kaynak": "Son Dakika",
     "zaman": "24 Aralık 06:51",
     "url": "https://www.sondakika.com/ekonomi/haber-avrupa-da-dogal-gaz-fiyati-ttf-de-66-03-avroya-20557062/"
@@ -28,50 +28,50 @@
    {
     "kategori": "Türkiye",
     "onemli": true,
-    "baslik": "Akaryakıtta Zam Sonrası 24 Aralık Güncel Pompa Fiyatları Belirlendi",
-    "ozet": "Akaryakıt fiyatlarındaki artışın ardından 24 Aralık itibarıyla benzin litre fiyatı 77,32 TL, motorin litre fiyatı ise 89,19 TL seviyesine yükseldi.",
-    "kaynak": "Mynet Finans",
-    "zaman": "24 Aralık 05:09",
-    "url": "https://finans.mynet.com/haber/detay/ekonomi/akaryakit-fiyatlari-24-aralik-persembe-2026-bugunku-benzin-motorin-lpg-fiyatlari-ne-kadar/587380/"
-   },
-   {
-    "kategori": "Doğal gaz ve LNG",
-    "baslik": "Bakan Bayraktar'dan ABD LNG Alımı ve Gaz Sübvansiyonu Açıklaması",
-    "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Türkiye'nin doğal gaz faturalarında sağlanan devlet desteğine ve ABD'den yapılan LNG alımlarının tedarik çeşitliliğindeki önemine dikkat çekti.",
+    "baslik": "Bakan Bayraktar'dan Doğal Gaz ve LNG Açıklaması",
+    "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, ABD'den LNG alımının gerekçelerini açıklayarak Avrupa'da 1000 dolar seviyesinde olan doğal gazın Türkiye'de devlet desteğiyle 210 dolar seviyesinde seyrettiğini belirtti.",
     "kaynak": "Takvim",
     "zaman": "24 Aralık 08:30",
     "url": "https://www.takvim.com.tr/ekonomi/2026/12/24/bakan-bayraktardan-dogal-gaz-fatura-destegi-aciklamasi"
    },
    {
-    "kategori": "Elektrik",
-    "baslik": "EPDK'dan Lisanssız Elektrik Üretiminde Mahsuplaşma Kararı",
-    "ozet": "Enerji Piyasası Düzenleme Kurumu (EPDK), lisanssız elektrik üretim tesisleri ile ilişkili tüketim tesislerinin mahsuplaşma usul ve esaslarında değişikliğe gitti. Düzenleme ile aynı kişiye ait şartları taşıyan tesislerin mahsuplaşma şartları yeniden tanımlandı.",
-    "kaynak": "TRT Haber",
-    "zaman": "23 Aralık 04:54",
-    "url": "https://www.trthaber.com/haber/ekonomi/epdkdan-lisanssiz-elektrik-uretiminde-mahsuplasma-islemlerine-iliskin-duzenleme-967589.html"
+    "kategori": "Türkiye",
+    "baslik": "EPDK Lisanssız Elektrik Üretiminde Mahsuplaşma Kurallarını Güncelledi",
+    "ozet": "Enerji Piyasası Düzenleme Kurumu, aynı kişiye ait belirli şartları taşıyan elektrik üretim ve tüketim tesislerinin aynı grupta toplanarak birlikte mahsuplaşmasına imkan tanıyan yeni düzenlemeyi kararlaştırdı.",
+    "kaynak": "CNBC-e",
+    "zaman": "23 Aralık 04:51",
+    "url": "https://www.cnbce.com/enerji/epdkden-elektrik-uretim-ve-tuketim-tesisleri-icin-yeni-karar-h44657"
    },
    {
     "kategori": "Yenilenebilir",
-    "baslik": "Türkiye'nin Rüzgar ve Güneş Kurulu Gücü 45 Bin Megavatı Aştı",
-    "ozet": "Kasım ayı sonu verilerine göre Türkiye'nin rüzgar ve güneş enerjisi toplam kurulu gücü 45 bin 611 megavata ulaştı. Temiz enerji kaynaklarının toplam kapasite içerisindeki payı büyümeye devam ediyor.",
+    "baslik": "Türkiye'nin Rüzgar ve Güneş Enerjisi Gücü 45 Bin Megavatı Aştı",
+    "ozet": "Türkiye'nin rüzgar ve güneş enerjisinde toplam kurulu gücü kasım ayı sonu itibarıyla 45 bin 611 megavata ulaştı.",
     "kaynak": "CNN TÜRK",
     "zaman": "23 Aralık 09:42",
     "url": "https://www.cnnturk.com/ekonomi/turkiyenin-ruzgar-ve-gunes-enerjisi-gucu-45-bin-megavati-asti-3511259"
    },
    {
+    "kategori": "Türkiye",
+    "baslik": "Akaryakıtta Benzin Zammı Sonrası Güncel Fiyatlar Kaydedildi",
+    "ozet": "Benzine yapılan son zammın ardından 24 Aralık 2026 itibarıyla benzinin litre fiyatı 77,32 TL, motorinin litre fiyatı ise 89,19 TL seviyesinde gerçekleşti.",
+    "kaynak": "Mynet Finans",
+    "zaman": "24 Aralık 05:09",
+    "url": "https://finans.mynet.com/haber/detay/ekonomi/akaryakit-fiyatlari-24-aralik-persembe-2026-bugunku-benzin-motorin-lpg-fiyatlari-ne-kadar/587380/"
+   },
+   {
     "kategori": "Yenilenebilir",
-    "baslik": "Eksim Enerji Silivri RES'te 7 Megavatlık Yeni Türbini Devreye Aldı",
-    "ozet": "Eksim Enerji, Silivri Rüzgar Enerjisi Santrali'nde işletmeye aldığı yeni rüzgar türbiniyle tesisteki toplam kurulu gücünü 115 megavata çıkardı.",
+    "baslik": "Silivri RES'te Yeni Türbin Devreye Alındı",
+    "ozet": "Eksim Enerji, Silivri Rüzgar Enerjisi Santrali'nde 7 megavatlık yeni türbini işletmeye alarak santralin toplam kurulu gücünü 115 megavata çıkardı.",
     "kaynak": "analizgazetesi.com.tr",
     "zaman": "23 Aralık 05:45",
     "url": "https://www.analizgazetesi.com.tr/haber/eksim-enerji-silivri-reste-7-megavatlik-yeni-turbini-devreye-aldi-4467/"
    }
   ],
-  "ipucu": "Küresel doğal gaz ve petrol fiyatlarındaki gevşeme enflasyonist baskıları hafifletme potansiyeline sahipken, iç piyasadaki kur ve vergi ayarlamaları akaryakıt fiyatlarını yüksek tutmaya devam ediyor. EPDK'nın yeni mahsuplaşma kararları ise lisanssız yenilenebilir enerji yatırımlarının verimliliğini doğrudan etkileyecek.",
+  "ipucu": "ABD-İran geriliminin yatışması ve ABD LNG sevkiyatlarının artması küresel enerji fiyatlarını aşağı çekerken, Türkiye içeride yenilenebilir kapasitesini artırıp doğal gazda sübvansiyon politikasıyla fiyat baskısını hafifletmeyi hedefliyor.",
   "kaynaklar": [],
   "gorsel": {
    "aciklama": "Haberlerde geçen güncel enerji göstergeleri",
-   "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 452' font-family='Segoe UI, Arial, sans-serif'><rect width='800' height='452' fill='#ffffff'/><rect width='800' height='8' fill='#c25e00'/><text x='30' y='48' font-size='22' font-weight='700' fill='#1d2b3a'>Günün enerji göstergeleri</text><rect x='30' y='72' width='360' height='108' rx='12' fill='#f6f4f1' stroke='#e2dcd3'/><text x='48' y='100' font-size='15' fill='#5a6470'>Brent Petrol</text><text x='48' y='136' font-size='26' font-weight='700' fill='#c25e00'>90,50 $/varil</text><text x='48' y='164' font-size='13' fill='#5a6470'>23-24 Aralık işlemlerinde düşüşte</text><rect x='410' y='72' width='360' height='108' rx='12' fill='#f6f4f1' stroke='#e2dcd3'/><text x='428' y='100' font-size='15' fill='#5a6470'>Avrupa TTF Doğal Gaz</text><text x='428' y='136' font-size='26' font-weight='700' fill='#c25e00'>66,03 €/MWh</text><text x='428' y='164' font-size='13' fill='#5a6470'>4 ayın en düşük seviyesi</text><rect x='30' y='196' width='360' height='108' rx='12' fill='#f6f4f1' stroke='#e2dcd3'/><text x='48' y='224' font-size='15' fill='#5a6470'>Benzin Litre Fiyatı</text><text x='48' y='260' font-size='26' font-weight='700' fill='#c25e00'>77,32 TL</text><text x='48' y='288' font-size='13' fill='#5a6470'>24 Aralık güncel pompa fiyatı</text><rect x='410' y='196' width='360' height='108' rx='12' fill='#f6f4f1' stroke='#e2dcd3'/><text x='428' y='224' font-size='15' fill='#5a6470'>Motorin Litre Fiyatı</text><text x='428' y='260' font-size='26' font-weight='700' fill='#c25e00'>89,19 TL</text><text x='428' y='288' font-size='13' fill='#5a6470'>24 Aralık güncel pompa fiyatı</text><rect x='30' y='320' width='360' height='108' rx='12' fill='#f6f4f1' stroke='#e2dcd3'/><text x='48' y='348' font-size='15' fill='#5a6470'>Rüzgar ve Güneş Kurulu Gücü</text><text x='48' y='384' font-size='26' font-weight='700' fill='#c25e00'>45.611 MW</text><text x='48' y='412' font-size='13' fill='#5a6470'>Kasım sonu itibarıyla</text></svg>"
+   "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 452' font-family='Segoe UI, Arial, sans-serif'><rect width='800' height='452' fill='#ffffff'/><rect width='800' height='8' fill='#c25e00'/><text x='30' y='48' font-size='22' font-weight='700' fill='#1d2b3a'>Günün enerji göstergeleri</text><rect x='30' y='72' width='360' height='108' rx='12' fill='#f6f4f1' stroke='#e2dcd3'/><text x='48' y='100' font-size='15' fill='#5a6470'>Brent Petrol</text><text x='48' y='136' font-size='26' font-weight='700' fill='#c25e00'>89,51 $/varil</text><text x='48' y='164' font-size='13' fill='#5a6470'>Trump açıklamaları sonrası geriledi</text><rect x='410' y='72' width='360' height='108' rx='12' fill='#f6f4f1' stroke='#e2dcd3'/><text x='428' y='100' font-size='15' fill='#5a6470'>WTI Petrol</text><text x='428' y='136' font-size='26' font-weight='700' fill='#c25e00'>80,59 $/varil</text><text x='428' y='164' font-size='13' fill='#5a6470'>ABD ham petrol fiyatı</text><rect x='30' y='196' width='360' height='108' rx='12' fill='#f6f4f1' stroke='#e2dcd3'/><text x='48' y='224' font-size='15' fill='#5a6470'>Avrupa TTF Doğal Gaz</text><text x='48' y='260' font-size='26' font-weight='700' fill='#c25e00'>66,03 Avro/MWh</text><text x='48' y='288' font-size='13' fill='#5a6470'>4 ayın en düşük seviyesi</text><rect x='410' y='196' width='360' height='108' rx='12' fill='#f6f4f1' stroke='#e2dcd3'/><text x='428' y='224' font-size='15' fill='#5a6470'>Türkiye Rüzgar + Güneş Gücü</text><text x='428' y='260' font-size='26' font-weight='700' fill='#c25e00'>45.611 MW</text><text x='428' y='288' font-size='13' fill='#5a6470'>Kasım sonu itibarıyla</text><rect x='30' y='320' width='360' height='108' rx='12' fill='#f6f4f1' stroke='#e2dcd3'/><text x='48' y='348' font-size='15' fill='#5a6470'>Benzin Litre Fiyatı</text><text x='48' y='384' font-size='26' font-weight='700' fill='#c25e00'>77,32 TL</text><text x='48' y='412' font-size='13' fill='#5a6470'>24 Aralık güncel pompa fiyatı</text><rect x='410' y='320' width='360' height='108' rx='12' fill='#f6f4f1' stroke='#e2dcd3'/><text x='428' y='348' font-size='15' fill='#5a6470'>Motorin Litre Fiyatı</text><text x='428' y='384' font-size='26' font-weight='700' fill='#c25e00'>89,19 TL</text><text x='428' y='412' font-size='13' fill='#5a6470'>24 Aralık güncel pompa fiyatı</text></svg>"
   }
  }
 }

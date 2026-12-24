@@ -2,28 +2,28 @@
  "tarih": "2026-12-24",
  "modul": "sismik",
  "kaynak": "zamanlanmis",
- "olusturma": "2026-12-24T15:30:58.453Z",
+ "olusturma": "2026-12-24T19:30:47.015Z",
  "veri": {
-  "baslik": "Deniz Sismik Sektöründe Filo Düzenlemeleri ve Bölgesel Depremler Öne Çıkıyor",
-  "giris": "Shearwater Geoservices iki sismik sörvey gemisini sektör dışına satma kararı alırken, A2 Blokundaki 3D sismik arama çalışmaları tamamlandı. Deprem tarafında ise Ege Denizi ve Marmaris'te hafif ve orta şiddette sarsıntılar kaydedildi.",
+  "baslik": "Deniz Sismiğinde Gemi Satışları ve Türkiye'nin Sondaj Hamleleri Öne Çıkıyor",
+  "giris": "Dünya deniz sismiği sektöründe Shearwater filo küçültmeye giderken, Türkiye Karadeniz ve uluslararası denizlerde arama ve sondaj çalışmalarına devam ediyor. Ege Denizi ve Marmaris'te ise hafif şiddette depremler kaydedildi.",
   "haberler": [
    {
     "kategori": "Deniz sismiği",
     "onemli": true,
     "baslik": "Shearwater İki Sismik Araştırma Gemisini Sektör Dışına Satıyor",
-    "ozet": "Oslo borsasında işlem gören Bergen merkezli Shearwater Geoservices, kızakta bekleyen (cold-stacked) iki sismik sörvey gemisini satmak üzere anlaştı. Gemilerin uzmanlık sektörü dışındaki alanlarda operasyonlarına devam edeceği bildirildi.",
+    "ozet": "Bergen merkezli Shearwater Geoservices, kızakta bekleyen iki sismik sörvey gemisini satmak üzere anlaşma sağladı. Gemiler sismik sektörü dışındaki operasyonlarda kullanılmaya devam edecek.",
     "kaynak": "TradeWinds",
-    "zaman": "23 Aralık 19:00",
+    "zaman": "24 Aralık 02:24",
     "url": "https://www.tradewindsnews.com/offshore/rasmussen-backed-shearwater-sells-laid-up-ships-out-of-the-seismic-sector/2-1-2093281"
    },
    {
     "kategori": "Deniz sismiği",
     "onemli": true,
-    "baslik": "A2 Blokunda 3D Sismik Sörvey Çalışmaları Tamamlandı",
-    "ozet": "Araştırma gemisi A2 Blokundaki 3D sismik sörvey çalışmalarını tamamlayarak bir sonraki arama blokuna geçti. Ayrıca 10. Bloktan elde edilen verilerin yeniden işlenmesi sürecinin devam ettiği açıklandı.",
-    "kaynak": "Euro2day",
-    "zaman": "22 Aralık 19:01",
-    "url": "https://www.euro2day.gr/en/article/2386211/-hydrocarbons-3d-seismic-surveys-completed-in-bloc"
+    "baslik": "Türkiye Karadeniz, Somali ve Pakistan'da Sondaj Hamlelerini Sürdürüyor",
+    "ozet": "Türkiye denizlerdeki enerji arama ve sondaj faaliyetlerine hız kesmeden devam ediyor. Karadeniz'de 65 sondaj tamamlanırken Somali ve Pakistan'daki projeler de dikkat çekiyor.",
+    "kaynak": "Türkgün",
+    "zaman": "24 Aralık 14:15",
+    "url": "https://www.turkgun.com/ekonomi/sondaj-hamlesinde-yeni-donem-karadeniz-somali-pakistan-2027/429285"
    },
    {
     "kategori": "Depremler",
@@ -34,7 +34,7 @@
     "url": "https://deprem.afad.gov.tr/last-earthquakes"
    }
   ],
-  "ipucu": "Sismik gemi filolarının sektör dışına aktarılması küresel arama kapasitesindeki dengeleri gösterirken, tamamlanan 3D sörveyler hidrokarbon potansiyeli yüksek yeni alanların veri işleme süreçlerini hızlandırmaktadır.",
+  "ipucu": "Sismik filo kapasitelerinin yeniden yapılandırılması küresel pazar dengelerini etkilerken, Türkiye'nin Karadeniz ve uluslararası sulardaki sörvey ve sondaj adımları bölgesel enerji stratejileri açısından önem taşıyor.",
   "kaynaklar": [],
   "gorsel": {
    "aciklama": "Son 3 günde dünyada M6 ve üzeri, Türkiye çevresinde M4 ve üzeri depremler (USGS, AFAD)",
