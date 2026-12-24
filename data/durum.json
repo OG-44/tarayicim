@@ -1,1 +1,14 @@
-{"sonTarama":"2026-12-23T23:15:00.000Z","sonOzet":"İlk kurulum: 2 açık enerji ilanı bulundu (Adalet Bakanlığı, TEİAŞ). Açık veteriner ilanı yok."}
+{
+ "sonTarama": "2026-12-24T07:39:16.224Z",
+ "sonOzet": "2 yeni iş ilanı (1 enerji, 1 navigatör), 0 yeni arsa ilanı, 0 başvuru sonucu; günlük içerikler hazır",
+ "yapayZeka": {
+  "model": "gemini-3.5-flash-lite",
+  "cagri": 5
+ },
+ "arama": {
+  "bing": 332,
+  "google": 0,
+  "ddg": 20,
+  "hata": 3
+ }
+}
