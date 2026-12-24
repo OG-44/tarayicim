@@ -1,3 +1,31 @@
 {
- "ilan": {}
+ "ilan": {
+  "teias-174-2026-2": "basvurdum",
+  "tcdd-77-daimi-isci-2026-12": "basvurdum",
+  "turkiye-petrolleri-anonim-7-jeofizik-muhendi-2026-12": "basvurdum"
+ },
+ "srs": {
+  "eligible": {
+   "k": 2,
+   "s": "2026-12-27"
+  },
+  "thorough": {
+   "k": 1,
+   "s": "2026-12-26"
+  },
+  "commitment": {
+   "k": 2,
+   "s": "2026-12-27"
+  },
+  "outline": {
+   "k": 1,
+   "s": "2026-12-25"
+  },
+  "reliable": {
+   "k": 1,
+   "s": "2026-12-25"
+  }
+ },
+ "sonucGor": {},
+ "elle": []
 }
