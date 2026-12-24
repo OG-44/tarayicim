@@ -1,14 +1,14 @@
 {
- "sonTarama": "2026-12-24T08:19:13.787Z",
+ "sonTarama": "2026-12-24T11:43:18.084Z",
  "sonOzet": "Yeni iş ilanı yok, 0 yeni arsa ilanı, 0 başvuru sonucu; haberler güncellendi",
  "yapayZeka": {
-  "model": "gemini-3.6-flash",
-  "cagri": 6
+  "model": "gemini-3.8-flash",
+  "cagri": 8
  },
  "arama": {
-  "bing": 542,
-  "google": 97,
-  "ddg": 40,
+  "bing": 557,
+  "google": 38,
+  "ddg": 20,
   "hata": 0
  }
 }

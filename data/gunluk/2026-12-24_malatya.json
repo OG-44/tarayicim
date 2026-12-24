@@ -2,72 +2,63 @@
  "tarih": "2026-12-24",
  "modul": "malatya",
  "kaynak": "zamanlanmis",
- "olusturma": "2026-12-24T08:17:27.773Z",
+ "olusturma": "2026-12-24T11:39:49.599Z",
  "veri": {
-  "baslik": "Malatya'da Altyapı Kesintileri, İmar Kararları ve Şehir Hizmetleri Öne Çıkıyor",
-  "giris": "24 Aralık 2026 itibarıyla Malatya'da geniş kapsamlı elektrik kesintileri ve Arapgir ilçesindeki imar planı kararları gündemin ana maddelerini oluşturuyor. Şehir genelinde belediyenin altyapı ve yeşillendirme çalışmaları ile bölgesel temaslar da dikkat çekiyor.",
+  "baslik": "Malatya'da Geniş Kapsamlı Elektrik Kesintisi ve İmar Çalışmaları Gündemde",
+  "giris": "Malatya'da 24 Aralık günü 7 ilçeyi kapsayan planlı elektrik kesintileri uygulanırken, deprem sonrası kentin inşa ve yeşillendirme çalışmaları sürüyor. Şehirde ayrıca bölgesel iş birliği görüşmeleri ve belediye hizmetlerine dair adımlar öne çıkıyor.",
   "haberler": [
    {
     "kategori": "Hava ve hizmetler",
     "onemli": true,
-    "baslik": "Malatya'da 7 İlçede Geniş Kapsamlı Elektrik Kesintisi",
-    "ozet": "Bakım ve işletme çalışmaları nedeniyle 24 Aralık Perşembe günü 7 ilçedeki 96 mahallede planlı elektrik kesintileri uygulanacak. Sabah saatlerinde başlayacak kesintilerin bazı bölgelerde 8 saat süreceği bildirildi.",
+    "baslik": "7 İlçede 96 Mahalleyi Kapsayan Elektrik Kesintisi",
+    "ozet": "Bakım ve işletme çalışmaları nedeniyle Malatya'nın 7 ilçesinde sabah saatlerinde başlayan ve bazı bölgelerde 8 saat sürecek planlı elektrik kesintileri uygulanıyor.",
     "kaynak": "Malatya Güncel",
     "zaman": "23 Aralık 07:13",
     "url": "https://www.malatyaguncel.com/malatya-nin-7-ilcesinde-96-mahalleyi-kapsayan-elek-3130068h.htm"
    },
    {
-    "kategori": "Ekonomi ve kent",
-    "onemli": true,
-    "baslik": "Arapgir'de İmar Planı Revizyonu ve GES Alanı Kararı Askıya Çıktı",
-    "ozet": "Arapgir ilçesindeki dört mahalleyi kapsayan uygulama imar planı revizyonu ile Gebeli Mahallesi'ndeki güneş enerjisi santrali alanı kararı için itiraz süreci başladı.",
-    "kaynak": "Busabah Malatya",
-    "zaman": "23 Aralık 14:45",
-    "url": "https://www.busabahmalatya.com/malatyada-5-mahalleyi-ilgilendiren-imar-plani-karari-itiraz-suresi-basladi"
-   },
-   {
     "kategori": "Gündem",
     "onemli": true,
-    "baslik": "Tunceli Valisi'nden Malatya Valiliği'ne Ziyaret",
-    "ozet": "Tunceli Valisi, Malatya Valisi'ne hayırlı olsun ziyaretinde bulundu. Ziyaret kapsamında iki komşu şehir arasındaki iş birliği ve bölgesel turizm olanakları ele alındı.",
-    "kaynak": "Malatya Sonsöz Haber",
-    "zaman": "23 Aralık 13:41",
-    "url": "https://malatyasonsoz.com.tr/haber/29387402/tunceli-valisi-aygolden-malatya-valisi-erine-ziyaret"
+    "baslik": "Deprem Sonrası İnşa ve İmar Sürecine Dair Açıklamalar",
+    "ozet": "Büyükşehir Belediye Başkanı, bir televizyon programında 6 Şubat depremlerinin ardından Malatya'daki inşaat ve yeniden yapılanma süreçlerine ilişkin değerlendirmelerde bulundu.",
+    "kaynak": "malatyanethaber",
+    "zaman": "23 Aralık 17:53",
+    "url": "https://www.malatyanethaber.com.tr/belediye-baskanlari-malatya-ya-1-5-yil-kaybettirdi/118822/"
    },
    {
-    "kategori": "Hava ve hizmetler",
-    "baslik": "Depremde Yıpranan Park ve Caddeler Yenileniyor",
-    "ozet": "Malatya Büyükşehir Belediyesi, TİGEM Fidan Sahası'nda yetiştirdiği fidanlarla kentteki orta refüj, kavşak ve yıpranan park alanlarında yeşillendirme çalışması yürütüyor.",
+    "kategori": "Yaşam",
+    "baslik": "İki Konteyner ve Bir Araçta Yangın Çıktı",
+    "ozet": "Malatya'da meydana gelen iki ayrı konteyner ve bir araç yangınında maddi hasar oluştu.",
+    "kaynak": "İhlas Haber Ajansı on MSN",
+    "zaman": "24 Aralık 05:25",
+    "url": "https://www.msn.com/tr-tr/haber/other/malatya-da-iki-konteyner-ve-bir-ara%C3%A7-yang%C4%B1n%C4%B1/ar-AA2kfT6b"
+   },
+   {
+    "kategori": "Ekonomi ve kent",
+    "baslik": "Yeşil Alanlar Belediye Fidanlarıyla Yenileniyor",
+    "ozet": "Büyükşehir Belediyesi, deprem sonrası yıpranan park, cadde, orta refüj ve kavşakları TİGEM Fidan Sahası'nda yetiştirdiği fidanlarla yeşillendiriyor.",
     "kaynak": "Alparslan Diyarı Gazetesi",
     "zaman": "23 Aralık 11:52",
     "url": "https://www.alparslandiyari.com/haber/malatya-da-yesil-alanlar-belediye-fidanlariyla-yenileniyor_86878/"
    },
    {
-    "kategori": "Hava ve hizmetler",
+    "kategori": "Gündem",
+    "baslik": "Komşu Şehir Valisinden Malatya'ya Ziyaret",
+    "ozet": "Tunceli Valisi, Malatya Valisi'ne hayırlı olsun ziyaretinde bulunarak iki şehir arasındaki iş birliği ve bölgesel turizm konularını görüştü.",
+    "kaynak": "Malatya Sonsöz Haber",
+    "zaman": "23 Aralık 13:41",
+    "url": "https://malatyasonsoz.com.tr/haber/29387402/tunceli-valisi-aygolden-malatya-valisi-erine-ziyaret"
+   },
+   {
+    "kategori": "Ekonomi ve kent",
     "baslik": "Büyükşehir Belediyesi İş Yeri Hekimi Hizmeti Alacak",
-    "ozet": "Malatya Büyükşehir Belediyesi, personel sağlığı ve güvenliğini sağlamak amacıyla 12 ay süreli iş yeri hekimi hizmet alımı ihalesi gerçekleştirecek.",
+    "ozet": "Personel sağlığı ve güvenliğini sağlamak amacıyla 12 ay süreli iş yeri hekimi hizmeti alımı için ihale takvimi belirlendi.",
     "kaynak": "Malatya Sonsöz Haber",
     "zaman": "23 Aralık 12:08",
     "url": "https://malatyasonsoz.com.tr/haber/29387002/malatya-buyuksehir-belediyesi-doktor-alacak"
-   },
-   {
-    "kategori": "Yaşam",
-    "baslik": "Malatya Yeşilyurtspor Ziraat Türkiye Kupası'na Veda Etti",
-    "ozet": "Ziraat Türkiye Kupası 5. eleme turunda Kasımpaşa ile deplasmanda karşılaşan Malatya Yeşilyurtspor, rakibine 5-3 mağlup olarak kupadan elendi.",
-    "kaynak": "Hürriyet",
-    "zaman": "22 Aralık 14:04",
-    "url": "https://www.hurriyet.com.tr/sporarena/kasimpasa-5-3-malatya-yesilyurtspor-ziraat-turkiye-kupasi-5-eleme-turu-43422675"
-   },
-   {
-    "kategori": "Yaşam",
-    "baslik": "Akçadağ'da Kayısı Bahçesinde Yaban Domuzu Sürüsü Görüntülendi",
-    "ozet": "Akçadağ ilçesi Aşağı Örükçü Mahallesi'nde bir çiftçi, kayısı bahçesine giren kalabalık yaban domuzu sürüsünü cep telefonu kamerasıyla kaydetti.",
-    "kaynak": "Haberler.com on MSN",
-    "zaman": "24 Aralık 02:14",
-    "url": "https://www.msn.com/tr-tr/haber/other/malatya-ak%C3%A7ada%C4%9F-da-kay%C4%B1s%C4%B1-bah%C3%A7esindeki-yaban-domuzu-s%C3%BCr%C3%BCs%C3%BC-cep-telefonuyla-kaydedildi/vi-AA2kfC9E"
    }
   ],
-  "ipucu": "Planlı elektrik kesintileri kent yaşamını doğrudan etkilerken Arapgir'deki imar ve GES kararları bölgenin enerjisi ve kentleşme geleceği açısından kritik önem taşıyor.",
+  "ipucu": "Kapsamlı altyapı kesintileri günlük yaşamı ve ticareti etkilerken, deprem sonrası yürütülen fiziki imar ve çevre düzenleme çalışmaları kentin toparlanma süreci açısından önem arz ediyor.",
   "kaynaklar": []
  }
 }

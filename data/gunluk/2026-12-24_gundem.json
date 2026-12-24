@@ -2,72 +2,80 @@
  "tarih": "2026-12-24",
  "modul": "gundem",
  "kaynak": "zamanlanmis",
- "olusturma": "2026-12-24T08:14:44.520Z",
+ "olusturma": "2026-12-24T11:27:48.977Z",
  "veri": {
-  "baslik": "Kalkınma Yolu Projesi'nde İmzalar Atıldı, BM ve ABD'de Kritik Kararlar Alındı",
-  "giris": "24 Aralık 2026 itibarıyla Türkiye'de Kalkınma Yolu Projesi'nde imzalar atılırken TBMM yılbaşı arasına girdi. Dünya gündeminde ise Birleşmiş Milletler'deki yeni liderlik süreci ve ABD'de onaylanan dev tarım yasası öne çıkıyor.",
+  "baslik": "Savunma ve Diplomaside Kritik Gelişmeler: S-400 ve Kalkınma Yolu Adımları",
+  "giris": "Türkiye gündeminde S-400 mülkiyet süreci ve Kalkınma Yolu Projesi'ndeki imzalar öne çıkarken, uluslararası alanda BM Genel Sekreterliği'ne yeni atama gerçekleşti. Yurt içinde ise imar düzenlemeleri, ekonomi istatistikleri ve Ziraat Türkiye Kupası mücadeleleri dikkat çekiyor.",
   "haberler": [
    {
-    "kategori": "Dünya",
+    "kategori": "Türkiye",
     "onemli": true,
-    "baslik": "BM Genel Sekreterliği İçin Yeni Gelişme",
-    "ozet": "Birleşmiş Milletler'de mevcut Genel Sekreter Guterres'in yerine gelecek isim belli oldu.",
+    "baslik": "Milli Savunma Bakanlığı'ndan S-400 Açıklaması",
+    "ozet": "Milli Savunma Bakanlığı, S-400 hava savunma sistemlerinin mülkiyetinden çıkma sürecinin resmen başlatıldığını duyurdu.",
     "kaynak": "Hürriyet",
-    "zaman": "24 Aralık 07:31",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSjNvcmZsTEgxbmxjSmFkdFVsb3hFM1g5RGE2NlZEVkpGRXp4bHh2MVNic1ZyR2NWWEZYZjhoQ1ZzOVNlVEQtSEhQcDVYeXJYTmktZU9vbmJKS1Utd01NNjhwN1lHZkJQVjZrc0M1YW1yc3U4ZEZYVXoxUFc2V2ZsaTRKVW1GZlh4bDdpRHFKdmRMd2l0QkFPVQ?oc=5"
-   },
-   {
-    "kategori": "Ekonomi",
-    "onemli": true,
-    "baslik": "Kalkınma Yolu Projesi'nde İmzalar Atıldı",
-    "ozet": "Bölgesel ve ekonomik açıdan büyük önem taşıyan Kalkınma Yolu Projesi kapsamında resmi anlaşmalar imzalandı.",
-    "kaynak": "NTV Haber",
-    "zaman": "24 Aralık 10:21",
-    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVWI3VzBRZ2NveERhUzRfTFpKbThTajdwRENFcHhqbnBQcnBlSVZEN3h5X29PcjdxLXFENjZCRXlQRkNCdnBuaEFaUEx5aEQyYm1UcW5rMWRPeHc2ZzFnUU1kTjhpVGM0M0M4Vi1HalhzdjF0OGxsZFVsbTlZYmdXWm9tQ2TSAYoBQVVfeXFMUERPRWl5M2VFYk1aMWR4RzEzbzZvaVRCQVNwd2c0TU9UYzhkMEp3SzhoSnZ2eTFvR1g1YmlMLVlKa2NWOFBOVk9OZVV5RzZKNWg4U1FDR3hNNE9tQklFbTdWbWZTOVFvODhqbFFkUTViNDBkUEViMVU1LUNVVHB1dzlvMi1Jb3p0T1lR?oc=5"
-   },
-   {
-    "kategori": "Dünya",
-    "onemli": true,
-    "baslik": "ABD'de 1,4 Trilyon Dolarlık Tarım Yasası Yürürlüğe Girdi",
-    "ozet": "ABD Başkanı Donald Trump, 1,4 trilyon dolar değerindeki 5 yıllık tarım yasasını imzaladı.",
-    "kaynak": "Sözcü Gazetesi",
-    "zaman": "24 Aralık 02:27",
-    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPeDh6el9ZQkNVN3AwYlRwRDV0bmpYSnY4VV9EV2dtQXYteE9uSUJ2OUU4Z2Rpd1NsUzNtbkhSeUNOSEdjY0VBRFpwRmFETTczb040Wm4zV2JBNG9QQzFFdjJHaFdmOFA5NHNGRW9HOHpiWWZUYzZfVTFyUXozNzBNcGRlUW9WRThIYXpz?oc=5"
-   },
-   {
-    "kategori": "Spor",
-    "baslik": "Galatasaray Türkiye Kupası'nda Son 16 Turuna Yükseldi",
-    "ozet": "Galatasaray, Ziraat Türkiye Kupası 5. eleme turunda Muş Spor Kulübü'nü 7-0 mağlup ederek adını son 16 turuna yazdırdı.",
-    "kaynak": "Hürriyet",
-    "zaman": "23 Aralık 17:26",
-    "url": "https://www.hurriyet.com.tr/sporarena/galatasaray-7-0-mus-spor-kulubu-ziraat-turkiye-kupasi-5-eleme-turu-43423652"
+    "zaman": "24 Aralık 11:59",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWEEyYTJCOE5xeG1UWEN0UFZsRDBVOUlTTFJSSHJfTDJsekFvN2lzNHFZbWdDazJlVEhUN2pEZGlaMDBrMmdtaWl4aS1lQW0yZktnT0ZHc0R4clV2Y3g4VFYtdUM1MnFmR1RwY0JZYm5tNkg5dm44dmZRZFJXR21oR0wtMXpGbXI5RUprY3prbFo3OU8tTjZhZzRwWGp3dWxEUjRqaGZ1WlctN2RGYnEyc2pUdmVkLUpk?oc=5"
    },
    {
     "kategori": "Türkiye",
-    "baslik": "İmar Yönetmeliği Değişti: Cam Balkonlara Yeni Şartlar",
-    "ozet": "Yayımlanan yeni imar yönetmeliği ile birlikte cam balkon uygulamalarına dört yeni şart getirildi.",
+    "onemli": true,
+    "baslik": "Kalkınma Yolu Projesi'nde İmzalar Atıldı",
+    "ozet": "Bölgesel ticareti ve ulaşımı güçlendirmesi hedeflenen Kalkınma Yolu Projesi için resmi anlaşmalar imzalandı.",
+    "kaynak": "NTV Haber",
+    "zaman": "24 Aralık 10:21",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVWI3VzBRZ2NveERhUzRfTFpKbThTajdwRENFcHhqbnBQcnBlSVZEN3h5X29PcjdxLXFENjZCRXlQRkNCdnBuaEFaUEx5aEQyYm1UcW5rMWRPeHc2ZzFnUU1kTjhpVGM0M0M4Vi1HalhzdjF0OGxsZFVsbTlZYmdXWm9tQ2Q?oc=5"
+   },
+   {
+    "kategori": "Dünya",
+    "onemli": true,
+    "baslik": "BM Genel Kurulu Catherine Pollard'ın Atamasını Onayladı",
+    "ozet": "Birleşmiş Milletler Genel Kurulu, görev süresi dolan Antonio Guterres'in yerine Catherine Pollard'ın getirilmesini kabul etti.",
+    "kaynak": "Yeni Şafak",
+    "zaman": "23 Aralık 23:53",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRk1TLWVINWp0M1Y4bndKYWJrLWxMWFZocFNyZEhvVXkzczByemhoenBnckNVaENXV0REREM4WkxvT2ZnYWFQUWxFRTM5UGtBQnp2OG1oMGZybHJWcFhKcXhhLXVMNzd0VmRkaDBuTlJyQnJWMUZVSWd6ZWcyam9udUI2RXMteUlTRGRtNGFBVkdTRFlXS0VWbXpVVFJEWW9YY3g5X1A3SHQ3MkU?oc=5"
+   },
+   {
+    "kategori": "Türkiye",
+    "baslik": "İmar Yönetmeliğinde Cam Balkon Şartları Değişti",
+    "ozet": "Yayımlanan yeni imar yönetmeliği değişikliği ile konutlardaki cam balkon uygulamalarına dört yeni şart getirildi.",
     "kaynak": "Gazete Oksijen",
-    "zaman": "24 Aralık 09:54",
+    "zaman": "24 Aralık 08:29",
     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPS0dhbXJ4X2V2QTVISFI3azFvWVJnN0R0Vnc1eGFSMGFHblo1RGJ4RHl5OEsyN0VLX1B4cVFXbHZ4RG1faTFZeVluMzhyS1RVOE4wMENUdFk2UW1WVm52UllpaDZwOU5palNDMTlLemFzNTBfUThzdjQzSWk5ZjJ3SnZfSWkwMUdFd29mWEhpYjFUa2Zpd3BESXgtRQ?oc=5"
    },
    {
-    "kategori": "Türkiye",
-    "baslik": "TBMM Genel Kurulu Yılbaşı Arasına Girdi",
-    "ozet": "TBMM Genel Kurulu, birleşimlerini 5 Ocak Salı gününe kadar kapatarak yılbaşı arasına girdi.",
-    "kaynak": "En Son Haber",
-    "zaman": "23 Aralık 19:30",
-    "url": "https://www.ensonhaber.com/tbmm-genel-kurulunda-5-ocaka-kadar-yilbasi-arasi-h1593806"
+    "kategori": "Ekonomi",
+    "baslik": "TÜİK Yıllık KOBİ İstatistiklerini Paylaştı",
+    "ozet": "TÜİK verilerine göre küçük ve orta büyüklükteki işletmeler, Türkiye'deki toplam işletmelerin yüzde 99,7'sini oluşturmayı sürdürüyor.",
+    "kaynak": "Cumhuriyet",
+    "zaman": "24 Aralık 10:23",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxObEFoWjd1dDRRRzV0U0ZsQ0QwUGxwMm5YV1RyT0phNmFKXzNQdW9iNlFpcnFQS1YwaENXcHN3am44UEg1alE0cWY1VVFPUDJvZm9yQnZzMkFnZ0M3VUw2dkdCNE5NN1FjaE5QVjJCLVBlMmVpa1ZaNnZWblRzb3pPU0R2UXhrbEtFZkZZeWpuNDlFNU10YTNyRTQtX1Z4UE5QYVRHTnFueWF3WEp4U2ZBVUF5MEtCa0pTZllQVDFsVG5GRGM?oc=5"
+   },
+   {
+    "kategori": "Dünya",
+    "baslik": "İran'da Kadınlara İlk Kez Motosiklet Ehliyeti Verildi",
+    "ozet": "İran'da alınan yeni kararla birlikte ülke tarihinde ilk defa kadın sürücülere motosiklet ehliyeti teslim edildi.",
+    "kaynak": "Habertürk",
+    "zaman": "24 Aralık 09:46",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUGZvcGRsX1lNcmUxV1VJenl2TFU0R3VtWEJQTUJabUJNYXkwTGJLYUU1bUZKeGxFZnNHTTJXbTNqUXRYeEp3SGFrYUEyVFRRTmpzQnJ3cTQ2Ym9rRFFLaHBManhCSTdudzI0U3VUZmRDdDU3RHhuN29iUF9UQk1KS2gyMU9tX3dSN1l0blNITTdWMHZKR2E4Xw?oc=5"
+   },
+   {
+    "kategori": "Spor",
+    "baslik": "Galatasaray Ziraat Türkiye Kupası'nda Son 16'ya Yükseldi",
+    "ozet": "Ziraat Türkiye Kupası 5. turunda Muş Spor'u 7-0 mağlup eden Galatasaray, adını bir üst tura yazdırdı.",
+    "kaynak": "Habertürk",
+    "zaman": "24 Aralık 04:07",
+    "url": "https://www.haberturk.com/spor/foto/spor-yazarlari-galatasaray-mus-spor-macini-degerlendirdi-3937411"
    },
    {
     "kategori": "Bilim ve teknoloji",
-    "baslik": "Windows 11'de RAM Kullanımı Azaltılıyor",
-    "ozet": "Microsoft, Windows 11 işletim sisteminin RAM kullanımını bir kez daha düşürmek için çalışma başlattı.",
-    "kaynak": "DonanımHaber",
-    "zaman": "23 Aralık 23:46",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYlVtZ0tQcHdkUGVwQ0d1VnpHQ3RnUkVtUG16aHVuS04zRzlnSkRDX1pzSmFHVTZxZHo1YlcyLS1HeFhDWXZBMGc0T3JPbFYwZ0JFNWxuWEdVTGc2QWVEZmttUGk3bjNYR2Y3TnY1Q2kzalI1UXltSzlNZWRfcWU0ODZUdGFSSVdvU2d5aUprQnJLMXhkNUwya1U2SGI4SFRL?oc=5"
+    "baslik": "WhatsApp'a Kuantum Bilgisayarlara Karşı Koruma Özelliği",
+    "ozet": "Meta, WhatsApp üzerindeki birebir sohbetler için kuantum bilgisayar tehditlerine dirençli yeni bir güvenlik koruması geliştirdiğini açıkladı.",
+    "kaynak": "Mynet",
+    "zaman": "24 Aralık 11:55",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOLVg3ZzdyWlNGcmNkZm8zZHZJYlRncHByZHRKNm11Y0RKaURvdGZwUW5vcTcwM2drNzNhWEl1Q3FrVlFTdkZXbEhXMnZiNS1mbDY0czVmWG9DRXRlT2NUdm1rU3FvVnJnNm9jWmlkeG1peTR1UFFHVnNETUoxZUdmaUFnLVYwMFE4WlV0cVZKUWIzNmZnU2xTQWxmYXo0U1VvQ0xpY1dKMVQ2MjJNVmdIRUROUHl5ekk3alZfaml6a0otYndUZFhrSDJLLTlOUdIB0wFBVV95cUxQNWtBWndlU3NBNjZOQWU3dThMMksxQ2tvUWtvLWRvVHI2bHFSTDlXTm94RW5sbF95NVJ1eXYyMkdUZ1lidEFmcldwdk01bThwQmNYaThka2FhNnlXeGlFNGhkMjlHY2Z3RC1abFhoaFhqbmE5eDlwaHQ5VVZpMEtfTVVfaGtGYkV4ZVpoRmxSa2g3eUdKT0xocTZDeXBralFzWm1BRW90RTFadWt2dk5aOUJnUXlTR25qWDc3eTBvclJrNURPZHpkamE0U3lyNUlKZHdz?oc=5"
    }
   ],
-  "ipucu": "Kalkınma Yolu Projesi ve küresel ölçekteki dev bütçeli yasalar hem bölgesel ticareti hem de uluslararası ekonomi politikalarını doğrudan etkilemektedir.",
+  "ipucu": "S-400 sistemlerine yönelik yeni yol haritası ve bölgesel ticaret projeleri, Türkiye'nin dış politika ve güvenlik stratejilerinde önemli yansımalar doğurabilir.",
   "kaynaklar": []
  }
 }

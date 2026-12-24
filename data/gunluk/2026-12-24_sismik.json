@@ -2,16 +2,16 @@
  "tarih": "2026-12-24",
  "modul": "sismik",
  "kaynak": "zamanlanmis",
- "olusturma": "2026-12-24T08:16:40.359Z",
+ "olusturma": "2026-12-24T11:36:27.871Z",
  "veri": {
-  "baslik": "Deniz Sismik Sektöründe Filo Düzenlemeleri ve Bölgesel Deprem Hareketliliği",
-  "giris": "24 Aralık 2026 itibarıyla küresel deniz sismiği sektöründe gemi satışları ve 3D sörvey tamamlamaları öne çıkmaktadır. Öte yandan Ege Denizi ve Muğla bölgesinde son 24 saatte sismik hareketlilik ve depremler kaydedilmiştir.",
+  "baslik": "Deniz Sismiğinde Filo Dönüşümü ve Ege'de Deprem Hareketliliği",
+  "giris": "Deniz sismiği sektöründe Shearwater'ın atıl gemilerini satması ve Blok A2'deki 3B sismik çalışmaların tamamlanması öne çıkarken, Ege Denizi ve Marmaris'te hafif şiddetli sarsıntılar kaydedildi. Küresel hidrokarbon arama projeleri ve filo optimizasyonu sektörün gündemini belirlemeyi sürdürüyor.",
   "haberler": [
    {
     "kategori": "Deniz sismiği",
     "onemli": true,
-    "baslik": "Shearwater İki Sismik Sörvey Gemisini Sektör Dışına Satıyor",
-    "ozet": "Oslo borsasında işlem gören Bergen merkezli Shearwater Geoservices, kızakta bekletilen iki sismik araştırma gemisini satmak üzere anlaşma sağladı. Gemilerin sismik uzmanlık alanı dışındaki sektörlerde operasyonlarına devam edeceği belirtildi.",
+    "baslik": "Shearwater İki Sismik Araştırma Gemisini Sektör Dışına Satıyor",
+    "ozet": "Oslo merkezli Shearwater Geoservices, uzun süredir beklemede olan iki sismik araştırma gemisinin satışı için anlaşma sağladı. Gemilerin sismik sektörü dışındaki operasyonlarda kullanılacağı açıklandı.",
     "kaynak": "TradeWinds",
     "zaman": "23 Aralık 19:00",
     "url": "https://www.tradewindsnews.com/offshore/rasmussen-backed-shearwater-sells-laid-up-ships-out-of-the-seismic-sector/2-1-2093281"
@@ -19,8 +19,8 @@
    {
     "kategori": "Deniz sismiği",
     "onemli": true,
-    "baslik": "Blok A2'deki 3D Sismik Sörvey Çalışmaları Tamamlandı",
-    "ozet": "Araştırma gemisi Blok A2'deki üç boyutlu sismik sörvey çalışmalarını tamamlayarak bir sonraki bloğa intikal etti. Ayrıca Blok 10'a ait verilerin yeniden işlenmesi sürecinin devam ettiği aktarıldı.",
+    "baslik": "Blok A2'de 3 Boyutlu Sismik Araştırmalar Tamamlandı",
+    "ozet": "Araştırma gemisi Blok A2 sahasındaki 3 boyutlu sismik çalışmaları tamamlayarak bir sonraki çalışma alanına intikal etti. Ayrıca Blok 10 verilerinin yeniden işlenmesi sürecinin devam ettiği bildirildi.",
     "kaynak": "Euro2day",
     "zaman": "22 Aralık 19:01",
     "url": "https://www.euro2day.gr/en/article/2386211/-hydrocarbons-3d-seismic-surveys-completed-in-bloc"
@@ -42,7 +42,7 @@
     "url": "https://deprem.afad.gov.tr/last-earthquakes"
    }
   ],
-  "ipucu": "Sismik filolardaki kapasite değişimleri ve yeni veri toplama süreçleri küresel arama faaliyetlerinin yönünü belirlemektedir. Bölgesel deprem verileri ise hatlardaki sismik risk takibi açısından önem arz etmektedir.",
+  "ipucu": "Sismik gemilerin sektör dışına devredilmesi küresel arz fazlasını dengelerken, tamamlanan 3B sörveyler ve devam eden veri işleme adımları hidrokarbon arama takvimlerinin ilerlemesi açısından kritik önem taşıyor.",
   "kaynaklar": [],
   "gorsel": {
    "aciklama": "Son 3 günde dünyada M6 ve üzeri, Türkiye çevresinde M4 ve üzeri depremler (USGS, AFAD)",
