@@ -32,7 +32,7 @@ wr(path.join(OUT, 'api', 'ozet.json'), {
   moduller: rd(path.join(DATA, 'moduller.json'), []),
   kullanici: rd(path.join(DATA, 'kullanici.json'), {}),
   sonuclar,
-  gunluk: list.map(({ id, e }) => ({ id, tarih: e.tarih, modul: e.modul, baslik: e.veri?.baslik || '' })),
+  gunluk: list.map(({ id, e }) => ({ id, tarih: e.tarih, modul: e.modul, baslik: e.veri?.baslik || '', saat: e.olusturma || '' })),
   adresler: [], pinVar: false, ses: false,
   yayin: new Date().toISOString()
 });

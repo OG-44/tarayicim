@@ -228,8 +228,10 @@ const CIKTI = DENEME ? path.join(R, '_deneme') : DATA;
 const gunDosya = m => path.join(CIKTI, 'gunluk', `${TODAY}_${m}.json`);
 const varMi = m => !DENEME && fs.existsSync(gunDosya(m));
 function gunYaz(modul, veri) {
+  const vardi = varMi(modul); // haberler gün içinde yeniden yazılır: arşive bir kez girsin
   wr(gunDosya(modul), { tarih: TODAY, modul, kaynak: 'zamanlanmis', olusturma: new Date().toISOString(), veri });
-  (arsiv[modul] = arsiv[modul] || []).push(veri.baslik);
+  const a = (arsiv[modul] = arsiv[modul] || []);
+  if (vardi && a.length) a[a.length - 1] = veri.baslik; else a.push(veri.baslik);
   ozet.basliklar[modul] = veri.baslik;
   log(`  ✓ ${modul}: ${veri.baslik}`);
   if (DENEME) log('    ' + JSON.stringify({ ...veri, gorsel: veri.gorsel ? `[SVG ${veri.gorsel.svg.length} bayt]` : undefined }).slice(0, 2500));
@@ -433,6 +435,9 @@ ${kayitListesi(kayit)}`) : null;
     haberler = o.haberler.map(h => { const k = kayit[(h.no | 0) - 1]; if (!k || kul.has(h.no) || !h.baslik) return null; kul.add(h.no); return { kategori: c.kat.includes(h.kategori) ? h.kategori : c.kat[0], ...(h.onemli ? { onemli: true } : {}), baslik: h.baslik, ozet: h.ozet || '', kaynak: k.kaynak || kaynakAdi(k.url), zaman: trZaman(k.tarih), url: k.url }; }).filter(Boolean);
     veri = { baslik: o.baslik || haberler[0]?.baslik || c.ad, giris: o.giris || '', haberler, ipucu: o.ipucu || '', kaynaklar: [] };
     if (c.pano) { const svg = panoSvg(c.renk, 'Günün enerji göstergeleri', o.gostergeler); if (svg) veri.gorsel = { aciklama: 'Haberlerde geçen güncel enerji göstergeleri', svg }; }
+  } else if (varMi(id)) {
+    // Gün içi yenilemede yapay zekâ cevap vermediyse elimizdeki iyi bülteni bozma.
+    log(`  ${c.ad}: yapay zekâ cevap vermedi, mevcut bülten korunuyor`); return;
   } else {
     // Yapay zekâ yoksa: haber başlıklarını olduğu gibi listele.
     haberler = kayit.slice(0, 10).map(k => ({ kategori: c.kat[0], baslik: k.baslik, ozet: kisalt(k.ozet, 220), kaynak: k.kaynak, zaman: trZaman(k.tarih), url: k.url }));
@@ -537,12 +542,13 @@ async function adim(ad, fn) {
   log(`Günlük tarama ${TODAY} · yapay zekâ ${KEY ? 'açık' : 'KAPALI (GEMINI_API_KEY yok)'}`);
   if (calis('sonuc')) await adim('Başvuru sonuçları', sonucTara);
   if (calis('ilan')) await adim('İş ilanları', ilanTara);
-  for (const [id, c] of Object.entries(HABER)) if (id === 'gundem' && calis(id) && !varMi(id)) await adim(c.ad, () => haberModulu(id, c));
+  // Haberler her taramada yenilenir; dersler günde bir kez (o gün yoksa) yazılır.
+  for (const [id, c] of Object.entries(HABER)) if (id === 'gundem' && calis(id)) await adim(c.ad, () => haberModulu(id, c));
   if (calis('vet') && !varMi('vet')) await adim('Veteriner dersi', vetDers);
   if (calis('ingilizce') && !varMi('ingilizce')) await adim('İngilizce', ingilizce);
   if (calis('kisisel') && !varMi('kisisel')) await adim('Kişisel gelişim', kisiselDers);
-  for (const [id, c] of Object.entries(HABER)) if (id !== 'gundem' && calis(id) && !varMi(id)) await adim(c.ad, () => haberModulu(id, c));
-  for (const m of moduller) if (calis(m.id) && !varMi(m.id)) await adim(m.ad, () => (m.bicim === 'haber' ? ozelHaber(m) : ozelDers(m)));
+  for (const [id, c] of Object.entries(HABER)) if (id !== 'gundem' && calis(id)) await adim(c.ad, () => haberModulu(id, c));
+  for (const m of moduller) if (calis(m.id) && (m.bicim === 'haber' || !varMi(m.id))) await adim(m.ad, () => (m.bicim === 'haber' ? ozelHaber(m) : ozelDers(m)));
   if (calis('arsa')) await adim('Malatya arsa', arsaTara);
   ilanTemizle(); arsaTemizle();
 
@@ -553,13 +559,15 @@ async function adim(ad, fn) {
   wr(path.join(CIKTI, 'sorgular.json'), sorgular);
   const alanAd = { enerji: 'enerji', veteriner: 'veteriner', sismik: 'navigatör', isci: 'işçi/kura' };
   const ilanMetni = ozet.ilan ? `${ozet.ilan} yeni iş ilanı (${Object.entries(ozet.ilanAlan).map(([k, n]) => `${n} ${alanAd[k]}`).join(', ')})` : 'Yeni iş ilanı yok';
-  wr(path.join(CIKTI, 'durum.json'), { sonTarama: new Date().toISOString(), sonOzet: `${ilanMetni}, ${ozet.arsa} yeni arsa ilanı, ${ozet.sonuc.length} başvuru sonucu; günlük içerikler hazır${hatalar.length ? '. Sorunlar: ' + hatalar.join('; ') : ''}`, yapayZeka: { model: MODELLER?.[0] || null, cagri: aiSayisi }, arama: say });
+  wr(path.join(CIKTI, 'durum.json'), { sonTarama: new Date().toISOString(), sonOzet: `${ilanMetni}, ${ozet.arsa} yeni arsa ilanı, ${ozet.sonuc.length} başvuru sonucu; haberler güncellendi${hatalar.length ? '. Sorunlar: ' + hatalar.join('; ') : ''}`, yapayZeka: { model: MODELLER?.[0] || null, cagri: aiSayisi }, arama: say });
 
   const parcalar = [];
   if (ozet.sonuc.length) parcalar.push(`Başvurduğun ilanda gelişme var: ${ozet.sonuc.join('; ')}!`);
   parcalar.push(ilanMetni + (ozet.arsa ? `, ${ozet.arsa} Malatya arsa ihalesi` : '') + '.');
   if (ozet.basliklar.gundem) parcalar.push(`Gündem: ${ozet.basliklar.gundem}.`);
   if (ozet.basliklar.vet) parcalar.push(`Ders: ${ozet.basliklar.vet}.`);
-  if (process.env.NTFY_TOPIC && !DENEME) fs.writeFileSync(path.join(R, '_bildirim.json'), JSON.stringify({ topic: process.env.NTFY_TOPIC, title: `Tarayıcım · ${+TODAY.slice(8, 10)} ${AY}`, message: kisalt(parcalar.join(' '), 240), priority: ozet.sonuc.length ? 4 : 3, tags: [ozet.sonuc.length ? 'tada' : 'sunrise'], click: process.env.APP_URL || '' }));
+  // Bildirim: günün ilk taraması (dersler yazıldı) ya da yeni ilan / arsa / sonuç varsa. Gün içi boş yenilemelerde sessiz.
+  const bildir = ozet.sonuc.length || ozet.ilan || ozet.arsa || ozet.basliklar.vet || ozet.basliklar.ingilizce || ozet.basliklar.kisisel;
+  if (process.env.NTFY_TOPIC && !DENEME && bildir) fs.writeFileSync(path.join(R, '_bildirim.json'), JSON.stringify({ topic: process.env.NTFY_TOPIC, title: `Tarayıcım · ${+TODAY.slice(8, 10)} ${AY}`, message: kisalt(parcalar.join(' '), 240), priority: ozet.sonuc.length ? 4 : 3, tags: [ozet.sonuc.length ? 'tada' : 'sunrise'], click: process.env.APP_URL || '' }));
   log(`\nBitti. Yapay zekâ çağrısı: ${aiSayisi}, arama: ${JSON.stringify(say)}, sorunlar: ${hatalar.join(' | ') || 'yok'}`);
 })();
