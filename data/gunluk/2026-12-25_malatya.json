@@ -2,64 +2,80 @@
  "tarih": "2026-12-25",
  "modul": "malatya",
  "kaynak": "zamanlanmis",
- "olusturma": "2026-12-25T02:00:52.398Z",
+ "olusturma": "2026-12-25T07:49:23.823Z",
  "veri": {
-  "baslik": "Malatya'da Güncel Gelişmeler ve Operasyonlar",
-  "giris": "Malatya'da güvenlik güçlerinin yürüttüğü asayiş çalışmaları kapsamında gerçekleştirilen operasyonlarda şüpheliler yakalanırken, yerel yönetim ve altyapı çalışmaları da hız kesmeden devam ediyor. Kentteki günlük yaşamı ilgilendiren önemli gelişmeler bültenimizde yer alıyor.",
+  "baslik": "Malatya'da Günün Öne Çıkan Gelişmeleri",
+  "giris": "Malatya genelinde güvenlik operasyonları, kurumsal ziyaretler ve belediye çalışmaları bugün öne çıkan başlıklar arasında yer aldı. Kentteki çeşitli güncel gelişmeler ve resmi duyurular bültenimizde derlendi.",
   "haberler": [
    {
     "kategori": "Gündem",
     "onemli": true,
-    "baslik": "Malatya'da Fuhuş Operasyonu: 4 Gözaltı",
-    "ozet": "Malatya Emniyet Müdürlüğü ekiplerince gerçekleştirilen operasyonda, fuhşa teşvik ve aracılık iddiasıyla 4 şüpheli gözaltına alınırken mağdur kadınlar kurtarıldı.",
+    "baslik": "FETÖ Operasyonunda Hükümlüler Yakalandı",
+    "ozet": "İl Emniyet Müdürlüğü ekiplerinin düzenlediği operasyonda, FETÖ/PDY içerisinde faaliyet yürüttüğü ve kesinleşmiş hapis cezası bulunduğu belirlenen 3 hükümlü yakalandı.",
+    "kaynak": "Sözcü Gazetesi",
+    "zaman": "24 Aralık 14:54",
+    "url": "https://www.sozcu.com.tr/malatya-da-feto-operasyonu-3-hukumlu-yakalandi-p393551"
+   },
+   {
+    "kategori": "Gündem",
+    "onemli": true,
+    "baslik": "Valilikten Tahkikat Açıklaması",
+    "ozet": "Malatya Valiliği, hakkında kesinleşmiş hapis cezası bulunan bir hükümlünün yakalandıktan sonra yaşamını yitirmesiyle ilgili adli ve idari tahkikatın sürdüğünü duyurdu.",
+    "kaynak": "Son Dakika",
+    "zaman": "24 Aralık 15:27",
+    "url": "https://www.sondakika.com/guncel/haber-malatya-valiligi-yakalanan-hukumlunun-olumuyle-20560257/"
+   },
+   {
+    "kategori": "Gündem",
+    "onemli": true,
+    "baslik": "Fuhuş Operasyonunda 4 Gözaltı",
+    "ozet": "Asayiş ve İstihbarat Şube Müdürlüğü ekiplerince gerçekleştirilen operasyonda, fuhşa teşvik, aracılık ve yer temini suçlamalarıyla 4 şüpheli gözaltına alınırken mağdur kadınlar kurtarıldı.",
     "kaynak": "Milliyet on MSN",
     "zaman": "24 Aralık 12:01",
     "url": "https://www.msn.com/tr-tr/haber/gundem/malatya-da-fuhu%C5%9F-operasyonu-6-kad%C4%B1n-kurtar%C4%B1ld%C4%B1-4-%C5%9F%C3%BCpheli-g%C3%B6zalt%C4%B1nda/ar-AA2kgG6R"
    },
    {
-    "kategori": "Gündem",
-    "onemli": true,
-    "baslik": "Valilikten Gözaltı Sürecindeki Ölüm İçin Soruşturma",
-    "ozet": "Hakkında kesinleşmiş hapis cezası bulunan bir kişinin yakalandıktan sonra yaşamını yitirmesi üzerine Malatya Valiliği tarafından resmi soruşturma başlatıldı.",
-    "kaynak": "malatyahamle.com",
-    "zaman": "24 Aralık 19:00",
-    "url": "https://www.malatyahamle.com/d/114349/malatya-valiligi-gozaltinda-olen-sahis-icin-sorusturma-acti"
-   },
-   {
     "kategori": "Ekonomi ve kent",
-    "onemli": true,
-    "baslik": "Büyükşehir Belediyesinden İnşa Süreci Değerlendirmesi",
-    "ozet": "Büyükşehir Belediye Başkanı, 6 Şubat depremlerinin ardından Malatya'daki inşa ve ihya çalışmalarına dair açıklamalarda bulundu.",
-    "kaynak": "malatyanethaber",
-    "zaman": "24 Aralık 07:52",
-    "url": "https://www.malatyanethaber.com.tr/belediye-baskanlari-malatya-ya-1-5-yil-kaybettirdi/118822/"
+    "baslik": "Yeşil Alanlar Kendi Fidanlarıyla Yenileniyor",
+    "ozet": "Malatya Büyükşehir Belediyesi, deprem nedeniyle yıpranan parkları, caddeleri ve kavşakları kendi üretim tesislerinde yetiştirdiği fidanlarla yeniden yeşillendiriyor.",
+    "kaynak": "Alparslan Diyarı Gazetesi",
+    "zaman": "23 Aralık 11:52",
+    "url": "https://www.alparslandiyari.com/haber/malatya-da-yesil-alanlar-belediye-fidanlariyla-yenileniyor_86878/"
    },
    {
     "kategori": "Hava ve hizmetler",
-    "baslik": "Malatya'da Planlı Elektrik Kesintileri",
-    "ozet": "Bakım ve işletme çalışmaları kapsamında Malatya'nın 7 ilçesinde mahalleleri kapsayan planlı elektrik kesintileri uygulandı.",
-    "kaynak": "Malatya Güncel",
-    "zaman": "23 Aralık 07:13",
-    "url": "https://www.malatyaguncel.com/malatya-nin-7-ilcesinde-96-mahalleyi-kapsayan-elek-3130068h.htm"
+    "baslik": "Belediyeden İş Yeri Hekimliği Hizmet Alımı",
+    "ozet": "Malatya Büyükşehir Belediyesi, personelinin sağlık ve güvenliğini sağlamak amacıyla 12 ay süreyle iş yeri hekimliği hizmet alımı için ihale gerçekleştirecek.",
+    "kaynak": "Malatya Sonsöz Haber",
+    "zaman": "23 Aralık 12:08",
+    "url": "https://malatyasonsoz.com.tr/haber/29387002/malatya-buyuksehir-belediyesi-doktor-alacak"
    },
    {
-    "kategori": "Yaşam",
+    "kategori": "Ekonomi ve kent",
     "baslik": "Hekimhan TOKİ Kuraları Çekildi",
-    "ozet": "Sosyal Konut Projesi kapsamında Malatya'nın Hekimhan ilçesinde inşa edilen konutlar için hak sahibi belirleme kurası gerçekleştirildi.",
+    "ozet": "TOKİ'nin sosyal konut projesi kapsamında Malatya Hekimhan'da inşa edilen konutlar için hak sahibi belirleme kurası yapıldı.",
     "kaynak": "Milli Gazete",
     "zaman": "24 Aralık 11:48",
     "url": "https://www.milligazete.com.tr/toki-malatya-hekimhan-kura-sonuclari-2026-104-konut-isim-listesi-nereden-sorgulanir-sozlesmeler-ne-zaman"
    },
    {
-    "kategori": "Ekonomi ve kent",
-    "baslik": "Belediyeden Yeşil Alan Hamlesi",
-    "ozet": "Malatya Büyükşehir Belediyesi, deprem nedeniyle yıpranan parkları ve caddeleri kendi tesislerinde yetiştirdiği fidanlarla yeniliyor.",
-    "kaynak": "Alparslan Diyarı Gazetesi",
-    "zaman": "23 Aralık 11:52",
-    "url": "https://www.alparslandiyari.com/haber/malatya-da-yesil-alanlar-belediye-fidanlariyla-yenileniyor_86878/"
+    "kategori": "Yaşam",
+    "baslik": "Validen Hastane Ziyareti",
+    "ozet": "Malatya Valisi, Battalgazi Devlet Hastanesi'ni ziyaret ederek tedavi gören hastalarla bir araya geldi ve sağlık durumları hakkında bilgi aldı.",
+    "kaynak": "Malatya Sonsöz Haber",
+    "zaman": "24 Aralık 16:32",
+    "url": "https://malatyasonsoz.com.tr/haber/29393888/malatya-valisi-erin-sahada"
+   },
+   {
+    "kategori": "Gündem",
+    "baslik": "Kaymakam Adayının Yeni Görev Yeri",
+    "ozet": "Resmî Gazete'de yayımlanan karar doğrultusunda Malatya Valiliği Kaymakam Adayı, Konya'nın Hüyük ilçesine atandı.",
+    "kaynak": "Busabah Malatya",
+    "zaman": "24 Aralık 14:39",
+    "url": "https://www.busabahmalatya.com/malatyadaki-kaymakam-adayi-konyaya-atandi-yeni-gorev-yeri-belli-oldu"
    }
   ],
-  "ipucu": "Bu gelişmeler, Malatya'daki güvenlik tedbirleri, idari soruşturmalar, altyapı planlamaları ve konut projelerinin son durumunu yansıtması açısından önem taşımaktadır.",
+  "ipucu": "Bu gelişmeler, Malatya'daki güvenlik operasyonları, idari süreçler ve kent genelindeki kamusal hizmetlerin takibi açısından önem arz etmektedir.",
   "kaynaklar": []
  }
 }

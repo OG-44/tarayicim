@@ -2,63 +2,63 @@
  "tarih": "2026-12-25",
  "modul": "m-my0xtq9n",
  "kaynak": "zamanlanmis",
- "olusturma": "2026-12-25T02:01:01.095Z",
+ "olusturma": "2026-12-25T07:49:31.070Z",
  "veri": {
   "baslik": "Pakistan'daki Cenaze Törenine Kanlı İntihar Saldırısı",
-  "giris": "Pakistan'da bir cenaze törenini hedef alan intihar saldırısında bilanço ağırlaşırken, uluslararası alanda ve Türkiye'den kınama mesajları peş peşe geldi. Güvenlik güçleri ayrıca Kuveyt'te bir terör planının engellendiğini duyurdu.",
+  "giris": "Pakistan'da cenaze töreni sırasında düzenlenen intihar saldırısında bilanço ağırlaşırken, uluslararası alanda güvenlik ve terör olayları gündemdeki yerini koruyor. Kuveyt ve Meksika gibi ülkelerde de güvenlik önlemleri ve çatışmalar dikkat çekiyor.",
   "haberler": [
    {
     "kategori": "Dünya",
     "onemli": true,
-    "baslik": "Pakistan'daki Cenaze Törenine İntihar Saldırısı",
-    "ozet": "Pakistan'ın Hayber Pahtunhva eyaletinde cenaze törenine düzenlenen intihar saldırısında 27 kişi hayatını kaybetti, 37 kişi yaralandı.",
+    "baslik": "Pakistan'daki Cenaze Törenine İntihar Saldırısı: 27 Ölü",
+    "ozet": "Pakistan'ın Hayber Pahtunhva eyaletinde bir cenaze törenine düzenlenen intihar saldırısında 27 kişi hayatını kaybetti, 37 kişi yaralandı. Türkiye saldırıyı kınayarak taziye mesajları yayımladı.",
     "kaynak": "A Haber",
     "zaman": "24 Aralık 16:15",
     "url": "https://www.ahaber.com.tr/dunya/2026/12/24/pakistanda-cenaze-torenine-kanli-saldiri-27-olu-37-yarali-turkiyeden-sert-tepki"
    },
    {
     "kategori": "Güvenlik",
+    "baslik": "Kuveyt'te DEAŞ'ın Terör Planı Engellendi",
+    "ozet": "Kuveyt güvenlik güçleri, dini toplanma alanlarını hedef almayı amaçlayan bir DEAŞ terör planını başarılı bir operasyonla önledi.",
+    "kaynak": "TRT World",
+    "zaman": "23 Aralık 11:31",
+    "url": "https://www.trtworld.com/article/7b312170785f"
+   },
+   {
+    "kategori": "Dünya",
     "onemli": true,
-    "baslik": "Kuveyt'te Terör Saldırısı Planı Engellendi",
-    "ozet": "Kuveyt İçişleri Bakanlığı, Devlet Güvenlik Teşkilatının ülkedeki kritik tesislerden birini hedef alan terör saldırısı planını engellediğini duyurdu.",
-    "kaynak": "TRT Haber",
-    "zaman": "23 Aralık 15:00",
-    "url": "https://www.trthaber.com/haber/dunya/kuveyt-icisleri-bakanligi-ulkede-kritik-bir-tesise-yonelik-saldiri-planinin-engellendigini-acikladi-967669.html"
-   },
-   {
-    "kategori": "Dünya",
-    "baslik": "Türkiye'den Pakistan'daki Saldırıya Kınama",
-    "ozet": "Türkiye Dışişleri Bakanlığı ve siyasi yetkililer, Pakistan'daki cenaze namazı sırasında düzenlenen terör saldırısını en güçlü biçimde kınadı.",
-    "kaynak": "Yeni Şafak",
-    "zaman": "24 Aralık 17:44",
-    "url": "https://www.yenisafak.com/gundem/pakistanda-cenaze-namazina-teror-saldirisi-turkiyeden-kinama-ve-taziye-mesaji-4885837"
+    "baslik": "Sinaloa'da Noel Gecesi Silahlı Saldırı",
+    "ozet": "Meksika'nın Sinaloa eyaletinde Noel gecesi silahlı saldırılar meydana gelirken, federal güçler bölgeye sevk edildi.",
+    "kaynak": "International Business Times",
+    "zaman": "25 Aralık 09:11",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBzYldJNHo3X2NMVHFQZnBBemdVeHJVSGQ3UEd0N1M4M3VQdXNUdE10Tm85dVRVa0VtMWtXVEVtSnRoR2VOVGUwandlOW9NQUswV3ltN2M1c1VWQU1ucGlRMzJCS2Y3eERmQUJDTGFkZHFVUQ?oc=5"
    },
    {
     "kategori": "Son Dakika",
-    "baslik": "Kahvehane Saldırısı Davasında Karar",
-    "ozet": "İstanbul Güngören'de 2 kişinin hayatını kaybettiği ve 4 kişinin yaralandığı silahlı saldırıya ilişkin davada karar çıktı.",
-    "kaynak": "Son Dakika",
-    "zaman": "23 Aralık 06:27",
-    "url": "https://www.sondakika.com/haber/haber-ultraslan-tribun-liderinin-kahvehanesine-silahli-20553180/"
-   },
-   {
-    "kategori": "Son Dakika",
-    "baslik": "Kars'ta Silahlı Saldırı",
-    "ozet": "Kars'ta evinin önündeki aracının buzlarını temizleyen 57 yaşındaki Alattin Y. uğradığı silahlı saldırıda hayatını kaybetti.",
-    "kaynak": "Cumhuriyet",
-    "zaman": "23 Aralık 10:36",
-    "url": "https://www.cumhuriyet.com.tr/turkiye/kars-ta-evinin-onunde-ugradigi-silahli-saldirida-oldu-2567484"
+    "baslik": "Hürmüz Boğazı Yakınında İnsansız Hava Aracı Düşürüldü",
+    "ozet": "İran ordusu, Hürmüz Boğazı yakınlarında bir insansız hava aracının düşürüldüğünü açıkladı.",
+    "kaynak": "Iran International",
+    "zaman": "25 Aralık 00:03",
+    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9FTE5oekpXenFlNmo2YWRFZGIwa01tX0lHcEFHR3NmS0dzUkMzcEdWcmd1UWNJajdhNGI2bHJYQ19jaTNDM29sS1lyZ0o?oc=5"
    },
    {
     "kategori": "Dünya",
-    "baslik": "Pakistan'dan Afganistan Açıklaması",
-    "ozet": "Pakistan'da cenaze töreninde düzenlenen intihar saldırısında 13 kişi yaşamını yitirirken, ülke Afganistan'ın misilleme saldırısı açıklamasını gülünç olarak nitelendirdi.",
-    "kaynak": "Hürriyet on MSN",
-    "zaman": "24 Aralık 05:44",
-    "url": "https://www.msn.com/tr-tr/haber/dunya/cenaze-t%C3%B6renine-intihar-sald%C4%B1r%C4%B1s%C4%B1-13-%C3%B6l%C3%BC-%C3%A7ok-say%C4%B1da-yaral%C4%B1/ar-AA2kfFSx"
+    "baslik": "Finlandiya Rusya Sınırında Havadaki Nesneyi Vurdu",
+    "ozet": "Finlandiya Hava Kuvvetleri, Rusya'dan hava sahasına giren kimliği belirsiz havadaki bir nesneyi düşürdü ve olayla ilgili inceleme başlattı.",
+    "kaynak": "The Kyiv Independent",
+    "zaman": "23 Aralık 23:48",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQkJtM3lubDRsWGFscUVMVnBxLU5aWTRYbVR4WllUUTFHMVFmdGN6dXlYRXdfLWg2Ym5BeEs2YkVJLVlpMVVTUVE5Rl9UeUd5M25WMzRzSVRJMUFudHNBNTNxLXZTdTAyRTRuVmdxTXBGRjQ1YkRhcmt4VXhMNU8yMkNsS3MxUGdkMDUwR1lHcjZldHJ0VDNWc1I5ZGJxYTlLdGZvSXlTNElTYmg2NXc?oc=5"
+   },
+   {
+    "kategori": "Güvenlik",
+    "baslik": "Benue'de Silahlı Saldırı: İki Bekçi Hayatını Kaybetti",
+    "ozet": "Nijerya'nın Benue topluluğunda düzenlenen saldırıda iki yerel bekçi yaşamını yitirdi.",
+    "kaynak": "Punch Newspapers",
+    "zaman": "25 Aralık 01:12",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSHRiNWh4ZkJ6YTBvYWtsUlNMd1Y2M2dlQTBUdHZfc3Y0ejVYY0dVMTgybFYzM2U1T1RIcDRoaFZsSW1vWkFPVGJLbHhFaDRUdktlLWpBOUtLYzhnck82STk0VWxxTHBjOVRBLUJHampDdEJQb005OGRhem5HSWVVMVZCY1lMakl0SnpCOWhhU1dzQmlDcW5HbzU1VlppYllrdU0zTUdWbXNSSVZGQ1E?oc=5"
    }
   ],
-  "ipucu": "Pakistan'daki cenaze töreni gibi kalabalık sivil alanları hedef alan saldırılar bölgesel güvenliği tehdit ederken, Kuveyt'teki gibi önleyici operasyonlar terörle mücadelede istihbaratın kritik rolünü ortaya koyuyor.",
+  "ipucu": "Pakistan'daki ölümcül intihar saldırısı ve uluslararası sınırlardaki güvenlik ihlalleri, küresel terör tehdidinin ve sınır güvenliği risklerinin devam ettiğini göstermektedir.",
   "kaynaklar": []
  }
 }
