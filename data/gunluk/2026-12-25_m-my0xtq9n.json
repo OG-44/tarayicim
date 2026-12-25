@@ -2,64 +2,63 @@
  "tarih": "2026-12-25",
  "modul": "m-my0xtq9n",
  "kaynak": "zamanlanmis",
- "olusturma": "2026-12-25T15:40:36.678Z",
+ "olusturma": "2026-12-25T19:33:17.090Z",
  "veri": {
-  "baslik": "Küresel Terör Tehditleri ve Türkiye'nin Güvenlik Diplomasisi",
-  "giris": "Hollanda'da terör saldırısı planladığı gerekçesiyle bir kişi tutuklanırken Pakistan'daki cenaze törenine düzenlenen intihar saldırısının yankıları sürüyor. Türkiye ise Pakistan'daki eylemi kınarken savunma sanayiinde S-400 ve F-35 süreçlerine dair önemli adımlar atıyor.",
+  "baslik": "Pakistan'da Cenaze Törenine Kanlı Terör Saldırısı",
+  "giris": "25 Aralık 2026 itibarıyla Pakistan'ın Hayber Pahtunhva eyaletinde bir cenaze törenini hedef alan intihar saldırısında bilanço ağırlaşıyor. Türkiye, saldırıyı en sert şekilde kınayarak taziye mesajlarını iletti.",
   "haberler": [
    {
     "kategori": "Dünya",
     "onemli": true,
-    "baslik": "Hollanda'da Terör Saldırısı Planlayan Şüpheli Tutuklandı",
-    "ozet": "Hollanda'nın Ede kentinde terör soruşturması kapsamında gözaltına alınan 21 yaşındaki Suriyeli şüpheli, Rotterdam'da çıkarıldığı mahkemece tutuklandı.",
-    "kaynak": "Tr724",
-    "zaman": "25 Aralık 06:09",
-    "url": "https://www.tr724.com/hollandada-21-yasindaki-suriyeli-teror-saldirisi-planladigi-gerekcesiyle-tutuklandi/"
-   },
-   {
-    "kategori": "Son Dakika",
-    "onemli": true,
-    "baslik": "Pakistan'da Cenaze Törenine İntihar Saldırısı: 13 Ölü",
-    "ozet": "Pakistan'ın Hayber Pahtunhva eyaletinde bir cenaze törenine düzenlenen intihar saldırısında ilk belirlemelere göre 13 kişi yaşamını yitirdi, çok sayıda kişi yaralandı.",
-    "kaynak": "Yeni Şafak",
-    "zaman": "24 Aralık 05:54",
-    "url": "https://www.yenisafak.com/dunya/pakistanda-teror-saldirisi-cenaze-torenindeki-patlamada-13-olu-4885669"
+    "baslik": "Pakistan'da Cenaze Törenine İntihar Saldırısı: 27 Ölü",
+    "ozet": "Hayber Pahtunhva eyaletinde bir cenaze törenine düzenlenen intihar saldırısında 27 kişi hayatını kaybetti, 37 kişi yaralandı.",
+    "kaynak": "A Haber",
+    "zaman": "24 Aralık 16:15",
+    "url": "https://www.ahaber.com.tr/dunya/2026/12/24/pakistanda-cenaze-torenine-kanli-saldiri-27-olu-37-yarali-turkiyeden-sert-tepki"
    },
    {
     "kategori": "Güvenlik",
     "onemli": true,
-    "baslik": "MSB: S-400'lerin Sahipliğinden Çıkılma Süreci Başladı",
-    "ozet": "Milli Savunma Bakanlığı, S-400 sistemlerinin devir işlemlerinin başladığını ve bu sürecin ardından F-35 tedariğine yönelik adımların atılacağını açıkladı.",
-    "kaynak": "Sabah",
-    "zaman": "24 Aralık 07:30",
-    "url": "https://www.sabah.com.tr/gundem/2026/12/24/son-dakika-msb-acikladi-s-400lerin-sahipliginden-cikilma-sureci-basladi-f-35-tedarigi-sureci-nasil-isleyecek"
+    "baslik": "Türkiye'den Pakistan'daki Saldırıya Kınama",
+    "ozet": "Dışişleri Bakanlığı, Pakistan'da gerçekleşen terör saldırısını en güçlü biçimde kınadığını ve hayatını kaybedenler için taziye dileklerini ilettiğini açıkladı.",
+    "kaynak": "Posta Gazetesi",
+    "zaman": "24 Aralık 16:54",
+    "url": "https://www.posta.com.tr/yerel-haberler/ankara/disisleri-bakanligi-pakistanda-cenaze-namazi-3080207"
    },
    {
     "kategori": "Dünya",
-    "baslik": "Avustralyalı Kazazededen Pakistan Terör Saldırısı Çağrısı",
-    "ozet": "Pakistan'daki saldırıdan kurtulan Avustralyalı Declan McConchie, Reko Diq olayının resmi olarak terör saldırısı ilan edilmesini ve mağdurlara destek fonu sağlanmasını talep etti.",
+    "baslik": "Reko Diq Olayı İçin Terör Saldırısı Tanımı Talebi",
+    "ozet": "Pakistan'daki saldırıdan sağ kurtulan Avustralyalı bir vatandaş, hükümetten olayı resmen terör saldırısı olarak tanımasını talep ediyor.",
     "kaynak": "ABC (Australian Broadcasting Corporation) on MSN",
     "zaman": "24 Aralık 18:08",
     "url": "https://www.msn.com/en-au/news/australia/australian-survivor-of-pakistan-terror-attack-forced-to-hide-in-bathroom-for-hours/ar-AA2khW74"
    },
    {
     "kategori": "Güvenlik",
-    "baslik": "Dışişleri Bakanlığından Pakistan'daki Saldırıya Kınama",
-    "ozet": "Türkiye Cumhuriyeti Dışişleri Bakanlığı, Pakistan'ın Hayber Pahtunhva eyaletinde cenaze namazı sırasında gerçekleştirilen terör saldırısını en güçlü biçimde kınadı.",
-    "kaynak": "Yeni Şafak",
-    "zaman": "24 Aralık 17:44",
-    "url": "https://www.yenisafak.com/gundem/pakistanda-cenaze-namazina-teror-saldirisi-turkiyeden-kinama-ve-taziye-mesaji-4885837"
+    "baslik": "Bakırköy'deki Silahlı Saldırı Soruşturmasında Yeni Gözaltılar",
+    "ozet": "Ataköy'de iki kişinin hayatını kaybettiği silahlı saldırıya ilişkin yürütülen soruşturmada 3 şüpheli daha yakalandı.",
+    "kaynak": "DHA",
+    "zaman": "25 Aralık 05:36",
+    "url": "https://www.dha.com.tr/gundem/bakirkoyde-iki-kisinin-olduruldugu-silahli-saldiriya-iliskin-3-supheli-daha-yakalandi-3006826"
    },
    {
-    "kategori": "Güvenlik",
-    "baslik": "AK Parti Sözcüsü Ömer Çelik'ten Pakistan için Taziye Mesajı",
-    "ozet": "AK Parti Genel Başkan Yardımcısı ve Parti Sözcüsü Ömer Çelik, Pakistan'daki cenaze namazı saldırısını lanetleyerek hayatını kaybedenlerin ailelerine taziye dileklerini iletti.",
+    "kategori": "Dünya",
+    "baslik": "Efkan Ala'dan Pakistan İçin Taziye Mesajı",
+    "ozet": "AK Parti Genel Başkanvekili Efkan Ala, Pakistan'daki terör saldırısı nedeniyle taziye mesajı yayımlayarak terörizmi lanetledi.",
     "kaynak": "Haberler.com",
-    "zaman": "24 Aralık 16:54",
-    "url": "https://www.haberler.com/guncel/ak-parti-sozcusu-celik-pakistan-daki-cenaze-20559363-haberi/"
+    "zaman": "24 Aralık 16:12",
+    "url": "https://www.haberler.com/guncel/efkan-ala-pakistan-daki-teror-saldirisi-icin-20559289-haberi/"
+   },
+   {
+    "kategori": "Dünya",
+    "baslik": "Ömer Çelik'ten Pakistan'daki Saldırıya Tepki",
+    "ozet": "AK Parti Sözcüsü Ömer Çelik, Pakistan'da cenaze namazı sırasında gerçekleştirilen terör saldırısı için taziye mesajı paylaştı.",
+    "kaynak": "Sabah",
+    "zaman": "24 Aralık 17:04",
+    "url": "https://www.sabah.com.tr/gundem/2026/12/24/omer-celikten-pakistandaki-teror-saldirisi-icin-taziye-mesaji"
    }
   ],
-  "ipucu": "Pakistan'da cenaze gibi sivil alanların hedef alınması uluslararası terör riskinin sürdüğünü gösterirken, Avrupa'daki tutuklamalar eylem arayışlarının kararlılıkla engellendiğine işaret ediyor. Türkiye'nin MSB kanadından yaptığı hava savunma açıklamaları ise stratejik dengeler açısından kritik bir dönüm noktasına dikkat çekiyor.",
+  "ipucu": "Pakistan'daki saldırı, bölgedeki güvenlik istikrarsızlığını ve cenaze törenleri gibi sivil toplanma alanlarının hedef alınmasının yarattığı insani krizi gözler önüne sermektedir. Türkiye'nin diplomatik düzeydeki tepkisi, bölgesel terörle mücadele iş birliğinin önemini vurgulamaktadır.",
   "kaynaklar": []
  }
 }

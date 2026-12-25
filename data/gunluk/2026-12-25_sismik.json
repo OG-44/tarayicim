@@ -2,36 +2,68 @@
  "tarih": "2026-12-25",
  "modul": "sismik",
  "kaynak": "zamanlanmis",
- "olusturma": "2026-12-25T15:39:05.569Z",
+ "olusturma": "2026-12-25T19:33:01.935Z",
  "veri": {
-  "baslik": "Sismik Sektörde Finansal Gelişmeler ve Türkiye'nin 2040 Enerji Vizyonu Öne Çıkıyor",
-  "giris": "Deniz sismiği sektöründe Viridien'in finansal görünümündeki revizyon ve Shearwater'ın filo düzenlemeleri dikkat çekerken, Türkiye Milli Enerji 2040 yol haritasını açıkladı. Ayrıca yurt içinde Van'ın Muradiye ilçesinde sismik hareketlilik kaydedildi.",
+  "baslik": "Sismik Sektöründe Stratejik Dönüşüm ve Enerji Hamleleri",
+  "giris": "25 Aralık 2026 itibarıyla deniz sismik sektöründe filo küçülme operasyonları ve şirket derecelendirmeleri öne çıkarken, Türkiye enerji arz güvenliğini Milli Enerji 2040 vizyonu ile pekiştiriyor. Bölgesel sismik hareketlilik ise AFAD ve Kandilli verileriyle anlık olarak takip ediliyor.",
   "haberler": [
    {
     "kategori": "Deniz sismiği",
     "onemli": true,
-    "baslik": "Viridien'in Hisse Tavsiyesi 'Azalt' Seviyesine Düşürüldü",
-    "ozet": "AlphaValue/Baader Europe, petrol ve gaz sektörüne jeofizik hizmetleri sunan Viridien'in yatırım tavsiyesini düşürerek 'Azalt' olarak güncelledi.",
+    "baslik": "Shearwater Geoservices iki sismik gemisini elden çıkardı",
+    "ozet": "Oslo borsasında işlem gören Shearwater Geoservices, sismik sektöründe atıl durumda bulunan iki araştırma gemisinin satışını gerçekleştirdi. Gemilerin sektör dışı operasyonlarda kullanılacağı açıklandı.",
+    "kaynak": "TradeWinds",
+    "zaman": "24 Aralık 02:24",
+    "url": "https://www.tradewindsnews.com/offshore/rasmussen-backed-shearwater-sells-laid-up-ships-out-of-the-seismic-sector/2-1-2093281"
+   },
+   {
+    "kategori": "Deniz sismiği",
+    "baslik": "Viridien için 'Azalt' notu",
+    "ozet": "AlphaValue/Baader Europe, önde gelen jeofizik hizmet sağlayıcılarından biri olan Viridien'in hisse notunu 'Azalt' seviyesine düşürdü.",
     "kaynak": "MarketScreener",
     "zaman": "25 Aralık 03:27",
     "url": "https://www.marketscreener.com/news/alphavalue-baader-europe-downgrades-viridien-to-reduce-ce7959dbda8bff27"
    },
    {
-    "kategori": "Deniz sismiği",
+    "kategori": "Teknoloji",
     "onemli": true,
-    "baslik": "Türkiye'nin 'Milli Enerji 2040' Yol Haritası Açıklandı",
-    "ozet": "Türkiye, petrol ve doğal gaz tedarik anlaşmaları ile yurt içi üretim kapasitesini artırma hedeflerini kapsayan Milli Enerji 2040 stratejisini kamuoyuna duyurdu.",
+    "baslik": "Türkiye'nin Milli Enerji 2040 yol haritası açıklandı",
+    "ozet": "Türkiye, enerji arz güvenliğini artırmak amacıyla petrol ve doğal gaz tedarik anlaşmalarını genişleterek Milli Enerji 2040 stratejisini duyurdu.",
     "kaynak": "Haberler.com",
     "zaman": "25 Aralık 06:05",
     "url": "https://www.haberler.com/ekonomi/turkiye-enerjide-arz-guvenligini-guclendirdi-milli-20560454-haberi/"
    },
    {
     "kategori": "Deniz sismiği",
-    "baslik": "Shearwater İki Sismik Araştırma Gemisini Sektör Dışına Satıyor",
-    "ozet": "Bergen merkezli Shearwater Geoservices, kızakta bekletilen iki sismik sörvey gemisini sismik sektörü dışında çalıştırılmak üzere satmak için anlaşma sağladı.",
-    "kaynak": "TradeWinds",
-    "zaman": "24 Aralık 02:24",
-    "url": "https://www.tradewindsnews.com/offshore/rasmussen-backed-shearwater-sells-laid-up-ships-out-of-the-seismic-sector/2-1-2093281"
+    "baslik": "Türkiye'nin sondaj faaliyetlerinde yeni dönem",
+    "ozet": "Karadeniz'deki yoğun sondaj çalışmalarının yanı sıra Somali ve Pakistan'da enerji odaklı yeni adımlar atılıyor.",
+    "kaynak": "Türkgün",
+    "zaman": "24 Aralık 14:15",
+    "url": "https://www.turkgun.com/ekonomi/sondaj-hamlesinde-yeni-donem-karadeniz-somali-pakistan-2027/429285"
+   },
+   {
+    "kategori": "Teknoloji",
+    "baslik": "Türkiye'nin elektrik kurulu gücü 126 bin megavatı aştı",
+    "ozet": "2026 yılı verilerine göre Türkiye'nin elektrik üretiminde rüzgar ve güneşin toplam payı ilk kez kömürü geride bırakarak enerji dönüşümünde önemli bir eşiği geçti.",
+    "kaynak": "Anadolu Ajansı",
+    "zaman": "25 Aralık 06:08",
+    "url": "https://www.aa.com.tr/tr/ekonomi/enerjide-2026-boyle-gecti/4170666"
+   },
+   {
+    "kategori": "Depremler",
+    "baslik": "M4.2 deprem: Buzau (Romanya)",
+    "ozet": "8 km derinlikte, 25 Aralık 18:53 (TSİ). Veri: AFAD.",
+    "kaynak": "AFAD",
+    "zaman": "25 Aralık 18:53",
+    "url": "https://deprem.afad.gov.tr/last-earthquakes"
+   },
+   {
+    "kategori": "Depremler",
+    "baslik": "M4.1 deprem: Buzau (Romanya)",
+    "ozet": "7 km derinlikte, 25 Aralık 22:14 (TSİ). Veri: AFAD.",
+    "kaynak": "AFAD",
+    "zaman": "25 Aralık 22:14",
+    "url": "https://deprem.afad.gov.tr/last-earthquakes"
    },
    {
     "kategori": "Depremler",
@@ -42,11 +74,11 @@
     "url": "https://deprem.afad.gov.tr/last-earthquakes"
    }
   ],
-  "ipucu": "Sismik arama şirketlerinin filo ve finansal yapılandırmaları sektörün ekonomik durumunu yansıtırken, Türkiye'nin açık deniz ve yurt içi enerji üretim stratejileri arama faaliyetlerinin yönünü belirliyor.",
+  "ipucu": "Sektördeki gemi satışları ve şirket derecelendirmeleri piyasa daralmasına işaret ederken, Türkiye'nin enerji stratejileri yerli arama-üretim teknolojilerine olan ihtiyacın devam ettiğini gösteriyor.",
   "kaynaklar": [],
   "gorsel": {
    "aciklama": "Son 3 günde dünyada M6 ve üzeri, Türkiye çevresinde M4 ve üzeri depremler (USGS, AFAD)",
-   "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 300' font-family='Segoe UI, Arial, sans-serif'><rect width='800' height='300' fill='#ffffff'/><rect width='800' height='8' fill='#0e6e86'/><text x='30' y='48' font-size='22' font-weight='700' fill='#1d2b3a'>Son 3 günün önemli depremleri</text><text x='30' y='98' font-size='14' fill='#1d2b3a'>Ege Denizi, Midilli Adası (Lesvos) -…</text><rect x='380' y='80' width='147' height='26' rx='6' fill='#0e6e86'/><text x='535' y='99' font-size='15' font-weight='700' fill='#1d2b3a'>M4.0</text><text x='30' y='115' font-size='13' fill='#5a6470'>23 Aralık 06:49 · 16 km</text></svg>"
+   "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 300' font-family='Segoe UI, Arial, sans-serif'><rect width='800' height='300' fill='#ffffff'/><rect width='800' height='8' fill='#0e6e86'/><text x='30' y='48' font-size='22' font-weight='700' fill='#1d2b3a'>Son 3 günün önemli depremleri</text><text x='30' y='98' font-size='14' fill='#1d2b3a'>Buzau (Romanya)</text><rect x='380' y='80' width='154' height='26' rx='6' fill='#0e6e86'/><text x='542' y='99' font-size='15' font-weight='700' fill='#1d2b3a'>M4.2</text><text x='30' y='115' font-size='13' fill='#5a6470'>25 Aralık 18:53 · 8 km</text><text x='30' y='144' font-size='14' fill='#1d2b3a'>Buzau (Romanya)</text><rect x='380' y='126' width='150' height='26' rx='6' fill='#0e6e86'/><text x='538' y='145' font-size='15' font-weight='700' fill='#1d2b3a'>M4.1</text><text x='30' y='161' font-size='13' fill='#5a6470'>25 Aralık 22:14 · 7 km</text><text x='30' y='190' font-size='14' fill='#1d2b3a'>Ege Denizi, Midilli Adası (Lesvos) -…</text><rect x='380' y='172' width='147' height='26' rx='6' fill='#0e6e86'/><text x='535' y='191' font-size='15' font-weight='700' fill='#1d2b3a'>M4.0</text><text x='30' y='207' font-size='13' fill='#5a6470'>23 Aralık 06:49 · 16 km</text></svg>"
   }
  }
 }

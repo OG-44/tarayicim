@@ -2,80 +2,80 @@
  "tarih": "2026-12-25",
  "modul": "gundem",
  "kaynak": "zamanlanmis",
- "olusturma": "2026-12-25T15:38:03.953Z",
+ "olusturma": "2026-12-25T19:32:08.505Z",
  "veri": {
-  "baslik": "25 Aralık 2026: Millî Muharip Uçak KAAN Basında Yankı Uyandırırken Küresel ve Yerel Gelişmeler Öne Çıkıyor",
-  "giris": "25 Aralık 2026 tarihinde Türkiye'nin millî savaş uçağı KAAN'ın ilk uçuşu dünya medyasında geniş yer bulurken, konut satışlarına ilişkin yeni hukuki düzenlemeler yürürlüğe girdi. Dünya gündeminde ise Finlandiya'nın düşürülen bir Rus füzesine dair açıklaması ve Çin'in ABD'ye Küba uyarısı öne çıktı.",
+  "baslik": "Savunma Sanayi ve İç Siyasette Hareketli Gün",
+  "giris": "25 Aralık 2026 tarihinde Türkiye'de yerli uçak KAAN 1'in uçuşu ve yargı süreçleri öne çıkarken, dünyada uluslararası güvenlik ve çevre konuları takip ediliyor. İç siyasetteki açıklamalar ve ekonomik düzenlemeler de günün gündem maddeleri arasında yer alıyor.",
   "haberler": [
+   {
+    "kategori": "Bilim ve teknoloji",
+    "onemli": true,
+    "baslik": "KAAN 1 İlk Uçuşunu Başarıyla Gerçekleştirdi",
+    "ozet": "Milli muharip uçak KAAN 1'in ilk uçuşunu başarıyla tamamladığı açıklandı.",
+    "kaynak": "TRT Haber",
+    "zaman": "24 Aralık 17:16",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQeUVOSUFjam1hbVpkNFNqdldTYlpQcVhWSTVxSTE2YkIzNVZLbXVBVGw3UU83X1pYaDBMbEoxcEhQN01jMDNZSTFIOUlTZ2hyMVplUm5oUzNTV1hRek5oQ3hJNTVFTjB5Y3ZIQW1DNkxvb0FrOEM4Q2ExU0VLLXhMWDNfakxNZ2pNLW1MNzdLTm5XbHJ4N3huaklETHhVYkpuSXd0XzBoUHNYMEVienpFTGJwMXpha3kyMUE?oc=5"
+   },
    {
     "kategori": "Türkiye",
     "onemli": true,
-    "baslik": "Millî Savaş Uçağı KAAN'ın İlk Uçuşu Dünya Basınında Yankı Uyandırdı",
-    "ozet": "Türkiye'nin millî savaş uçağı KAAN'ın P1 prototipinin gerçekleştirdiği ilk uçuş, Yunanistan'dan Çin'e kadar uluslararası haber ajansları ve yayın kuruluşlarınca yakından takip edildi.",
-    "kaynak": "Hürriyet on MSN",
-    "zaman": "25 Aralık 03:49",
-    "url": "https://www.msn.com/tr-tr/haber/dunya/milli-gurur-kaan-d%C3%BCnya-bas%C4%B1n%C4%B1nda-yank%C4%B1land%C4%B1-yunanistandan-%C3%A7ine-yak%C4%B1n-takip-kritik-a%C5%9Fama/ar-AA2kiJVn"
+    "baslik": "İBB Soruşturmasında 19 Kişiye Tutuklama Talebi",
+    "ozet": "İstanbul Büyükşehir Belediyesi ile ilgili yürütülen soruşturma kapsamında 19 kişi hakkında tutuklama talep edildi.",
+    "kaynak": "BirGün Gazetesi",
+    "zaman": "25 Aralık 18:08",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQdW5QU0pwdEktQWh2LS0ydHRkSERGM0l1WXlFV3Z1NFpVV3RSUVBZU3hSYmRUNUtmY0JDQUxTTldXOWFBd1cwREIyTVFMQzBhMVVMTlM1VHNvQjhOLU9LbmNyaEV4eF9nbTVPcFkxMmVjSDc0M0pVcldITzJCZE51a1VmSzZLUQ?oc=5"
    },
    {
     "kategori": "Dünya",
     "onemli": true,
-    "baslik": "Finlandiya Düşürülen Nesnenin Rus Seyir Füzesi Olduğunu Açıkladı",
-    "ozet": "Finlandiya yetkilileri tarafından yapılan açıklamada, hava sahasında düşürülen nesnenin bir Rus seyir füzesi olduğu belirlendi.",
+    "baslik": "Finlandiya Düşürülen Nesnenin Rus Seyir Füzesi Olduğunu Duyurdu",
+    "ozet": "Finlandiya makamları, ülke hava sahası yakınlarında düşürülen nesnenin bir Rus seyir füzesi olduğunu açıkladı.",
     "kaynak": "Bloomberght",
     "zaman": "25 Aralık 14:07",
     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQeGlUNzNuaXpCOF9vX0sycjRqaWpmWkdvcUZkdl8wZVdMdm05SEtYUndRT3NiaUxjZVlJd2tfVnNlSTJvdU1FaUtNNTM5aGlxYmRUY211TE9fc3Uzdkh0eDRId0pXOVZFc1phU3NtOGJseVM1MDBycUhDTkZ0dUlKRmEwanVtQQ?oc=5"
    },
    {
-    "kategori": "Ekonomi",
-    "onemli": true,
-    "baslik": "Konut Satışında Yeni Düzenleme Resmi Gazete'de Yayımlandı",
-    "ozet": "Gayrimenkul sektörünü kapsayan yeni karara göre, satın alınan evleri zamanında teslim etmeyen yüklenicilere uygulanacak yeni cezalar yürürlüğe girdi.",
-    "kaynak": "Uzmanpara",
-    "zaman": "25 Aralık 07:17",
-    "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPQWg3TTEwenFvVUgzZTc4Tm5UWDEzMV9lOG1SMURadnB2Y0pQTXdrejBxMC1pYVExUE5hdUNvV3FDUmdJWFFVeHZlN1V3Yy1qWnh1X3VKbUN5X0pQVTRDd19YSnpqVTFHNTBfbXpMTWNqOU1IM0ZCMlNqWThEZWtudk1VMk10NlRybnh1Wkp2ZU8wdzkzbXFYZHZmcWt3eWxaMmZYUlRwMlE4RDd5SVVqY25pUXo1a3R5NktnWmxwWkxVcGFmcUZxQTRRV0hXUzdRT3JfTDFfQUVNT1c5X0E1Ulp5NXFfQlVqVFplSmpId0ZQQU1Kelk5YXl3?oc=5"
+    "kategori": "Türkiye",
+    "baslik": "Mansur Yavaş Parti Değişikliği İddialarını Yalanladı",
+    "ozet": "Ankara Büyükşehir Belediye Başkanı Mansur Yavaş, başka bir partiye geçeceği yönündeki iddiaların doğru olmadığını ve parti değişikliğinin söz konusu olmadığını belirtti.",
+    "kaynak": "BBC",
+    "zaman": "25 Aralık 19:06",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8yVGNDRzlMTFFCWmhXa1EyazQ2TnZXSG1uN0dfeG83cXB2TjVFYXpuY1VyY0x6OWtpNzNvdVpNbEVHOUplSUlDRHBxMGxBbFo0VHM1UWZ1aVQtY0hhTkHSAWNBVV95cUxOeHYxM1hfdHd6Q3RsZWRFYTZPV1QxQTVUZXFMVTRSUzJMWGVpVmZoMzFXa2NjNnV2NVFWRWZ1X2M2cWl1ZEZGd1lPVFAtOTVMenRuVFliV09BS2hobmFwVFRQQU0?oc=5"
    },
    {
     "kategori": "Türkiye",
     "baslik": "Interpol Tarafından Aranan Çete Lideri İstanbul'da Yakalandı",
-    "ozet": "Türkiye'de 300 milyon lira kara para aklamaya çalıştığı tespit edilen ve Interpol tarafından aranan uluslararası suç örgütü lideri İstanbul'da yakalandı.",
+    "ozet": "Türkiye'de 300 milyon lira kara para aklamayı hedeflediği belirtilen ve Interpol listesinde bulunan çete lideri İstanbul'da gözaltına alındı.",
     "kaynak": "Sözcü Gazetesi",
     "zaman": "25 Aralık 16:55",
     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPdVdZYmUwZkVMUXI5TUw3VEFRVDZWSGg5eF9sOFcyaG1yTDZ0NU8xWGF2TldaanFQY0dvdWt0MzI0dGl5amhrMi1oRGtjSzNOU1dRdzhfcVNnUnFYZXJvcXo3Ymw4eDJzX0REWmxXN0F5X3lhWlBBeHFUazlQNEJncE4tWjloY3lLZXZ6ME1FcUVxT19YaVlCZmVJZHNsc2owRV9RM0xWeEx4N2p6SmV5VElGNDRJejVrdGVlRzJ0dzhNaDdTTFBRSUln?oc=5"
    },
    {
-    "kategori": "Dünya",
-    "baslik": "Çin'den ABD'ye Küba Konusunda Uyarı Yapıldı",
-    "ozet": "Donald Trump'ın gelecek haftaya işaret eden açıklamalarının ardından Çin yönetimi, ABD'yi Küba'ya yönelik olası askeri adımları konusunda uyardı.",
-    "kaynak": "Sözcü Gazetesi",
-    "zaman": "25 Aralık 17:24",
-    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNOUhCcXpRaWQ4Slk1MDN4V1FjNEJwZjdtV3BHeHJ3OExxa0x0U2RfVnBDdGdvWXRxMGpETVBtQWhQSlZNM1JsMElkcUNGamZBU21HRzRiSGVtWURWblRlanJEYmNQX0FpeC1KeUM0V3pXRHNGWnhCUHNMYmdFRkVnQXB1NG1YZ1hnMFBqVWJRNmFWdktUcnZMNTBCaWZhN3FjQV96WGx1TTRFOGxURmRN?oc=5"
-   },
-   {
-    "kategori": "Türkiye",
-    "baslik": "Mansur Yavaş'tan Parti Değişikliği İddialarına Yanıt",
-    "ozet": "Özgür Özel'i ziyaret eden Ankara Büyükşehir Belediye Başkanı Mansur Yavaş, parti değiştireceği yönündeki iddiaları seçmen iradesine ihanet etmeyeceğini belirterek yalanladı.",
-    "kaynak": "Cumhuriyet",
-    "zaman": "25 Aralık 15:06",
-    "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPSC01Vmx2MXZaZ3FjOEg5WGpVbjR3dzFJT21uNGVNeVlsYm1TX25qNUNhUHJjSVpMSzFidXhlUExyYU91RkVGWjd3NlBjcTczOFBkN0hnT1hyMnVDeVA3ZUVJZzhHTTNIc0d5MEhqdlp5U0ttNEZ3cUp4WXk5WnByZHNZa0FLTmtLNzVXODdrQUgtR0dxcDVsMlQyODNUcGlGUzNOVXVGMkJOSC1WVFJtaUNjTjItbWFRQ2hpNkdXNmlRVGcyZGlyU1VicHJRQXpjdm93WTZJMGRLMXM1Q2tMNkVHdEx1MU5UUXdNT3lHNWhfV05NeV85QWRib2MwTWFwMFl2UjVRUnhFRDA?oc=5"
+    "kategori": "Ekonomi",
+    "baslik": "EPDK Enerji Piyasası İdari Para Cezalarını Artırdı",
+    "ozet": "EPDK; doğalgaz, petrol, LPG ve elektrik piyasalarında gelecek yıl uygulanacak idari para cezalarında yüzde 27,83 oranında artışa gitti.",
+    "kaynak": "Bloomberg HT",
+    "zaman": "24 Aralık 19:00",
+    "url": "https://www.bloomberght.com/tum-ekonomi-haberleri"
    },
    {
     "kategori": "Bilim ve teknoloji",
-    "baslik": "X Platformunda Ücretli Makale Özelliği Tüm Kullanıcılara Açıldı",
-    "ozet": "X sosyal medya platformu, daha önce ücretli sunulan makale yazma özelliğini herkesin kullanımına açtı ve iPhone kullanıcıları için yeni editörünü yayınladı.",
-    "kaynak": "Mynet",
-    "zaman": "25 Aralık 15:11",
-    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQaVJ1bWxYQ1NJSlZ5RDZVSERhWDd3ZG5ZaFRBZkktS0g0YlM5akVFVV9rRV9ZWllpdEotc2N2b1RtVTBRbFRhYnA4aVlKdHFzMzdLbUlxNDNONW9mTy04TmZsalBZY3FMUUdlMXlhNklWQ3l2LUdrRFEydjRaVXFKblMtOVYzVUtxNGE4NVVoWmJlTy1yVzVscEJuZEEzOURKaFJiMjNMRVdoSmN4T2ZhT2RoWnlfOGxrMlo4VXR2RmpmcUFWNzNyTmhUUWhKNlpWNkHSAdcBQVVfeXFMUDZiUWp2U1hTUDZhTDdNYUVBOS1vLWJ5MXNLSlk3TXotTXhLa0F4SjZqOW1NbnM5dWl6cEloWC1FY21aS0VaTUhma1ZQTkFjazhhYnZRTDY1TkEycWxQQ2NjWU5zcl9HRTg2YmcybDl0WHBEUVNxdmtpOFZFRlNjUE1XUWxieWZGT1R0QkFsVmhLbVhSR3pTR3htSXJQSGtOdUZ0ejlubzk1ZnNNNzVVT0EwR2c4aE1IbFR3NXlERnRyVjltM2EyYUJEOFJkTENHb0RIczNGVzg?oc=5"
+    "baslik": "2026 Yılında Karbon Emisyonlarında Düşüş Kaydedildi",
+    "ozet": "2026 yılı genelinde küresel karbon emisyon oranlarında beklenmedik bir gerileme yaşandığı bildirildi.",
+    "kaynak": "Bloomberght",
+    "zaman": "25 Aralık 17:04",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNd3gzdTA2MkJaVXhXSTQ0ZmVURGQ3T0N5LUpSTjlpOTJZYjRWNzVmOXdCaWpZRTM2b0t2QU90VkZBeXpHQU5LQk5zTWtxSUFMSmM1cm9aUU9wUGlzNEhKM1lhemZQUWhDWW1lMU5sUjdKRXdNSHdVcE1JVWRlTDQ1c1RkRUNOemtZd2c?oc=5"
    },
    {
     "kategori": "Spor",
-    "baslik": "Türkiye Kupası Son 16 Turunda Fenerbahçe Kocaelispor ile Eşleşti",
-    "ozet": "Ziraat Türkiye Kupası son 16 turu kura çekimi sonucunda Fenerbahçe'nin bu turdaki rakibi Kocaelispor oldu.",
+    "baslik": "Ziraat Türkiye Kupası'nda Fenerbahçe Kocaelispor ile Eşleşti",
+    "ozet": "Ziraat Türkiye Kupası son 16 turu kura çekimi sonucunda Fenerbahçe'nin rakibi Kocaelispor oldu.",
     "kaynak": "Fenerbahce.org",
-    "zaman": "25 Aralık 15:20",
+    "zaman": "25 Aralık 15:33",
     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNUlFTblVYSFhMeDE1X0lpRWVfTTlVdHVDbzlZck5zQU5Zd19QdllKSTlKb1NTdkZ3cDZWby04R3M1UVl2eUxXamRDT1lIVGd0TWRQdmFiTzBNSnE2d2NUalgxSk1CZ3dsb0tXR3Y2T05TdGMzUjlhYktZMktnXzMxZEFnMzNXc3Z0R1l2WGJ6OXpXemp4dld0dDgtcDE2cDlVQmlodXZSU19hcXZlVmdkcHdsVjNGSmY5bG56LWJkSFBCdmxz?oc=5"
    }
   ],
-  "ipucu": "Savunma sanayiindeki stratejik adımlar ile tüketici haklarını koruyan ekonomik düzenlemeler iç gündemi belirlerken, bölgesel füze gerilimleri ve küresel güç açıklamaları uluslararası politikanın hassasiyetini göstermektedir.",
+  "ipucu": "Yerli savunma projelerindeki ilerlemeler ve sınır ötesindeki askeri gelişmeler bölgesel denge açısından büyük önem taşırken, yerel siyaset ve hukuki süreçler iç gündemin yönünü belirlemektedir.",
   "kaynaklar": []
  }
 }
