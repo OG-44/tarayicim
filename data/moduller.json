@@ -7,5 +7,14 @@
   "bicim": "haber",
   "aktif": true,
   "olusturma": "2026-12-24T02:23:43.931Z"
+ },
+ {
+  "id": "m-my2bxxm6",
+  "ad": "Sismik Nav",
+  "aciklama": "Sismik araştırma gemisinde navigasyon üzerine, GPS ve elektronik üzerine, proses üzerine, Orca, gator, qinsy, survopt, qgis üzerine günlük sohbetler, how to ve what if ler olsun.",
+  "web": true,
+  "bicim": "ders",
+  "aktif": true,
+  "olusturma": "2026-12-25T01:46:40.880Z"
  }
 ]
