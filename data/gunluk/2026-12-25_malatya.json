@@ -2,55 +2,64 @@
  "tarih": "2026-12-25",
  "modul": "malatya",
  "kaynak": "zamanlanmis",
- "olusturma": "2026-12-25T01:35:12.454Z",
+ "olusturma": "2026-12-25T02:00:52.398Z",
  "veri": {
-  "baslik": "Malatya Günlük Haber Bülteni - 25 Aralık 2026",
-  "giris": "Bugün Malatya genelinde gerçekleştirilen operasyonlar, yerel hizmetler ve kurumsal gelişmeler ön plana çıkmaktadır. Şehirdeki güncel olaylara dair özet bilgiler bültenimizde yer almaktadır.",
+  "baslik": "Malatya'da Güncel Gelişmeler ve Operasyonlar",
+  "giris": "Malatya'da güvenlik güçlerinin yürüttüğü asayiş çalışmaları kapsamında gerçekleştirilen operasyonlarda şüpheliler yakalanırken, yerel yönetim ve altyapı çalışmaları da hız kesmeden devam ediyor. Kentteki günlük yaşamı ilgilendiren önemli gelişmeler bültenimizde yer alıyor.",
   "haberler": [
    {
     "kategori": "Gündem",
     "onemli": true,
-    "baslik": "Malatya'da Fuhuş Operasyonu: 4 Şüpheli Gözaltında",
-    "ozet": "Malatya'da fuhşa teşvik, aracılık ve yer temini suçlarına yönelik düzenlenen operasyonda 4 şüpheli gözaltına alındı, mağdur durumdaki 6 kişi kurtarıldı.",
+    "baslik": "Malatya'da Fuhuş Operasyonu: 4 Gözaltı",
+    "ozet": "Malatya Emniyet Müdürlüğü ekiplerince gerçekleştirilen operasyonda, fuhşa teşvik ve aracılık iddiasıyla 4 şüpheli gözaltına alınırken mağdur kadınlar kurtarıldı.",
     "kaynak": "Milliyet on MSN",
     "zaman": "24 Aralık 12:01",
     "url": "https://www.msn.com/tr-tr/haber/gundem/malatya-da-fuhu%C5%9F-operasyonu-6-kad%C4%B1n-kurtar%C4%B1ld%C4%B1-4-%C5%9F%C3%BCpheli-g%C3%B6zalt%C4%B1nda/ar-AA2kgG6R"
    },
    {
+    "kategori": "Gündem",
+    "onemli": true,
+    "baslik": "Valilikten Gözaltı Sürecindeki Ölüm İçin Soruşturma",
+    "ozet": "Hakkında kesinleşmiş hapis cezası bulunan bir kişinin yakalandıktan sonra yaşamını yitirmesi üzerine Malatya Valiliği tarafından resmi soruşturma başlatıldı.",
+    "kaynak": "malatyahamle.com",
+    "zaman": "24 Aralık 19:00",
+    "url": "https://www.malatyahamle.com/d/114349/malatya-valiligi-gozaltinda-olen-sahis-icin-sorusturma-acti"
+   },
+   {
     "kategori": "Ekonomi ve kent",
     "onemli": true,
-    "baslik": "TOKİ Hekimhan Kura Sonuçları Açıklandı",
-    "ozet": "TOKİ'nin sosyal konut projesi kapsamında Malatya Hekimhan'da inşa edilen 104 konut için hak sahipleri belirleme kurası gerçekleştirildi.",
+    "baslik": "Büyükşehir Belediyesinden İnşa Süreci Değerlendirmesi",
+    "ozet": "Büyükşehir Belediye Başkanı, 6 Şubat depremlerinin ardından Malatya'daki inşa ve ihya çalışmalarına dair açıklamalarda bulundu.",
+    "kaynak": "malatyanethaber",
+    "zaman": "24 Aralık 07:52",
+    "url": "https://www.malatyanethaber.com.tr/belediye-baskanlari-malatya-ya-1-5-yil-kaybettirdi/118822/"
+   },
+   {
+    "kategori": "Hava ve hizmetler",
+    "baslik": "Malatya'da Planlı Elektrik Kesintileri",
+    "ozet": "Bakım ve işletme çalışmaları kapsamında Malatya'nın 7 ilçesinde mahalleleri kapsayan planlı elektrik kesintileri uygulandı.",
+    "kaynak": "Malatya Güncel",
+    "zaman": "23 Aralık 07:13",
+    "url": "https://www.malatyaguncel.com/malatya-nin-7-ilcesinde-96-mahalleyi-kapsayan-elek-3130068h.htm"
+   },
+   {
+    "kategori": "Yaşam",
+    "baslik": "Hekimhan TOKİ Kuraları Çekildi",
+    "ozet": "Sosyal Konut Projesi kapsamında Malatya'nın Hekimhan ilçesinde inşa edilen konutlar için hak sahibi belirleme kurası gerçekleştirildi.",
     "kaynak": "Milli Gazete",
     "zaman": "24 Aralık 11:48",
     "url": "https://www.milligazete.com.tr/toki-malatya-hekimhan-kura-sonuclari-2026-104-konut-isim-listesi-nereden-sorgulanir-sozlesmeler-ne-zaman"
    },
    {
-    "kategori": "Hava ve hizmetler",
-    "baslik": "Kadınlara Yönelik Ücretsiz Meslek Eğitimleri",
-    "ozet": "Malatya Büyükşehir Belediyesi tarafından kadınların ekonomik bağımsızlık kazanması amacıyla kuaförlük ve makyaj kursları verilmeye başlandı.",
-    "kaynak": "ajansturkhaber.com",
-    "zaman": "23 Aralık 09:03",
-    "url": "https://www.ajansturkhaber.com/haber/malatya-buyuksehir-belediyesi-kadinlara-ucretsiz-meslek-egitimleri-sunuyor-437277"
-   },
-   {
-    "kategori": "Gündem",
-    "baslik": "Türk Eğitim-Sen'den Vali Erin'e Ziyaret",
-    "ozet": "Türk Eğitim-Sen Malatya Şube Başkanı ve beraberindeki heyet, Malatya Valisi Abdullah Erin'i makamında ziyaret etti.",
-    "kaynak": "Malatya Sonsöz Haber",
-    "zaman": "24 Aralık 18:16",
-    "url": "https://malatyasonsoz.com.tr/haber/29394157/turk-egitim-senden-malatya-valisi-erine-ziyaret"
-   },
-   {
-    "kategori": "Yaşam",
-    "baslik": "Yeşilyurt'ta Trafik Kuralı İhlaline Cezai İşlem",
-    "ozet": "Malatya'nın Yeşilyurt ilçesinde akrobatik hareketlerle motosiklet kullanan ve ehliyeti daha önceden iptal edilen sürücüye idari para cezası uygulanarak motosiklet trafikten men edildi.",
-    "kaynak": "Haberler.com on MSN",
-    "zaman": "24 Aralık 15:08",
-    "url": "https://www.msn.com/tr-tr/haber/other/malatya-da-ehliyeti-iptal-edilen-s%C3%BCr%C3%BCc%C3%BCye-ceza-kesildi-motosiklet-60-g%C3%BCn-men-edildi/vi-AA2khVn9"
+    "kategori": "Ekonomi ve kent",
+    "baslik": "Belediyeden Yeşil Alan Hamlesi",
+    "ozet": "Malatya Büyükşehir Belediyesi, deprem nedeniyle yıpranan parkları ve caddeleri kendi tesislerinde yetiştirdiği fidanlarla yeniliyor.",
+    "kaynak": "Alparslan Diyarı Gazetesi",
+    "zaman": "23 Aralık 11:52",
+    "url": "https://www.alparslandiyari.com/haber/malatya-da-yesil-alanlar-belediye-fidanlariyla-yenileniyor_86878/"
    }
   ],
-  "ipucu": "Bu gelişmeler, şehirdeki güvenlik denetimleri, sosyal konut projeleri ve belediye hizmetlerinin vatandaşlara duyurulması açısından önem taşımaktadır.",
+  "ipucu": "Bu gelişmeler, Malatya'daki güvenlik tedbirleri, idari soruşturmalar, altyapı planlamaları ve konut projelerinin son durumunu yansıtması açısından önem taşımaktadır.",
   "kaynaklar": []
  }
 }

@@ -2,53 +2,53 @@
  "tarih": "2026-12-25",
  "modul": "sismik",
  "kaynak": "zamanlanmis",
- "olusturma": "2026-12-25T01:35:04.761Z",
+ "olusturma": "2026-12-25T02:00:43.758Z",
  "veri": {
-  "baslik": "Küresel Deniz Sismiği Piyasasında Hareketlilik ve Yeni Sözleşmeler",
-  "giris": "25 Aralık 2026 itibarıyla deniz sismiği sektöründe gemi satışları ve yeni sörvey projeleri hız kazandı. Akdeniz ve küresel sularda yürütülen sismik çalışmalar enerji arama faaliyetlerine yön veriyor.",
+  "baslik": "Sismik Sektöründe Güncel Gelişmeler ve Deniz Araştırmaları",
+  "giris": "25 Aralık 2026 itibarıyla deniz sismiği pazarında yeni sözleşmeler ve filo değişimleri yaşanırken, bölgesel sörvey projeleri ve deprem aktiviteleri takip edilmektedir.",
   "haberler": [
    {
     "kategori": "Deniz sismiği",
     "onemli": true,
-    "baslik": "Shearwater İki Sismik Gemisini Sektör Dışına Sattı",
-    "ozet": "Oslo borsasında işlem gören Shearwater Geoservices, bekleyen durumdaki iki sismik araştırma gemisinin satışına yönelik bir anlaşma imzaladı. Gemiler uzmanlık sektörü dışında operasyonlarını sürdürecek.",
+    "baslik": "Shearwater Filosundaki Bekleyen Gemileri Sektör Dışına Satıyor",
+    "ozet": "Oslo borsasında işlem gören Shearwater Geoservices, bekleyen iki sismik araştırma gemisini elden çıkarmak için bir anlaşma imzaladı. Gemiler uzmanlık sektörü dışında faaliyet göstermeye devam edecek.",
     "kaynak": "TradeWinds",
     "zaman": "24 Aralık 02:24",
     "url": "https://www.tradewindsnews.com/offshore/rasmussen-backed-shearwater-sells-laid-up-ships-out-of-the-seismic-sector/2-1-2093281"
    },
    {
-    "kategori": "Deniz sismiği",
+    "kategori": "Teknoloji",
     "onemli": true,
-    "baslik": "Viridien Mısır Açıklarında Sismik Sörvey Projesine Başladı",
-    "ozet": "Önde gelen uluslararası jeofizik hizmet sağlayıcılarından Viridien, Mısır açıklarında yeni bir sismik sörvey projesini hayata geçirdi. Proje, bölgedeki petrol ve gaz arama çalışmalarına katkı sağlayacak.",
-    "kaynak": "MarketScreener",
-    "zaman": "21 Aralık 11:55",
-    "url": "https://www.marketscreener.com/news/viridien-begins-seismic-survey-project-in-offshore-egypt-ce7850d2d18ff125"
+    "baslik": "Viridien Mısır Açıklarında OBN Sismik Sörveyine Başladı",
+    "ozet": "Viridien, Akdeniz'de Mısır açıklarında çok müşterili bir okyanus tabanı nodu (OBN) sismik sörvey projesini başlattı. Proje, bölgedeki jeofizik hizmetleri ve veri toplama çalışmalarını kapsıyor.",
+    "kaynak": "Oil Review Middle East",
+    "zaman": "21 Aralık 07:07",
+    "url": "https://oilreviewmiddleeast.com/exploration-production/viridien-launches-obn-seismic-survey-offshore-egypt"
    },
    {
     "kategori": "Deniz sismiği",
-    "baslik": "SeaBird'den Fulmar Explorer İçin Yeni Sismik Kampanya",
-    "ozet": "Norveç merkezli deniz sismiği hizmet firması SeaBird Exploration, Fulmar Explorer gemisi için 12 aylık yeni bir sözleşme taahhüdü güvence altına aldı.",
+    "baslik": "SeaBird Fulmar Explorer İçin Yeni Sövev Anlaşması İmzaladı",
+    "ozet": "Norveç merkezli deniz sismik sörvey firması SeaBird Exploration, 2009 yapımı gemisi için 12 aylık yeni bir sözleşme taahhüdü güvence altına aldı.",
     "kaynak": "MarineLink",
     "zaman": "22 Aralık 01:14",
     "url": "https://www.marinelink.com/news/seabird-lines-new-seismic-campaign-fulmar-545271"
    },
    {
-    "kategori": "Teknoloji",
-    "onemli": true,
-    "baslik": "Liberya Açıklarında Sismik Veriler Yeniden İşlendi",
-    "ozet": "Liberya Ulusal Petrol Şirketi ve TGS, ülkenin açık deniz sularındaki kaya formasyonlarının daha net görüntülenmesi amacıyla iki büyük sismik veri yeniden işleme çalışmasını tamamladı.",
-    "kaynak": "AllAfrica on MSN",
-    "zaman": "21 Aralık 05:17",
-    "url": "https://www.msn.com/en-xl/technology/general/nocal-tgs-complete-data-upgrade-to-strengthen-liberia-s-offshore-oil-search/ar-AA2k2LVF"
-   },
-   {
     "kategori": "Deniz sismiği",
     "baslik": "Blok A2'de 3 Boyutlu Sismik Sörveyler Tamamlandı",
-    "ozet": "Araştırma gemisi 3 boyutlu sismik sörveyleri tamamlayarak bir sonraki bloğa geçerken, Blok 10'a ait verilerin yeniden işlenme süreci devam ediyor.",
+    "ozet": "Araştırma gemisi, 3 boyutlu sismik sörveylerin tamamlanmasının ardından bir sonraki bloğa hareket etti. Blok 10'a ait verilerin yeniden işlenme süreci ise devam ediyor.",
     "kaynak": "Euro2day",
     "zaman": "22 Aralık 19:01",
     "url": "https://www.euro2day.gr/en/article/2386211/-hydrocarbons-3d-seismic-surveys-completed-in-bloc"
+   },
+   {
+    "kategori": "Deniz sismiği",
+    "onemli": true,
+    "baslik": "Türkiye'nin Sondaj ve Enerji Hamleleri Sürüyor",
+    "ozet": "Türkiye sondaj çalışmalarına hız kesmeden devam ederken, Karadeniz'deki 65 sondajın yanı sıra Somali ve Pakistan'daki enerji hamleleri dikkat çekiyor.",
+    "kaynak": "Türkgün",
+    "zaman": "24 Aralık 14:15",
+    "url": "https://www.turkgun.com/ekonomi/sondaj-hamlesinde-yeni-donem-karadeniz-somali-pakistan-2027/429285"
    },
    {
     "kategori": "Depremler",
@@ -59,7 +59,7 @@
     "url": "https://deprem.afad.gov.tr/last-earthquakes"
    }
   ],
-  "ipucu": "Deniz sismiği sektöründeki filo optimizasyonları ve yeni veri işleme teknolojileri, enerji arama verimliliğini doğrudan artırmaktadır. Bölgesel deprem hareketlilikleri ise sismolojik izleme ağlarının önemini sürekli güncel tutmaktadır.",
+  "ipucu": "Bu gelişmeler, deniz sismik filosunun yeniden yapılandırılması, yeni OBN teknolojilerinin sahalarda uygulanması ve stratejik enerji arama faaliyetlerinin küresel ölçekteki seyrini göstermesi açısından önemlidir.",
   "kaynaklar": [],
   "gorsel": {
    "aciklama": "Son 3 günde dünyada M6 ve üzeri, Türkiye çevresinde M4 ve üzeri depremler (USGS, AFAD)",

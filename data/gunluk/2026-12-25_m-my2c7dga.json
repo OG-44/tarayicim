@@ -1,0 +1,83 @@
+{
+ "tarih": "2026-12-25",
+ "modul": "m-my2c7dga",
+ "kaynak": "zamanlanmis",
+ "olusturma": "2026-12-25T02:01:07.860Z",
+ "veri": {
+  "baslik": "Sismik Navigasyona Giriş ve Temel Akustik Konumlandırma",
+  "giris": "Sismik navigasyon, deniz tabanı altındaki yapıları haritalamak için kullanılan akustik ve uydu tabanlı konumlandırma sistemlerinin bütünleşmesidir. Günümüzde Qinsy ve Orca gibi endüstri standardı yazılımlar, bu karmaşık veri akışını yöneterek sondaj ve keşif operasyonlarının milimetrik hassasiyetle yapılmasına olanak tanır.",
+  "gorsel": {
+   "aciklama": "Sismik Navigasyon Veri Akışı",
+   "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 444' font-family='Segoe UI, Arial, sans-serif'><rect width='800' height='444' fill='#ffffff'/><rect width='800' height='8' fill='#1d2b3a'/><text x='40' y='50' font-size='22' font-weight='700' fill='#1d2b3a'>Sismik Navigasyon Veri Akışı</text><rect x='100' y='78' width='640' height='46' rx='12' fill='#f3f6f8' stroke='#1d2b3a' stroke-width='2'/><circle cx='62' cy='101' r='19' fill='#1d2b3a'/><text x='62' y='107' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>1</text><text x='120' y='107' font-size='16' fill='#1d2b3a'>GNSS ve USBL ile gemi konumunun alınması</text><line x1='420' y1='126' x2='420' y2='142' stroke='#1d2b3a' stroke-width='3'/><polygon points='412,140 428,140 420,150' fill='#1d2b3a'/><rect x='100' y='152' width='640' height='46' rx='12' fill='#ffffff' stroke='#1d2b3a' stroke-width='2'/><circle cx='62' cy='175' r='19' fill='#1d2b3a'/><text x='62' y='181' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>2</text><text x='120' y='181' font-size='16' fill='#1d2b3a'>Akustik ping gönderimi ve zaman ölçümü</text><line x1='420' y1='200' x2='420' y2='216' stroke='#1d2b3a' stroke-width='3'/><polygon points='412,214 428,214 420,224' fill='#1d2b3a'/><rect x='100' y='226' width='640' height='46' rx='12' fill='#f3f6f8' stroke='#1d2b3a' stroke-width='2'/><circle cx='62' cy='249' r='19' fill='#1d2b3a'/><text x='62' y='255' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>3</text><text x='120' y='255' font-size='16' fill='#1d2b3a'>Qinsy ile sensör verilerinin senkronizasyonu</text><line x1='420' y1='274' x2='420' y2='290' stroke='#1d2b3a' stroke-width='3'/><polygon points='412,288 428,288 420,298' fill='#1d2b3a'/><rect x='100' y='300' width='640' height='46' rx='12' fill='#ffffff' stroke='#1d2b3a' stroke-width='2'/><circle cx='62' cy='323' r='19' fill='#1d2b3a'/><text x='62' y='329' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>4</text><text x='120' y='329' font-size='16' fill='#1d2b3a'>Kablo (Streamer) derinlik ve pusula kontrolü</text><line x1='420' y1='348' x2='420' y2='364' stroke='#1d2b3a' stroke-width='3'/><polygon points='412,362 428,362 420,372' fill='#1d2b3a'/><rect x='100' y='374' width='640' height='46' rx='12' fill='#f3f6f8' stroke='#1d2b3a' stroke-width='2'/><circle cx='62' cy='397' r='19' fill='#1d2b3a'/><text x='62' y='403' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>5</text><text x='120' y='403' font-size='16' fill='#1d2b3a'>Batimetrik haritalama için verinin işlenmesi</text></svg>"
+  },
+  "bolumler": [
+   {
+    "baslik": "Sismik Navigasyonda Temel Bileşenler",
+    "maddeler": [
+     "USBL (Ultra Kısa Baz Hattı) ve LBL sistemleri su altı ekipmanlarının gerçek zamanlı takibini sağlar.",
+     "Qinsy yazılımı, hidrografik ve sismik verilerin toplanması, kalite kontrolü ve seyrüsefer için kullanılır.",
+     "Orca yazılımı, özellikle 4D sismik operasyonlarda ve karmaşık streamer (kablo) yönetiminde kritik rol oynar.",
+     "Multibeam Echosounder (MBES) sistemleri, deniz tabanının yüksek çözünürlüklü batimetrik haritasını çıkarır."
+    ]
+   },
+   {
+    "baslik": "Sektörde Öne Çıkma Tüyoları",
+    "maddeler": [
+     "Jeodezi ve koordinat sistemleri (UTM, DATUM, GGRS) arasındaki dönüşümlere hakim olun.",
+     "Zaman senkronizasyonu (PPS ve NMEA protokolleri) hatalarını çözebilmek operasyonel başarının anahtarıdır.",
+     "Ham akustik verilerdeki gürültü filtreleme tekniklerini öğrenerek veri kalitesini artırın."
+    ]
+   }
+  ],
+  "tablo": {
+   "ad": "Sismik Navigasyon Yazılımları ve Kullanım Alanları",
+   "basliklar": [
+    "Yazılım Adı",
+    "Ana Kullanım Alanı",
+    "Öne Çıkan Özellik"
+   ],
+   "satirlar": [
+    [
+     "Qinsy",
+     "Hidrografi ve Sismik Navigasyon",
+     "Geniş sensör entegrasyonu ve 3D görselleştirme"
+    ],
+    [
+     "Orca",
+     "Sismik Kablo Yönetimi",
+     "Gelişmiş streamer kontrolü ve güzergah planlama"
+    ],
+    [
+     "Nautilus",
+     "Jeofizik Veri İşleme",
+     "Yüksek performanslı veri analitiği"
+    ]
+   ]
+  },
+  "vaka": {
+   "soru": "Bir sismik operasyon sırasında USBL konumlarında ani sıçramalar (spike) görülmektedir. Bu durumda ilk olarak hangi kontrol yapılmalıdır?",
+   "cevap": "Öncelikle motion reference unit (MRU) verilerinin ve ses hızı profilinin (sound velocity profile) güncelliği kontrol edilmeli, ardından akustik transandır üzerindeki parazit kaynakları incelenmelidir."
+  },
+  "sorular": [
+   {
+    "soru": "Aşağıdakilerden hangisi sismik navigasyonda kullanılan yazılımlardan biri değildir?",
+    "secenekler": [
+     "Qinsy",
+     "Orca",
+     "AutoCAD",
+     "Nautilus"
+    ],
+    "dogru": 2,
+    "aciklama": "AutoCAD genel bir çizim programıdır; Qinsy, Orca ve Nautilus ise denizcilik, hidrografi ve sismik operasyonlarda kullanılır."
+   }
+  ],
+  "ipucu": "Navigasyon log dosyalarını incelerken zaman damgası (timestamp) uyumsuzlukları, en sık karşılaşılan veri kaybı nedenidir.",
+  "gorev": "Bugün kullandığın Qinsy veya benzeri bir yazılımda 'Latency Test' (Gecikme Testi) parametrelerini incele ve not al.",
+  "kaynaklar": [
+   {
+    "ad": "Qinsy Manual and Documentation"
+   }
+  ],
+  "uyari": "Akustik sensör kalibrasyonları yapılmadan alınan batimetrik veriler, haritalama hatalarına yol açar."
+ }
+}
