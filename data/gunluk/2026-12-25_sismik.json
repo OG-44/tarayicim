@@ -2,52 +2,53 @@
  "tarih": "2026-12-25",
  "modul": "sismik",
  "kaynak": "zamanlanmis",
- "olusturma": "2026-12-25T07:49:15.538Z",
+ "olusturma": "2026-12-25T11:32:59.072Z",
  "veri": {
-  "baslik": "Sismik Sektöründe Filo Dönüşümleri ve Yeni Projeler Hız Kesmiyor",
-  "giris": "25 Aralık 2026 itibarıyla deniz sismitiği sektöründe gemi satışları ve yeni sörvey sözleşmeleri öne çıkarken, bölgesel deprem aktiviteleri ve enerji hamleleri yakından takip ediliyor.",
+  "baslik": "Küresel Deniz Sismiğinde Filo ve Piyasa Hareketliliği Sürerken Türkiye Sondaj Alanlarını Genişletiyor",
+  "giris": "Deniz sismiği sektöründe gemi satışları, yeni sözleşmeler ve hisse değerlendirmeleri öne çıkarken Akdeniz ve Karadeniz'deki sismik ve sondaj operasyonları hız kesmeden devam ediyor. Yurt içinde ise Ege Denizi ve Erzurum merkezli küçük ve orta ölçekli sarsıntılar kaydedildi.",
   "haberler": [
    {
-    "kategori": "Deniz sismiği",
+    "kategori": "Teknoloji",
     "onemli": true,
-    "baslik": "Shearwater İki Sismik Gemisini Sektör Dışına Sattı",
-    "ozet": "Oslo borsasında işlem gören Shearwater Geoservices, soğukta bekletilen iki sismik araştırma gemisini elden çıkarmak için anlaşma sağladı. Gemiler sismik sektörünün dışında faaliyet göstermeye devam edecek.",
-    "kaynak": "TradeWinds",
-    "zaman": "24 Aralık 02:24",
-    "url": "https://www.tradewindsnews.com/offshore/rasmussen-backed-shearwater-sells-laid-up-ships-out-of-the-seismic-sector/2-1-2093281"
-   },
-   {
-    "kategori": "Deniz sismiği",
-    "baslik": "Viridien Mısır Açıklarında Sismik Sörvey Projesine Başladı",
-    "ozet": "Önde gelen uluslararası jeofizik hizmet sağlayıcılarından Viridien, Mısır açıklarında yeni bir sismik sörvey projesine başladığını duyurdu.",
+    "baslik": "Viridien'in Yatırım Notu Düşürüldü",
+    "ozet": "AlphaValue/Baader Europe, petrol ve gaz sektörüne jeofizik hizmetleri ve ürünleri sağlayan önde gelen şirketlerden Viridien için tavsiyesini 'azalt' seviyesine indirdi.",
     "kaynak": "MarketScreener",
-    "zaman": "21 Aralık 11:55",
-    "url": "https://www.marketscreener.com/news/viridien-begins-seismic-survey-project-in-offshore-egypt-ce7850d2d18ff125"
+    "zaman": "25 Aralık 03:27",
+    "url": "https://www.marketscreener.com/news/alphavalue-baader-europe-downgrades-viridien-to-reduce-ce7959dbda8bff27"
    },
    {
     "kategori": "Deniz sismiği",
     "onemli": true,
-    "baslik": "Türkiye'nin Sondaj ve Enerji Hamleleri Sürüyor",
-    "ozet": "Türkiye sondaj çalışmalarına hız kesmeden devam ederken, Karadeniz'deki sondaj faaliyetlerinin yanı sıra Somali ve Pakistan'daki enerji hamleleri de dikkat çekiyor.",
+    "baslik": "Türkiye Sondaj ve Enerji Arama Ağını Büyütüyor",
+    "ozet": "Karadeniz'de 65 sondaj gerçekleştiren Türkiye, arama ve sondaj stratejisini Somali ve Pakistan'daki yeni enerji hamleleriyle genişletiyor.",
     "kaynak": "Türkgün",
     "zaman": "24 Aralık 14:15",
     "url": "https://www.turkgun.com/ekonomi/sondaj-hamlesinde-yeni-donem-karadeniz-somali-pakistan-2027/429285"
    },
    {
     "kategori": "Deniz sismiği",
-    "baslik": "SeaBird Exploration'dan Yeni Sismik Kampanya",
-    "ozet": "Norveç merkezli deniz sismik sörvey hizmetleri firması SeaBird Exploration, Fulmar Explorer gemisi için 12 aylık yeni bir sözleşme taahhüdü güvence altına aldı.",
-    "kaynak": "MarineLink",
-    "zaman": "22 Aralık 01:14",
-    "url": "https://www.marinelink.com/news/seabird-lines-new-seismic-campaign-fulmar-545271"
+    "onemli": true,
+    "baslik": "Blok A2'de Sismik Araştırmalar Tamamlandı",
+    "ozet": "Yunanistan açıklarındaki Blok A2 sahasında hidrokarbon potansiyelini belirlemeye yönelik sismik araştırmaların tamamlandığı, operasyonların Mora Yarımadası'nın güneyine kaydırıldığı açıklandı.",
+    "kaynak": "Proto Thema",
+    "zaman": "23 Aralık 08:36",
+    "url": "https://en.protothema.gr/2026/12/23/papastavrou-seismic-surveys-completed-in-block-a2-operations-now-moving-south-of-the-peloponnese/"
    },
    {
     "kategori": "Deniz sismiği",
-    "baslik": "Blok A2'de 3 Boyutlu Sismik Sörveyler Tamamlandı",
-    "ozet": "Araştırma gemisi, Blok A2'deki 3 boyutlu sismik sörveyleri tamamlayarak bir sonraki bloğa geçerken, Blok 10'a ait verilerin yeniden işlenme süreçleri devam ediyor.",
-    "kaynak": "Euro2day",
-    "zaman": "22 Aralık 19:01",
-    "url": "https://www.euro2day.gr/en/article/2386211/-hydrocarbons-3d-seismic-surveys-completed-in-bloc"
+    "baslik": "Shearwater İki Sismik Gemisini Sektör Dışına Sattı",
+    "ozet": "Oslo merkezli Shearwater Geoservices, atıl durumda bekletilen iki sismik araştırma gemisini uzmanlık sektörü dışında kullanılmak üzere elden çıkarma konusunda anlaşmaya vardı.",
+    "kaynak": "TradeWinds",
+    "zaman": "24 Aralık 02:24",
+    "url": "https://www.tradewindsnews.com/offshore/rasmussen-backed-shearwater-sells-laid-up-ships-out-of-the-seismic-sector/2-1-2093281"
+   },
+   {
+    "kategori": "Deniz sismiği",
+    "baslik": "SeaBird'den Fulmar Explorer İçin 12 Aylık Yeni Sözleşme",
+    "ozet": "Norveçli sismik araştırma hizmetleri sağlayıcısı SeaBird Exploration, 2009 yapımı Fulmar Explorer gemisi için 12 aylık bir sözleşme taahhüdü sağladı.",
+    "kaynak": "MarineLink",
+    "zaman": "22 Aralık 01:14",
+    "url": "https://www.marinelink.com/news/seabird-lines-new-seismic-campaign-fulmar-545271"
    },
    {
     "kategori": "Depremler",
@@ -58,7 +59,7 @@
     "url": "https://deprem.afad.gov.tr/last-earthquakes"
    }
   ],
-  "ipucu": "Bu gelişmeler, deniz sismitiği filosundaki küçülme ve yeniden yapılanma trendlerini gösterirken yeni arama projelerinin bölgesel olarak devam ettiğini ortaya koyuyor.",
+  "ipucu": "Sismik gemi filosunun optimizasyonu ve Doğu Akdeniz ile Karadeniz'deki araştırma-sondaj adımları, hidrokarbon arama haritasını ve deniz jeofiziği pazar dengelerini doğrudan şekillendirmektedir.",
   "kaynaklar": [],
   "gorsel": {
    "aciklama": "Son 3 günde dünyada M6 ve üzeri, Türkiye çevresinde M4 ve üzeri depremler (USGS, AFAD)",

@@ -2,63 +2,64 @@
  "tarih": "2026-12-25",
  "modul": "m-my0xtq9n",
  "kaynak": "zamanlanmis",
- "olusturma": "2026-12-25T07:49:31.070Z",
+ "olusturma": "2026-12-25T11:40:50.542Z",
  "veri": {
-  "baslik": "Pakistan'daki Cenaze Törenine Kanlı İntihar Saldırısı",
-  "giris": "Pakistan'da cenaze töreni sırasında düzenlenen intihar saldırısında bilanço ağırlaşırken, uluslararası alanda güvenlik ve terör olayları gündemdeki yerini koruyor. Kuveyt ve Meksika gibi ülkelerde de güvenlik önlemleri ve çatışmalar dikkat çekiyor.",
+  "baslik": "Dünya Genelinde Terör ve Silahlı Eylemler: Pakistan ve Ukrayna'da Kanlı Saldırılar",
+  "giris": "Pakistan'da cenaze törenine düzenlenen intihar saldırısı onlarca can alırken, Ukrayna'da ateşkese rağmen çok katlı bir bina İHA saldırısıyla vuruldu. Eş zamanlı olarak İstanbul ve Kuveyt'te yürütülen güvenlik operasyonlarıyla kritik eylem planları ve silahlı suç şebekeleri engellendi.",
   "haberler": [
    {
-    "kategori": "Dünya",
+    "kategori": "Son Dakika",
     "onemli": true,
-    "baslik": "Pakistan'daki Cenaze Törenine İntihar Saldırısı: 27 Ölü",
-    "ozet": "Pakistan'ın Hayber Pahtunhva eyaletinde bir cenaze törenine düzenlenen intihar saldırısında 27 kişi hayatını kaybetti, 37 kişi yaralandı. Türkiye saldırıyı kınayarak taziye mesajları yayımladı.",
+    "baslik": "Pakistan'da Cenaze Törenine İntihar Saldırısı: 27 Can Kaybı",
+    "ozet": "Pakistan'ın Hayber Pahtunhva eyaletinde bir cenaze törenini hedef alan intihar saldırısında 27 kişi hayatını kaybetti, 37 kişi yaralandı. Kanlı saldırı Türkiye tarafından sert tepkiyle kınandı.",
     "kaynak": "A Haber",
     "zaman": "24 Aralık 16:15",
     "url": "https://www.ahaber.com.tr/dunya/2026/12/24/pakistanda-cenaze-torenine-kanli-saldiri-27-olu-37-yarali-turkiyeden-sert-tepki"
    },
    {
     "kategori": "Güvenlik",
-    "baslik": "Kuveyt'te DEAŞ'ın Terör Planı Engellendi",
-    "ozet": "Kuveyt güvenlik güçleri, dini toplanma alanlarını hedef almayı amaçlayan bir DEAŞ terör planını başarılı bir operasyonla önledi.",
-    "kaynak": "TRT World",
-    "zaman": "23 Aralık 11:31",
-    "url": "https://www.trtworld.com/article/7b312170785f"
+    "onemli": true,
+    "baslik": "İstanbul'da Silahlı Suç Örgütlerine Darbe: 214 Şüpheli Yakalandı",
+    "ozet": "İstanbul'da esnaf ve iş insanlarını hedef alan yeni nesil suç örgütlerine yönelik bir aylık operasyonlarda 214 kişi yakalandı ve silah kaynakları ortaya çıkarıldı.",
+    "kaynak": "gdhdijital",
+    "zaman": "25 Aralık 05:00",
+    "url": "https://gdhdijital.com/haber/istanbul-da-esnaf-ve-is-insanlarini-hedef-aliyorlardi-son-bir-ayin-bilancosu-aciklandi-silah-kaynagi-desifre-edildi-214-supheli-yakalandi-a3ct6orl66"
    },
    {
     "kategori": "Dünya",
     "onemli": true,
-    "baslik": "Sinaloa'da Noel Gecesi Silahlı Saldırı",
-    "ozet": "Meksika'nın Sinaloa eyaletinde Noel gecesi silahlı saldırılar meydana gelirken, federal güçler bölgeye sevk edildi.",
-    "kaynak": "International Business Times",
-    "zaman": "25 Aralık 09:11",
-    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBzYldJNHo3X2NMVHFQZnBBemdVeHJVSGQ3UEd0N1M4M3VQdXNUdE10Tm85dVRVa0VtMWtXVEVtSnRoR2VOVGUwandlOW9NQUswV3ltN2M1c1VWQU1ucGlRMzJCS2Y3eERmQUJDTGFkZHFVUQ?oc=5"
-   },
-   {
-    "kategori": "Son Dakika",
-    "baslik": "Hürmüz Boğazı Yakınında İnsansız Hava Aracı Düşürüldü",
-    "ozet": "İran ordusu, Hürmüz Boğazı yakınlarında bir insansız hava aracının düşürüldüğünü açıkladı.",
-    "kaynak": "Iran International",
-    "zaman": "25 Aralık 00:03",
-    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9FTE5oekpXenFlNmo2YWRFZGIwa01tX0lHcEFHR3NmS0dzUkMzcEdWcmd1UWNJajdhNGI2bHJYQ19jaTNDM29sS1lyZ0o?oc=5"
-   },
-   {
-    "kategori": "Dünya",
-    "baslik": "Finlandiya Rusya Sınırında Havadaki Nesneyi Vurdu",
-    "ozet": "Finlandiya Hava Kuvvetleri, Rusya'dan hava sahasına giren kimliği belirsiz havadaki bir nesneyi düşürdü ve olayla ilgili inceleme başlattı.",
-    "kaynak": "The Kyiv Independent",
-    "zaman": "23 Aralık 23:48",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQkJtM3lubDRsWGFscUVMVnBxLU5aWTRYbVR4WllUUTFHMVFmdGN6dXlYRXdfLWg2Ym5BeEs2YkVJLVlpMVVTUVE5Rl9UeUd5M25WMzRzSVRJMUFudHNBNTNxLXZTdTAyRTRuVmdxTXBGRjQ1YkRhcmt4VXhMNU8yMkNsS3MxUGdkMDUwR1lHcjZldHJ0VDNWc1I5ZGJxYTlLdGZvSXlTNElTYmg2NXc?oc=5"
+    "baslik": "Ukrayna'da Ateşkese Rağmen Çok Katlı Binaya İHA Saldırısı Düzenlendi",
+    "ozet": "Ateşkesin yürürlüğe girmesinden yalnızca birkaç saat sonra Ukrayna'da çok katlı bir konut kulesine geniş çaplı İHA saldırısı gerçekleştirildi.",
+    "kaynak": "The US Sun",
+    "zaman": "25 Aralık 00:13",
+    "url": "https://www.the-sun.com/news/17494946/putin-drone-attack-christmas-ceasefire/"
    },
    {
     "kategori": "Güvenlik",
-    "baslik": "Benue'de Silahlı Saldırı: İki Bekçi Hayatını Kaybetti",
-    "ozet": "Nijerya'nın Benue topluluğunda düzenlenen saldırıda iki yerel bekçi yaşamını yitirdi.",
-    "kaynak": "Punch Newspapers",
-    "zaman": "25 Aralık 01:12",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSHRiNWh4ZkJ6YTBvYWtsUlNMd1Y2M2dlQTBUdHZfc3Y0ejVYY0dVMTgybFYzM2U1T1RIcDRoaFZsSW1vWkFPVGJLbHhFaDRUdktlLWpBOUtLYzhnck82STk0VWxxTHBjOVRBLUJHampDdEJQb005OGRhem5HSWVVMVZCY1lMakl0SnpCOWhhU1dzQmlDcW5HbzU1VlppYllrdU0zTUdWbXNSSVZGQ1E?oc=5"
+    "baslik": "Kuveyt'te Kritik Tesise Yönelik Terör Saldırısı Önlendi",
+    "ozet": "Kuveyt Devlet Güvenlik Teşkilatı, ülkedeki kritik bir tesisi hedef alan terör saldırısı planının başarıyla engellendiğini açıkladı.",
+    "kaynak": "TRT Haber",
+    "zaman": "23 Aralık 15:00",
+    "url": "https://www.trthaber.com/haber/dunya/kuveyt-icisleri-bakanligi-ulkede-kritik-bir-tesise-yonelik-saldiri-planinin-engellendigini-acikladi-967669.html"
+   },
+   {
+    "kategori": "Güvenlik",
+    "baslik": "ABD'den Orta Doğu'da Saldırı Alarmı ve Seyahat Uyarısı",
+    "ozet": "ABD'nin BAE Büyükelçiliği, artan saldırı tehditleri sebebiyle vatandaşlarına acil durum planlarını hazırlamaları ve seyahat aksaklıklarına karşı tedbirli olmaları çağrısında bulundu.",
+    "kaynak": "Takvim",
+    "zaman": "23 Aralık 16:44",
+    "url": "https://www.takvim.com.tr/dunya/abdden-orta-dogudaki-vatandaslarina-guvenlik-uyarisi-6580298"
+   },
+   {
+    "kategori": "Dünya",
+    "baslik": "Avustralyalı Kazazededen Pakistan Eylemine Terör Statüsü Talebi",
+    "ozet": "Pakistan'daki Reko Diq saldırısından kurtulan bir Avustralya vatandaşı, destek fonlarına erişim sağlayabilmek için olayın hükümet tarafından resmen terör saldırısı olarak tanınmasını talep etti.",
+    "kaynak": "ABC (Australian Broadcasting Corporation) on MSN",
+    "zaman": "24 Aralık 18:08",
+    "url": "https://www.msn.com/en-au/news/australia/australian-survivor-of-pakistan-terror-attack-forced-to-hide-in-bathroom-for-hours/ar-AA2khW74"
    }
   ],
-  "ipucu": "Pakistan'daki ölümcül intihar saldırısı ve uluslararası sınırlardaki güvenlik ihlalleri, küresel terör tehdidinin ve sınır güvenliği risklerinin devam ettiğini göstermektedir.",
+  "ipucu": "Sivil hedeflere ve kritik tesislere yönelik saldırı ve tehditler, bölgesel kırılganlıkların devam ettiğini ve güvenlik önlemlerinin en üst seviyede tutulması gerektiğini gösteriyor.",
   "kaynaklar": []
  }
 }

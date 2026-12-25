@@ -2,80 +2,80 @@
  "tarih": "2026-12-25",
  "modul": "gundem",
  "kaynak": "zamanlanmis",
- "olusturma": "2026-12-25T07:48:51.153Z",
+ "olusturma": "2026-12-25T11:28:26.052Z",
  "veri": {
-  "baslik": "Gündem: Havacılıkta Milli Gurur ve Öne Çıkan Gelişmeler",
-  "giris": "25 Aralık 2026 tarihinde Türkiye'de ve dünyada öne çıkan gelişmeler; savunma sanayiindeki adımlar, ekonomi ve dış politika başlıklarıyla şekilleniyor. Son 24 saatin en güncel ve tarafsız haberleri derlendi.",
+  "baslik": "Milli Muharip Uçak KAAN P1 İlk Uçuşunu Gerçekleştirdi",
+  "giris": "Türkiye'nin milli muharip uçağı KAAN P1'in ilk uçuşu dünya basınında yankı uyandırırken, siyasette ve ekonomide kritik gelişmeler yaşandı. Yargı süreçlerinden enerji cezalarına ve uluslararası diplomasiye kadar öne çıkan başlıklar bültende yer aldı.",
   "haberler": [
+   {
+    "kategori": "Bilim ve teknoloji",
+    "onemli": true,
+    "baslik": "Milli Muharip Uçağı KAAN P1 İlk Uçuşunu Tamamladı",
+    "ozet": "Milli muharip uçağı KAAN P1 ilk uçuşunu başarıyla gerçekleştirdi. Gelişme uluslararası basında geniş yer buldu.",
+    "kaynak": "NTV Haber",
+    "zaman": "25 Aralık 09:29",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQME9kVXJYbzJYT0JWN19ldHZIaGtRT2NRLVBNeTdLUHZUaTdFS2xnRlJMQmE2OGlFR0lqMVJlelZiU0Q5S3o3Um9Ld2kyOGhPcm1adVFCaDhKOHpsMWlJdVBYZ1NhbHVjNkp4ZnVaUFBlNEIzTUZZXzczVGdob3Q5MXRqbEExbElSNDBQMy1NRzdjNk9tR2xEMmtXc1EzOUtkVWs2ckpEMHdvZV8xT0ExQ2N4dkNsUVNlaWlz0gHAAUFVX3lxTE5qLXVIcXNBd0hBVS11cWRfMUZJNnF1U3lHRUNYaGdnWVd0TGhucmlMQ1NyLTNwYXFXaWFaWHl3ZDNGaDdkNVVjN21PbEVIU3pvSjBWNHhCeFVMaUhjdG1sX2h6Nmw2RVc0dWs5THlHUWMxdkFOQTZZZGR5NV8zZ0xKQlRQNUYtVlhMNXBsLU5IcWZNOXVhV0FUUzU4azNyWVg0TldCYlZHcHd1cE1RSnZ1b0JJUld3a2dKMTlDNElrdQ?oc=5"
+   },
    {
     "kategori": "Türkiye",
     "onemli": true,
-    "baslik": "KAAN 1 İlk Uçuşunu Başarıyla Gerçekleştirdi",
-    "ozet": "Türkiye'nin milli muharip uçağı KAAN 1, Gök Vatan'daki ilk uçuşunu başarıyla tamamladı.",
-    "kaynak": "TRT Haber",
-    "zaman": "24 Aralık 17:16",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQeUVOSUFjam1hbVpkNFNqdldTYlpQcVhWSTVxSTE2YkIzNVZLbXVBVGw3UU83X1pYaDBMbEoxcEhQN01jMDNZSTFIOUlTZ2hyMVplUm5oUzNTV1hRek5oQ3hJNTVFTjB5Y3ZIQW1DNkxvb0FrOEM4Q2ExU0VLLXhMWDNfakxNZ2pNLW1MNzdLTm5XbHJ4N3huaklETHhVYkpuSXd0XzBoUHNYMEVienpFTGJwMXpha3kyMUE?oc=5"
+    "baslik": "Ekrem İmamoğlu İki Ayrı Davada Hakim Karşısında",
+    "ozet": "İstanbul Büyükşehir Belediye Başkanı Ekrem İmamoğlu'nun iki farklı dava kapsamında hakim karşısına çıkması bekleniyor.",
+    "kaynak": "BBC",
+    "zaman": "25 Aralık 10:31",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBNRzZlNWJqVjJ3M1JNR1V6LTMzeUdvTHVPQVBSRWw1UHFMeWRxc0U0VFNtRGhYbUZuWFRrSDZ0RHpKWjV6VlFBeS1xM09KYnhfTmZtV0YtbEpYMG5URmfSAWNBVV95cUxPZWdic2gwTjN4T2phRnM3SXBrNDktMjU1bkl4bHpXNGFDeVBnMkVWOHkyZWhSbnR0dWUwNGNadHZFekNhRnVjTXJKY0VKZndUcXJpWUVJbE03R2lBazIxVWVqOFk?oc=5"
    },
    {
     "kategori": "Dünya",
     "onemli": true,
-    "baslik": "S-400'lerin Endonezya'ya Transfer Süreci Başladı",
-    "ozet": "S-400 sistemlerinin Endonezya'ya transferine yönelik süreç resmi olarak başlatıldı.",
+    "baslik": "Trump'tan Küba'ya Ordu ve Silah Tepkisi",
+    "ozet": "ABD Başkanı Donald Trump, Küba'nın silaha ve orduya sahip olmasını istemediklerini ifade etti.",
     "kaynak": "NTV Haber",
-    "zaman": "24 Aralık 23:36",
-    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObjRyb3FJS2taM0JIQmM5cmRweGJ2SC1TUWhad3A3aG5QYXkzbHF6MU8xMUFJdWVORHBDdmdHVDhwY19fUW56MTRxczFEQmRBQThlbDloYW1rSEpoTENSSDJVM21oVFNvdzdtaFVaRmgyYzJLSE03d3p0dVRveHdQMXFXbHJmN1ZmeXVSTVVvR3HSAZYBQVVfeXFMTUVEN0o3SzRhLVhvSF9zSmRBeE9NMmlrREJGTTJMc1NMTWxFUlZnVEFDbkRaNVI4RUZLeHVySlJkMF80T1B6UUl2eHhfcEFmTGUydVlTNFg5NGlwTkhaTFdsM2l1VkJhOHlWeFZQTFl1amhsczlVbjAtNjM0WHlTOHBuSTZ1OTNJUF8tVnFiOVd6ZmJsdGN3?oc=5"
+    "zaman": "25 Aralık 03:16",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPa1FvTGZoWnBxYURqeTFqVmdBMnRhNnhTSUFFTXNOOWVPS3k2VktDUXlaNXNjNDRQd1o4cDd1WGVkQW1aLWd5LTdYMmlqR25LNm42YU9DWW1VYjlULUJoc1IwQ3VsWHhsalNrblhWNEdaWDJKZ0hIN20yclVKdEZCV0xDb0xPdHJsZnd3YXFRSVAtcXYxLUtTdEh6LTRLYTgtSm9UcWtWa24yWU3SAbABQVVfeXFMUHhLSDBqQThpdk5MTEZIWjFaM0l6RTJQSHl4LUoydmxFWnRobUVuS2MxRHBaUlBSV19ZZVhpa09pRjNsandCYnVjSWJUUkVzQk5xR01sd2p6N1RDeXZnMmo2Qm12ZHVZTlVXSzI4V3lFTFB2ZHpRZVhJZVVTcmFGQ3N5U3pPTDE3M3h3Wk1CMFZja0d1QXB2djBnY3k5MHdFSTZRUjA0OGh2cFZNYVZwUHg?oc=5"
+   },
+   {
+    "kategori": "Ekonomi",
+    "baslik": "Bakan Şimşek'ten Emeklilerin Durumuna İlişkin Açıklama",
+    "ozet": "Hazine ve Maliye Bakanı Mehmet Şimşek, emeklilerin yaşadığı ekonomik zorlukların farkında olduğunu belirtti.",
+    "kaynak": "Diken",
+    "zaman": "25 Aralık 09:44",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNd0RXZlFpWmFtWG5YcTl4Q05LOUZkMG9YV0YyWU1WSS1QTXNFREVXRGl4dnZNUFZrMU13S05pVV9aeEtsRlRNTEMwVmJ2RXc5SzhGaGJMNURPZVhFd3NxZmljOGVsREh2VjV4cmd5dW9vazFrbElZQm1KMzd1NE5uU00yWjAxWWs?oc=5"
+   },
+   {
+    "kategori": "Ekonomi",
+    "baslik": "Doğalgaz ve Elektrikte Yeni Ceza Miktarları Belirlendi",
+    "ozet": "Enerji tüketiminde doğalgaz ve elektriğe yönelik uygulanacak yeni dönem ceza rakamları netlik kazandı.",
+    "kaynak": "Cumhuriyet",
+    "zaman": "25 Aralık 11:26",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNc3M3dGZ0eUp6YnlKYlYwOVNRa2dmcUFXZi1rNHk5RXROM0VMTmVDbm9XTV9xTUxVQ2pTNXBjaS12dFRlck1TT3JNM3B2aFdIdW5VbkJWaDQ5THR3M2tBZHJhbDZfMEIyVEgwQWpTRlhVd3A1YWZCbDlDRUo3NkJGSmtMeFBOUDYtZHZUUnExLUw1bTN0bE1IQVcxZFFmUWxqamd0MzU2dw?oc=5"
    },
    {
     "kategori": "Türkiye",
-    "baslik": "İzmir Açıklarında Düzensiz Göçmenler Yakalandı",
-    "ozet": "Sahil güvenlik ekipleri tarafından İzmir açıklarında gerçekleştirilen operasyonda 40 düzensiz göçmen yakalandı.",
+    "baslik": "İzmir Açıklarında 40 Düzensiz Göçmen Yakalandı",
+    "ozet": "İzmir açıklarında yürütülen denetimlerde 40 düzensiz göçmen güvenlik güçlerince tespit edilerek yakalandı.",
     "kaynak": "TRT Haber",
     "zaman": "25 Aralık 05:42",
     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcDlqTUNVa1hDRjJBcUlqU2p0MVFzeGdtcHY2LWtCbUhHYTZCNUV1NUJka3NoY2ZDSmZEU01XYlBtZXZvdEVMYnA5NEhDVl9PbVVOZC1sUGdhVnJGeU5jV1ZhVmgwZ0hHZUtOQzJYcXhHaEZTVTQ0Y190TFBGVFd2QjZ3YllVN1RvX0hxNk5OeUZ6bjBLVm1YMVdWZzJvdw?oc=5"
    },
    {
-    "kategori": "Türkiye",
-    "baslik": "İçişleri Bakanlığı'ndan 12 İl İçin Sarı Kodlu Uyarı",
-    "ozet": "İçişleri Bakanlığı, olumsuz hava koşulları beklenen 12 il için sarı kodlu uyarıda bulundu.",
-    "kaynak": "TRT Haber",
-    "zaman": "25 Aralık 07:12",
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeDdEWE80VHFtcFgzVmpOS3dCYkoyYUQ4amtfRGVpWktZRUhmNllqaXgzN2xpWXpFNkE0N3BuTXpoSjJtV2JGdk1ITDZ2TzR5aEZUdEJRang5MmgyYTItYkVHdjJKWFQ0OE1NOHNDbElYaE1kNFpMWkpHdUtlUVZVTlYyZ2JGb1pqQUJpUlRVWHY4R25GZjVjNld2UTBkVko4RHhF?oc=5"
-   },
-   {
-    "kategori": "Ekonomi",
-    "baslik": "Altın Fiyatlarında Yükseliş Eğilimi Sürüyor",
-    "ozet": "Piyasalardaki hareketlilikle birlikte gram, çeyrek ve Cumhuriyet altını fiyatlarındaki yükseliş devam ediyor.",
-    "kaynak": "Cumhuriyet",
-    "zaman": "25 Aralık 09:37",
-    "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPT3FUeXgwNjE1Vkxzay1DeFBJdmszbGpqUi1KOUtJazdnMVY3bGpDeUZwTnZYNk51MFNGbHBLUlpzWGM1dnEtM1FNbkgtVlJZcTFGN0JlOFRIa214czVhS0toMk1WdkVaU2JNVEVIOE9IUXY0bmlteE93anJxQVo2SnRkV2Z4a1kxcWFkcGdZNTZkQkE0RmdEVEVJeVR6ZnFXdFpjYlBDSEFmclMwQ0NOUDhHdkJoTERMTEtTcFFGQmU1QmxJcjV0RDRoR0FvYS1KLWFGWFFrV1l5SlU5Q2VjUzFscTZqVUVKREl5QnRKb1hvQ3FKN0REeC13cGRRTDZOV2hwVE9wczA?oc=5"
-   },
-   {
-    "kategori": "Ekonomi",
-    "baslik": "İkinci El Araç Ticaretinde Yeni Şartlar",
-    "ozet": "İkinci el motorlu kara taşıtı ticaretinde uygulanan '6 ay 6 bin kilometre' kuralına ilişkin yeni düzenlemeler netleşti.",
-    "kaynak": "Bigpara",
-    "zaman": "25 Aralık 09:40",
-    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxON2tTRGt0YnlYYzZCQXM0dmhITmt0S2lPWC1XRjFwcVkwSnpyN2RSOUo4Zms3dmN4VmM4OVRfM1lfbWpPYlNjR0I2SjU4ZC1QRkVkU3FEUlZQbzI2Y2piTWpPREpVSjBmS3ZLSG9VMU5Gam9heWxzVlQzN0t5eFlTZDk1ZXVnNDNRb1d1clRjS0dOaF80Tk1uV2xLRWRXc0trMjFZYTc4MnNFbENSbEdUMHZaS1lLM25GR1hCb2dGNXVmalROckVLblVhYlJFVnhTa3FjVlJhNkNnYVVWbm9BdkJzZU1NR2M?oc=5"
-   },
-   {
-    "kategori": "Ekonomi",
-    "baslik": "Konut Satışında Yeni Dönem Başladı",
-    "ozet": "Resmi Gazete'de yayımlanan karara göre, konutlarını zamanında teslim etmeyenler için yeni cezai yaptırımlar getirildi.",
-    "kaynak": "Uzmanpara",
-    "zaman": "25 Aralık 07:17",
-    "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPQWg3TTEwenFvVUgzZTc4Tm5UWDEzMV9lOG1SMURadnB2Y0pQTXdrejBxMC1pYVExUE5hdUNvV3FDUmdJWFFVeHZlN1V3Yy1qWnh1X3VKbUN5X0pQVTRDd19YSnpqVTFHNTBfbXpMTWNqOU1IM0ZCMlNqWThEZWtudk1VMk10NlRybnh1Wkp2ZU8wdzkzbXFYZHZmcWt3eWxaMmZYUlRwMlE4RDd5SVVqY25pUXo1a3R5NktnWmxwWkxVcGFmcUZxQTRRV0hXUzdRT3JfTDFfQUVNT1c5X0E1Ulp5NXFfQlVqVFplSmpId0ZQQU1Kelk5YXl3?oc=5"
-   },
-   {
     "kategori": "Bilim ve teknoloji",
-    "onemli": true,
-    "baslik": "WhatsApp'tan Kuantum Bilgisayarlara Karşı Güvenlik Adımı",
-    "ozet": "Meta, WhatsApp platformundaki birebir sohbetler için kuantum bilgisayarların olası tehditlerine karşı yeni koruma önlemleri duyurdu.",
-    "kaynak": "Mynet",
-    "zaman": "24 Aralık 11:55",
-    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOLVg3ZzdyWlNGcmNkZm8zZHZJYlRncHByZHRKNm11Y0RKaURvdGZwUW5vcTcwM2drNzNhWEl1Q3FrVlFTdkZXbEhXMnZiNS1mbDY0czVmWG9DRXRlT2NUdm1rU3FvVnJnNm9jWmlkeG1peTR1UFFHVnNETUoxZUdmaUFnLVYwMFE4WlV0cVZKUWIzNmZnU2xTQWxmYXo0U1VvQ0xpY1dKMVQ2MjJNVmdIRUROUHl5ekk3alZfaml6a0otYndUZFhrSDJLLTlOUdIB0wFBVV95cUxQNWtBWndlU3NBNjZOQWU3dThMMksxQ2tvUWtvLWRvVHI2bHFSTDlXTm94RW5sbF95NVJ1eXYyMkdUZ1lidEFmcldwdk01bThwQmNYaThka2FhNnlXeGlFNGhkMjlHY2Z3RC1abFhoaFhqbmE5eDlwaHQ5VVZpMEtfTVVfaGtGYkV4ZVpoRmxSa2g3eUdKT0xocTZDeXBralFzWm1BRW90RTFadWt2dk5aOUJnUXlTR25qWDc3eTBvclJrNURPZHpkamE0U3lyNUlKZHdz?oc=5"
+    "baslik": "Atık Beton 60 Saniyede Yeniden Kullanıma Kazandırıldı",
+    "ozet": "Geliştirilen teknoloji sayesinde atık betonun bir dakika içinde tekrar kullanıma sokulabildiği bildirildi.",
+    "kaynak": "Sözcü Gazetesi",
+    "zaman": "25 Aralık 11:22",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcGpmV1NfNTlCZ3F3QVE2Rms3Q0RvUUx6Q3U0ZEVCaW56UUZIdTRuMFJBTEhZcmc1QkpQOW9qUERucDA3cGNMSVM4UU9Sb2tCX0RVQ08zNkwyYW5RS3Q2ZzM4N2xnREdEQmVLMVo4alQ2dGdja1F2S0wxZGowT1NuNDBLT0V3aFk0YkdZeF9hcEtPOEo2VV9hR19tVGJvZDFMTzVoMlR2d1RtS1JpcG9XR1dob2U5SU0?oc=5"
+   },
+   {
+    "kategori": "Spor",
+    "baslik": "Trabzonspor'un Kupa Galibiyetinin Ardından Açıklamalar",
+    "ozet": "Ziraat Türkiye Kupası'nda Sebat Gençlik'i mağlup eden Trabzonspor'un mücadelesi sonrasında maç yeriyle ilgili dikkat çeken değerlendirmeler yapıldı.",
+    "kaynak": "Hürriyet",
+    "zaman": "25 Aralık 08:48",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPT3dlUk0wbnhaWlZCOG1FdTJwalRrYzJkeEYxbE9ET3RMY20zdVRoLXYzUGdtSThyX1ZRdHUxUFdqX1ZSOWFpaWk4eGdqV0FDOVFGSlg2dnhya09ISG5saElYWTlzeWptdlF3SDdZdmp6MVhDLTdXdkd0OHYwQ3dXdFIybjVwYlRITDV2bkdRN1c4Z3JJaW8teE1JcW91N0RrMm5QSHpIUVd5a3pqdWpwR0JMb0trRzNnME9kbzVtOVdOY1ZBT2Y0Q1p5NkQ?oc=5"
    }
   ],
-  "ipucu": "Bu gelişmeler, Türkiye'nin savunma sanayiindeki teknolojik ilerlemelerini, iç güvenlik ve ekonomi alanındaki güncel düzenlemeleri ve küresel teknoloji trendlerini yansıtması açısından önem taşımaktadır.",
+  "ipucu": "KAAN P1'in ilk uçuşu Türkiye'nin savunma sanayisi ve havacılık teknolojisinde yeni bir aşamaya işaret ederken, ekonomi ve iç siyasetteki gelişmeler kamuoyu gündemini doğrudan şekillendiriyor.",
   "kaynaklar": []
  }
 }
