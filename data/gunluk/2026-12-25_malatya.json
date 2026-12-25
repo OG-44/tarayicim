@@ -2,64 +2,80 @@
  "tarih": "2026-12-25",
  "modul": "malatya",
  "kaynak": "zamanlanmis",
- "olusturma": "2026-12-25T11:34:02.468Z",
+ "olusturma": "2026-12-25T15:39:53.335Z",
  "veri": {
-  "baslik": "Malatya'da Gözaltındaki Ölüm İddialarına Valilik Tahkikatı ve Güvenlik Operasyonları",
-  "giris": "Malatya Valiliği, yakalandıktan sonra hastanede vefat eden bir hükümlüyle ilgili adli ve idari tahkikatın sürdüğünü duyurdu. Kentte ayrıca terör ve asayiş operasyonları gerçekleştirilirken deprem sonrası inşa sürecine ilişkin açıklamalar gündeme geldi.",
+  "baslik": "Malatya'da Gündem: Çarşı Esnafının Eylemi ve Valilik Açıklaması Öne Çıkıyor",
+  "giris": "25 Aralık 2026 itibarıyla Malatya'da geçici ticaret merkezlerinin tahliye süreci nedeniyle esnafın gerçekleştirdiği eylem ve güvenlik güçlerinin operasyonları öne çıkıyor. Ayrıca Valilik, yakalanan bir hükümlünün ölümüne ilişkin soruşturmanın sürdüğünü bildirdi.",
   "haberler": [
+   {
+    "kategori": "Ekonomi ve kent",
+    "onemli": true,
+    "baslik": "Geçici Ticaret Merkezi Esnafından Belediye Önünde Tahliye Eylemi",
+    "ozet": "6 Şubat depremlerinin ardından kurulan Geçici Ticaret Merkezi ve Ankara Esnaf Çarşısı'nda tahliye sürecinin başlaması üzerine ek süre talep eden esnaf, Büyükşehir Belediye binası önünde eylem yaptı.",
+    "kaynak": "malatyanethaber",
+    "zaman": "25 Aralık 09:59",
+    "url": "https://www.malatyanethaber.com.tr/malatya-buyuksehir-belediyesi-onunde-eylem/118881/"
+   },
    {
     "kategori": "Gündem",
     "onemli": true,
-    "baslik": "Yakalanan Hükümlünün Ölümüne İlişkin Valilik Tahkikat Başlattı",
-    "ozet": "Malatya Valiliği, hakkında kesinleşmiş hapis cezası bulunan ve yakalandıktan sonra rahatsızlanarak kaldırıldığı hastanede yaşamını yitiren hükümlüye dair adli ve idari tahkikatın sürdüğünü açıkladı.",
-    "kaynak": "Haberler.com",
-    "zaman": "25 Aralık 05:28",
-    "url": "https://www.haberler.com/guncel/malatya-valiligi-yakalanan-hukumlunun-olumune-20560256-haberi/"
+    "baslik": "Valilikten Yakalanan Hükümlünün Ölümüne İlişkin Açıklama",
+    "ozet": "Malatya Valiliği, kesinleşmiş hapis cezası bulunan bir hükümlünün yakalandıktan sonra hayatını kaybetmesiyle ilgili adli ve idari tahkikatın titizlikle sürdüğünü duyurdu.",
+    "kaynak": "Memurlar.Net",
+    "zaman": "25 Aralık 06:25",
+    "url": "https://www.memurlar.net/haber/1188395/malatya-valiligi-nden-gozaltinda-olum-iddiasina-aciklama.html"
    },
    {
     "kategori": "Gündem",
     "onemli": true,
     "baslik": "Malatya'da FETÖ Operasyonu: 3 Hükümlü Yakalandı",
-    "ozet": "İl Emniyet Müdürlüğü ekiplerinin düzenlediği operasyonla, haklarında kesinleşmiş hapis cezası bulunan 3 firari hükümlü yakalanarak gözaltına alındı.",
+    "ozet": "İl Emniyet Müdürlüğü ekiplerinin yürüttüğü çalışmalar kapsamında haklarında kesinleşmiş hapis cezası bulunan 3 FETÖ/PDY hükümlüsü yakalanarak adli makamlara teslim edildi.",
     "kaynak": "Sözcü Gazetesi",
     "zaman": "25 Aralık 04:53",
     "url": "https://www.sozcu.com.tr/malatya-da-feto-operasyonu-3-hukumlu-yakalandi-p393551"
    },
    {
     "kategori": "Ekonomi ve kent",
-    "onemli": true,
-    "baslik": "Büyükşehir Belediye Başkanı'ndan Malatya'daki İnşa Sürecine Eleştiri",
-    "ozet": "Büyükşehir Belediye Başkanı Sami Er, katıldığı bir televizyon programında 6 Şubat depremleri sonrası kentteki imar ve inşa çalışmalarında yaşanan gecikmelere dikkat çekti.",
-    "kaynak": "malatyanethaber",
-    "zaman": "24 Aralık 07:52",
-    "url": "https://www.malatyanethaber.com.tr/belediye-baskanlari-malatya-ya-1-5-yil-kaybettirdi/118822/"
+    "baslik": "Konteyner Çarşıların Kaldırılması Talebi Kent Gündeminde",
+    "ozet": "Deprem sonrası ticari hayatı canlandırmak amacıyla kurulan geçici konteyner çarşıların kaldırılmasına yönelik talep ve tartışmalar şehir genelinde devam ediyor.",
+    "kaynak": "İhlas Haber Ajansı",
+    "zaman": "25 Aralık 09:49",
+    "url": "https://www.iha.com.tr/malatya-haberleri/malatyanin-yuzde-85i-konteyner-carsilarin-kaldirilmasini-istiyor-1000020487"
+   },
+   {
+    "kategori": "Yaşam",
+    "baslik": "Malatya Tarım ve Hayvancılık Fotoğraf Yarışması Sonuçlandı",
+    "ozet": "Malatya Büyükşehir Belediyesi ile FOTON Derneği iş birliğinde düzenlenen I. Uluslararası Malatya Tarım ve Hayvancılık Fotoğraf Yarışması, ödül töreni ve söyleşiyle gerçekleştirildi.",
+    "kaynak": "İhlas Haber Ajansı on MSN",
+    "zaman": "25 Aralık 09:33",
+    "url": "https://www.msn.com/tr-tr/haber/other/malatya-n%C4%B1n-tar%C4%B1msal-zenginlikleri-bin-125-foto%C4%9Frafla-objektiflere-yans%C4%B1d%C4%B1/ar-AA2kkNVP"
+   },
+   {
+    "kategori": "Yaşam",
+    "baslik": "İsmet İnönü Vefatının 53. Yıl Dönümünde Anıldı",
+    "ozet": "Türkiye Cumhuriyeti'nin 2. Cumhurbaşkanı İsmet İnönü, vefatının 53. yıl dönümünde Malatya'daki İnönü Anıtı önünde düzenlenen törenle anıldı.",
+    "kaynak": "İHA on MSN",
+    "zaman": "25 Aralık 09:37",
+    "url": "https://www.msn.com/tr-tr/haber/politika/%C4%B0smet-%C4%B0n%C3%B6n%C3%BC-vefat%C4%B1n%C4%B1n-53-y%C4%B1l-d%C3%B6n%C3%BCm%C3%BCnde-malatya-da-an%C4%B1ld%C4%B1/ar-AA2kk69U"
    },
    {
     "kategori": "Gündem",
     "baslik": "Fuhuş Operasyonunda 4 Şüpheli Gözaltına Alındı",
-    "ozet": "Emniyet ekiplerince düzenlenen fuhuş operasyonunda belirlenen adreslerde aramalar gerçekleştirilerek 4 şüpheli gözaltına alındı.",
+    "ozet": "Malatya'da fuhşa teşvik ve yer temini suçlamasıyla belirlenen adreslere düzenlenen operasyonda 4 şüpheli gözaltına alındı.",
     "kaynak": "Sözcü Gazetesi",
     "zaman": "24 Aralık 10:47",
     "url": "https://www.sozcu.com.tr/malatya-da-fuhus-operasyonu-4-supheli-gozaltinda-p393376"
    },
    {
-    "kategori": "Yaşam",
-    "baslik": "İkinci Cumhurbaşkanı İsmet İnönü Malatya'da Anıldı",
-    "ozet": "İsmet İnönü, vefatının 53'üncü yılında kent protokolünün katıldığı anıt önündeki çelenk sunma töreni ve konferansla anıldı.",
-    "kaynak": "Alparslan Diyarı Gazetesi",
-    "zaman": "24 Aralık 17:09",
-    "url": "https://www.alparslandiyari.com/haber/ikinci-cumhurbaskani-inonu-icin-malatya-da-toren-duzenlendi_87117/"
-   },
-   {
-    "kategori": "Gündem",
-    "baslik": "Türk Eğitim-Sen Heyetinden Vali Abdullah Erin'e Ziyaret",
-    "ozet": "Türk Eğitim-Sen şube yönetimi ve beraberindeki heyet, Malatya Valisi Abdullah Erin'i makamında ziyaret etti.",
-    "kaynak": "Malatya Sonsöz Haber",
-    "zaman": "24 Aralık 18:16",
-    "url": "https://malatyasonsoz.com.tr/haber/29394157/turk-egitim-senden-malatya-valisi-erine-ziyaret"
+    "kategori": "Ekonomi ve kent",
+    "baslik": "İkinci El Araç Satışlarında Yeni Düzenleme Yapıldı",
+    "ozet": "Ticaret Bakanlığı tarafından Malatya'nın da aralarında bulunduğu 81 ilde ikinci el araç alım satım işlemlerini kapsayan yeni kural ve düzenlemeler duyuruldu.",
+    "kaynak": "Busabah Malatya",
+    "zaman": "24 Aralık 22:59",
+    "url": "https://www.busabahmalatya.com/malatyada-ikinci-el-arac-satisinda-yeni-donem-basliyor-kurallar-degisti"
    }
   ],
-  "ipucu": "Emniyetteki şüpheli vefata ilişkin valilik tahkikatı resmi sürecin şeffaflığı açısından önem taşırken, deprem sonrası kentsel inşa süreci değerlendirmeleri Malatya'nın yeniden imarını doğrudan ilgilendiriyor.",
+  "ipucu": "Deprem sonrası geçici ticaret alanlarının tahliyesi kent ekonomisini doğrudan etkilerken, adli olaylar ve kamuoyuna yapılan açıklamalar şehirde yakından takip ediliyor.",
   "kaynaklar": []
  }
 }

@@ -2,16 +2,16 @@
  "tarih": "2026-12-25",
  "modul": "sismik",
  "kaynak": "zamanlanmis",
- "olusturma": "2026-12-25T11:32:59.072Z",
+ "olusturma": "2026-12-25T15:39:05.569Z",
  "veri": {
-  "baslik": "Küresel Deniz Sismiğinde Filo ve Piyasa Hareketliliği Sürerken Türkiye Sondaj Alanlarını Genişletiyor",
-  "giris": "Deniz sismiği sektöründe gemi satışları, yeni sözleşmeler ve hisse değerlendirmeleri öne çıkarken Akdeniz ve Karadeniz'deki sismik ve sondaj operasyonları hız kesmeden devam ediyor. Yurt içinde ise Ege Denizi ve Erzurum merkezli küçük ve orta ölçekli sarsıntılar kaydedildi.",
+  "baslik": "Sismik Sektörde Finansal Gelişmeler ve Türkiye'nin 2040 Enerji Vizyonu Öne Çıkıyor",
+  "giris": "Deniz sismiği sektöründe Viridien'in finansal görünümündeki revizyon ve Shearwater'ın filo düzenlemeleri dikkat çekerken, Türkiye Milli Enerji 2040 yol haritasını açıkladı. Ayrıca yurt içinde Van'ın Muradiye ilçesinde sismik hareketlilik kaydedildi.",
   "haberler": [
    {
-    "kategori": "Teknoloji",
+    "kategori": "Deniz sismiği",
     "onemli": true,
-    "baslik": "Viridien'in Yatırım Notu Düşürüldü",
-    "ozet": "AlphaValue/Baader Europe, petrol ve gaz sektörüne jeofizik hizmetleri ve ürünleri sağlayan önde gelen şirketlerden Viridien için tavsiyesini 'azalt' seviyesine indirdi.",
+    "baslik": "Viridien'in Hisse Tavsiyesi 'Azalt' Seviyesine Düşürüldü",
+    "ozet": "AlphaValue/Baader Europe, petrol ve gaz sektörüne jeofizik hizmetleri sunan Viridien'in yatırım tavsiyesini düşürerek 'Azalt' olarak güncelledi.",
     "kaynak": "MarketScreener",
     "zaman": "25 Aralık 03:27",
     "url": "https://www.marketscreener.com/news/alphavalue-baader-europe-downgrades-viridien-to-reduce-ce7959dbda8bff27"
@@ -19,36 +19,19 @@
    {
     "kategori": "Deniz sismiği",
     "onemli": true,
-    "baslik": "Türkiye Sondaj ve Enerji Arama Ağını Büyütüyor",
-    "ozet": "Karadeniz'de 65 sondaj gerçekleştiren Türkiye, arama ve sondaj stratejisini Somali ve Pakistan'daki yeni enerji hamleleriyle genişletiyor.",
-    "kaynak": "Türkgün",
-    "zaman": "24 Aralık 14:15",
-    "url": "https://www.turkgun.com/ekonomi/sondaj-hamlesinde-yeni-donem-karadeniz-somali-pakistan-2027/429285"
+    "baslik": "Türkiye'nin 'Milli Enerji 2040' Yol Haritası Açıklandı",
+    "ozet": "Türkiye, petrol ve doğal gaz tedarik anlaşmaları ile yurt içi üretim kapasitesini artırma hedeflerini kapsayan Milli Enerji 2040 stratejisini kamuoyuna duyurdu.",
+    "kaynak": "Haberler.com",
+    "zaman": "25 Aralık 06:05",
+    "url": "https://www.haberler.com/ekonomi/turkiye-enerjide-arz-guvenligini-guclendirdi-milli-20560454-haberi/"
    },
    {
     "kategori": "Deniz sismiği",
-    "onemli": true,
-    "baslik": "Blok A2'de Sismik Araştırmalar Tamamlandı",
-    "ozet": "Yunanistan açıklarındaki Blok A2 sahasında hidrokarbon potansiyelini belirlemeye yönelik sismik araştırmaların tamamlandığı, operasyonların Mora Yarımadası'nın güneyine kaydırıldığı açıklandı.",
-    "kaynak": "Proto Thema",
-    "zaman": "23 Aralık 08:36",
-    "url": "https://en.protothema.gr/2026/12/23/papastavrou-seismic-surveys-completed-in-block-a2-operations-now-moving-south-of-the-peloponnese/"
-   },
-   {
-    "kategori": "Deniz sismiği",
-    "baslik": "Shearwater İki Sismik Gemisini Sektör Dışına Sattı",
-    "ozet": "Oslo merkezli Shearwater Geoservices, atıl durumda bekletilen iki sismik araştırma gemisini uzmanlık sektörü dışında kullanılmak üzere elden çıkarma konusunda anlaşmaya vardı.",
+    "baslik": "Shearwater İki Sismik Araştırma Gemisini Sektör Dışına Satıyor",
+    "ozet": "Bergen merkezli Shearwater Geoservices, kızakta bekletilen iki sismik sörvey gemisini sismik sektörü dışında çalıştırılmak üzere satmak için anlaşma sağladı.",
     "kaynak": "TradeWinds",
     "zaman": "24 Aralık 02:24",
     "url": "https://www.tradewindsnews.com/offshore/rasmussen-backed-shearwater-sells-laid-up-ships-out-of-the-seismic-sector/2-1-2093281"
-   },
-   {
-    "kategori": "Deniz sismiği",
-    "baslik": "SeaBird'den Fulmar Explorer İçin 12 Aylık Yeni Sözleşme",
-    "ozet": "Norveçli sismik araştırma hizmetleri sağlayıcısı SeaBird Exploration, 2009 yapımı Fulmar Explorer gemisi için 12 aylık bir sözleşme taahhüdü sağladı.",
-    "kaynak": "MarineLink",
-    "zaman": "22 Aralık 01:14",
-    "url": "https://www.marinelink.com/news/seabird-lines-new-seismic-campaign-fulmar-545271"
    },
    {
     "kategori": "Depremler",
@@ -59,7 +42,7 @@
     "url": "https://deprem.afad.gov.tr/last-earthquakes"
    }
   ],
-  "ipucu": "Sismik gemi filosunun optimizasyonu ve Doğu Akdeniz ile Karadeniz'deki araştırma-sondaj adımları, hidrokarbon arama haritasını ve deniz jeofiziği pazar dengelerini doğrudan şekillendirmektedir.",
+  "ipucu": "Sismik arama şirketlerinin filo ve finansal yapılandırmaları sektörün ekonomik durumunu yansıtırken, Türkiye'nin açık deniz ve yurt içi enerji üretim stratejileri arama faaliyetlerinin yönünü belirliyor.",
   "kaynaklar": [],
   "gorsel": {
    "aciklama": "Son 3 günde dünyada M6 ve üzeri, Türkiye çevresinde M4 ve üzeri depremler (USGS, AFAD)",
