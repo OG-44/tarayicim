@@ -2,64 +2,55 @@
  "tarih": "2026-12-25",
  "modul": "malatya",
  "kaynak": "zamanlanmis",
- "olusturma": "2026-12-24T21:54:34.894Z",
+ "olusturma": "2026-12-25T01:35:12.454Z",
  "veri": {
-  "baslik": "Malatya'da Güncel Gelişmeler: Operasyonlar, Altyapı Çalışmaları ve Ziyaretler",
-  "giris": "Malatya genelinde güvenlik güçlerinin operasyonları sürerken, yerel yönetimler altyapı ve çevre düzenlemelerine devam ediyor. Kentteki resmi kurumlar ve yöneticiler saha çalışmalarına ağırlık veriyor.",
+  "baslik": "Malatya Günlük Haber Bülteni - 25 Aralık 2026",
+  "giris": "Bugün Malatya genelinde gerçekleştirilen operasyonlar, yerel hizmetler ve kurumsal gelişmeler ön plana çıkmaktadır. Şehirdeki güncel olaylara dair özet bilgiler bültenimizde yer almaktadır.",
   "haberler": [
    {
     "kategori": "Gündem",
     "onemli": true,
-    "baslik": "Malatya'da Fuhuş Operasyonu: 4 Gözaltı",
-    "ozet": "Malatya'da fuhşa teşvik, aracılık ve yer temini yaptıkları iddiasıyla düzenlenen operasyonda 4 şüpheli gözaltına alındı. Operasyon kapsamında çeşitli dijital materyaller ele geçirildi.",
-    "kaynak": "Sözcü Gazetesi",
-    "zaman": "24 Aralık 10:47",
-    "url": "https://www.sozcu.com.tr/malatya-da-fuhus-operasyonu-4-supheli-gozaltinda-p393376"
+    "baslik": "Malatya'da Fuhuş Operasyonu: 4 Şüpheli Gözaltında",
+    "ozet": "Malatya'da fuhşa teşvik, aracılık ve yer temini suçlarına yönelik düzenlenen operasyonda 4 şüpheli gözaltına alındı, mağdur durumdaki 6 kişi kurtarıldı.",
+    "kaynak": "Milliyet on MSN",
+    "zaman": "24 Aralık 12:01",
+    "url": "https://www.msn.com/tr-tr/haber/gundem/malatya-da-fuhu%C5%9F-operasyonu-6-kad%C4%B1n-kurtar%C4%B1ld%C4%B1-4-%C5%9F%C3%BCpheli-g%C3%B6zalt%C4%B1nda/ar-AA2kgG6R"
    },
    {
     "kategori": "Ekonomi ve kent",
     "onemli": true,
-    "baslik": "Yeşil Alanlar Belediyenin Fidanlarıyla Yenileniyor",
-    "ozet": "Malatya Büyükşehir Belediyesi, deprem sonrası yıpranan parkları ve caddeleri kendi tesislerinde yetiştirdiği fidanlarla yeşillendiriyor. Çalışmalar kapsamında orta refüj ve kavşaklarda dikimler gerçekleştiriliyor.",
-    "kaynak": "Alparslan Diyarı Gazetesi",
-    "zaman": "23 Aralık 11:52",
-    "url": "https://www.alparslandiyari.com/haber/malatya-da-yesil-alanlar-belediye-fidanlariyla-yenileniyor_86878/"
-   },
-   {
-    "kategori": "Hava ve hizmetler",
-    "baslik": "Yedi İlçede Planlı Elektrik Kesintisi",
-    "ozet": "Bakım ve işletme çalışmaları nedeniyle Malatya'nın 7 ilçesinde 96 mahallede planlı elektrik kesintileri uygulandı. Kesintilerin bazı bölgelerde 8 saate kadar sürdüğü bildirildi.",
-    "kaynak": "Malatya Güncel",
-    "zaman": "23 Aralık 07:13",
-    "url": "https://www.malatyaguncel.com/malatya-nin-7-ilcesinde-96-mahalleyi-kapsayan-elek-3130068h.htm"
-   },
-   {
-    "kategori": "Ekonomi ve kent",
-    "baslik": "Büyükşehir Belediyesi İş Yeri Hekimi Hizmeti Alacak",
-    "ozet": "Malatya Büyükşehir Belediyesi, personelin sağlık ve güvenliğini sağlamak amacıyla 12 ay süreyle iş yeri hekimi hizmeti alımı için ihale düzenleyecek. Alımın yeni yılın ilk günlerinde gerçekleştirilmesi planlanıyor.",
-    "kaynak": "Malatya Sonsöz Haber",
-    "zaman": "23 Aralık 12:08",
-    "url": "https://malatyasonsoz.com.tr/haber/29387002/malatya-buyuksehir-belediyesi-doktor-alacak"
-   },
-   {
-    "kategori": "Gündem",
-    "onemli": true,
-    "baslik": "Vali Erin Hastane Hastalarını Ziyaret Etti",
-    "ozet": "Malatya Valisi Abdullah Erin, Battalgazi Devlet Hastanesi'ni ziyaret ederek tedavi gören hastalar ve yakınlarıyla bir araya geldi. Ziyarette hastaların sağlık durumu hakkında bilgi alındı.",
-    "kaynak": "Malatya Sonsöz Haber",
-    "zaman": "24 Aralık 16:32",
-    "url": "https://malatyasonsoz.com.tr/haber/29393888/malatya-valisi-erin-sahada"
-   },
-   {
-    "kategori": "Yaşam",
-    "baslik": "Hekimhan TOKİ Konutları Kura Sonuçları Belirlendi",
-    "ozet": "TOKİ'nin Sosyal Konut Projesi kapsamında Malatya Hekimhan Fatih Mahallesi'nde inşa edilen 104 konut için hak sahibi belirleme kurası gerçekleştirildi.",
+    "baslik": "TOKİ Hekimhan Kura Sonuçları Açıklandı",
+    "ozet": "TOKİ'nin sosyal konut projesi kapsamında Malatya Hekimhan'da inşa edilen 104 konut için hak sahipleri belirleme kurası gerçekleştirildi.",
     "kaynak": "Milli Gazete",
     "zaman": "24 Aralık 11:48",
     "url": "https://www.milligazete.com.tr/toki-malatya-hekimhan-kura-sonuclari-2026-104-konut-isim-listesi-nereden-sorgulanir-sozlesmeler-ne-zaman"
+   },
+   {
+    "kategori": "Hava ve hizmetler",
+    "baslik": "Kadınlara Yönelik Ücretsiz Meslek Eğitimleri",
+    "ozet": "Malatya Büyükşehir Belediyesi tarafından kadınların ekonomik bağımsızlık kazanması amacıyla kuaförlük ve makyaj kursları verilmeye başlandı.",
+    "kaynak": "ajansturkhaber.com",
+    "zaman": "23 Aralık 09:03",
+    "url": "https://www.ajansturkhaber.com/haber/malatya-buyuksehir-belediyesi-kadinlara-ucretsiz-meslek-egitimleri-sunuyor-437277"
+   },
+   {
+    "kategori": "Gündem",
+    "baslik": "Türk Eğitim-Sen'den Vali Erin'e Ziyaret",
+    "ozet": "Türk Eğitim-Sen Malatya Şube Başkanı ve beraberindeki heyet, Malatya Valisi Abdullah Erin'i makamında ziyaret etti.",
+    "kaynak": "Malatya Sonsöz Haber",
+    "zaman": "24 Aralık 18:16",
+    "url": "https://malatyasonsoz.com.tr/haber/29394157/turk-egitim-senden-malatya-valisi-erine-ziyaret"
+   },
+   {
+    "kategori": "Yaşam",
+    "baslik": "Yeşilyurt'ta Trafik Kuralı İhlaline Cezai İşlem",
+    "ozet": "Malatya'nın Yeşilyurt ilçesinde akrobatik hareketlerle motosiklet kullanan ve ehliyeti daha önceden iptal edilen sürücüye idari para cezası uygulanarak motosiklet trafikten men edildi.",
+    "kaynak": "Haberler.com on MSN",
+    "zaman": "24 Aralık 15:08",
+    "url": "https://www.msn.com/tr-tr/haber/other/malatya-da-ehliyeti-iptal-edilen-s%C3%BCr%C3%BCc%C3%BCye-ceza-kesildi-motosiklet-60-g%C3%BCn-men-edildi/vi-AA2khVn9"
    }
   ],
-  "ipucu": "Bu gelişmeler, Malatya'daki güvenlik operasyonları, kamusal hizmetler ve altyapı çalışmalarının şehir genelindeki durumunu yansıtmaktadır.",
+  "ipucu": "Bu gelişmeler, şehirdeki güvenlik denetimleri, sosyal konut projeleri ve belediye hizmetlerinin vatandaşlara duyurulması açısından önem taşımaktadır.",
   "kaynaklar": []
  }
 }

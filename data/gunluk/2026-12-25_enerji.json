@@ -2,41 +2,41 @@
  "tarih": "2026-12-25",
  "modul": "enerji",
  "kaynak": "zamanlanmis",
- "olusturma": "2026-12-24T21:54:15.203Z",
+ "olusturma": "2026-12-25T01:34:52.960Z",
  "veri": {
-  "baslik": "Küresel Enerji Piyasalarında Düşüş Eğilimi: Petrol 90 Doların Altına İndi",
-  "giris": "ABD Başkanı Donald Trump'ın açıklamaları ve azalan jeopolitik endişeler petrol fiyatlarını aşağı çekerken, Avrupa'da doğal gaz fiyatları 4 ayın en düşük seviyelerine geriledi. Türkiye'de ise akaryakıt fiyatlarında zamlar pompaya yansımaya devam ediyor.",
+  "baslik": "Enerji Piyasalarında Gözler Altyapı Yatırımlarında ve Fiyat Düşüşlerinde",
+  "giris": "Cumhurbaşkanlığı'nın enerji iletim altyapısını hızlandırma genelgesi Resmi Gazete'de yayımlanırken, küresel piyasalarda Brent petrol ve Avrupa doğal gaz fiyatları geriledi. Türkiye'nin yenilenebilir enerji kurulu gücü ise kasım sonu itibarıyla büyümesini sürdürdü.",
   "haberler": [
+   {
+    "kategori": "Türkiye",
+    "onemli": true,
+    "baslik": "Enerji Yatırımları İçin Cumhurbaşkanlığı Genelgesi Yayımlandı",
+    "ozet": "Elektrik ve doğal gaz iletim altyapısına yönelik yatırımların hızlandırılması amacıyla hazırlanan Cumhurbaşkanlığı Genelgesi Resmi Gazete'de yayımlanarak kamu kurumlarına TEİAŞ ve BOTAŞ talimatı verildi.",
+    "kaynak": "CNBC-e",
+    "zaman": "24 Aralık 07:04",
+    "url": "https://www.cnbce.com/enerji/enerji-yatirimlari-icin-cumhurbaskanligi-genelgesi-yayimlandi-kamu-kurumlarina-teias-ve-botas-talimati-h44809"
+   },
    {
     "kategori": "Petrol",
     "onemli": true,
-    "baslik": "Brent petrol 90 doların altına geriledi",
-    "ozet": "ABD Başkanı Donald Trump'ın İran'a ilişkin açıklamaları ve ABD ham petrol stoklarındaki görünümün etkisiyle Brent petrolün varili 89,51 dolara geriledi.",
-    "kaynak": "forbes",
-    "zaman": "24 Aralık 05:47",
-    "url": "https://www.forbes.com.tr/haberler/brent-petrol-90-dolarin-altina-indi-trump-in-iran-aciklamasi-ve-abd-stoklari-fiyatlari-baskiliyor"
+    "baslik": "Brent Petrol ABD Başkanı Trump'ın Açıklamalarıyla Geriledi",
+    "ozet": "ABD Başkanı Donald Trump'ın İran'a ilişkin açıklamalarının ardından petrolde fiyatlar düşüşe geçerken, yeni bir askeri gerilim endişesinin hafiflemesi piyasaları rahatlattı.",
+    "kaynak": "Ekonomim.com",
+    "zaman": "24 Aralık 03:17",
+    "url": "https://www.ekonomim.com/sektorler/enerji/brent-petrol-trumpin-aciklamasiyla-geriledi-fiyatlari-dusuren-iran-mesaji-haberi-939495"
    },
    {
     "kategori": "Doğal gaz ve LNG",
     "onemli": true,
-    "baslik": "Avrupa'da doğal gaz fiyatları 4 ayın en düşük seviyesinde",
-    "ozet": "Avrupa'da doğal gaz fiyatı TTF'de 66,03 avroya inerek 4 ayın en düşüğünü gördü; bu düşüşte ABD'den artan LNG arzı ve mevsim normalleri üzerindeki sıcaklık beklentisi etkili oldu.",
+    "baslik": "Avrupa'da Doğal Gaz Fiyatları 4 Ayın En Düşük Seviyesinde",
+    "ozet": "Avrupa'da doğal gaz fiyatları, ABD'den artan LNG arzı ve mevsim normalleri üzerindeki sıcaklık beklentileriyle TTF'de 66,03 avroya gerileyerek 4 ayın dibini gördü.",
     "kaynak": "Son Dakika",
     "zaman": "24 Aralık 06:51",
     "url": "https://www.sondakika.com/ekonomi/haber-avrupa-da-dogal-gaz-fiyati-ttf-de-66-03-avroya-20557062/"
    },
    {
-    "kategori": "Türkiye",
-    "onemli": true,
-    "baslik": "Akaryakıta yeni zam: Benzinin litresine artış geldi",
-    "ozet": "Motorine gelen zammın ardından gece yarısı itibarıyla yürürlüğe giren yeni tarifeyle benzinin litresine de 2 lira 40 kuruşluk zam yapıldı.",
-    "kaynak": "KARAR",
-    "zaman": "24 Aralık 05:10",
-    "url": "https://www.karar.com/ekonomi-haberleri/akaryakita-yeni-zam-geldi-iste-benzin-ve-motorinde-son-fiyatlar-2092268"
-   },
-   {
     "kategori": "Yenilenebilir",
-    "baslik": "Türkiye'nin rüzgar ve güneş enerjisi gücü 45 bin megavatı aştı",
+    "baslik": "Türkiye'nin Rüzgar ve Güneş Enerjisi Gücü 45 Bin Megavatı Aştı",
     "ozet": "Türkiye'nin rüzgar ve güneş enerjisindeki toplam kurulu gücü kasım ayı sonu itibarıyla 45 bin 611 megavata yükseldi.",
     "kaynak": "CNN TÜRK",
     "zaman": "23 Aralık 09:42",
@@ -44,26 +44,34 @@
    },
    {
     "kategori": "Elektrik",
-    "baslik": "EPDK'dan 2027 yılı elektrik piyasası ve mahsuplaşma düzenlemesi",
-    "ozet": "EPDK, 2027 yılı için lisanslı elektrik üreticilerinin satış oranını yüzde 50 olarak belirlerken lisanssız üretim tesislerinde mahsuplaşma kurallarını güncelledi.",
+    "baslik": "EPDK 2027 Yılı Elektrik Piyasası Düzenlemelerini Belirledi",
+    "ozet": "EPDK, 2027 yılı için lisanslı elektrik üreticilerinin satış oranını yüzde 50 olarak belirlerken, lisanssız üretim tesislerindeki mahsuplaşma kurallarını da güncelledi.",
     "kaynak": "Haberizlenim",
     "zaman": "23 Aralık 06:05",
     "url": "https://www.haberizlenim.com/epdk-2027-yili-elektrik-piyasasi-duzenlemelerini-ve-yeni-mahsuplasma-kurallarini-belirledi/203469/"
    },
    {
     "kategori": "Yenilenebilir",
-    "baslik": "Silivri RES'te yeni türbin devreye alındı",
-    "ozet": "Eksim Enerji, İstanbul Silivri Rüzgar Enerjisi Santrali'nde kurduğu 7 megavatlık yeni türbinle toplam kurulu gücünü 115 megavata çıkardı.",
+    "baslik": "Silivri RES'te Yeni Türbin Devreye Alındı",
+    "ozet": "Eksim Enerji, İstanbul Silivri Rüzgar Enerjisi Santrali'nde devreye aldığı 7 megavatlık yeni türbinle toplam kurulu gücünü 115 megavata taşıdı.",
     "kaynak": "analizgazetesi.com.tr",
     "zaman": "23 Aralık 05:45",
     "url": "https://www.analizgazetesi.com.tr/haber/eksim-enerji-silivri-reste-7-megavatlik-yeni-turbini-devreye-aldi-4467/"
+   },
+   {
+    "kategori": "Türkiye",
+    "baslik": "Akaryakıt Fiyatlarında Benzin ve Motorin Zammı",
+    "ozet": "Motorine gelen zammın ardından gece yarısı yürürlüğe giren artışla birlikte benzinin litre fiyatı da değişti.",
+    "kaynak": "KARAR",
+    "zaman": "24 Aralık 05:10",
+    "url": "https://www.karar.com/ekonomi-haberleri/akaryakita-yeni-zam-geldi-iste-benzin-ve-motorinde-son-fiyatlar-2092268"
    }
   ],
-  "ipucu": "Petrol ve doğal gaz fiyatlarındaki gerileme küresel enflasyon baskılarını hafifletirken, Türkiye'deki akaryakıt zamları ve EPDK'nın yeni elektrik düzenlemeleri iç piyasada hareketliliği sürdürüyor.",
+  "ipucu": "Cumhurbaşkanlığı genelgesiyle iletim yatırımlarının hızlandırılması Türkiye'nin arz güvenliği açısından kritik önem taşırken, küresel ölçekte petrol ve doğal gaz fiyatlarındaki gerileme enflasyon baskılarını hafifletici bir etki yaratıyor.",
   "kaynaklar": [],
   "gorsel": {
    "aciklama": "Haberlerde geçen güncel enerji göstergeleri",
-   "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 328' font-family='Segoe UI, Arial, sans-serif'><rect width='800' height='328' fill='#ffffff'/><rect width='800' height='8' fill='#c25e00'/><text x='30' y='48' font-size='22' font-weight='700' fill='#1d2b3a'>Günün enerji göstergeleri</text><rect x='30' y='72' width='360' height='108' rx='12' fill='#f6f4f1' stroke='#e2dcd3'/><text x='48' y='100' font-size='15' fill='#5a6470'>Brent petrol</text><text x='48' y='136' font-size='26' font-weight='700' fill='#c25e00'>89,51 $/varil</text><text x='48' y='164' font-size='13' fill='#5a6470'>Güncel varil fiyatı</text><rect x='410' y='72' width='360' height='108' rx='12' fill='#f6f4f1' stroke='#e2dcd3'/><text x='428' y='100' font-size='15' fill='#5a6470'>WTI ham petrol</text><text x='428' y='136' font-size='26' font-weight='700' fill='#c25e00'>80,59 $/varil</text><text x='428' y='164' font-size='13' fill='#5a6470'>Batı Teksas türü petrol fiyatı</text><rect x='30' y='196' width='360' height='108' rx='12' fill='#f6f4f1' stroke='#e2dcd3'/><text x='48' y='224' font-size='15' fill='#5a6470'>Avrupa doğal gaz (TTF)</text><text x='48' y='260' font-size='26' font-weight='700' fill='#c25e00'>66,03 avro</text><text x='48' y='288' font-size='13' fill='#5a6470'>Aralık vadeli kontrat fiyatı</text><rect x='410' y='196' width='360' height='108' rx='12' fill='#f6f4f1' stroke='#e2dcd3'/><text x='428' y='224' font-size='15' fill='#5a6470'>Türkiye rüzgar ve güneş gücü</text><text x='428' y='260' font-size='26' font-weight='700' fill='#c25e00'>45.611 MW</text><text x='428' y='288' font-size='13' fill='#5a6470'>Kasım sonu itibarıyla toplam kurulu güç</text></svg>"
+   "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 328' font-family='Segoe UI, Arial, sans-serif'><rect width='800' height='328' fill='#ffffff'/><rect width='800' height='8' fill='#c25e00'/><text x='30' y='48' font-size='22' font-weight='700' fill='#1d2b3a'>Günün enerji göstergeleri</text><rect x='30' y='72' width='360' height='108' rx='12' fill='#f6f4f1' stroke='#e2dcd3'/><text x='48' y='100' font-size='15' fill='#5a6470'>Brent petrol</text><text x='48' y='136' font-size='26' font-weight='700' fill='#c25e00'>90,65 $/varil</text><text x='48' y='164' font-size='13' fill='#5a6470'>Günlük kapanış seviyesi</text><rect x='410' y='72' width='360' height='108' rx='12' fill='#f6f4f1' stroke='#e2dcd3'/><text x='428' y='100' font-size='15' fill='#5a6470'>Avrupa doğal gaz (TTF)</text><text x='428' y='136' font-size='26' font-weight='700' fill='#c25e00'>66,03 avro</text><text x='428' y='164' font-size='13' fill='#5a6470'>Aralık vadeli kontratlarda 4 ayın en düşüğü</text><rect x='30' y='196' width='360' height='108' rx='12' fill='#f6f4f1' stroke='#e2dcd3'/><text x='48' y='224' font-size='15' fill='#5a6470'>Türkiye rüzgar ve güneş gücü</text><text x='48' y='260' font-size='26' font-weight='700' fill='#c25e00'>45.611 MW</text><text x='48' y='288' font-size='13' fill='#5a6470'>Kasım sonu itibarıyla toplam kurulu güç</text></svg>"
   }
  }
 }

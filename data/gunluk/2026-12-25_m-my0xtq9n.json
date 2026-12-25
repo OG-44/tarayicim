@@ -2,54 +2,72 @@
  "tarih": "2026-12-25",
  "modul": "m-my0xtq9n",
  "kaynak": "zamanlanmis",
- "olusturma": "2026-12-24T21:54:42.720Z",
+ "olusturma": "2026-12-25T01:35:20.267Z",
  "veri": {
-  "baslik": "Pakistan'daki Cenaze Törenine Kanlı İntihar Saldırısı",
-  "giris": "Pakistan'da bir cenaze namazı sırasında düzenlenen intihar saldırısında çok sayıda kişi hayatını kaybetti ve yaralandı. Uluslararası kamuoyu ve Türkiye saldırıyı kınadı.",
+  "baslik": "25 Aralık 2026 Terör ve Güvenlik Bülteni",
+  "giris": "Pakistan'daki cenaze törenine düzenlenen intihar saldırısı uluslararası tepki çekerken, Kuveyt'te DEAŞ'ın planladığı bir terör eylemi engellendi. Güvenlik güçleri küresel çapta teyakkuz halini sürdürüyor.",
   "haberler": [
    {
-    "kategori": "Son Dakika",
+    "kategori": "Dünya",
     "onemli": true,
-    "baslik": "Pakistan'daki Cenaze Törenine İntihar Saldırısı: 27 Ölü",
-    "ozet": "Pakistan'ın Hayber Pahtunhva eyaletinde cenaze törenine düzenlenen intihar saldırısında 27 kişi yaşamını yitirdi, 37 kişi yaralandı. Türkiye saldırıya sert tepki gösterdi.",
-    "kaynak": "A Haber",
-    "zaman": "24 Aralık 16:15",
-    "url": "https://www.ahaber.com.tr/dunya/2026/12/24/pakistanda-cenaze-torenine-kanli-saldiri-27-olu-37-yarali-turkiyeden-sert-tepki"
+    "baslik": "Pakistan'daki Cenaze Törenine İntihar Saldırısı",
+    "ozet": "Pakistan'ın Hayber Pahtunhva eyaletinde bir cenaze töreni sırasında düzenlenen intihar saldırısında 13 kişi yaşamını yitirdi, çok sayıda kişi yaralandı.",
+    "kaynak": "Hürriyet on MSN",
+    "zaman": "24 Aralık 06:10",
+    "url": "https://www.msn.com/tr-tr/haber/dunya/cenaze-t%C3%B6renine-intihar-sald%C4%B1r%C4%B1s%C4%B1-13-%C3%B6l%C3%BC-%C3%A7ok-say%C4%B1da-yaral%C4%B1/ar-AA2kfFSx"
    },
    {
-    "kategori": "Dünya",
-    "baslik": "Kuveyt'ten DAEŞ Operasyonu",
-    "ozet": "Kuveyt güvenlik güçleri, dini toplanma yerlerini hedef almayı amaçlayan bir DAEŞ terör komplosunu engellediğini açıkladı.",
+    "kategori": "Güvenlik",
+    "onemli": true,
+    "baslik": "Kuveyt'te DEAŞ'ın Terör Planı Engellendi",
+    "ozet": "Kuveyt güvenlik güçleri, dini toplanmalara yönelik saldırı hazırlığında olan DEAŞ bağlantılı bir terör planını başarılı bir operasyonla bertaraf etti.",
     "kaynak": "TRT World",
     "zaman": "23 Aralık 11:31",
     "url": "https://www.trtworld.com/article/7b312170785f"
    },
    {
     "kategori": "Dünya",
-    "baslik": "Hindistan Başbakanı Modi'den Pilotu Övgü",
-    "ozet": "Hindistan Başbakanı Narendra Modi, bir uçakta saldırganı etkisiz hale getirerek olası bir terör eylemini önleyen flydubai pilotunu cesaretinden dolayı kutladı.",
+    "onemli": true,
+    "baslik": "Hindistan Başbakanı Modi'den Pilotlara Övgü",
+    "ozet": "Hindistan Başbakanı Modi, uçakta saldırı girişimini engelleme başarısı gösteren flydubai pilotuyla bir araya gelerek cesaretini övdü.",
     "kaynak": "The Times of Israel on MSN",
     "zaman": "24 Aralık 11:39",
     "url": "https://www.msn.com/en-us/news/other/indian-pm-modi-meets-hero-flydubai-pilot-who-thwarted-terror-attack/ar-AA2khCXA"
    },
    {
+    "kategori": "Son Dakika",
+    "baslik": "Türkiye'den Pakistan'daki Saldırıya Kınama",
+    "ozet": "Türkiye Dışişleri Bakanlığı, Pakistan'daki cenaze namazına yönelik terör saldırısını en güçlü biçimde kınayarak taziye mesajı yayımladı.",
+    "kaynak": "Yeni Şafak",
+    "zaman": "24 Aralık 17:44",
+    "url": "https://www.yenisafak.com/gundem/pakistanda-cenaze-namazina-teror-saldirisi-turkiyeden-kinama-ve-taziye-mesaji-4885837"
+   },
+   {
     "kategori": "Güvenlik",
-    "baslik": "Milwaukee İslam Merkezine Hedefli Saldırı",
-    "ozet": "Milwaukee'deki bir İslam merkezine düzenlenen hedefli saldırıda 1 kişi hayatını kaybetti, 1 kişi yaralandı.",
-    "kaynak": "ABC News - Breaking News, Latest News and Videos",
-    "zaman": "24 Aralık 11:52",
-    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRm9MSXhoQlNLRXdkYjBuYVhrMW04SU5MNVZmWTR0WjlIbGoxSzA1Z2Z3V3NDY2lqaDRhamplTU1NaXlyUXRnb0dhWGYwcmxHcjlfNGozMmdfNjJQeGtveHZVUDJqamJuVmRVM2ZxaVNicHZ3ZzJIdnpRSUxJUG4tZExVa3huekFFb2ZVYWxFOElZY1ZNbldR0gGcAUFVX3lxTE1LVkUtWHFVZTNsVzBJblc4ZWsyTjVlUVU3NF8zN3NiSG93cjRMUXNWejZtZnVwdVNhcGJRQk9LS3d2bVVTRUNRMTRBYjFsWWJIbmRkbmVGdmtWN3J3MjRwZmRoNHAxM3I2Yk9jZGNkYmFYazBKRU5lNmhTZDllZFZGMXBwa25meU5RR3d3NjRWYV9fTzVpSzRhaWtCVg?oc=5"
+    "baslik": "Kars'ta Silahlı Saldırı Sonucu Cinayet",
+    "ozet": "Kars'ta evinin önünde aracının buzlarını temizleyen 57 yaşındaki Alattin Y., uğradığı silahlı saldırı sonucu hayatını kaybetti.",
+    "kaynak": "Hürriyet",
+    "zaman": "23 Aralık 10:43",
+    "url": "https://www.hurriyet.com.tr/gundem/karsta-evinin-onunde-silahli-saldirida-hayatini-kaybetti-43424387"
+   },
+   {
+    "kategori": "Son Dakika",
+    "baslik": "Kahvehane Saldırısı Davasında Karar",
+    "ozet": "İstanbul Güngören'de 2 kişinin hayatını kaybettiği ve 4 kişinin yaralandığı silahlı saldırıya ilişkin davada mahkeme kararını açıkladı.",
+    "kaynak": "Son Dakika",
+    "zaman": "23 Aralık 06:27",
+    "url": "https://www.sondakika.com/haber/haber-ultraslan-tribun-liderinin-kahvehanesine-silahli-20553180/"
    },
    {
     "kategori": "Dünya",
-    "baslik": "Sinagoga Kamyonla Saldırı Soruşturması",
-    "ozet": "FBI, bir sinagoga kamyonla yapılan ramming eylemini Yahudi toplumuna yönelik hedefli bir şiddet eylemi olarak soruşturuyor.",
-    "kaynak": "ABC News - Breaking News, Latest News and Videos",
-    "zaman": "24 Aralık 09:34",
-    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNQkpqMDdZY2dqR3JUVGVmSjAwYUwta3kxWjRYMnFzYXdlcE1lZHJabGtxaFg4UjdubTdBU1hhaXMyMUxJSkZqUkI2NGZIR1JDNnZwNUtRUlBWN29mZ0RWSEo5eUVicjM2d25rUTVyV2JSTFJtWWJ3SElVTjFOTkJKVWlSVDR6dS1NQmdhTlZ6TWNDUHBPeE1QOFNFSmhqeVBfOEp2dVZPdHF3cmtU0gGyAUFVX3lxTE51RTFRTUNMUEZHY2RBLWF0QzVvbk5Wa3Y4QnpLRHprUzlPQ3JUVThzNkRTLTdiSFhITEVqRTFmeHR2TFgxM0MzSHFhRDlJV1pwT0RUTUVXem1uTV9HWGVXaXhseHhTbnJ3UzZGMk13b2dOY2d0S2NibnJwOEkzc0NodnFidHFhVGlUemVPSGo2S1V6Tk1VbkN3Q0pTNTFmdDV6YmdGX1pxVGF6bjlvSlVnWFE?oc=5"
+    "baslik": "Singapur'da Otobüs Kazası Sonrası Açıklama",
+    "ozet": "Singapur'da otobüsün karıştığı zincirleme trafik kazasının ardından polisten yapılan açıklamada terör saldırısı olduğuna dair kanıt bulunmadığı bildirildi.",
+    "kaynak": "Mothership.SG",
+    "zaman": "23 Aralık 17:04",
+    "url": "https://mothership.sg/2026/12/bus-rams-into-multiple-cars-on-cte-police-say-no-evidence-of-terror-attack-detain-driver/"
    }
   ],
-  "ipucu": "Pakistan'daki büyük çaplı intihar saldırısı ve Kuveyt'teki önlenen terör komplosu, bölgesel güvenlik risklerinin devam ettiğini göstermektedir.",
+  "ipucu": "Pakistan'daki intihar saldırısı bölgesel güvenlik risklerini artırırken, Kuveyt'te önlenen DEAŞ planı terör örgütlerinin ibadet yerlerine ve topluluklara yönelik tehditlerinin devam ettiğini gösteriyor.",
   "kaynaklar": []
  }
 }

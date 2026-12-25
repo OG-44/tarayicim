@@ -2,16 +2,16 @@
  "tarih": "2026-12-25",
  "modul": "gundem",
  "kaynak": "zamanlanmis",
- "olusturma": "2026-12-24T21:53:41.658Z",
+ "olusturma": "2026-12-25T01:34:43.079Z",
  "veri": {
-  "baslik": "25 Aralık 2026 Gündem Bülteni: Türkiye ve Dünyadan Öne Çıkan Gelişmeler",
-  "giris": "Bugün savunma sanayiindeki tarihi ilk uçuşlar, dış politikadaki kritik adımlar ve ekonomi alanındaki gelişmeler gündemin merkezinde yer alıyor. Küresel çapta ise diplomasi trafiği ve güvenlik başlıkları öne çıkıyor.",
+  "baslik": "25 Aralık 2026 Gündem Bülteni: Savunma, Ekonomi ve Güncel Gelişmeler Öne Çıkıyor",
+  "giris": "Türkiye ve dünyadan son 24 saatin öne çıkan siyaset, ekonomi, teknoloji ve spor gelişmeleri. Gündemin en mühim başlıkları sizlerle.",
   "haberler": [
    {
     "kategori": "Türkiye",
     "onemli": true,
-    "baslik": "Milli Muharip Uçak KAAN ilk uçuşunu gerçekleştirdi",
-    "ozet": "Gök Vatan'daki milli gurur KAAN 1, ilk uçuşunu başarıyla tamamladı. Bu gelişme Türkiye'nin havacılık ve savunma teknolojilerinde kaydettiği tarihi bir adım olarak kayda geçti.",
+    "baslik": "Milli Muharip Uçak KAAN İlk Uçuşunu Gerçekleştirdi",
+    "ozet": "Gök Vatan'ın milli gururu KAAN 1, ilk uçuşunu başarıyla tamamladı. Bu gelişme Türkiye'nin havacılık ve savunma sanayiinde tarihi bir adım olarak kaydedildi.",
     "kaynak": "TRT Haber",
     "zaman": "24 Aralık 17:16",
     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQeUVOSUFjam1hbVpkNFNqdldTYlpQcVhWSTVxSTE2YkIzNVZLbXVBVGw3UU83X1pYaDBMbEoxcEhQN01jMDNZSTFIOUlTZ2hyMVplUm5oUzNTV1hRek5oQ3hJNTVFTjB5Y3ZIQW1DNkxvb0FrOEM4Q2ExU0VLLXhMWDNfakxNZ2pNLW1MNzdLTm5XbHJ4N3huaklETHhVYkpuSXd0XzBoUHNYMEVienpFTGJwMXpha3kyMUE?oc=5"
@@ -19,79 +19,63 @@
    {
     "kategori": "Türkiye",
     "onemli": true,
-    "baslik": "MSB'den S-400 açıklaması",
-    "ozet": "Milli Savunma Bakanlığı, S-400'lerin sahipliğinden çıkma sürecinin başlatıldığını açıkladı. Konuyla ilgili atılan bu adım dış politika ve savunma kulislerinde dikkat çekti.",
+    "baslik": "Milli Savunma Bakanlığı'ndan S-400 Açıklaması",
+    "ozet": "Milli Savunma Bakanlığı, S-400'lerin sahipliğinden çıkma sürecinin başlatıldığını duyurdu. Konuyla ilgili resmi adımlar atılmaya başlandı.",
     "kaynak": "Hürriyet",
     "zaman": "24 Aralık 11:59",
     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWEEyYTJCOE5xeG1UWEN0UFZsRDBVOUlTTFJSSHJfTDJsekFvN2lzNHFZbWdDazJlVEhUN2pEZGlaMDBrMmdtaWl4aS1lQW0yZktnT0ZHc0R4clV2Y3g4VFYtdUM1MnFmR1RwY0JZYm5tNkg5dm44dmZRZFJXR21oR0wtMXpGbXI5RUprY3prbFo3OU8tTjZhZzRwWGp3dWxEUjRqaGZ1WlctN2RGYnEyc2pUdmVkLUpk?oc=5"
    },
    {
-    "kategori": "Türkiye",
-    "baslik": "Kalkınma Yolu Projesi'nde imzalar atıldı",
-    "ozet": "Bölgesel ticareti ve ulaşım ağlarını güçlendirmesi beklenen Kalkınma Yolu Projesi için resmi imzalar atıldı. Proje, Türkiye'nin uluslararası koridorlardaki konumunu pekiştirmeyi hedefliyor.",
-    "kaynak": "NTV Haber",
-    "zaman": "24 Aralık 10:21",
-    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVWI3VzBRZ2NveERhUzRfTFpKbThTajdwRENFcHhqbnBQcnBlSVZEN3h5X29PcjdxLXFENjZCRXlQRkNCdnBuaEFaUEx5aEQyYm1UcW5rMWRPeHc2ZzFnUU1kTjhpVGM0M0M4Vi1HalhzdjF0OGxsZFVsbTlZYmdXWm9tQ2TSAYoBQVVfeXFMUERPRWl5M2VFYk1aMWR4RzEzbzZvaVRCQVNwd2c0TU9UYzhkMEp3SzhoSnZ2eTFvR1g1YmlMLVlKa2NWOFBOVk9OZVV5RzZKNWg4U1FDR3hNNE9tQklFbTdWbWZTOVFvODhqbFFkUTViNDBkUEViMVU1LUNVVHB1dzlvMi1Jb3p0T1lR?oc=5"
+    "kategori": "Ekonomi",
+    "onemli": true,
+    "baslik": "İkinci El Araç Satış Şartlarında Güncelleme",
+    "ozet": "İkinci el motorlu kara taşıtı ticaretinde uygulanan 6 aylık satış kısıtlaması 4 aya indirildi ve kilometre sınırı tamamen kaldırıldı. Yeni düzenleme piyasada hareketlilik beklenmesini sağlıyor.",
+    "kaynak": "Bloomberght",
+    "zaman": "25 Aralık 00:17",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPLTZXTHgxY2Z6ZmRnNGFlWDN5bnVHX1BTWjhZT05kV0I2TjNPOW1FSnByQm9oSUFTOXZZYVgwX2UxUHd6T1MydFJnRVNiYXd4TlpLNWQ3R3BKTmh1ZUpxRFREMVFia2w3WlFCOU9DVzcyWEdfeVp4TmVyN0lON1NuRlFWT2REcFVadWdlZFV2YWQxTDN4THNDbEFzV0dJbUY2clljQlJ6d284N0ZKR0pveGJ3cGg5Zw?oc=5"
    },
    {
     "kategori": "Ekonomi",
-    "baslik": "BDDK'dan kredi kartı limitlerine yeni düzenleme",
-    "ozet": "Bankacılık Düzenleme ve Denetleme Kurulu (BDDK), kredi kartı limitlerine yönelik yeni bir düzenlemeyi hayata geçirdi. Finans piyasalarını ilgilendiren kararın detayları yatırımcılar ve kullanıcılar tarafından takip ediliyor.",
-    "kaynak": "Bloomberght",
-    "zaman": "24 Aralık 21:59",
-    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbDFGZG9GTDVkUUZHSjlTZ2o1ZW1FQjVSWTd0SUpZX2RJVG1tYmZTMllmbzFoeFdVU1htWXJsNWRvcUZGMUZjM2pabHU0a2VLMURjRUl4VDZhWEhManZ1NzEwUkJqdE5RYUpBUTVvTGZzS1VIbTVUSkVQeXlldmdGWV9ENnR4Tm0wbXN3?oc=5"
-   },
-   {
-    "kategori": "Bilim ve teknoloji",
-    "baslik": "İlk arabasını alacaklara daha ucuz Togg modeli geliyor",
-    "ozet": "Yerli otomobil markası Togg, ilk kez araç alacak vatandaşlar için daha uygun fiyatlı yeni bir model hazırlığı içinde olduğunu duyurdu. Bu hamle otomotiv pazarında erişilebilirliği artırmayı amaçlıyor.",
+    "baslik": "Togg'dan Daha Uygun Fiyatlı Yeni Model Sinyali",
+    "ozet": "İlk kez araba alacak vatandaşlar için Togg'un daha ekonomik ve erişilebilir yeni bir model üzerinde çalıştığı açıklandı. Araç piyasasında bu hamle büyük bir merakla bekleniyor.",
     "kaynak": "Sözcü Gazetesi",
     "zaman": "24 Aralık 07:48",
     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMTZkMnp0MkIxdEY1d0hUYzl4cV8wTG91Tjc2MnlGRG1mb2ZTckZocWhpWXVhME5CbkROY1VrZmFXcllmdW15ckdHR19OUDV4X2pubTNXcHJEbnRha2hVSGwwT3lHUmlOb1BLOFRkQ1EzbjZ1STRLVGR1eGlGVjJKVEFiSXZzM2k1YkZUV29FOF9ZT3dibTdoQ3hZZWlqR0t6Wm5FUDBEZ2RKd1Fkd1M0MGxxOA?oc=5"
    },
    {
     "kategori": "Bilim ve teknoloji",
-    "baslik": "WhatsApp'a kuantum bilgisayarlara karşı koruma geliyor",
-    "ozet": "Meta, WhatsApp platformundaki birebir sohbetler için kuantum bilgisayarların yaratabileceği tehditlere karşı yeni bir güvenlik katmanı ekleneceğini duyurdu. Güncelleme mesajlaşma gizliliğini güçlendirecek.",
+    "baslik": "Direksiyonsuz Tesla Araç Kendi Kendine Teslim Edildi",
+    "ozet": "Otomotiv sektöründe bir ilk yaşanarak direksiyonsuz tam otonom bir Tesla aracı, kullanıcıya kendi kendine sürüşle teslim edildi. Bu teknolojik gelişme akıllı ulaşım sistemlerinde yeni bir dönemi işaret ediyor.",
+    "kaynak": "Diken",
+    "zaman": "24 Aralık 12:28",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNYzZEX1ZxbXcwU1Y2ZTJKZzBnSm9pSjFxSVcyWUk2UTBCekc2QXZaVE1MTDl3azZ1VTN4dkktSmFnM3NDYnVXWm1ZRnFxa0ZCbVNwRlRWMjBTOTYxR1NibEJhRi1hYjYxbzZNa2NBTy1kdW5odlM3VzFsTktDUHk3Yg?oc=5"
+   },
+   {
+    "kategori": "Bilim ve teknoloji",
+    "baslik": "WhatsApp'tan Kuantum Bilgisayarlara Karşı Güvenlik Hamlesi",
+    "ozet": "Meta, WhatsApp platformundaki birebir sohbetleri gelecekteki kuantum bilgisayarların olası tehditlerine karşı korumak için yeni bir şifreleme katmanı getirileceğini duyurdu. Kullanıcı gizliliğini artırmayı hedefleyen bu güncelleme teknoloji dünyasında yankı uyandırdı.",
     "kaynak": "Mynet",
     "zaman": "24 Aralık 11:55",
     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOLVg3ZzdyWlNGcmNkZm8zZHZJYlRncHByZHRKNm11Y0RKaURvdGZwUW5vcTcwM2drNzNhWEl1Q3FrVlFTdkZXbEhXMnZiNS1mbDY0czVmWG9DRXRlT2NUdm1rU3FvVnJnNm9jWmlkeG1peTR1UFFHVnNETUoxZUdmaUFnLVYwMFE4WlV0cVZKUWIzNmZnU2xTQWxmYXo0U1VvQ0xpY1dKMVQ2MjJNVmdIRUROUHl5ekk3alZfaml6a0otYndUZFhrSDJLLTlOUdIB0wFBVV95cUxQNWtBWndlU3NBNjZOQWU3dThMMksxQ2tvUWtvLWRvVHI2bHFSTDlXTm94RW5sbF95NVJ1eXYyMkdUZ1lidEFmcldwdk01bThwQmNYaThka2FhNnlXeGlFNGhkMjlHY2Z3RC1abFhoaFhqbmE5eDlwaHQ5VVZpMEtfTVVfaGtGYkV4ZVpoRmxSa2g3eUdKT0xocTZDeXBralFzWm1BRW90RTFadWt2dk5aOUJnUXlTR25qWDc3eTBvclJrNURPZHpkamE0U3lyNUlKZHdz?oc=5"
    },
    {
-    "kategori": "Dünya",
-    "onemli": true,
-    "baslik": "Zelenskiy'den Putin'e açık çağrı",
-    "ozet": "Ukrayna Devlet Başkanı Volodimir Zelenskiy, Rusya lideri Vladimir Putin'e yönelik açık bir çağrıda bulunarak müzakerelere hazır olduklarını belirtti. Uluslararası kamuoyu bu açıklamayı yakından izliyor.",
-    "kaynak": "Sözcü Gazetesi",
-    "zaman": "24 Aralık 22:24",
-    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPaXpUZ1pPWmRVWmJfdzdpLTkzVDR3UVZQQXFXQjB2ZFA4eHlIOG1wcDhCcEdOMElkcDQyLUxSY2IxMFU5ZlV6MnJXZ24tZnVpUDdUazY0elU1RENEcGcxenN0SU8tT0JkUzhPQld3dFFYMk5lVHZzY1ZkSEx6REcxeG5MWQ?oc=5"
-   },
-   {
-    "kategori": "Dünya",
-    "baslik": "Rusya'dan AB'ye kara liste misillemesi",
-    "ozet": "Rusya, Avrupa Birliği'nin kararlarına karşılık olarak 146 kişiyi seyahat kısıtlamaları ve yaptırımlar içeren kara listeye dahil etti. Taraflar arasındaki diplomatik gerilim bu adımla devam ediyor.",
-    "kaynak": "Sözcü Gazetesi",
-    "zaman": "24 Aralık 21:30",
-    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMkFyeER4YlltMUYwNXBtblRvRnVUaU1wMGdxWE9sN2hPVGtwMm50VkZtSHBtTFNlUXB0Vy1sSG5XbDZUWXU0YnFZN1dUOGpzUGt3aVRURl9uRTFOYURSWHBjbFcyM3Jqa3gyTjFfc2k3dXpnNk92d1F6VFVHR0J2c0J6cW5EeHZ1Q0ZyWjlCR0w?oc=5"
+    "kategori": "Spor",
+    "baslik": "Galatasaray Ziraat Türkiye Kupası'nda Son 16 Turuna Yükseldi",
+    "ozet": "Ziraat Türkiye Kupası 5. eleme turunda Galatasaray, Muş Spor'u 7-0 mağlup ederek adını son 16 turuna yazdırdı. Maç sonrasında spor yazarları sarı-kırmızılı ekibin performansını değerlendirdi.",
+    "kaynak": "Habertürk",
+    "zaman": "24 Aralık 04:07",
+    "url": "https://www.haberturk.com/spor/foto/spor-yazarlari-galatasaray-mus-spor-macini-degerlendirdi-3937411"
    },
    {
     "kategori": "Spor",
-    "baslik": "Galatasaray Ziraat Türkiye Kupası'nda son 16'ya yükseldi",
-    "ozet": "Ziraat Türkiye Kupası 5. eleme turunda Muş Spor Kulübü ile karşılaşan Galatasaray, sahadan 7-0 galibiyetle ayrılarak adını son 16 turuna yazdırdı. Maç spor yazarları tarafından geniş yankı uyandırdı.",
-    "kaynak": "A Spor",
-    "zaman": "24 Aralık 03:25",
-    "url": "https://www.aspor.com.tr/galatasaray/2026/12/24/spor-yazarlari-galatasaray-mus-spor-kulubu-macini-degerlendirdi"
-   },
-   {
-    "kategori": "Spor",
-    "baslik": "Çorum FK uzatmalarda Göztepe'yi geçti",
-    "ozet": "Ziraat Türkiye Kupası mücadelelerinde Çorum FK, rakibi Göztepe'yi uzatma dakikalarında bulduğu golle mağlup ederek kupada son 16 turuna yükselen taraf oldu.",
-    "kaynak": "Cumhuriyet",
-    "zaman": "24 Aralık 19:50",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRGdqTXFSZ3BUWE9UeEgzc2tnTmI4Q0hzNGlhMTY2ODE4ek1VUHlxc3g0aUJuNUd4c3hyaWt4NGdiWGNfYnU4ZUUyanRob2d6eDlEZ3drR1g2NU00N21meUZXS1R0Qlh2S0JUVWVuang4UmFYUVVKenZfbG14aVByUVZXb2pzc3dBNGJha1Y3VkVqWEFkVzkzMEZ6Um56anVvc21sTW1kTW0?oc=5"
+    "baslik": "Trabzonspor Ziraat Türkiye Kupası'nda Tur Atladı",
+    "ozet": "Ziraat Türkiye Kupası karşılaşmasında Trabzonspor, rakibi Sebat Spor'u 4-1 yenerek kupada başarılı sonuç elde etti. Mücadelenin detayları ve özet görüntüleri futbolseverlerle paylaşıldı.",
+    "kaynak": "Habertürk",
+    "zaman": "24 Aralık 20:54",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNckpFVHRRZENPZVJ4Q08xRFRwMHNEcnM4ODNQbTQ0WUFDSXFFdzQ0R01Fb1N5ckxNTHE0dFRWSDVFMVBqMHl6M0xUcUk2YzJoY2lseDczdlBVb0VRTlhPbDR4b0hYZHRNTUFVdHNDRGV6YXN0a0lwWG92S0xJdHMxR0tRRkViYVFFOUU0aVdVR04zWHRzb3lZbVNDRVd6a2xDV0VPU3lwRFRWUFNaYVpIc09qLUF2V3NkNzRkOWdBNWs3UHdNM21BNDNjVDA?oc=5"
    }
   ],
-  "ipucu": "Bugünkü gelişmeler, Türkiye'nin savunma sanayiinde attığı teknolojik adımların stratejik önemini ve iç politikadaki kurumsal hareketliliği gözler önüne seriyor. Uluslararası alanda ise teknolojik güvenlik önlemleri ve diplomatik çağrılar öne çıkıyor.",
+  "ipucu": "Bu gelişmeler; savunma sanayiindeki yerli adımlardan ekonomi politikalarındaki düzenlemelere ve teknolojik dönüşümlere kadar ülkenin yakın geleceğini şekillendirecek kritik sinyaller barındırmaktadır. Kamuoyunu yakından ilgilendiren bu kararlar piyasalar ve sosyal yaşam üzerinde doğrudan etkilere sahiptir.",
   "kaynaklar": []
  }
 }
