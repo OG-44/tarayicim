@@ -1,0 +1,110 @@
+{
+ "tarih": "2026-12-26",
+ "modul": "vet",
+ "kaynak": "zamanlanmis",
+ "olusturma": "2026-12-26T07:53:29.394Z",
+ "veri": {
+  "baslik": "Lökogram: nötrofil, lenfosit, stres lökogramı",
+  "giris": "Yeni mezun bir veteriner hekim için lökogram yorumlamak, hematolojik değerlendirmenin en kritik adımlarından biridir. Nötrofil ve lenfosit dinamikleri ile stres lökogramı, hastanın sistemik durumu hakkında hızlı ve doğru bilgi sağlar.",
+  "gorsel": {
+   "aciklama": "Lökogram Değerlendirme Akışı",
+   "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 444' font-family='Segoe UI, Arial, sans-serif'><rect width='800' height='444' fill='#ffffff'/><rect width='800' height='8' fill='#0b7f82'/><text x='40' y='50' font-size='22' font-weight='700' fill='#0b7f82'>Lökogram Değerlendirme Akışı</text><rect x='100' y='78' width='640' height='46' rx='12' fill='#f3f6f8' stroke='#0b7f82' stroke-width='2'/><circle cx='62' cy='101' r='19' fill='#0b7f82'/><text x='62' y='107' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>1</text><text x='120' y='107' font-size='16' fill='#1d2b3a'>Toplam lökosit sayısını (WBC) kontrol et</text><line x1='420' y1='126' x2='420' y2='142' stroke='#0b7f82' stroke-width='3'/><polygon points='412,140 428,140 420,150' fill='#0b7f82'/><rect x='100' y='152' width='640' height='46' rx='12' fill='#ffffff' stroke='#0b7f82' stroke-width='2'/><circle cx='62' cy='175' r='19' fill='#0b7f82'/><text x='62' y='181' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>2</text><text x='120' y='181' font-size='16' fill='#1d2b3a'>Nötrofil ve lenfosit sayılarını incele</text><line x1='420' y1='200' x2='420' y2='216' stroke='#0b7f82' stroke-width='3'/><polygon points='412,214 428,214 420,224' fill='#0b7f82'/><rect x='100' y='226' width='640' height='46' rx='12' fill='#f3f6f8' stroke='#0b7f82' stroke-width='2'/><circle cx='62' cy='249' r='19' fill='#0b7f82'/><text x='62' y='255' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>3</text><text x='120' y='255' font-size='16' fill='#1d2b3a'>Kortizol yüksekliğini (stres) araştır</text><line x1='420' y1='274' x2='420' y2='290' stroke='#0b7f82' stroke-width='3'/><polygon points='412,288 428,288 420,298' fill='#0b7f82'/><rect x='100' y='300' width='640' height='46' rx='12' fill='#ffffff' stroke='#0b7f82' stroke-width='2'/><circle cx='62' cy='323' r='19' fill='#0b7f82'/><text x='62' y='329' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>4</text><text x='120' y='329' font-size='16' fill='#1d2b3a'>Sola kayma ve toksik değişiklikleri tara</text><line x1='420' y1='348' x2='420' y2='364' stroke='#0b7f82' stroke-width='3'/><polygon points='412,362 428,362 420,372' fill='#0b7f82'/><rect x='100' y='374' width='640' height='46' rx='12' fill='#f3f6f8' stroke='#0b7f82' stroke-width='2'/><circle cx='62' cy='397' r='19' fill='#0b7f82'/><text x='62' y='403' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>5</text><text x='120' y='403' font-size='16' fill='#1d2b3a'>Klinik bulgularla birlikte yorumla</text></svg>"
+  },
+  "bolumler": [
+   {
+    "baslik": "Nötrofiller ve Değişimleri",
+    "maddeler": [
+     "Nötrofiller, akut inflamasyon ve bakteriyel enfeksiyonlarda ilk yanıt veren ana lökositlerdir.",
+     "Olgunlaşmamış nötrofillerin kana salınması (sola kayma), ciddi akut inflamatuar süreçleri gösterir.",
+     "Toksik nötrofiller (sitoplazmik bazofili, Döhle cisimcikleri) şiddetle toxemi veya toksik yangıyı işaret eder.",
+     "Nötrofili genellikle inflamasyon, stres, korku veya aşırı egzersiz (kedi) sonucu ortaya çıkar."
+    ]
+   },
+   {
+    "baslik": "Lenfositler ve Stres Lökogramı",
+    "maddeler": [
+     "Lenfositler bağışıklık yanıtından sorumludur; viral enfeksiyonlarda veya kronik antijen uyarımında artabilirler.",
+     "Stres lökogramı endojen veya ekzojen kortikosteroidler (Kushin sendromu, ağrı, akut hastalık) nedeniyle oluşur.",
+     "Klasik stres lökogramı bulguları: Matür nötrofili, lenfopeni, eozinopeni (ve kedilerde monositoz) triadıdır.",
+     "Lenfopeni, kedi ve köpeklerde artmış kortizol seviyelerinin en güvenilir hematolojik göstergesidir."
+    ]
+   }
+  ],
+  "tablo": {
+   "ad": "Köpek ve Kedi Lökosit Parametreleri Örnek Aralıkları",
+   "basliklar": [
+    "Parametre",
+    "Köpek",
+    "Kedi"
+   ],
+   "satirlar": [
+    [
+     "Lökosit (WBC)",
+     "6.0 - 17.0 x10^3 / µL",
+     "5.5 - 19.5 x10^3 / µL"
+    ],
+    [
+     "Nötrofil",
+     "3.0 - 11.5 x10^3 / µL",
+     "2.5 - 12.5 x10^3 / µL"
+    ],
+    [
+     "Lenfosit",
+     "1.0 - 4.8 x10^3 / µL",
+     "1.5 - 7.0 x10^3 / µL"
+    ]
+   ]
+  },
+  "vaka": {
+   "soru": "5 yaşında, halsizlik ve kusma şikayetiyle getirilen melez bir köpekte WBC: 22.000 /µL, Nötrofil: 18.000 /µL (sola kayma var), Lenfosit: 800 /µL tespit edilmiştir. Bu tabloyu nasıl yorumlarsınız?",
+   "cevap": "Tablo hem inflamatuar süreci (nötrofili ve sola kayma) hem de hastanın yaşadığı sistemik hastalığa veya ağrıya bağlı sekonder stres lökogramını (lenfopeni) göstermektedir. Şiddetli bakteriyel enfeksiyon veya yangısal odak şüphesiyle ileri tetkik gerekir."
+  },
+  "sorular": [
+   {
+    "soru": "Köpek ve kedilerde stres lökogramının en karakteristik bulgusu aşağıdakilerden hangisidir?",
+    "secenekler": [
+     "Lenfositoz ve nötrofeni",
+     "Lenfopeni ve matür nötrofili",
+     "Eozinofili ve bazofili",
+     "Trombositopeni ve monositopeni"
+    ],
+    "dogru": 1,
+    "aciklama": "Endojen veya ekzojen kortizol artışı (stres), lenfosit ve eozinofillerin lenfoid dokularda sekestrasyonuna/apoptozuna yol açarak lenfopeni ve eozinopeni yaparken, kemik iliğinden nötrofil salınımıyla nötrofili oluşturur."
+   },
+   {
+    "soru": "Aşağıdakilerden hangisi sola kayma (left shift) tanımını en iyi açıklar?",
+    "secenekler": [
+     "Kan smearinde eritrosit sayısının azalması",
+     "Dolaşımda olgunlaşmamış nötrofillerin (band vb.) görülmesi",
+     "Lenfosit oranının nötrofilleri geçmesi",
+     "Trombosit kümelerinin artması"
+    ],
+    "dogru": 1,
+    "aciklama": "Sola kayma, kemik iliğinin artan talebi karşılamak için olgunlaşmamış nötrofilleri (özellikle band formları) periferik kana salması durumudur."
+   },
+   {
+    "soru": "Kedilerde adrenalin salınımına (korku, heyecan) bağlı geçici lökogram değişiminde tipik olarak ne görülür?",
+    "secenekler": [
+     "Şiddetli nötropeni",
+     "Ağır lenfopeni",
+     "Fizyolojik lökositoz (matür lenfositoz ve nötrofili)",
+     "Trombositoz"
+    ],
+    "dogru": 2,
+    "aciklama": "Kedilerde adrenalin (kavga-kaç tepkisi), marginamine havuzundaki lökositlerin dolaşıma katılmasıyla özellikle lenfosit ve nötrofillerin arttığı fizyolojik lökositoza neden olur."
+   }
+  ],
+  "ipucu": "Stres lökogramı yorumlarken hastanın klinik tablosunu (kronik hastalık, ağrı, endokrinopati) her zaman laboratuvar sonuçlarıyla birlikte değerlendirin.",
+  "gorev": null,
+  "kaynaklar": [
+   {
+    "ad": "Merck Veterinary Manual",
+    "url": "https://www.merckvetmanual.com/"
+   },
+   {
+    "ad": "Plumb's Veterinary Drug Handbook"
+   }
+  ],
+  "uyari": "Referans aralıkları ve hematolojik değerler kullanılan laboratuvarın cihazına ve kitine göre değişiklik gösterebilir; her zaman laboratuvarın sağladığı spesifik aralıklar baz alınmalıdır."
+ }
+}

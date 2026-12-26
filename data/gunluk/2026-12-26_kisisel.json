@@ -1,0 +1,96 @@
+{
+ "tarih": "2026-12-26",
+ "modul": "kisisel",
+ "kaynak": "zamanlanmis",
+ "olusturma": "2026-12-26T07:53:35.930Z",
+ "veri": {
+  "baslik": "Beden dili: göz teması nasıl ve ne kadar kurulur",
+  "giris": "Dünkü küçük alışkanlıkların bileşik etkisiyle, bugün ilk izlenimi güçlendiren kritik bir araca geçiyoruz: Göz teması. Sismik araştırma gemisinin dar koridorlarında ve operasyon odasında doğru bakış, güvenin ve profesyonelliğin temelidir.",
+  "gorsel": {
+   "aciklama": "Göz Teması Kurma Adımları",
+   "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 444' font-family='Segoe UI, Arial, sans-serif'><rect width='800' height='444' fill='#ffffff'/><rect width='800' height='8' fill='#2f8a4a'/><text x='40' y='50' font-size='22' font-weight='700' fill='#2f8a4a'>Göz Teması Kurma Adımları</text><rect x='100' y='78' width='640' height='46' rx='12' fill='#f3f6f8' stroke='#2f8a4a' stroke-width='2'/><circle cx='62' cy='101' r='19' fill='#2f8a4a'/><text x='62' y='107' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>1</text><text x='120' y='107' font-size='16' fill='#1d2b3a'>Karşıdakinin göz rengini fark et</text><line x1='420' y1='126' x2='420' y2='142' stroke='#2f8a4a' stroke-width='3'/><polygon points='412,140 428,140 420,150' fill='#2f8a4a'/><rect x='100' y='152' width='640' height='46' rx='12' fill='#ffffff' stroke='#2f8a4a' stroke-width='2'/><circle cx='62' cy='175' r='19' fill='#2f8a4a'/><text x='62' y='181' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>2</text><text x='120' y='181' font-size='16' fill='#1d2b3a'>Bakışı üçgen bölgede tut</text><line x1='420' y1='200' x2='420' y2='216' stroke='#2f8a4a' stroke-width='3'/><polygon points='412,214 428,214 420,224' fill='#2f8a4a'/><rect x='100' y='226' width='640' height='46' rx='12' fill='#f3f6f8' stroke='#2f8a4a' stroke-width='2'/><circle cx='62' cy='249' r='19' fill='#2f8a4a'/><text x='62' y='255' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>3</text><text x='120' y='255' font-size='16' fill='#1d2b3a'>Süreye dikkat et (yüzde 60-70)</text><line x1='420' y1='274' x2='420' y2='290' stroke='#2f8a4a' stroke-width='3'/><polygon points='412,288 428,288 420,298' fill='#2f8a4a'/><rect x='100' y='300' width='640' height='46' rx='12' fill='#ffffff' stroke='#2f8a4a' stroke-width='2'/><circle cx='62' cy='323' r='19' fill='#2f8a4a'/><text x='62' y='329' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>4</text><text x='120' y='329' font-size='16' fill='#1d2b3a'>Konuşurken değil dinlerken artır</text><line x1='420' y1='348' x2='420' y2='364' stroke='#2f8a4a' stroke-width='3'/><polygon points='412,362 428,362 420,372' fill='#2f8a4a'/><rect x='100' y='374' width='640' height='46' rx='12' fill='#f3f6f8' stroke='#2f8a4a' stroke-width='2'/><circle cx='62' cy='397' r='19' fill='#2f8a4a'/><text x='62' y='403' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>5</text><text x='120' y='403' font-size='16' fill='#1d2b3a'>Doğal bir tebessümle bitir</text></svg>"
+  },
+  "bolumler": [
+   {
+    "baslik": "Bilimsel Gerçekler ve Yaygın Mitler",
+    "maddeler": [
+     "Mit: 'Gözlerini kaçıran kesinlikle yalan söylüyordur.' Gerçek: Aşırı yoğun göz teması da yalancıların veya sosyopatların baskı kurma taktiğidir.",
+     "Argyle ve Cook (1976) çalışmalarına göre, sosyal etkileşimde ideal göz teması süresi yüzde 60 ile 70 arasındadır.",
+     "Navigasyon köprüsünde veya sismik kontrol odasında kesintisiz dik bakış, meslektaş üzerinde tehdit algısı yaratabilir."
+    ]
+   },
+   {
+    "baslik": "Gemi ve Vardiya Hayatından Somut Örnekler",
+    "maddeler": [
+     "Vardiya devir tesliminde kaptana rapor verirken göz teması kurmak, işine hakimiyetin ve sorumluluk bilincinin göstergesidir.",
+     "36 saatlik yorucu bir sismik veri toplama vardiyasında bile, mesai arkadaşını dinlerken göz temasını korumak iletişimi koparmaz.",
+     "Kritik bir survey mülakatında yere bakmak özgüvensizlik olarak algılanır; üç saniyede bir göz teması kurmak profesyonel duruş sağlar."
+    ]
+   }
+  ],
+  "tablo": {
+   "ad": "Gemi Ortamında Göz Teması Rehberi",
+   "basliklar": [
+    "Durum",
+    "Yap",
+    "Yapma"
+   ],
+   "satirlar": [
+    [
+     "Vardiya Devri",
+     "Kaptanla konuşurken göz teması kur",
+     "Ekranlara bakarak konuş"
+    ],
+    [
+     "Dinleme Anı",
+     "Karşıdakinin yüzüne odaklan",
+     "Etraftaki monitörleri incele"
+    ],
+    [
+     "Stresli An",
+     "Nefes alıp bakışı yumuşat",
+     "Dik dik bakarak gerilim yarat"
+    ]
+   ]
+  },
+  "vaka": {
+   "soru": "Online navigatör olarak yeni katıldığın sismik gemide, başmühendis ile ilk toplantıdasın. Nereye bakmalısın?",
+   "cevap": "Başmühendisi dinlerken gözleri ile burnu arasındaki üçgen bölgeye bakmalı, konuşurken ara sıra göz temasını kesip doğal bir şekilde masaya veya not defterine bakarak baskıyı azaltmalısın."
+  },
+  "sorular": [
+   {
+    "soru": "Sosyal etkileşimde ideal göz teması oranı yüzde kaç olmalıdır?",
+    "secenekler": [
+     "Yüzde 10-20",
+     "Yüzde 60-70",
+     "Yüzde 90-100",
+     "Hiçbiri"
+    ],
+    "dogru": 1,
+    "aciklama": "Araştırmalar, sağlıklı ve güven veren bir iletişimin yüzde 60-70 oranında göz teması gerektirdiğini göstermektedir."
+   },
+   {
+    "soru": "Gemi vardiyasında aşırı dik ve kesintisiz göz teması neye yol açar?",
+    "secenekler": [
+     "Karşı tarafta güven",
+     "Tehdit ve baskı algısı",
+     "Daha iyi veri akışı",
+     "Dostluk"
+    ],
+    "dogru": 1,
+    "aciklama": "Kesintisiz bakış, insan doğasında bir saldırı veya baskı unsuru olarak algılanır ve rahatsızlık yaratır."
+   }
+  ],
+  "ipucu": "Göz teması kurmakta zorlanıyorsan, karşısındakinin iki gözünün tam ortasına veya kaşlarının arasının hemen altına odaklanabilirsin; karşı taraf bunu doğrudan göz teması olarak algılar.",
+  "gorev": "Bugün gemideki ilk kahve molasında, konuştuğun meslektaşının göz rengini fark et ve sohbet boyunca yüzde 60 oranında göz teması kuralını uygula.",
+  "kaynaklar": [
+   {
+    "ad": "Gaze and Mutual Gaze (Michael Argyle & Mark Cook)"
+   },
+   {
+    "ad": "Beden Dili (Allan Pease)"
+   }
+  ],
+  "uyari": null
+ }
+}

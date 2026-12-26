@@ -2,64 +2,56 @@
  "tarih": "2026-12-26",
  "modul": "m-my0xtq9n",
  "kaynak": "zamanlanmis",
- "olusturma": "2026-12-26T07:42:13.802Z",
+ "olusturma": "2026-12-26T07:54:10.535Z",
  "veri": {
-  "baslik": "26 Aralık 2026: Küresel Güvenlik ve Bölgesel Gerilimler",
-  "giris": "Finlandiya hava sahasında vurulan Rus füzesi NATO genelinde alarm durumunu tetiklerken, Pakistan'daki terör saldırısı uluslararası düzeyde kınanmaya devam ediyor. Dünya genelinde silahlı çatışmalar ve güvenlik operasyonları Noel döneminde de hız kesmeden sürüyor.",
+  "baslik": "26 Aralık 2026 Terör ve Güvenlik Bülteni",
+  "giris": "Son 24 saat içinde uluslararası ve ulusal düzeyde yaşanan silahlı saldırılar ve terör eylemleri güvenlik gündemini belirledi. Yetkililer artan saldırılara karşı kınama mesajları yayımlarken, yerel olaylar güvenlik güçlerince takip ediliyor.",
   "haberler": [
    {
     "kategori": "Dünya",
     "onemli": true,
-    "baslik": "Finlandiya hava sahasında Rus füzesi vuruldu",
-    "ozet": "Finlandiya, hava sahasını ihlal eden ve büyük olasılıkla Rusya'ya ait bir seyir füzesini düşürdüğünü açıkladı. Olay sonrası NATO savunma sistemlerini güçlendirme kararı aldı.",
-    "kaynak": "Reuters",
-    "zaman": "26 Aralık 07:58",
-    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5"
-   },
-   {
-    "kategori": "Güvenlik",
-    "onemli": true,
-    "baslik": "Pakistan'da cenaze törenine terör saldırısı",
-    "ozet": "Pakistan'ın Hayber Pahtunhva eyaletinde bir cenaze namazı sırasında düzenlenen terör saldırısı büyük tepki çekti. Türkiye, saldırıyı en güçlü şekilde kınayarak taziye mesajı yayımladı.",
-    "kaynak": "Yeni Şafak",
-    "zaman": "24 Aralık 17:44",
-    "url": "https://www.yenisafak.com/gundem/pakistanda-cenaze-namazina-teror-saldirisi-turkiyeden-kinama-ve-taziye-mesaji-4885837"
-   },
-   {
-    "kategori": "Dünya",
-    "onemli": true,
-    "baslik": "Ukrayna'da ateşkes süresinde hava saldırısı",
-    "ozet": "Rusya, ABD aracılığıyla ilan edilen Noel ateşkesine rağmen Ukrayna'daki bir yerleşim binasına yoğun İHA saldırısı düzenledi.",
+    "baslik": "Ukrayna'da Ateşkes Sırasında İnsansız Hava Aracı Saldırısı",
+    "ozet": "Noel ateşkesinin ilan edilmesinden saatler sonra Vladimir Putin'in emriyle Ukrayna'da çok katlı bir konut bloğuna büyük bir insansız hava aracı saldırısı düzenlendi. Saldırı uluslararası alanda tepkilere neden oldu.",
     "kaynak": "The Irish Sun",
     "zaman": "25 Aralık 05:13",
     "url": "https://www.thesun.ie/news/18113438/putin-drone-attack-christmas-ceasefire/"
    },
    {
-    "kategori": "Güvenlik",
-    "baslik": "Milwaukee'deki camiye silahlı saldırı",
-    "ozet": "ABD'nin Milwaukee kentindeki bir camiye yönelik düzenlenen hedefli saldırıda bir kişi hayatını kaybetti.",
-    "kaynak": "Hiiraan Online",
-    "zaman": "26 Aralık 02:53",
-    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQT3ZwX1hGUUc0ZUlaOXFoa3J1MUFvejJod1p3QUJBZU0zcUxDUE9zWkpyeVhqYTNFMnhINDkxNHBOXzBWd2NhM1FFNzNnTU5VY2xhOE5pMVVTU0U4dUc2WE53WHp4ZnczeDViY2ZNUExrSW9MRlJXNmowRHV4YWIza3VHS2pLZm1KdmNITFYtQkNJa0VMZHBjMndBcWxOUXZMblNUMnp1X3h6WUJyc3NjWXN4aEstbkpuUXowWnNOUnNJOVVQLUNz?oc=5"
+    "kategori": "Dünya",
+    "onemli": true,
+    "baslik": "Pakistan'daki Cenaze Törenine Terör Saldırısı",
+    "ozet": "Pakistan'ın Hayber Pahtunhva eyaletinde cenaze namazı kılındığı sırada terör saldırısı gerçekleştirildi. Türkiye Dışişleri Bakanlığı ve yetkililer saldırıyı kınayarak taziye mesajları yayımladı.",
+    "kaynak": "Yeni Şafak",
+    "zaman": "24 Aralık 17:44",
+    "url": "https://www.yenisafak.com/gundem/pakistanda-cenaze-namazina-teror-saldirisi-turkiyeden-kinama-ve-taziye-mesaji-4885837"
+   },
+   {
+    "kategori": "Son Dakika",
+    "onemli": true,
+    "baslik": "Kuveyt'teki ABD Üssüne Yönelik Saldırı",
+    "ozet": "Kuveyt'te bulunan ABD üssüne yönelik bir saldırı gerçekleştirildiğine dair son dakika gelişmeleri aktarıldı. Bölgedeki güvenlik önlemleri artırıldı.",
+    "kaynak": "Sözcü Gazetesi",
+    "zaman": "25 Aralık 18:20",
+    "url": "https://www.sozcu.com.tr/son-dakika-kuveyt-teki-abd-de-ussune-saldiri-p393738"
    },
    {
     "kategori": "Güvenlik",
-    "baslik": "Sinaloa'da Noel arifesinde silahlı çatışmalar",
-    "ozet": "Meksika'nın Sinaloa bölgesinde Noel arifesinde meydana gelen silahlı saldırılar nedeniyle federal güçler bölgeye sevk edildi.",
-    "kaynak": "International Business Times",
-    "zaman": "25 Aralık 09:11",
-    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBzYldJNHo3X2NMVHFQZnBBemdVeHJVSGQ3UEd0N1M4M3VQdXNUdE10Tm85dVRVa0VtMWtXVEVtSnRoR2VOVGUwandlOW9NQUswV3ltN2M1c1VWQU1ucGlRMzJCS2Y3eERmQUJDTGFkZHFVUQ?oc=5"
+    "baslik": "Zeytinburnu'nda Silahlı Saldırı Girişimi",
+    "ozet": "İstanbul'un Zeytinburnu ilçesinde, bir süredir tehdit aldığı belirtilen 24 yaşındaki M.Ş.'nin bulunduğu adrese silahlı saldırı düzenlendi. Motosikletli şüphelinin yakalanması için çalışma başlatıldı.",
+    "kaynak": "Sonsöz Gazetesi",
+    "zaman": "25 Aralık 13:02",
+    "url": "https://sonsoz.com.tr/zeytinburnunda-silahli-saldiri-motosikletli-supheli-araniyor"
    },
    {
     "kategori": "Güvenlik",
-    "baslik": "Fransa'da silahlı saldırı",
-    "ozet": "Fransa'da gerçekleşen silahlı saldırı sonucu bir kişi yaşamını yitirdi, bir kişi yaralandı; polis üç şüpheliyi arıyor.",
-    "kaynak": "Informat.ro",
-    "zaman": "25 Aralık 20:04",
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPaDBESThZTUVEZHVJcElpcGkwdHRBclBHOXV0NTR0YTIzcUFHZFJweEpXdW1nc2g3SjdvS3VraHAxUjFGNEdlOEJuWlpTRHlQOG9kSE9LUV9nTFJCU0JDaEhmZlhpZk9MMnRDeVpTN0EzNVJMX2hVU2FYdlF6a2xGZ1lpSkVpUnN6SjFleW1aZllVOHVTeldPMDRrX20wZ0t2QWliYjFtVzlCUjI1dWVLbzIxc3VNbzI1Z20zdnd6bw?oc=5"
+    "baslik": "Kahramanmaraş'ta Berber Dükkanına Silahlı Saldırı",
+    "ozet": "Kahramanmaraş'ın Onikişubat ilçesinde bir berber dükkanına pompalı tüfek ve tabancayla 5 el ateş açıldı. Olayda yaralanan olmazken, polis ekipleri şüphelileri yakalamak için inceleme başlattı.",
+    "kaynak": "Son Dakika",
+    "zaman": "25 Aralık 14:23",
+    "url": "https://www.sondakika.com/3-sayfa/haber-kahramanmaras-ta-berber-dukkanina-silahli-20562917/"
    }
   ],
-  "ipucu": "Finlandiya'daki füze olayı, NATO'nun Rusya ile olan gerilimini 5. madde tartışmalarına kadar taşıması nedeniyle kritik bir öneme sahip. Pakistan'daki saldırı ise bölgedeki istikrarsızlığın dini törenleri bile hedef alacak boyuta ulaştığını gösteriyor.",
+  "ipucu": "Bu gelişmeler, uluslararası çatışmaların ateşkes dönemlerinde dahi devam ettiğini ve bölgesel terör eylemlerinin küresel düzeyde diplomatik tepkilere yol açtığını göstermektedir. Yerel silahlı olaylar ise iç güvenlik risklerinin sürdüğünü ortaya koymaktadır.",
   "kaynaklar": []
  }
 }

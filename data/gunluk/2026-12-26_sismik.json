@@ -2,36 +2,28 @@
  "tarih": "2026-12-26",
  "modul": "sismik",
  "kaynak": "zamanlanmis",
- "olusturma": "2026-12-26T07:41:51.689Z",
+ "olusturma": "2026-12-26T07:53:55.412Z",
  "veri": {
-  "baslik": "Sismik Sektöründe Stratejik Dönüşüm ve Bölgesel Deprem Hareketliliği",
-  "giris": "26 Aralık 2026 itibarıyla küresel jeofizik hizmetlerinde finansal değişimler yaşanırken, Türkiye'nin enerji stratejileri ve yerel sismik hareketlilik gündemdeki yerini koruyor. Milli Enerji 2040 vizyonu, ülkenin enerji arz güvenliğini uzun vadeli hedeflerle şekillendiriyor.",
+  "baslik": "Sismik Bülten: Küresel Jeofizik Piyasalarındaki Değişimler ve Bölgesel Deprem Hareketlilikleri",
+  "giris": "26 Aralık 2026 itibarıyla deniz sismiği ve jeofizik sektöründeki finansal gelişmeler ile Türkiye genelindeki son deprem raporları derlenmiştir. Sektördeki şirket hareketlilikleri ve ulusal enerji politikaları yakından takip edilmektedir.",
   "haberler": [
    {
     "kategori": "Deniz sismiği",
     "onemli": true,
-    "baslik": "Türkiye'nin Milli Enerji 2040 Yol Haritası Açıklandı",
-    "ozet": "Türkiye, enerji arz güvenliğini artırmak amacıyla petrol ve doğal gaz tedarikinde yeni anlaşmalar yaparak Milli Enerji 2040 stratejisini kamuoyuyla paylaştı.",
-    "kaynak": "Haberler.com",
-    "zaman": "25 Aralık 06:05",
-    "url": "https://www.haberler.com/ekonomi/turkiye-enerjide-arz-guvenligini-guclendirdi-milli-20560454-haberi/"
+    "baslik": "Viridien Hisse Notu Düşürüldü",
+    "ozet": "Önde gelen uluslararası jeofizik hizmet ve ürün sağlayıcılarından Viridien, AlphaValue/Baader Europe tarafından düşürüldü.",
+    "kaynak": "MarketScreener",
+    "zaman": "25 Aralık 03:27",
+    "url": "https://www.marketscreener.com/news/alphavalue-baader-europe-downgrades-viridien-to-reduce-ce7959dbda8bff27"
    },
    {
     "kategori": "Deniz sismiği",
     "onemli": true,
-    "baslik": "Türkiye'nin Sondaj ve Enerji Hamleleri Hız Kesmiyor",
-    "ozet": "Karadeniz'de 65 sondaj kuyusuna ulaşan Türkiye, Somali ve Pakistan gibi uluslararası bölgelerde de enerji arama faaliyetlerini genişletiyor.",
-    "kaynak": "Türkgün",
-    "zaman": "24 Aralık 14:15",
-    "url": "https://www.turkgun.com/ekonomi/sondaj-hamlesinde-yeni-donem-karadeniz-somali-pakistan-2027/429285"
-   },
-   {
-    "kategori": "Deniz sismiği",
-    "baslik": "Viridien İçin Not İndirimi",
-    "ozet": "AlphaValue/Baader, uluslararası jeofizik hizmetleri sağlayıcısı Viridien'in notunu 'Reduce' (Azalt) seviyesine çekti.",
-    "kaynak": "MarketScreener",
-    "zaman": "25 Aralık 03:27",
-    "url": "https://www.marketscreener.com/news/alphavalue-baader-europe-downgrades-viridien-to-reduce-ce7959dbda8bff27"
+    "baslik": "Türkiye'nin Milli Enerji 2040 Yol Haritası Açıklandı",
+    "ozet": "Türkiye enerji arz güvenliğini güçlendirmek amacıyla petrol ve doğal gaz tedarik anlaşmalarını genişletirken, Milli Enerji 2040 yol haritası kamuoyuna duyuruldu.",
+    "kaynak": "Haberler.com",
+    "zaman": "25 Aralık 06:05",
+    "url": "https://www.haberler.com/ekonomi/turkiye-enerjide-arz-guvenligini-guclendirdi-milli-20560454-haberi/"
    },
    {
     "kategori": "Depremler",
@@ -50,7 +42,7 @@
     "url": "https://deprem.afad.gov.tr/last-earthquakes"
    }
   ],
-  "ipucu": "Enerji stratejileri, deniz sismiği yatırımlarının yönünü belirlerken, yerel deprem verileri sismik risk yönetimi ve jeolojik araştırmalar için kritik veri setleri oluşturmaktadır.",
+  "ipucu": "Jeofizik hizmet sağlayıcılarındaki piyasa değişimleri ve enerji yol haritaları, deniz sismiği arama faaliyetlerinin geleceği açısından kritik öneme sahiptir. Bölgesel deprem verileri ise sismik izleme ağlarının etkinliğini göstermektedir.",
   "kaynaklar": [],
   "gorsel": {
    "aciklama": "Son 3 günde dünyada M6 ve üzeri, Türkiye çevresinde M4 ve üzeri depremler (USGS, AFAD)",

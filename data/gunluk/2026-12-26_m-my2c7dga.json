@@ -1,0 +1,77 @@
+{
+ "tarih": "2026-12-26",
+ "modul": "m-my2c7dga",
+ "kaynak": "zamanlanmis",
+ "olusturma": "2026-12-26T07:54:19.245Z",
+ "veri": {
+  "baslik": "ORCA ve Qinsy ile Sismik Navigasyon ve Entegrasyon",
+  "giris": "Bugünkü NAV modülümüzde, sismik operasyonların beyni olan ORCA ve Qinsy yazılımlarının navigasyon entegrasyonunu inceliyoruz. Bu sistemler, akustik ve uydu verilerini birleştirerek hassas konumlandırma sağlar.",
+  "gorsel": {
+   "aciklama": "Qinsy Veri Akış ve İşleme Adımları",
+   "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 370' font-family='Segoe UI, Arial, sans-serif'><rect width='800' height='370' fill='#ffffff'/><rect width='800' height='8' fill='#1d2b3a'/><text x='40' y='50' font-size='22' font-weight='700' fill='#1d2b3a'>Qinsy Veri Akış ve İşleme Adımları</text><rect x='100' y='78' width='640' height='46' rx='12' fill='#f3f6f8' stroke='#1d2b3a' stroke-width='2'/><circle cx='62' cy='101' r='19' fill='#1d2b3a'/><text x='62' y='107' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>1</text><text x='120' y='107' font-size='16' fill='#1d2b3a'>Sensör kalibrasyonu ve ofset tanımlama</text><line x1='420' y1='126' x2='420' y2='142' stroke='#1d2b3a' stroke-width='3'/><polygon points='412,140 428,140 420,150' fill='#1d2b3a'/><rect x='100' y='152' width='640' height='46' rx='12' fill='#ffffff' stroke='#1d2b3a' stroke-width='2'/><circle cx='62' cy='175' r='19' fill='#1d2b3a'/><text x='62' y='181' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>2</text><text x='120' y='181' font-size='16' fill='#1d2b3a'>GNSS ve USBL verilerinin filtrelenmesi</text><line x1='420' y1='200' x2='420' y2='216' stroke='#1d2b3a' stroke-width='3'/><polygon points='412,214 428,214 420,224' fill='#1d2b3a'/><rect x='100' y='226' width='640' height='46' rx='12' fill='#f3f6f8' stroke='#1d2b3a' stroke-width='2'/><circle cx='62' cy='249' r='19' fill='#1d2b3a'/><text x='62' y='255' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>3</text><text x='120' y='255' font-size='16' fill='#1d2b3a'>Gerçek zamanlı QC (Kalite Kontrol) takibi</text><line x1='420' y1='274' x2='420' y2='290' stroke='#1d2b3a' stroke-width='3'/><polygon points='412,288 428,288 420,298' fill='#1d2b3a'/><rect x='100' y='300' width='640' height='46' rx='12' fill='#ffffff' stroke='#1d2b3a' stroke-width='2'/><circle cx='62' cy='323' r='19' fill='#1d2b3a'/><text x='62' y='329' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>4</text><text x='120' y='329' font-size='16' fill='#1d2b3a'>Batimetrik verinin haritaya işlenmesi</text></svg>"
+  },
+  "bolumler": [
+   {
+    "baslik": "ORCA Yazılımı ile Sismik Kontrol",
+    "maddeler": [
+     "ORCA, sismik kaynak ve al streamer (kablo) geometrisini yönetmek için endüstri standardıdır.",
+     "Ateşleme (shot point) zamanlamasını tam GPS zamanı ile senkronize eder.",
+     "Kuyruk şamandıralarının GPS ve pusula verilerini işleyerek deniz akıntısı sapmalarını raporlar."
+    ]
+   },
+   {
+    "baslik": "Qinsy ile Hidrografik Navigasyon",
+    "maddeler": [
+     "Qinsy, çok Işınlı iskandil (Multibeam) ve yanal taramalı sonar verilerini toplar.",
+     "Çoklu sensör entegrasyonu sayesinde en yüksek doğrulukta koordinat üretir.",
+     "Dinamik konumlandırma (DP) sistemleriyle doğrudan veri alışverişi yapabilir."
+    ]
+   }
+  ],
+  "tablo": {
+   "ad": "Sismik Navigasyon Yazılımları Karşılaştırması",
+   "basliklar": [
+    "Yazılım",
+    "Ana Kullanım Alanı",
+    "Güçlü Yönü"
+   ],
+   "satirlar": [
+    [
+     "ORCA",
+     "Sismik Kaynak ve Kablo Kontrolü",
+     "Streamer geometrisi ve atış senkronizasyonu"
+    ],
+    [
+     "Qinsy",
+     "Hidrografik Haritalama ve Navigasyon",
+     "Geniş sensör entegrasyonu ve QC araçları"
+    ]
+   ]
+  },
+  "vaka": {
+   "soru": "Derin deniz sismik toplamasında ORCA üzerindeki streamer pusula verilerinde ani bir sapma görülürse ilk ne kontrol edilmelidir?",
+   "cevap": "Öncelikle ilgili şamandıranın GPS ve akustik USBL verilerinin durumu incelenmeli, ardından akıntı etkisi veya donanımsal kablo gerilmesi kontrol edilmelidir."
+  },
+  "sorular": [
+   {
+    "soru": "Qinsy yazılımının temel işlevlerinden biri aşağıdakilerden hangisidir?",
+    "secenekler": [
+     "Sadece sismik patlayıcı üretmek",
+     "Çoklu sensör entegrasyonu ve hidrografik veri toplamak",
+     "Sadece gemi hızını ölçmek",
+     "Meteorolojik tahmin yapmak"
+    ],
+    "dogru": 1,
+    "aciklama": "Qinsy, GNSS, USBL, Multibeam gibi birçok sensörü entegre ederek hassas hidrografik veri toplama ve navigasyon sağlar."
+   }
+  ],
+  "ipucu": "Qinsy'de ofset (offset) değerlerini girerken gemi referans noktasının (CRP) doğru seçildiğinden emin olun; aksi takdirde konum hataları kaçınılmazdır.",
+  "gorev": "Bugün Qinsy ve ORCA kılavuzlarından sensör kalibrasyon adımlarını incele.",
+  "kaynaklar": [
+   {
+    "ad": "Qinsy Manual and Documentation"
+   }
+  ],
+  "uyari": "Sensör ofset değerlerindeki milimetrik hatalar bile derin su sismik haritalamasında büyük sapmalara yol açabilir."
+ }
+}

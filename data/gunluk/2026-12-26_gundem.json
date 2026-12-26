@@ -2,72 +2,64 @@
  "tarih": "2026-12-26",
  "modul": "gundem",
  "kaynak": "zamanlanmis",
- "olusturma": "2026-12-26T07:41:07.095Z",
+ "olusturma": "2026-12-26T07:53:20.075Z",
  "veri": {
-  "baslik": "26 Aralık 2026 Gündem Özeti: Sağlıkta Salgın Alarmı ve Ekonomik Gelişmeler",
-  "giris": "Dünya genelinde artan salgın hastalıklar ve Türkiye'nin iç siyasi gündemi bugün öne çıkıyor. Ekonomik veriler ve bölgesel gelişmeler yakından takip ediliyor.",
+  "baslik": "26 Aralık 2026 Gündem Bülteni: Türkiye ve Dünyadan Öne Çıkan Gelişmeler",
+  "giris": "Bugün Türkiye genelinde fırtına ve sağanak yağış uyarıları yapılırken, uluslararası alanda çatışmalar ve sağlık alarmı yaratan gelişmeler dikkat çekiyor. Siyaset ve ekonomi gündemindeki güncel gelişmeler de okuyucuların odağında yer alıyor.",
   "haberler": [
    {
-    "kategori": "Dünya",
-    "onemli": true,
-    "baslik": "Gizemli virüs alarmı",
-    "ozet": "Dünyada ortaya çıkan gizemli bir virüs nedeniyle 9 kişiye bulaşma tespit edildiği ve bir kişinin hayatını kaybettiği bildirildi.",
-    "kaynak": "Hürriyet",
-    "zaman": "26 Aralık 07:49",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSVhfUkNCODl1TldZQkMwaUVBMXFuRkJPNU03dXZ1MnRORGRsMm5Kb3h2dHd1SzU4M09iaERUR08xRVNKMlZ4NUpUVTBGLUU1VkVIcDFTbkVZU1hEbXI0bVRrNEduNUZIa3ZXSEFtVnBmcUN4YURWUnV3ZllnZ1g5eHI3THRMZmtubnkzLW5jUTcxUGp2TTVfdTFSY0Q3dnNxeHVOOHg5ajVGYndvbnpZeEZYYw?oc=5"
-   },
-   {
-    "kategori": "Dünya",
-    "onemli": true,
-    "baslik": "Difteri salgını can alıyor",
-    "ozet": "Difteri vakalarındaki artış endişe yaratırken, hastalık nedeniyle 118 kişinin hayatını kaybettiği açıklandı.",
-    "kaynak": "Sözcü Gazetesi",
-    "zaman": "26 Aralık 02:40",
-    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZEJUaU5zQ3pLcnBOZUEtUWkxd3NUZHFDcExoQXRaN3hTbnUyX3hOa29uUEo3UUJ0VUI4aXB5MjUxMjhXNThUQkVScTdZSFpWVm5iWHV4Q1BTamZ1SzFnU2tPd3lFaF9wV1BxUm9zb0xfT3BPT0FrSEN4cllJd1F2TnRFV2VaUHZTbDk0?oc=5"
-   },
-   {
-    "kategori": "Ekonomi",
-    "onemli": true,
-    "baslik": "Asgari ücrete DİSK'ten tepki",
-    "ozet": "DİSK Başkanı Çerkezoğlu, açıklanan asgari ücreti kabul etmediklerini belirterek ortak mücadele çağrısında bulundu.",
-    "kaynak": "Cumhuriyet",
-    "zaman": "26 Aralık 07:27",
-    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNVm5HRWlSellRRk5jWDlqV2NHdFBWd19WYUw2YkN1dnIxdHZ5SE9BMVZ0VmI2WVJZaVp5ZDdPTTZBMEhuaWcwMUtudklNMzZsMk9rNDVieW9Nb01uOXd6VEhsN1JHTTJhSkxuSTlIQnZTVFNsNnZDOWtEM05wLW55aXNrc1FKTEJxc3huZ19abEJxSVMzc181U3QwRk41dzVuN0VPM3BmNkZNWEFQY3llb1hRQ1pzZ004R1U2UXhPRUhsdWNsS0ZpNzZoVHpYaXdzaWEtVjZHM0lzTDVrWElF?oc=5"
-   },
-   {
     "kategori": "Türkiye",
-    "baslik": "Meteorolojiden fırtına uyarısı",
-    "ozet": "Balkanlar üzerinden gelen soğuk hava dalgası nedeniyle İstanbul dahil birçok ilde sağanak, fırtına ve sel riski uyarısı yapıldı.",
+    "onemli": true,
+    "baslik": "İstanbul Dahil Birçok İlde Sağanak ve Fırtına Uyarısı",
+    "ozet": "Balkanlar'dan gelen soğuk hava dalgası Türkiye genelinde etkisini göstermeye hazırlanıyor. İstanbul başta olmak üzere pek çok ilde sel, dolu, heyelan ve hortum riskine karşı tedbirli olunması istendi.",
     "kaynak": "Hürriyet",
-    "zaman": "26 Aralık 07:46",
+    "zaman": "26 Aralık 10:44",
     "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPTVVfRHJGU3dvZmZ0UXJoZEVlZi1tQnVueWhyOWNvNlpQTWdDVDRwZ1lPTE5aOG9yNjZCYWU0ZS1vRmR6WlRBYTJYaEI1d1dqWU5uNFQ0UUcwV0Z1R2FROHVGQ2JTamxtMWxhTEUxa3ZReEo0Y1NNRFZBWl9QWUdmTm1BdnZYV3NOSjVEeGlSWU5zQWZaR2pOMlhfNkZDRXV6MXl5WFdCdy1LZWhIQ1RwTjBiengzNjJ2Tm9yQUg1X1NWdVAxREpKTXh6WGxtbmZZWVFIaEdBbUM2TXJxQkhuSHpWS3duVTMxRDJNS0NJblVCakI1SHZkTg?oc=5"
    },
    {
     "kategori": "Dünya",
-    "baslik": "Rusya'dan füze saldırısı",
-    "ozet": "Noel ateşkesinin sona ermesinin ardından Rusya'nın bölgeye yönelik yoğun füze saldırıları gerçekleştirdiği bildirildi.",
+    "onemli": true,
+    "baslik": "Noel Ateşkesinin Ardından Rusya'dan Füze Saldırıları",
+    "ozet": "Noel ateşkesinin sona ermesinin hemen ardından Rusya bölgeye çok sayıda füze fırlattı. Savaşın sahadaki şiddeti yeniden tırmanışa geçti.",
     "kaynak": "Haber 7",
     "zaman": "26 Aralık 07:44",
     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZUo4M0VJc3N6UTdyeXFCbzhUcTJoSWJTaHBoQS0tY0prSWgyQlFiYWYtTnQ5bzRHWFBIdXJralU3SDN4LVhUbDRpUEphYU9oRGxDUFI0ZU9fNzFNN2F6enlnTHN2VUt0YjY2TjJQODAwaGZNVWplUzV2MzFURW00VEhEbHctTlNnS2FIWHY0MUUtT0JwdnQwZA?oc=5"
    },
    {
-    "kategori": "Türkiye",
-    "baslik": "Akın Gürlek'ten açıklama",
-    "ozet": "Akın Gürlek, İmamoğlu ile ilgili tartışmalara değinerek görev süresi ve koltuğuyla ilgili açıklamalarda bulundu.",
-    "kaynak": "Cumhuriyet",
-    "zaman": "25 Aralık 17:53",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaGVVOVBOMDktdmRYZXNRN3UtMXZIYWxVUHJDN0g5LTQ4N1JfNEhzbjhnRnVCd2tOUEZLMnBlMzhSRWFVLWRicVowOTBjM1YwUk9VYlpXSlVfT3Rsd2IyeXhkaG9INVhPX1I4N3ZBUWlPNFRzRG9xOW5vUWhxZ25DVTlQSllzT3A0b2xUQ1pDWWlBUWIwRTM3SzFqODVLbUN5VFJadlh5c2ZldkJXUDFaXzdEc0Q?oc=5"
+    "kategori": "Dünya",
+    "onemli": true,
+    "baslik": "Gizemli Virüs Alarmı: 9 Vakada 1 Ölüm",
+    "ozet": "Ortaya çıkan gizemli bir virüs nedeniyle 9 kişi enfekte olurken, bir kişi hayatını kaybetti. Sağlık yetkilileri olayla ilgili incelemelerini sürdürüyor.",
+    "kaynak": "Hürriyet",
+    "zaman": "26 Aralık 07:49",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSVhfUkNCODl1TldZQkMwaUVBMXFuRkJPNU03dXZ1MnRORGRsMm5Kb3h2dHd1SzU4M09iaERUR08xRVNKMlZ4NUpUVTBGLUU1VkVIcDFTbkVZU1hEbXI0bVRrNEduNUZIa3ZXSEFtVnBmcUN4YURWUnV3ZllnZ1g5eHI3THRMZmtubnkzLW5jUTcxUGp2TTVfdTFSY0Q3dnNxeHVOOHg5ajVGYndvbnpZeEZYYw?oc=5"
    },
    {
     "kategori": "Türkiye",
-    "baslik": "S-400 politikasına eleştiri",
-    "ozet": "Dış politikadaki S-400 manevraları, iflasın bir örneği olarak değerlendirilerek eleştirilerin odağına yerleşti.",
-    "kaynak": "BirGün Gazetesi",
-    "zaman": "26 Aralık 05:00",
-    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONUtxcWJWcVFSSUl6b3dxNGdURWRXN1doMHBBUnA1eXpaU0hFblRWVjc4alpWdm9mV2JSaXZBcXZ4alJhV3g0OGJwdmc0SlBKckIyY2pwLXUtS2lRYlhld0hENUI2ci1DeVI0d1JNOTduUmNMVUpvZnVla3BycUFhZjVvSjhkaFRpd0d0Q18zZGEyV1Ru?oc=5"
+    "baslik": "Malvarlığı Dondurma Kararı Yürürlükte",
+    "ozet": "Resmi olarak yayımlanan karara göre, listede yer alan 9 kişi ve 11 kurumun malvarlıkları donduruldu. Uygulama an itibarıyla yürürlüğe girdi.",
+    "kaynak": "Cumhuriyet",
+    "zaman": "26 Aralık 09:22",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUlBrczFvMDFjdVdfbi1CQ0hlRjVOR3RidlItTkw5Z2xmTlJEZTdkeXdoYVRSdWRwMGtTUkkxSHpKcXpxOFlYaHJPbjJ4M3FRQnpIQ2VDM0hFWk9udXBRSXl5dEUxZVBCcEFWeWlrWWRRTTNMdE1Za2VUM01WbG9ZOFdSaDZrdDZxdnhBem9KaWo1clZVaE1IVzlvTGNSR1AtU3NrX3RXSi01NmpSaTlBZGF4R3U?oc=5"
+   },
+   {
+    "kategori": "Bilim ve teknoloji",
+    "baslik": "Milli Muharip Uçak KAAN P1 İlk Uçuşunu Gerçekleştirdi",
+    "ozet": "Türkiye'nin milli muharip uçağı KAAN P1, planlanan ilk uçuşunu başarıyla tamamladı. Bu gelişme dünya basınında da geniş yankı uyandırdı.",
+    "kaynak": "NTV Haber",
+    "zaman": "25 Aralık 09:29",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQME9kVXJYbzJYT0JWN19ldHZIaGtRT2NRLVBNeTdLUHZUaTdFS2xnRlJMQmE2OGlFR0lqMVJlelZiU0Q5S3o3Um9Ld2kyOGhPcm1adVFCaDhKOHpsMWlJdVBYZ1NhbHVjNkp4ZnVaUFBlNEIzTUZZXzczVGdob3Q5MXRqbEExbElSNDBQMy1NRzdjNk9tR2xEMmtXc1EzOUtkVWs2ckpEMHdvZV8xT0ExQ2N4dkNsUVNlaWlz0gHAAUFVX3lxTE5qLXVIcXNBd0hBVS11cWRfMUZJNnF1U3lHRUNYaGdnWVd0TGhucmlMQ1NyLTNwYXFXaWFaWHl3ZDNGaDdkNVVjN21PbEVIU3pvSjBWNHhCeFVMaUhjdG1sX2h6Nmw2RVc0dWs5THlHUWMxdkFOQTZZZGR5NV8zZ0xKQlRQNUYtVlhMNXBsLU5IcWZNOXVhV0FUUzU4azNyWVg0TldCYlZHcHd1cE1RSnZ1b0JJUld3a2dKMTlDNElrdQ?oc=5"
+   },
+   {
+    "kategori": "Türkiye",
+    "baslik": "Güney Kıbrıs'ta Türkçe Selam Krizi",
+    "ozet": "Güney Kıbrıs'ta yaşanan Türkçe selam krizi siyasi ve toplumsal tartışmalara neden oldu. Olayın ardından bölgede gerginlik artış gösterdi.",
+    "kaynak": "Sözcü Gazetesi",
+    "zaman": "26 Aralık 08:15",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQR0pkN25GT3N2VDVoQ05Mbk93cS1YemNNVVpkTURfdUhLaXoxdWFKVmVBd3FUSU5BX096N2c4dzlQMXZ4VHdzQms5UmYtcDRzeVNpRkdmMGZLRkQxOEtJV3d6RE5TZWNiTTdneEVUMF9WX2xQQ2wtTHVhS3M1X3lJbVlxWFlOaGhGNVFJS3VwaTZUM2ZtTWMxYWpraVlXbTlUN2lvalI2UUM?oc=5"
    }
   ],
-  "ipucu": "Sağlık alanındaki salgın haberleri küresel bir risk oluştururken, asgari ücret tartışmaları Türkiye'nin ekonomik gündemini belirlemeye devam ediyor.",
+  "ipucu": "Olumsuz hava koşulları ve sağlık alanındaki yeni alarm durumları günlük yaşamı doğrudan etkilerken, dış politikadaki gelişmeler yakından takip ediliyor.",
   "kaynaklar": []
  }
 }

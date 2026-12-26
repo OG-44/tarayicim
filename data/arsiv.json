@@ -1,11 +1,13 @@
 {
  "vet": [
   "Tam kan sayımı (hemogram) temelleri ve yorumu",
-  "Eritrosit parametreleri ve anemi yaklaşımı"
+  "Eritrosit parametreleri ve anemi yaklaşımı",
+  "Lökogram: nötrofil, lenfosit, stres lökogramı"
  ],
  "kisisel": [
   "Beden dili: ilk izlenimin ilk saniyeleri",
-  "Kişisel gelişim: küçük alışkanlıkların bileşik etkisi"
+  "Kişisel gelişim: küçük alışkanlıkların bileşik etkisi",
+  "Beden dili: göz teması nasıl ve ne kadar kurulur"
  ],
  "ingilizce": [
   "İş başvurusu ve mülakat",
@@ -32,29 +34,30 @@
  "gundem": [
   "24 Aralık 2026: Savunma Sanayisinde Tarihi Adımlar ve Kritik Diplomatik Gelişmeler",
   "Savunma Sanayi ve İç Siyasette Hareketli Gün",
-  "26 Aralık 2026 Gündem Özeti: Sağlıkta Salgın Alarmı ve Ekonomik Gelişmeler"
+  "26 Aralık 2026 Gündem Bülteni: Türkiye ve Dünyadan Öne Çıkan Gelişmeler"
  ],
  "enerji": [
   "Küresel Enerjide Düşüş Eğilimi: Petrol ve Doğal Gaz Fiyatları Geriledi",
   "Enerji Piyasalarında 2027 Cezaları Artırıldı, Brent Petrol Noel Tatilinde Sabit Kaldı",
-  "Enerji piyasalarında 2027 düzenlemeleri ve küresel fiyat seyri"
+  "Enerji Piyasalarında 2027 Cezaları Artırıldı, Brent Petrol Noel Tatilinde Sabit Kaldı"
  ],
  "sismik": [
   "Deniz Sismiğinde Gemi Satışları ve Türkiye'nin Sondaj Hamleleri Öne Çıkıyor",
   "Sismik Sektöründe Stratejik Dönüşüm ve Enerji Hamleleri",
-  "Sismik Sektöründe Stratejik Dönüşüm ve Bölgesel Deprem Hareketliliği"
+  "Sismik Bülten: Küresel Jeofizik Piyasalarındaki Değişimler ve Bölgesel Deprem Hareketlilikleri"
  ],
  "malatya": [
   "Malatya'da İmar Çalışmaları, TOKİ Kurası ve Asayiş Gelişmeleri Öne Çıkıyor",
   "Malatya'da Gündem: Konteyner Çarşı Tartışmaları ve Valilikten Gözaltı Açıklaması",
-  "Malatya'da Tahliye Gerginliği ve Hava Durumu Uyarıları"
+  "Malatya'da Günün Öne Çıkan Gelişmeleri ve Yerel Gündem"
  ],
  "m-my0xtq9n": [
   "Pakistan'da Cenaze Törenine İntihar Saldırısı ve Bölgesel Terör Tehditleri",
   "Pakistan'da Cenaze Törenine Kanlı Terör Saldırısı",
-  "26 Aralık 2026: Küresel Güvenlik ve Bölgesel Gerilimler"
+  "26 Aralık 2026 Terör ve Güvenlik Bülteni"
  ],
  "m-my2c7dga": [
-  "Sismik Navigasyona Giriş ve Temel Akustik Konumlandırma"
+  "Sismik Navigasyona Giriş ve Temel Akustik Konumlandırma",
+  "ORCA ve Qinsy ile Sismik Navigasyon ve Entegrasyon"
  ]
 }
