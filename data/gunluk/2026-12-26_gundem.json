@@ -2,80 +2,64 @@
  "tarih": "2026-12-26",
  "modul": "gundem",
  "kaynak": "zamanlanmis",
- "olusturma": "2026-12-26T11:30:56.651Z",
+ "olusturma": "2026-12-26T15:14:59.626Z",
  "veri": {
-  "baslik": "Kış Şartları, Asgari Ücret Tepkisi ve Sıcak Çatışmalar Gündemde",
-  "giris": "26 Aralık 2026 itibarıyla Türkiye'de çetin kış şartları ve çalışma hayatındaki gelişmeler öne çıkıyor. Uluslararası arenada ise ateşkes sonrası yeniden başlayan çatışmalar ve siber güvenlik operasyonları dikkat çekiyor.",
+  "baslik": "26 Aralık 2026 Gündem Özeti: Türkiye ve Dünyadan Öne Çıkan Gelişmeler",
+  "giris": "Bugün Türkiye ve dünya gündeminde güvenlik operasyonları, altyapı projeleri, sağlık uyarıları ve bölgesel gelişmeler öne çıkıyor. Son 24 saatin öne çıkan haberleri okuyucularla buluşuyor.",
   "haberler": [
    {
     "kategori": "Türkiye",
     "onemli": true,
-    "baslik": "Uludağ'da 72 Kişi Mahsur Kaldı",
-    "ozet": "Uludağ'da mahsur kalan 72 kişiyi kurtarmak için ekiplerin yürüttüğü çalışmalar devam ediyor.",
-    "kaynak": "Cumhuriyet",
-    "zaman": "26 Aralık 12:45",
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPX2lucXN6TDZ0NHY4QzV0aGNkYnhZYk1DeG5aTzdIbEhSdUNlN3c0RlNKM0l1dVU2VG85M2FCVmRkSkNEeUxLdnhZWFU1cnNlbmtNN3Z1SkU4aW4zLXhnbW1uYUdHc1dydjNxek5IRUowNlF0NU82aC10RW10ZTBETUZMZEdLTW5IVFZlemhoeVpCQmlVbmxSVjNjYXBLVkRKcGhKaHFRQU03R2d6dkZHMkZITkZ0VUk?oc=5"
+    "baslik": "Cumhurbaşkanı Erdoğan İzmir'deki Yeni Projeleri Açıkladı",
+    "ozet": "Cumhurbaşkanı Erdoğan, İzmir için hazırlanan yeni projeleri kamuoyuna duyurarak bu gelişmeyi tarihi bir dönüm noktası olarak nitelendirdi.",
+    "kaynak": "NTV Haber",
+    "zaman": "26 Aralık 13:54",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVUR6dWV3aXJfN0dYWUU4TFJTeUJ5MGR2OUg2VUFCWkRBaS1FRm1lZkhNbWdTX3lOVTdiZ2h0bUlka25RaFBVdHlCRkROWUJuRkZ3cmFPRV9VekpIUzZMRnVKTWpQc0R4d2xDenZEcDBaSVhTbmZ5Tm9NLWQ5V3VQLUE4bmctSEZ0dmxub3FYWjl5eDhtbG9uUFZJMW5CV29hYXUyaFpn0gGrAUFVX3lxTFBQSlp4ZENJWGNsbV9FNWpiM3VybFhHTnh6NzN3empFSUNCMFVXdlBKYkRjbE14MDZFMkpPVzE0VkhIdlFkS3dyTVdXb1R3dl9tNGsyMnAzRDVLa1NJMnY1VURhUFo1Vnl0bXZYTXZudkR0Z1NkWDljblNDX0NCVkNFOXA0amNocFFoQzZ0dl80cFN4eHE2eXRvS25xMUh1aTJKV0JyS1RoSVBqQQ?oc=5"
    },
    {
     "kategori": "Türkiye",
-    "baslik": "Balkanlar'dan Soğuk Hava Uyarısı ve İstanbul İçin Yılbaşı Alarmı",
-    "ozet": "Birçok ilde sağanak ve fırtına beklenirken AKOM, İstanbul için yılbaşı dönemi öncesinde hava uyarısında bulundu.",
-    "kaynak": "Hürriyet",
-    "zaman": "26 Aralık 12:03",
-    "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPTVVfRHJGU3dvZmZ0UXJoZEVlZi1tQnVueWhyOWNvNlpQTWdDVDRwZ1lPTE5aOG9yNjZCYWU0ZS1vRmR6WlRBYTJYaEI1d1dqWU5uNFQ0UUcwV0Z1R2FROHVGQ2JTamxtMWxhTEUxa3ZReEo0Y1NNRFZBWl9QWUdmTm1BdnZYV3NOSjVEeGlSWU5zQWZaR2pOMlhfNkZDRXV6MXl5WFdCdy1LZWhIQ1RwTjBiengzNjJ2Tm9yQUg1X1NWdVAxREpKTXh6WGxtbmZZWVFIaEdBbUM2TXJxQkhuSHpWS3duVTMxRDJNS0NJblVCakI1SHZkTg?oc=5"
+    "baslik": "Uludağ'da Telesiyej Arızası: 64 Kişi Mahsur Kalmaktan Kurtarıldı",
+    "ozet": "Uludağ'da meydana gelen telesiyej arızası nedeniyle mahsur kalan 64 kişi, ekiplerin müdahalesiyle güvenli bir şekilde kurtarıldı.",
+    "kaynak": "Gazete Oksijen",
+    "zaman": "26 Aralık 12:43",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUVZwODhjNjhLZWlqcnlUZjFGZnhtREltMjVsRktZOWFtS1JHUElrUDU4WWVvdmhVSUV3WXZGNzB6bnFvMjNzRlNmY19ENV80UXY4NFFzSkItSHcyTTZvWlZaSjVaYkNLd3prenVTTkhZWWJSNXEtblVUbGhvVC1MSXRPX3dKU0JpMnozalRMZGVJQQ?oc=5"
    },
    {
-    "kategori": "Ekonomi",
-    "baslik": "Restoran ve Kahve Zincirlerine Rekabet Soruşturması",
-    "ozet": "Rekabet Kurumu, restoran ve kahve sektöründe faaliyet gösteren büyük zincirler hakkında soruşturma açtı.",
-    "kaynak": "Sözcü Gazetesi",
-    "zaman": "26 Aralık 11:22",
-    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbjlmNk5qdFY0dldGQldfcnREYXJfakdaakFHaGRjeTVaQ1V2dlZteXdhbGFGemVVVkk5TUNsMHJpSjlOZ0NYb0lmUmVHZXpVUVBKMkRaS1djcU13UHlpVEU1YmIybTlJTDVLekdmV212RFl1VnpSaGt3OUxleVJkVzIzazRTZWpSOXNUZEtoRThNSFdVaXc?oc=5"
+    "kategori": "Bilim ve teknoloji",
+    "baslik": "HAVELSAN'ın Grafik Kütüphanesi KAAN P1'in İlk Uçuşunda Kullanıldı",
+    "ozet": "HAVELSAN tarafından geliştirilen yerli grafik kütüphanesi KAAN P1, gerçekleştirilen ilk uçuş testinde başarıyla kullanıldı.",
+    "kaynak": "Habertürk",
+    "zaman": "26 Aralık 11:49",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNeWxRalJJWEoybHI5Y0JEeHE3TDVBaGFTUldTSkVXMVhrN0h0bktObk82RU1Md1dBRm12anJGYk1CRnhsYWJIek1BTTFLamY0Mm5hRExXbVZDN3loNk05bExuYTNYZjEwdWFhTklObTNibE1NcWVjTGlIZUpIMGVmdUR0dXVEZlF6OElmTGRQUTFVS1RWNWo4SmlDTjhrU19VbmVkZmpzeEtCQ0FpbFdjUTVIUC05TnhvVnRKbA?oc=5"
    },
    {
-    "kategori": "Ekonomi",
+    "kategori": "Türkiye",
     "onemli": true,
-    "baslik": "DİSK'ten Asgari Ücrete Tepki ve Ortak Mücadele Çağrısı",
-    "ozet": "DİSK Başkanı Çerkezoğlu belirlenen asgari ücreti kabul etmediklerini belirterek sendikalara ortak mücadele çağrısında bulundu.",
-    "kaynak": "Cumhuriyet",
-    "zaman": "26 Aralık 04:00",
-    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNVm5HRWlSellRRk5jWDlqV2NHdFBWd19WYUw2YkN1dnIxdHZ5SE9BMVZ0VmI2WVJZaVp5ZDdPTTZBMEhuaWcwMUtudklNMzZsMk9rNDVieW9Nb01uOXd6VEhsN1JHTTJhSkxuSTlIQnZTVFNsNnZDOWtEM05wLW55aXNrc1FKTEJxc3huZ19abEJxSVMzc181U3QwRk41dzVuN0VPM3BmNkZNWEFQY3llb1hRQ1pzZ004R1U2UXhPRUhsdWNsS0ZpNzZoVHpYaXdzaWEtVjZHM0lzTDVrWElF?oc=5"
+    "baslik": "MİT'ten Siber Suçlara Dev Operasyon",
+    "ozet": "MİT tarafından siber suçların finans merkezine yönelik düzenlenen operasyonda 18 site kapatıldı ve AlfaSystems çökertildi.",
+    "kaynak": "Sözcü Gazetesi",
+    "zaman": "26 Aralık 17:20",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONDFRNHVpNlMzVkx1eHRBbWZsMWQ2bmdaS3JlTWVRYVUtbERid3Z4V0JrcTRoX1JlZDk0OUdaczhpRm1mS0xSRzFlUFh4Rm42elBuaGNMT2hUbHVKUmx4bjZ0dThKbUxoTXpESVBiTnBGd2k4UzVWdkNRZm5ja0pkSWxmQ1hHZDY5dHFzMXZHVkpERnRWOUNyblRpTmVuMHFKMVVhX2k4MlhndXQycWN0Z2VVT1BjUHNuWmZR0gHAAUFVX3lxTE9VUTFHbnhZLVF4NmpDRjc0NHQzU0NxNGVXOHhyc1VqSDZQVUpTdW5VdjI3TjNnOHNNTmRXMG1fcHlyaFFLcDRPQ2w1RW1LZDItazFOWHlRc1I3N2JzdXlnR0RKV211Rnota0tzcWZCZklidjlKWldlaFNtMDlrRnltNHBsc1hCV1N4dzZvb0oySHNCVUhkZjBvSHdHZHdydVJhTFk4ZGhFREZrYWh3WWZ2VlNGeUcyM1BwOGpBczNDTA?oc=5"
    },
    {
     "kategori": "Ekonomi",
-    "baslik": "Borsada Hisse Geri Alımları Son Dört Yılın Toplamına Ulaştı",
-    "ozet": "Borsada işlem gören şirketlerin gerçekleştirdiği hisse geri alımlarının büyüklüğü son dört yılın toplam seviyesini yakaladı.",
-    "kaynak": "Bloomberght",
-    "zaman": "26 Aralık 11:17",
-    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNU0Jmcklwb0lJbGF4bm5WRnBPY3V4dWtGeElfREJ4eUpjc1J6dThzV0NndE94SHI0RHBuQ0xTLUZQQkVKWTgyVFZFcEdUVkFTdlNmT1pnSEdaVnpKNDYwUkVtSGdValJOQlc1am54Y2U2UDI5eEU2Q2xLenRsb2dFc0dVZ3UtWnRxU2xLbFhmcC0wQQ?oc=5"
+    "baslik": "Rekabet Kurumu'ndan 27 Restorana Fiyat Soruşturması",
+    "ozet": "Rekabet Kurumu; Burger King, Domino's, Starbucks ve Simit Sarayı'nın da aralarında bulunduğu 27 restoran hakkında fiyat soruşturması başlattı.",
+    "kaynak": "Gazete Oksijen",
+    "zaman": "26 Aralık 11:35",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcjMyNF8tRHlPb0ZUNDc0a1VGSzdHdzU4Nkx0VUUxdDhPMVdkcDFpMUUwaWNZdUFtWk51U2JOWlpmZ1J6MEZDUGtrNS1XQmxacEpfVl9MTHpremtQd2ZqNUp5bjJBQUZNODJfVkdlX0VfQkVzQi1DRTNubVA3b1NMTUlRNmNKZjZ6bl9CblZRcFB6dG5TbU1qdmRobzd5SGdCejQtSFFOX0hUbFJXQXZMOEJ5ckROLWVG?oc=5"
    },
    {
     "kategori": "Dünya",
     "onemli": true,
-    "baslik": "Noel Ateşkesinin Sona Ermesiyle Rusya'dan Füze Saldırıları",
-    "ozet": "Noel ateşkesinin bitiminden hemen sonra Rus ordusunun füze saldırıları gerçekleştirdiği bildirildi.",
-    "kaynak": "Haber 7",
-    "zaman": "26 Aralık 07:44",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZUo4M0VJc3N6UTdyeXFCbzhUcTJoSWJTaHBoQS0tY0prSWgyQlFiYWYtTnQ5bzRHWFBIdXJralU3SDN4LVhUbDRpUEphYU9oRGxDUFI0ZU9fNzFNN2F6enlnTHN2VUt0YjY2TjJQODAwaGZNVWplUzV2MzFURW00VEhEbHctTlNnS2FIWHY0MUUtT0JwdnQwZNIBowFBVV95cUxPM2hhMVFpNDVkdS1VaTJyYkQxcW1CaEYtcldlVkRiYlpqMWlFZEQ0LU94RkpiWFlsODF0cy1KdWdGVWx0dk5CQnpuVDUyRC1sQmYtd2JDUEtERU1NNzRGa3JRUWFNRTk4OE8wdjFDRjdReWtZTGs5RkVITm5OZU1DS3JUeTN6WHlqOFB6ZDFRdEFfUUxRazgyMVJkRFVWZWZzcWhj?oc=5"
-   },
-   {
-    "kategori": "Bilim ve teknoloji",
-    "baslik": "Yapay Zeka Destekli Operasyonda Binlerce Veri Çalındı",
-    "ozet": "Yapay zeka teknolojileri kullanılarak yürütülen 'Yüz Hırsızı' operasyonunda 1400'den fazla kişinin verilerinin ele geçirildiği saptandı.",
-    "kaynak": "Haber 7",
-    "zaman": "26 Aralık 11:52",
-    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONEVuWGczQ1hxMXgyZFBGQXROMFNQOEhUMkN1Rm45Y2lsWUkxTEJFcURGNmVhNS1sVXU4OTJyZHBDVUtwUmhCUy1hSXRxYklXZUhTdnRVSEpiTHV0blNPU0JFblEyRnlLaEpmZlRmcU5pY3RLS284d2lPUzQzU2M1NVJPZ2szajJ1T3gxRmVqUFEzNlB5MmVKMlhxWUJsOVpuMEJYQnFBQW1uN1hwWTVtLTFUMHd1ejh3NXd5NnNkU0ZJZ9IBzAFBVV95cUxQUFZIZ2s1cllzYm5HeHFtUzBRdVJ3QnNSNnJnd3h2aWd2LXctVk9FVjV0VEl0VTVaQVNXSnJWM01kLWp0OTJCcGduM0l1Q3JZMzdENFZmMUZZQmNBY0hNSXQzV1JwSHNRU0ROSHNDNEV0Y3N1SDVfYThoaTVKaXdiUE5VNkdCQk00UzdSOVJKNUpfQzRYR0g1U0NXYjZjeVlXSXBSX29FRk5Ia29uX1B3TnBIMXMxbDdjVDRiY2FuRU1XZDMzY1d1NWU1c2U?oc=5"
-   },
-   {
-    "kategori": "Spor",
-    "baslik": "Teknik Direktör Ayrılıklarında Süper Lig Zirvede",
-    "ozet": "Futbol ligleri arasında yapılan değerlendirmede Süper Lig, teknik direktör ayrılıkları sayısıyla ilk sırada yer aldı.",
+    "baslik": "Nijerya'da Difteri Salgını: 118 Can Kaybı",
+    "ozet": "Nijerya'nın Kano eyaletinde etkili olan difteri salgını nedeniyle 118 kişi hayatını kaybetti.",
     "kaynak": "Habertürk",
-    "zaman": "26 Aralık 11:02",
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPdFdSZ2c1NVB3ZG5PcGZJWHhSRFhLSGdGNExFSUxGYkZPNmFmMHk5aEhGUlgyaUVzTXZLdnk3QW5aUUM5cE4xUVpMclJOYk9qZlRodnhELUxMbEFZcnNNZE80NVM1OXBSX1QycE1HamNqS0pVUkFQU0JFMjAwVk1mczB0RnF2QVBZTWFDUg?oc=5"
+    "zaman": "26 Aralık 15:07",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOaTZOTlVTRHB2SnRKanc3S1VMamVEVFRCOTdyQVA1MS12THFOVUZLUnJmaWcyMkxZSkdudWYwaXQwXzVtSDRFd1Q2LTRwdWhMaWtkazdwa2NfdEZiTVd0R3dVZTBQY2pzUDVSOElNTEZsLXNVdHNPdmdkWUJXZTdoZjFrMV9iRnFaYzhVQ0JDMk1vcFJySzY1T2wxWjl4TVpLR2FGdV91QkhHOVhxeVVsLXJ1UQ?oc=5"
    }
   ],
-  "ipucu": "Yılın son günlerine girilirken hem yurt içinde çalışma hayatı ve çetin kış şartları hem de küresel ölçekte askeri ve teknolojik güvenlik riskleri gündemi doğrudan etkiliyor.",
+  "ipucu": "Bu gelişmeler, ulusal güvenlik operasyonları ve teknolojik yerlileşme hamlelerinin yanı sıra halk sağlığı ve ekonomi alanındaki denetimlerin güncelliğini koruduğunu gösteriyor.",
   "kaynaklar": []
  }
 }

@@ -2,72 +2,64 @@
  "tarih": "2026-12-26",
  "modul": "malatya",
  "kaynak": "zamanlanmis",
- "olusturma": "2026-12-26T11:48:06.693Z",
+ "olusturma": "2026-12-26T15:15:56.937Z",
  "veri": {
-  "baslik": "Malatya'da Yeni Ulaşım Yatırımları ve Esnafın Tahliye Talepleri Gündemde",
-  "giris": "Malatya'da geçici ticaret merkezlerindeki tahliye süreci ve altyapı kesintileri dikkat çekerken, kenti rahatlatacak yeni yol projeleri hayata geçiriliyor. Öte yandan hem resmi tahkikatlar hem de çevre illere yönelik insani yardım seferberliği kent gündemini oluşturuyor.",
+  "baslik": "Malatya'da 26 Aralık Gündemi: Elektrik Kesintileri ve Operasyonlar",
+  "giris": "Malatya genelinde planlı elektrik kesintileri ve dolandırıcılık operasyonları gündemin merkezinde yer alıyor. Şehirde altyapı çalışmaları ve sosyal projelerle ilgili gelişmeler de dikkat çekiyor.",
   "haberler": [
-   {
-    "kategori": "Gündem",
-    "onemli": true,
-    "baslik": "Valilikten Gözaltı Sonrası Yaşanan Ölüme İlişkin Açıklama",
-    "ozet": "Malatya Valiliği, kesinleşmiş hapis cezası nedeniyle yakalanan ve ardından fenalaşarak hastanede hayatını kaybeden bir hükümlünün ölümüne ilişkin adli ve idari tahkikatın sürdüğünü duyurdu.",
-    "kaynak": "Haberler.com",
-    "zaman": "25 Aralık 05:28",
-    "url": "https://www.haberler.com/guncel/malatya-valiligi-yakalanan-hukumlunun-olumune-20560256-haberi/"
-   },
-   {
-    "kategori": "Ekonomi ve kent",
-    "onemli": true,
-    "baslik": "Geçici Çarşılarda Elektrik Kesintisi ve Esnaf Tepkisi",
-    "ozet": "Ankara Esnaf Çarşısı ile Emlak Konut Geçici Ticaret Merkezi'nde elektriklerin kesilmesi ve tahliye kararı üzerine ek süre isteyen esnaf duruma tepki gösterdi.",
-    "kaynak": "Habererk",
-    "zaman": "26 Aralık 01:02",
-    "url": "https://www.habererk.com/haber/malatya-da-elektrik-kesintisi-sonrasi-esnaf-direge-cikti_368534/"
-   },
    {
     "kategori": "Hava ve hizmetler",
     "onemli": true,
-    "baslik": "Beş İlçede 8 Saatlik Planlı Elektrik Kesintisi Yapılacak",
-    "ozet": "Malatya genelinde 27 Aralık Pazar günü aralarında Yeşilyurt ve Akçadağ'ın da bulunduğu 5 ilçeye bağlı 52 mahallede 8 saat sürecek planlı elektrik kesintisi uygulanacak.",
+    "baslik": "5 ilçede 52 mahallede elektrik kesintisi",
+    "ozet": "Malatya genelinde 27 Aralık Pazar günü Akçadağ ve Yeşilyurt dahil 5 ilçeye bağlı 52 mahallede 8 saatlik planlı elektrik kesintisi uygulanacak.",
     "kaynak": "Busabah Malatya",
-    "zaman": "25 Aralık 18:31",
+    "zaman": "26 Aralık 08:31",
     "url": "https://www.busabahmalatya.com/malatyada-yarin-5-ilcede-52-mahallede-8-saatlik-elektrik-kesintisi-saatler-belli-oldu"
    },
    {
-    "kategori": "Ekonomi ve kent",
-    "baslik": "Üç Mahalleyi Birbirine Bağlayacak 9,6 Kilometrelik Yeni Yol",
-    "ozet": "Malatya Büyükşehir Belediyesi, kent içi trafiği rahatlatmak amacıyla üç büyük mahalleyi birbirine bağlayacak 30 metre genişliğindeki 9,6 kilometrelik yeni yol projesini sürdürüyor.",
-    "kaynak": "Gazete Vatan",
-    "zaman": "25 Aralık 19:27",
-    "url": "https://www.gazetevatan.com/galeri/malatyada-3-mahalle-birbirine-baglaniyor-trafik-yuku-hafifleyecek-2481029"
-   },
-   {
-    "kategori": "Hava ve hizmetler",
-    "baslik": "Malatya'da 26 Aralık Hava Durumu",
-    "ozet": "Kent genelinde hava sıcaklıklarının gün içinde en düşük 0,3 ile en yüksek 11,9 derece arasında seyretmesi bekleniyor.",
-    "kaynak": "Yerköy Gazetesi",
-    "zaman": "25 Aralık 20:46",
-    "url": "https://www.yerkoygazetesi.com.tr/malatya-hava-durumu-166586.html"
+    "kategori": "Gündem",
+    "onemli": true,
+    "baslik": "10 milyar TL'lik dolandırıcılık operasyonu",
+    "ozet": "Malatya'nın da aralarında bulunduğu 11 ilde gerçekleştirilen operasyonlarda, 10 milyar TL'lik vurgun yaptıkları tespit edilen 16 kişi tutuklandı.",
+    "kaynak": "Malatya Flaş Haber",
+    "zaman": "26 Aralık 15:25",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQeXdJb0lWVUgtZ0NycUF0bFF5RGRicUxaNmhNVEtCMzNyanBuck05V09vNUxneDlKY2FjOUg4U3BvTGF2cnpHNEdVbFZmSkQwbndDY2tDdDQxY2VJYlNkVVRfQ2dUeU5LV2lBTzFSNEdGWk9TNmZhU09QYlFuU2dBanJ4SFlReXVaLTNSQWE2aEE4VldDeG5qVQ?oc=5"
    },
    {
     "kategori": "Yaşam",
-    "baslik": "Malatya'dan Van'daki Depremzedelere Yardım Eli",
-    "ozet": "Muradiye merkezli depremlerin ardından Malatya Valiliği ve AFAD koordinasyonunda bölgedeki afetzedelere ulaştırılan insani yardımlar aralıksız devam ediyor.",
-    "kaynak": "malatyanethaber",
-    "zaman": "25 Aralık 15:40",
-    "url": "https://www.malatyanethaber.com.tr/6-subat-ta-kosan-van-a-malatya-dan-kardeslik-eli-yardimlar-suruyor/118897/"
-   },
-   {
-    "kategori": "Yaşam",
-    "baslik": "Tarım ve Hayvancılık Fotoğraf Yarışması Sonuçlandı",
-    "ozet": "Büyükşehir Belediyesi ile FOTON Derneği ortaklığında düzenlenen uluslararası yarışma kapsamında kentin tarımsal zenginliklerini yansıtan eserler ödüllendirildi.",
+    "baslik": "Malatya Yeşilyurtspor'un kamp programı netleşti",
+    "ozet": "TFF 3. Lig temsilcisi Malatya Yeşilyurtspor, devre arası hazırlıkları kapsamında 14 gün Antalya'da kamp yapacak ve 3 hazırlık maçı oynayacak.",
     "kaynak": "İhlas Haber Ajansı on MSN",
-    "zaman": "25 Aralık 09:33",
-    "url": "https://www.msn.com/tr-tr/haber/other/malatya-n%C4%B1n-tar%C4%B1msal-zenginlikleri-bin-125-foto%C4%9Frafla-objektiflere-yans%C4%B1d%C4%B1/ar-AA2kkNVP"
+    "zaman": "26 Aralık 07:57",
+    "url": "https://www.msn.com/tr-tr/spor/other/malatya-ye%C5%9Filyurtspor-un-kamp-program%C4%B1-belli-oldu/ar-AA2kmjbP"
+   },
+   {
+    "kategori": "Yaşam",
+    "baslik": "Yeşilyurt'ta taziye evi yatırımları sürüyor",
+    "ozet": "Yeşilyurt Belediyesi, ilçedeki taziye evi sayısını 17'ye çıkarmayı hedeflerken, yeni tesislerin Bostanbaşı ve Yakınca mahallelerine yapılacağını duyurdu.",
+    "kaynak": "Bu Sabah Malatya",
+    "zaman": "26 Aralık 11:38",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxON1B6b3FYMV9HM21xZmRWRU13Q0hHZk5oQUV6TW5RaXdvaXZmZVRMYzgxUkMwelQ0UU92S2Y1MWxCTzNUeGFSbjk2MVJNOGo4enB0LTZ2YTdZLXctLWJ6UWUyaHFFc2IzTG1nS05IeEZUeElNQjRNWDlXWHRnVnBtYk9ZWU5nODNaczNtdTdIRnRSYkV1eDVBdUdKMm9FYlIzZVFxeXhwakhQNEphbEVVeXB3?oc=5"
+   },
+   {
+    "kategori": "Gündem",
+    "baslik": "İnönü Üniversitesi'nde sıfır atık çalışmaları",
+    "ozet": "İnönü Üniversitesi'nde yürütülen sıfır atık projeleri ve çevre çalışmaları değerlendirilerek gelecek dönem hedefleri ele alındı.",
+    "kaynak": "Bu Sabah Malatya",
+    "zaman": "26 Aralık 12:00",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQS01lZEdoOWF0b2swdEhVTjRra2E1d1lmamdYbE5oNkYtbTVJWGRzVF9QdUsxZVBHZERmVDUyZTQ2RTJ0NGVWc0dZakY0MllvYWdqODlnQ1lEOGsyRTRldWlWMzZ2M2hzWW1SRWtOMGZOYjY1YXVPZGE1V3UyWVRzN0xrTXJtalFyajlWMV9WS2NEdHRsVnc?oc=5"
+   },
+   {
+    "kategori": "Ekonomi ve kent",
+    "onemli": true,
+    "baslik": "Vergi borcu yapılandırmasında son uyarı",
+    "ozet": "Vergi borçlarını yapılandıran vatandaşlar için ödeme süresinin 31 Aralık tarihinde sona ereceği hatırlatıldı.",
+    "kaynak": "Bu Sabah Malatya",
+    "zaman": "26 Aralık 13:01",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTmtfMTNxWnpKUGQwUGoydkFwRmVHM3N6a1lfaENvVUE3MmVkd0pFWHpwQjUzbEZmUVN0cFJxVTNQVm53bW93UEMtQVNjbVhuejM4VzVyWTFTNlFWemI0aXAzb3ZOOXhPNWt2MjVtMmhhc0xtWkxSVE9WcmhTZnZLZmROZFhlaTJuOTZpZ20yM283M2VCd19Hay0tN21fR0JzUy1EQw?oc=5"
    }
   ],
-  "ipucu": "Konteyner ve geçici çarşıların tahliye süreçleri yerel ticaret için kritik bir eşiği işaret ederken, devam eden geniş çaplı yol ve altyapı çalışmaları deprem sonrası toparlanmanın seyrini belirliyor.",
+  "ipucu": "Elektrik kesintileri günlük yaşamı ve ticari faaliyetleri doğrudan etkilerken, büyük ölçekli dolandırıcılık operasyonu kentin güvenlik ve ekonomi gündemini belirlemektedir.",
   "kaynaklar": []
  }
 }
