@@ -2,64 +2,72 @@
  "tarih": "2026-12-26",
  "modul": "malatya",
  "kaynak": "zamanlanmis",
- "olusturma": "2026-12-26T07:54:03.402Z",
+ "olusturma": "2026-12-26T11:48:06.693Z",
  "veri": {
-  "baslik": "Malatya'da Günün Öne Çıkan Gelişmeleri ve Yerel Gündem",
-  "giris": "Malatya'da geçici çarşıların tahliye süreci ve elektrik kesintileri gündemdeki yerini korurken, Avrupa'ya ihracatta kükürt uyarısı yapıldı. Şehir genelinde tarım, hava durumu ve belediye hizmetlerine dair gelişmeler de takip ediliyor.",
+  "baslik": "Malatya'da Yeni Ulaşım Yatırımları ve Esnafın Tahliye Talepleri Gündemde",
+  "giris": "Malatya'da geçici ticaret merkezlerindeki tahliye süreci ve altyapı kesintileri dikkat çekerken, kenti rahatlatacak yeni yol projeleri hayata geçiriliyor. Öte yandan hem resmi tahkikatlar hem de çevre illere yönelik insani yardım seferberliği kent gündemini oluşturuyor.",
   "haberler": [
-   {
-    "kategori": "Ekonomi ve kent",
-    "onemli": true,
-    "baslik": "Kuru kayısı ihracatında kükürt ve kalıntı uyarısı",
-    "ozet": "Malatya Ticaret Borsası Başkanı, kuru kayısıdaki kükürt oranları ve zirai ilaç kalıntılarının Avrupa Birliği ihracatında büyük risk oluşturduğunu belirterek kritik bir uyarıda bulundu.",
-    "kaynak": "Gazete Vatan",
-    "zaman": "25 Aralık 13:29",
-    "url": "https://www.gazetevatan.com/galeri/avrupadan-malatyaya-ihtar-yasak-kapida-2027de-krize-donusebilir-2480991"
-   },
    {
     "kategori": "Gündem",
     "onemli": true,
-    "baslik": "Geçici ticaret merkezlerinde tahliye süreci ve eylemler sürüyor",
-    "ozet": "Geçici Ticaret Merkezi ve Ankara Esnaf Çarşısı'nda tahliye sürecinin başlaması üzerine ek süre isteyen esnafın belediye binası önündeki eylemleri devam ediyor.",
-    "kaynak": "malatyanethaber",
-    "zaman": "25 Aralık 09:59",
-    "url": "https://www.malatyanethaber.com.tr/malatya-buyuksehir-belediyesi-onunde-eylem/118881/"
+    "baslik": "Valilikten Gözaltı Sonrası Yaşanan Ölüme İlişkin Açıklama",
+    "ozet": "Malatya Valiliği, kesinleşmiş hapis cezası nedeniyle yakalanan ve ardından fenalaşarak hastanede hayatını kaybeden bir hükümlünün ölümüne ilişkin adli ve idari tahkikatın sürdüğünü duyurdu.",
+    "kaynak": "Haberler.com",
+    "zaman": "25 Aralık 05:28",
+    "url": "https://www.haberler.com/guncel/malatya-valiligi-yakalanan-hukumlunun-olumune-20560256-haberi/"
+   },
+   {
+    "kategori": "Ekonomi ve kent",
+    "onemli": true,
+    "baslik": "Geçici Çarşılarda Elektrik Kesintisi ve Esnaf Tepkisi",
+    "ozet": "Ankara Esnaf Çarşısı ile Emlak Konut Geçici Ticaret Merkezi'nde elektriklerin kesilmesi ve tahliye kararı üzerine ek süre isteyen esnaf duruma tepki gösterdi.",
+    "kaynak": "Habererk",
+    "zaman": "26 Aralık 01:02",
+    "url": "https://www.habererk.com/haber/malatya-da-elektrik-kesintisi-sonrasi-esnaf-direge-cikti_368534/"
    },
    {
     "kategori": "Hava ve hizmetler",
-    "baslik": "Malatya'da 26 Aralık hava durumu tahminleri",
-    "ozet": "Malatya ve ilçelerinde bugün hava sıcaklığının 0.3 ile 11.9 derece arasında değişmesi beklenirken, meteoroloji bölge genelinde yağış ve don uyarısı yaptı.",
+    "onemli": true,
+    "baslik": "Beş İlçede 8 Saatlik Planlı Elektrik Kesintisi Yapılacak",
+    "ozet": "Malatya genelinde 27 Aralık Pazar günü aralarında Yeşilyurt ve Akçadağ'ın da bulunduğu 5 ilçeye bağlı 52 mahallede 8 saat sürecek planlı elektrik kesintisi uygulanacak.",
+    "kaynak": "Busabah Malatya",
+    "zaman": "25 Aralık 18:31",
+    "url": "https://www.busabahmalatya.com/malatyada-yarin-5-ilcede-52-mahallede-8-saatlik-elektrik-kesintisi-saatler-belli-oldu"
+   },
+   {
+    "kategori": "Ekonomi ve kent",
+    "baslik": "Üç Mahalleyi Birbirine Bağlayacak 9,6 Kilometrelik Yeni Yol",
+    "ozet": "Malatya Büyükşehir Belediyesi, kent içi trafiği rahatlatmak amacıyla üç büyük mahalleyi birbirine bağlayacak 30 metre genişliğindeki 9,6 kilometrelik yeni yol projesini sürdürüyor.",
+    "kaynak": "Gazete Vatan",
+    "zaman": "25 Aralık 19:27",
+    "url": "https://www.gazetevatan.com/galeri/malatyada-3-mahalle-birbirine-baglaniyor-trafik-yuku-hafifleyecek-2481029"
+   },
+   {
+    "kategori": "Hava ve hizmetler",
+    "baslik": "Malatya'da 26 Aralık Hava Durumu",
+    "ozet": "Kent genelinde hava sıcaklıklarının gün içinde en düşük 0,3 ile en yüksek 11,9 derece arasında seyretmesi bekleniyor.",
     "kaynak": "Yerköy Gazetesi",
     "zaman": "25 Aralık 20:46",
     "url": "https://www.yerkoygazetesi.com.tr/malatya-hava-durumu-166586.html"
    },
    {
     "kategori": "Yaşam",
-    "baslik": "Malatya'dan deprem bölgesine yardım seferberliği",
-    "ozet": "Van'da meydana gelen depremlerin ardından Malatya Valiliği ve AFAD koordinesinde bölgeye yönelik yardım faaliyetleri aralıksız sürdürülüyor.",
+    "baslik": "Malatya'dan Van'daki Depremzedelere Yardım Eli",
+    "ozet": "Muradiye merkezli depremlerin ardından Malatya Valiliği ve AFAD koordinasyonunda bölgedeki afetzedelere ulaştırılan insani yardımlar aralıksız devam ediyor.",
     "kaynak": "malatyanethaber",
     "zaman": "25 Aralık 15:40",
     "url": "https://www.malatyanethaber.com.tr/6-subat-ta-kosan-van-a-malatya-dan-kardeslik-eli-yardimlar-suruyor/118897/"
    },
    {
     "kategori": "Yaşam",
-    "baslik": "Tarım ve hayvancılık fotoğraf yarışması sonuçlandı",
-    "ozet": "Malatya Büyükşehir Belediyesi iş birliğinde düzenlenen I. Uluslararası Malatya Tarım ve Hayvancılık Fotoğraf Yarışması, ödül töreni ve söyleşi programıyla gerçekleştirildi.",
+    "baslik": "Tarım ve Hayvancılık Fotoğraf Yarışması Sonuçlandı",
+    "ozet": "Büyükşehir Belediyesi ile FOTON Derneği ortaklığında düzenlenen uluslararası yarışma kapsamında kentin tarımsal zenginliklerini yansıtan eserler ödüllendirildi.",
     "kaynak": "İhlas Haber Ajansı on MSN",
     "zaman": "25 Aralık 09:33",
     "url": "https://www.msn.com/tr-tr/haber/other/malatya-n%C4%B1n-tar%C4%B1msal-zenginlikleri-bin-125-foto%C4%9Frafla-objektiflere-yans%C4%B1d%C4%B1/ar-AA2kkNVP"
-   },
-   {
-    "kategori": "Gündem",
-    "onemli": true,
-    "baslik": "Valilikten gözaltında ölüm açıklaması",
-    "ozet": "Malatya Valiliği, hakkında kesinleşmiş hapis cezası bulunan bir kişinin yakalandıktan sonra sağlık sorunları yaşayarak hastanede hayatını kaybetmesiyle ilgili adli ve idari tahkikatın sürdüğünü bildirdi.",
-    "kaynak": "Haberler.com",
-    "zaman": "25 Aralık 05:28",
-    "url": "https://www.haberler.com/guncel/malatya-valiligi-yakalanan-hukumlunun-olumune-20560256-haberi/"
    }
   ],
-  "ipucu": "Bu gelişmeler, Malatya'daki esnafın barınma ve ticaret alanlarındaki sorunlarını, ihracat kalitesine yönelik ekonomik uyarıları ve kentin günlük yaşamına dair kritik olayları yansıtması açısından önem taşımaktadır.",
+  "ipucu": "Konteyner ve geçici çarşıların tahliye süreçleri yerel ticaret için kritik bir eşiği işaret ederken, devam eden geniş çaplı yol ve altyapı çalışmaları deprem sonrası toparlanmanın seyrini belirliyor.",
   "kaynaklar": []
  }
 }

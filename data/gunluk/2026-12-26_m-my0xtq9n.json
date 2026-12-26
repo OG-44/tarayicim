@@ -2,56 +2,72 @@
  "tarih": "2026-12-26",
  "modul": "m-my0xtq9n",
  "kaynak": "zamanlanmis",
- "olusturma": "2026-12-26T07:54:10.535Z",
+ "olusturma": "2026-12-26T11:50:15.143Z",
  "veri": {
-  "baslik": "26 Aralık 2026 Terör ve Güvenlik Bülteni",
-  "giris": "Son 24 saat içinde uluslararası ve ulusal düzeyde yaşanan silahlı saldırılar ve terör eylemleri güvenlik gündemini belirledi. Yetkililer artan saldırılara karşı kınama mesajları yayımlarken, yerel olaylar güvenlik güçlerince takip ediliyor.",
+  "baslik": "Çad'da Boko Haram Saldırısı ve Finlandiya Sınırında Füze Gerilimi",
+  "giris": "Çad'da terör örgütü Boko Haram'ın askeri devriyeyi hedef aldığı kanlı saldırıda onlarca asker yaşamını yitirirken, Finlandiya hava sahasında düşürülen Rus seyir füzesi uluslararası güvenlik alarmını yükseltti. Yurt içinde ve yurt dışında yaşanan diğer münferit silahlı saldırılar ve güvenlik olayları da can kayıplarına yol açtı.",
   "haberler": [
    {
     "kategori": "Dünya",
     "onemli": true,
-    "baslik": "Ukrayna'da Ateşkes Sırasında İnsansız Hava Aracı Saldırısı",
-    "ozet": "Noel ateşkesinin ilan edilmesinden saatler sonra Vladimir Putin'in emriyle Ukrayna'da çok katlı bir konut bloğuna büyük bir insansız hava aracı saldırısı düzenlendi. Saldırı uluslararası alanda tepkilere neden oldu.",
-    "kaynak": "The Irish Sun",
-    "zaman": "25 Aralık 05:13",
-    "url": "https://www.thesun.ie/news/18113438/putin-drone-attack-christmas-ceasefire/"
+    "baslik": "Çad'da Boko Haram Terör Saldırısı: 56 Asker Şehit Oldu",
+    "ozet": "Çad Gölü bölgesinde terör örgütü Boko Haram tarafından askeri devriyeye düzenlenen saldırıda 56 asker hayatını kaybetti, 145 asker ise yaralandı.",
+    "kaynak": "Türkgün",
+    "zaman": "26 Aralık 06:41",
+    "url": "https://www.turkgun.com/dunya/cadda-boko-haram-saldirisi-56-asker-hayatini-kaybetti-145-yarali/429712"
    },
    {
     "kategori": "Dünya",
     "onemli": true,
-    "baslik": "Pakistan'daki Cenaze Törenine Terör Saldırısı",
-    "ozet": "Pakistan'ın Hayber Pahtunhva eyaletinde cenaze namazı kılındığı sırada terör saldırısı gerçekleştirildi. Türkiye Dışişleri Bakanlığı ve yetkililer saldırıyı kınayarak taziye mesajları yayımladı.",
-    "kaynak": "Yeni Şafak",
-    "zaman": "24 Aralık 17:44",
-    "url": "https://www.yenisafak.com/gundem/pakistanda-cenaze-namazina-teror-saldirisi-turkiyeden-kinama-ve-taziye-mesaji-4885837"
+    "baslik": "Finlandiya Düşürülen Cismin Rus Seyir Füzesi Olduğunu Açıkladı",
+    "ozet": "Finlandiya, düşürdüğü hava aracının kuvvetle muhtemel bir Rus seyir füzesi olduğunu duyurdu ve yeni bir hava sahası ihlali gerçekleştiğini bildirdi.",
+    "kaynak": "Reuters",
+    "zaman": "26 Aralık 07:58",
+    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5"
    },
    {
-    "kategori": "Son Dakika",
+    "kategori": "Dünya",
     "onemli": true,
-    "baslik": "Kuveyt'teki ABD Üssüne Yönelik Saldırı",
-    "ozet": "Kuveyt'te bulunan ABD üssüne yönelik bir saldırı gerçekleştirildiğine dair son dakika gelişmeleri aktarıldı. Bölgedeki güvenlik önlemleri artırıldı.",
-    "kaynak": "Sözcü Gazetesi",
-    "zaman": "25 Aralık 18:20",
-    "url": "https://www.sozcu.com.tr/son-dakika-kuveyt-teki-abd-de-ussune-saldiri-p393738"
+    "baslik": "Milwaukee'deki İslam Merkezine Saldırı: 21 Yaşındaki Görevli Hayatını Kaybetti",
+    "ozet": "Milwaukee'deki bir İslam merkezine düzenlenen saldırıda, 21 yaşındaki gönüllü güvenlik görevlisi hayatını kaybetti.",
+    "kaynak": "ABC News - Breaking News, Latest News and Videos",
+    "zaman": "26 Aralık 12:40",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdnB4QzFtUGZGWEo3N2ZwdWFFWjBTVmVxSF9UcDdsWUtpQmZjWEhCYnYtM2t0bUtSMzdFUWx2TU1GX1VVQVdUT2Y1ZFNPU29raDVqYWV3NzFmVGs5UG9qU0JoWklza2IwcV96OElsZFBIVlVuWTA5dTNkNUhfRGx0YTdHOEEyOFhidFpENXBtaVBlQy1ubVdpVWE0cTNvbnI2QjlBb9IBqgFBVV95cUxQNWxTVXZ5ZTJRMTdjbUJCS0lCQTBKT2Rod2JrWUZKbEYtUl9JUlhVSGJkTndRX1RBN09CTTlSdE15eXVNZG80REhRLXFlc1JHV2I5ZUtzTTZJUGlENTZHcllkN2dsUUdmaUU5WndSTC1IQUVDM2g5TWd0SzFDeUkzbUZTcTRiZF9DVWNVYjgxNEViUTJULTlIbVcyQUM2ZTV2WHk4X0hGbFB5UQ?oc=5"
+   },
+   {
+    "kategori": "Dünya",
+    "baslik": "Pakistan ile Al Jazeera Arasında Saldırı Yayını Gerilimi",
+    "ozet": "Katar merkezli Al Jazeera kanalı, bir militan saldırısının haberleştirilmesi üzerine Pakistan yönetiminin başkentteki ofisini kapatma kararını sert bir şekilde eleştirdi.",
+    "kaynak": "Yahoo",
+    "zaman": "26 Aralık 05:48",
+    "url": "https://www.yahoo.com/news/world/articles/al-jazeera-slams-pakistan-office-104822721.html"
    },
    {
     "kategori": "Güvenlik",
-    "baslik": "Zeytinburnu'nda Silahlı Saldırı Girişimi",
-    "ozet": "İstanbul'un Zeytinburnu ilçesinde, bir süredir tehdit aldığı belirtilen 24 yaşındaki M.Ş.'nin bulunduğu adrese silahlı saldırı düzenlendi. Motosikletli şüphelinin yakalanması için çalışma başlatıldı.",
-    "kaynak": "Sonsöz Gazetesi",
-    "zaman": "25 Aralık 13:02",
-    "url": "https://sonsoz.com.tr/zeytinburnunda-silahli-saldiri-motosikletli-supheli-araniyor"
+    "baslik": "Esenyurt'ta Nalbur Çalışanı Silahlı Saldırıda Öldürüldü",
+    "ozet": "İstanbul Esenyurt'ta bir nalbur dükkanında çalışan 26 yaşındaki genç, uğradığı silahlı saldırı sonucu kaldırıldığı hastanede tüm müdahalelere rağmen kurtarılamadı.",
+    "kaynak": "Haberler.com on MSN",
+    "zaman": "26 Aralık 04:00",
+    "url": "https://www.msn.com/tr-tr/haber/other/esenyurt-ta-nalburda-%C3%A7al%C4%B1%C5%9Fan-26-ya%C5%9F%C4%B1ndaki-ki%C5%9Fi-silahl%C4%B1-sald%C4%B1r%C4%B1da-%C3%B6ld%C3%BC/vi-AA2kmMrE"
    },
    {
     "kategori": "Güvenlik",
-    "baslik": "Kahramanmaraş'ta Berber Dükkanına Silahlı Saldırı",
-    "ozet": "Kahramanmaraş'ın Onikişubat ilçesinde bir berber dükkanına pompalı tüfek ve tabancayla 5 el ateş açıldı. Olayda yaralanan olmazken, polis ekipleri şüphelileri yakalamak için inceleme başlattı.",
-    "kaynak": "Son Dakika",
-    "zaman": "25 Aralık 14:23",
-    "url": "https://www.sondakika.com/3-sayfa/haber-kahramanmaras-ta-berber-dukkanina-silahli-20562917/"
+    "baslik": "Tekirdağ'da Husumetlisine Silahlı Saldırı Düzenleyen Şahıs Yakalandı",
+    "ozet": "Tekirdağ'ın Çorlu ilçesinde husumetlisine yönelik silahlı saldırı gerçekleştirerek bir kişiyi ağır yaralayan şüpheli, emniyet güçlerince yakalandı.",
+    "kaynak": "Türkgün",
+    "zaman": "25 Aralık 18:14",
+    "url": "https://www.turkgun.com/3-sayfa/tekirdagda-husumetlisine-silahli-saldiri-duzenleyen-supheli-yakalandi/429736"
+   },
+   {
+    "kategori": "Dünya",
+    "baslik": "Fransa'da Silahlı Saldırı: 1 Ölü, 1 Yaralı",
+    "ozet": "Fransa'da meydana gelen silahlı saldırıda bir kişi hayatını kaybederken bir kişi yaralandı; Fransız polisi olayla bağlantılı üç şüpheliyi arıyor.",
+    "kaynak": "Informat.ro",
+    "zaman": "25 Aralık 20:04",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPaDBESThZTUVEZHVJcElpcGkwdHRBclBHOXV0NTR0YTIzcUFHZFJweEpXdW1nc2g3SjdvS3VraHAxUjFGNEdlOEJuWlpTRHlQOG9kSE9LUV9nTFJCU0JDaEhmZlhpZk9MMnRDeVpTN0EzNVJMX2hVU2FYdlF6a2xGZ1lpSkVpUnN6SjFleW1aZllVOHVTeldPMDRrX20wZ0t2QWliYjFtVzlCUjI1dWVLbzIxc3VNbzI1Z20zdnd6bw?oc=5"
    }
   ],
-  "ipucu": "Bu gelişmeler, uluslararası çatışmaların ateşkes dönemlerinde dahi devam ettiğini ve bölgesel terör eylemlerinin küresel düzeyde diplomatik tepkilere yol açtığını göstermektedir. Yerel silahlı olaylar ise iç güvenlik risklerinin sürdüğünü ortaya koymaktadır.",
+  "ipucu": "Çad'daki yüksek kayıplı terör eylemi bölgesel terör tehdidinin boyutunu gösterirken, Finlandiya hava sahasındaki füze vakası NATO-Rusya sınır hattında askeri tırmanma riskine işaret ediyor.",
   "kaynaklar": []
  }
 }
