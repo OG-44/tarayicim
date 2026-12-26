@@ -1,0 +1,125 @@
+{
+ "tarih": "2026-12-26",
+ "modul": "ingilizce",
+ "kaynak": "zamanlanmis",
+ "olusturma": "2026-12-26T07:41:18.443Z",
+ "veri": {
+  "baslik": "Enerji Sektörü ve Teknik İletişim",
+  "giris": "Bu derste enerji santrallerinde kullanılan temel teknik terimleri ve iş süreçlerini inceleyeceğiz.",
+  "gorsel": {
+   "aciklama": "Enerji Tesislerinde İletişim",
+   "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 370' font-family='Segoe UI, Arial, sans-serif'><rect width='800' height='370' fill='#ffffff'/><rect width='800' height='8' fill='#2a55cc'/><text x='40' y='50' font-size='22' font-weight='700' fill='#2a55cc'>Enerji Tesislerinde İletişim</text><rect x='100' y='78' width='640' height='46' rx='12' fill='#f3f6f8' stroke='#2a55cc' stroke-width='2'/><circle cx='62' cy='101' r='19' fill='#2a55cc'/><text x='62' y='107' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>1</text><text x='120' y='107' font-size='16' fill='#1d2b3a'>Teknik sorunları rapor etme</text><line x1='420' y1='126' x2='420' y2='142' stroke='#2a55cc' stroke-width='3'/><polygon points='412,140 428,140 420,150' fill='#2a55cc'/><rect x='100' y='152' width='640' height='46' rx='12' fill='#ffffff' stroke='#2a55cc' stroke-width='2'/><circle cx='62' cy='175' r='19' fill='#2a55cc'/><text x='62' y='181' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>2</text><text x='120' y='181' font-size='16' fill='#1d2b3a'>Güvenlik önlemlerini kontrol etme</text><line x1='420' y1='200' x2='420' y2='216' stroke='#2a55cc' stroke-width='3'/><polygon points='412,214 428,214 420,224' fill='#2a55cc'/><rect x='100' y='226' width='640' height='46' rx='12' fill='#f3f6f8' stroke='#2a55cc' stroke-width='2'/><circle cx='62' cy='249' r='19' fill='#2a55cc'/><text x='62' y='255' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>3</text><text x='120' y='255' font-size='16' fill='#1d2b3a'>Sistem verimliliğini tartışma</text><line x1='420' y1='274' x2='420' y2='290' stroke='#2a55cc' stroke-width='3'/><polygon points='412,288 428,288 420,298' fill='#2a55cc'/><rect x='100' y='300' width='640' height='46' rx='12' fill='#ffffff' stroke='#2a55cc' stroke-width='2'/><circle cx='62' cy='323' r='19' fill='#2a55cc'/><text x='62' y='329' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>4</text><text x='120' y='329' font-size='16' fill='#1d2b3a'>Bakım süreçlerini koordine etme</text></svg>"
+  },
+  "kelimeler": [
+   {
+    "kelime": "maintenance",
+    "okunus": "/ˈmeɪn.tən.əns/",
+    "tur": "isim",
+    "anlam": "bakım",
+    "ornek": "Routine maintenance is required for the turbines.",
+    "ornek_tr": "Türbinler için rutin bakım gereklidir."
+   },
+   {
+    "kelime": "efficient",
+    "okunus": "/ɪˈfɪʃ.ənt/",
+    "tur": "sıfat",
+    "anlam": "verimli",
+    "ornek": "We need more efficient energy solutions.",
+    "ornek_tr": "Daha verimli enerji çözümlerine ihtiyacımız var."
+   },
+   {
+    "kelime": "monitor",
+    "okunus": "/ˈmɒn.ɪ.tər/",
+    "tur": "fiil",
+    "anlam": "izlemek, takip etmek",
+    "ornek": "The sensors monitor the temperature levels.",
+    "ornek_tr": "Sensörler sıcaklık seviyelerini izler."
+   },
+   {
+    "kelime": "output",
+    "okunus": "/ˈaʊt.pʊt/",
+    "tur": "isim",
+    "anlam": "çıktı, üretim miktarı",
+    "ornek": "The solar plant increased its daily output.",
+    "ornek_tr": "Güneş enerjisi santrali günlük üretimini artırdı."
+   },
+   {
+    "kelime": "hazard",
+    "okunus": "/ˈhæz.əd/",
+    "tur": "isim",
+    "anlam": "tehlike, risk",
+    "ornek": "Oil leaks are a major fire hazard.",
+    "ornek_tr": "Yağ sızıntıları büyük bir yangın tehlikesidir."
+   }
+  ],
+  "cumleler": [
+   {
+    "en": "Is the system operating at full output?",
+    "tr": "Sistem tam kapasite ile mi çalışıyor?",
+    "not": "Bir tesisin üretim durumunu sormak için kullanılır."
+   },
+   {
+    "en": "We must identify any potential hazard.",
+    "tr": "Herhangi bir potansiyel tehlikeyi belirlemeliyiz.",
+    "not": "İş güvenliği toplantılarında riskleri belirtmek için kullanılır."
+   },
+   {
+    "en": "The team is performing regular maintenance.",
+    "tr": "Ekip düzenli bakım yapıyor.",
+    "not": "Yapılmakta olan işi ifade etmek için kullanılır."
+   },
+   {
+    "en": "Please monitor the pressure gauge closely.",
+    "tr": "Lütfen basınç göstergesini yakından izleyin.",
+    "not": "Birine dikkatli gözlem yapmasını söylemek için kullanılır."
+   },
+   {
+    "en": "This new process is much more efficient.",
+    "tr": "Bu yeni süreç çok daha verimli.",
+    "not": "Bir yöntemin başarısını veya hızını övmek için kullanılır."
+   }
+  ],
+  "alistirma": [
+   {
+    "tip": "bosluk",
+    "soru": "We need to perform ____ on the generator every month.",
+    "cevap": "maintenance"
+   },
+   {
+    "tip": "bosluk",
+    "soru": "The solar panels provide a high energy ____.",
+    "cevap": "output"
+   },
+   {
+    "tip": "bosluk",
+    "soru": "Smoking in this area is a fire ____.",
+    "cevap": "hazard"
+   },
+   {
+    "tip": "ceviri",
+    "soru": "Çevir: Enerji tüketimini yakından izlemeliyiz.",
+    "cevap": "We must monitor energy consumption closely."
+   },
+   {
+    "tip": "ceviri",
+    "soru": "Çevir: Daha verimli bir çalışma yöntemi bulduk.",
+    "cevap": "We found a more efficient way of working."
+   },
+   {
+    "tip": "ceviri",
+    "soru": "Çevir: Bakım ekibi sahaya geldi.",
+    "cevap": "The maintenance team arrived at the site."
+   }
+  ],
+  "kaynaklar": [
+   {
+    "ad": "Cambridge Dictionary",
+    "url": "https://dictionary.cambridge.org/"
+   },
+   {
+    "ad": "Oxford Learner's Dictionaries",
+    "url": "https://www.oxfordlearnersdictionaries.com/"
+   }
+  ]
+ }
+}

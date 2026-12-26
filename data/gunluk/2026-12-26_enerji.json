@@ -1,0 +1,69 @@
+{
+ "tarih": "2026-12-26",
+ "modul": "enerji",
+ "kaynak": "zamanlanmis",
+ "olusturma": "2026-12-26T07:41:40.240Z",
+ "veri": {
+  "baslik": "Enerji piyasalarında 2027 düzenlemeleri ve küresel fiyat seyri",
+  "giris": "26 Aralık 2026 itibarıyla enerji piyasalarında EPDK'nın yeni ceza oranları yürürlüğe girerken, küresel petrol fiyatları Noel tatili etkisiyle stabil bir seyir izliyor. Türkiye'de akaryakıt fiyatları ve doğal gaz kalite standartlarına ilişkin resmi açıklamalar öne çıkıyor.",
+  "haberler": [
+   {
+    "kategori": "Türkiye",
+    "onemli": true,
+    "baslik": "EPDK'dan enerji piyasalarına 2027 ayarı",
+    "ozet": "Enerji Piyasası Düzenleme Kurumu (EPDK), elektrik, doğal gaz, petrol ve LPG piyasalarında uygulanacak idari para cezalarını 2027 yılı için yüzde 27,83 oranında artırdı.",
+    "kaynak": "TRT Haber",
+    "zaman": "25 Aralık 05:00",
+    "url": "https://www.trthaber.com/haber/ekonomi/enerji-piyasalarinda-uygulanacak-cezalar-yeniden-belirlendi-967849.html"
+   },
+   {
+    "kategori": "Petrol",
+    "onemli": true,
+    "baslik": "Brent petrolde Noel tatili durgunluğu",
+    "ozet": "Noel tatili nedeniyle piyasalardaki işlemlerin durmasıyla Brent petrol varil fiyatı 90,59 dolarda sabitlendi.",
+    "kaynak": "forbes",
+    "zaman": "25 Aralık 05:23",
+    "url": "https://www.forbes.com.tr/haberler/brent-petrol-noel-tatilinde-90-59-dolarda-sabit-kaldi"
+   },
+   {
+    "kategori": "Türkiye",
+    "baslik": "Güncel akaryakıt fiyatları açıklandı",
+    "ozet": "26 Aralık 2026 itibarıyla benzinin litre fiyatı 77,33 TL, motorinin litre fiyatı ise 89,19 TL seviyelerinde işlem görüyor.",
+    "kaynak": "Mynet Finans",
+    "zaman": "25 Aralık 15:03",
+    "url": "https://finans.mynet.com/haber/detay/ekonomi/akaryakit-fiyatlari-26-aralik-cumartesi-2026-bugunku-benzin-motorin-lpg-fiyatlari-ne-kadar/587540/"
+   },
+   {
+    "kategori": "Türkiye",
+    "baslik": "Bakan Bayraktar'dan doğal gaz kalite açıklaması",
+    "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, sisteme standart dışı doğal gaz girişi yapıldığına dair iddiaları kesin bir dille reddetti.",
+    "kaynak": "habergo.com.tr",
+    "zaman": "25 Aralık 15:38",
+    "url": "https://www.habergo.com.tr/haber/bakan-bayraktar-dan-dogal-gaz-iddialarina-yanit-standart-disi-gaz-sisteme-girmiyor"
+   },
+   {
+    "kategori": "Doğal gaz ve LNG",
+    "onemli": true,
+    "baslik": "Katar'dan Hürmüz krizi nedeniyle ABD'den gaz tedariki",
+    "ozet": "Dünyanın en büyük LNG ihracatçılarından Katar, Hürmüz Boğazı'ndaki güvenlik endişeleri ve çatışmalar nedeniyle kendi müşterilerine arzı sağlamak için ABD'den gaz satın alıyor.",
+    "kaynak": "Patronlar Dünyası",
+    "zaman": "25 Aralık 17:55",
+    "url": "https://www.patronlardunyasi.com/dunyanin-en-buyuk-lng-ihracatcilarindan-katar-hurmuz-krizi-nedeniyle-abdden-gaz-alip-kendi-musterilerine-yeniden-satiyor"
+   },
+   {
+    "kategori": "Doğal gaz ve LNG",
+    "baslik": "Avrupa'da doğal gaz stoklarında düşüş",
+    "ozet": "Avrupa'da doğal gaz fiyatları 4 ayın en düşük seviyelerine gerilerken, depolardaki doluluk oranlarının yüzde 55'in altına indiği bildirildi.",
+    "kaynak": "CNN TÜRK",
+    "zaman": "24 Aralık 14:22",
+    "url": "https://www.cnnturk.com/ekonomi/avrupada-dogal-gaz-fiyatlari-4-ayin-dibinde-depolarda-doluluk-yuzde-55in-altina-indi-3511741"
+   }
+  ],
+  "ipucu": "EPDK'nın ceza artışları piyasa disiplinini hedeflerken, Katar'ın ABD'den gaz alması küresel tedarik zincirindeki jeopolitik kırılganlıkları gözler önüne seriyor.",
+  "kaynaklar": [],
+  "gorsel": {
+   "aciklama": "Haberlerde geçen güncel enerji göstergeleri",
+   "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 328' font-family='Segoe UI, Arial, sans-serif'><rect width='800' height='328' fill='#ffffff'/><rect width='800' height='8' fill='#c25e00'/><text x='30' y='48' font-size='22' font-weight='700' fill='#1d2b3a'>Günün enerji göstergeleri</text><rect x='30' y='72' width='360' height='108' rx='12' fill='#f6f4f1' stroke='#e2dcd3'/><text x='48' y='100' font-size='15' fill='#5a6470'>Brent petrol</text><text x='48' y='136' font-size='26' font-weight='700' fill='#c25e00'>90,59 $/varil</text><text x='48' y='164' font-size='13' fill='#5a6470'>Noel tatili nedeniyle sabitlenen fiyat</text><rect x='410' y='72' width='360' height='108' rx='12' fill='#f6f4f1' stroke='#e2dcd3'/><text x='428' y='100' font-size='15' fill='#5a6470'>WTI ham petrol</text><text x='428' y='136' font-size='26' font-weight='700' fill='#c25e00'>80,63 $/varil</text><text x='428' y='164' font-size='13' fill='#5a6470'>Gün sonu kapanış fiyatı</text><rect x='30' y='196' width='360' height='108' rx='12' fill='#f6f4f1' stroke='#e2dcd3'/><text x='48' y='224' font-size='15' fill='#5a6470'>Benzin (litre)</text><text x='48' y='260' font-size='26' font-weight='700' fill='#c25e00'>77,33 TL</text><text x='48' y='288' font-size='13' fill='#5a6470'>26 Aralık 2026 güncel fiyat</text><rect x='410' y='196' width='360' height='108' rx='12' fill='#f6f4f1' stroke='#e2dcd3'/><text x='428' y='224' font-size='15' fill='#5a6470'>Motorin (litre)</text><text x='428' y='260' font-size='26' font-weight='700' fill='#c25e00'>89,19 TL</text><text x='428' y='288' font-size='13' fill='#5a6470'>26 Aralık 2026 güncel fiyat</text></svg>"
+  }
+ }
+}

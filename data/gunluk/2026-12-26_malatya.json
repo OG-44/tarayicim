@@ -1,0 +1,65 @@
+{
+ "tarih": "2026-12-26",
+ "modul": "malatya",
+ "kaynak": "zamanlanmis",
+ "olusturma": "2026-12-26T07:42:00.412Z",
+ "veri": {
+  "baslik": "Malatya'da Tahliye Gerginliği ve Hava Durumu Uyarıları",
+  "giris": "Malatya'da geçici ticaret merkezlerindeki tahliye süreci esnaf eylemlerine yol açarken, meteoroloji bölge genelinde buzlanma ve don uyarısında bulundu. Kentte ayrıca sağlık ve sosyal hizmetlere yönelik yeni yatırımlar gündemdeki yerini koruyor.",
+  "haberler": [
+   {
+    "kategori": "Gündem",
+    "onemli": true,
+    "baslik": "Geçici Ticaret Merkezlerinde Tahliye Gerginliği",
+    "ozet": "Malatya'da 6 Şubat depremleri sonrası kurulan ticaret merkezlerinde tahliye süreci başladı. Ek süre talep eden esnaf, belediye binası önünde eylem yaparak tepkilerini dile getirdi.",
+    "kaynak": "malatyanethaber",
+    "zaman": "25 Aralık 09:59",
+    "url": "https://www.malatyanethaber.com.tr/malatya-buyuksehir-belediyesi-onunde-eylem/118881/"
+   },
+   {
+    "kategori": "Hava ve hizmetler",
+    "onemli": true,
+    "baslik": "Meteorolojiden Kar ve Buzlanma Uyarısı",
+    "ozet": "Meteoroloji 13. Bölge Müdürlüğü, Malatya genelinde parçalı bulutlu ve aralıklı yağışlı bir hava beklendiğini duyurdu. Vatandaşların buzlanma ve don olaylarına karşı dikkatli olmaları istendi.",
+    "kaynak": "Malatya Sonsöz Haber",
+    "zaman": "26 Aralık 08:12",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNDBZenVieEtTNm5VQm4zUWFmeVhyY2dzQ214c3pKa2REMWdjSFQ5SUpXTEozRnJINkxucU45QkxaNFZMcW84dVNUZWcwUHFJQ2ZUZTFUS091TGkyV3l5RThNQTJGd0NUd3YwZ3dJV3NZZjhUX05WWUR2bWJLWFRLRm8yVk40c1VQUkpSMVVrM1pqNGZ4a0RpdEcxc0FtQV9MMDJmekR6c2hTdU3SAbABQVVfeXFMT1A2N0pyZ1FjdVlCN0ZQalFDdXJvTVR2Z0J6N3JLeUNwbkQtd0hHeFl3eENPTnQ1WU1kVkROR2NLdGNZdktzV2kwbXNCSnc2Vzg0bnEtbTRDb050YVdLSE1rWEJvQ2kxbWdjdmtBVjZ2V3ZxZFU3TFpwM25xNVBVTFNmUV9KVjE3elZVamF4NDB6M096cVpncURFekdZczl4WHIzcE1CaFU5UmFCODE1bzM?oc=5"
+   },
+   {
+    "kategori": "Gündem",
+    "onemli": true,
+    "baslik": "Gözaltında Ölüm İddialarına İlişkin Tahkikat Sürüyor",
+    "ozet": "Malatya Valiliği, hakkında kesinleşmiş hapis cezası bulunan bir şahsın yakalama işlemleri sırasında rahatsızlanarak hayatını kaybetmesiyle ilgili adli ve idari sürecin devam ettiğini açıkladı.",
+    "kaynak": "Son Dakika",
+    "zaman": "25 Aralık 05:26",
+    "url": "https://www.sondakika.com/guncel/haber-malatya-valiligi-yakalanan-hukumlunun-olumuyle-20560257/"
+   },
+   {
+    "kategori": "Ekonomi ve kent",
+    "baslik": "Kuru Kayısı İhracatında Kükürt Uyarısı",
+    "ozet": "Malatya Ticaret Borsası Başkanı, kuru kayısıdaki kükürt oranları ve zirai ilaç kalıntılarının Avrupa Birliği ihracatında risk oluşturduğunu belirterek üreticileri uyardı.",
+    "kaynak": "Gazete Vatan",
+    "zaman": "25 Aralık 13:29",
+    "url": "https://www.gazetevatan.com/galeri/avrupadan-malatyaya-ihtar-yasak-kapida-2027de-krize-donusebilir-2480991"
+   },
+   {
+    "kategori": "Yaşam",
+    "baslik": "Malatya'ya Dört Yeni Sağlık Tesisi",
+    "ozet": "Malatya'da sağlık altyapısını güçlendirmek amacıyla planlanan dört yeni sağlık tesisinin yapım süreçlerine ilişkin çalışmaların devam ettiği bildirildi.",
+    "kaynak": "Malatya Sonsöz Haber",
+    "zaman": "25 Aralık 21:00",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTjVJY0Q4WDQzN0tCLXUzRVVMVVpGVVo1NjdPa2U2akFHRWVjM2hGMXg1ZTJTNjRjSlJuSUxNNktpX2NhNEFpUEhWNGF1RXZXdUl3ZWpKZ3NiQ0VfanJvUUNfMUxJbTFtcWFhSHFwZktyT2stb1R2bFExZkE5VGF4V0ZXWjQ0U2tyMlJZMjVveHMxTW85N3hOU1dfZVZwVzVUZjd1Wm14N23SAa4BQVVfeXFMTWRXcEUtZzc3VVQxSEsyQTJCaWt6Q3VOel9OV1dkS1hNLUFJbEliMXQxc3dXeUtIaXFTTHNNM1BxQlFnYndmTUdWdlpsaTdmT1d1NVlHNnZsSUsxLWFkLTI2OFNXRFlhT3lST1hoWE5EUzUzcm5ya3MtdjRmeEtCWmhlOGJfZGxHV3lDT25nM3YwZ20xMU81UUxkS29NZVh0VktYUlBCT3UyVUFxWldB?oc=5"
+   },
+   {
+    "kategori": "Yaşam",
+    "baslik": "Kuluncak'ta Yeni Fitness Salonu Hizmete Girdi",
+    "ozet": "Kuluncak Belediyesi, ilçe halkının spor faaliyetlerine erişimini kolaylaştırmak amacıyla hazırlanan fitness salonunu kullanıma açtı.",
+    "kaynak": "Malatya Haber",
+    "zaman": "26 Aralık 02:52",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9aRnI4ajVGcXNXRktaTjN3aDVuV1lxU1hLcmt0eGduSUJzc2Ital9iZ0tDaFRxVnFaa2xodDNXUG9Kclg1NDFqY2ppWklXbEVISVRzREIzT2RaM1ZXbm5sN2xJU2FPRnlYc3VBX3E5M0hHUHdrbldlU19wMjk1bEE?oc=5"
+   }
+  ],
+  "ipucu": "Tahliye süreci esnafın geçim kaynaklarını doğrudan etkilediği için kritik önem taşırken, hava durumu uyarıları kış şartlarında ulaşım güvenliği açısından önem arz etmektedir.",
+  "kaynaklar": []
+ }
+}
