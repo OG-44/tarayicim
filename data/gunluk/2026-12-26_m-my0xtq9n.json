@@ -2,16 +2,16 @@
  "tarih": "2026-12-26",
  "modul": "m-my0xtq9n",
  "kaynak": "zamanlanmis",
- "olusturma": "2026-12-26T15:16:06.081Z",
+ "olusturma": "2026-12-26T19:27:34.947Z",
  "veri": {
-  "baslik": "26 Aralık 2026: Çad'da Boko Haram Saldırısı ve Pakistan'da Basın Özgürlüğü Krizi",
-  "giris": "Bugün dünya genelinde terör faaliyetleri ve bu olayların yansımaları gündemdeki yerini koruyor. Çad'daki büyük çaplı saldırı ve Pakistan'da terör haberi sonrası yaşanan basın kısıtlamaları öne çıkan gelişmeler arasında.",
+  "baslik": "Çad'da Kanlı Boko Haram Saldırısı ve Finlandiya-Rusya Hattında Hava Sahası Gerilimi",
+  "giris": "26 Aralık 2026 tarihinde Çad'da terör örgütü Boko Haram'ın düzenlediği saldırıda 56 asker hayatını kaybederken, Kuzey Avrupa'da Finlandiya ile Rusya arasında yeni bir hava sahası ihlali krizi patlak verdi. Öte yandan ABD ve Pakistan'da yaşanan silahlı eylemler ile Türkiye'deki asayiş olayları günün öne çıkan gelişmeleri arasında yer aldı.",
   "haberler": [
    {
     "kategori": "Dünya",
     "onemli": true,
     "baslik": "Çad'da Boko Haram Saldırısı: 56 Asker Hayatını Kaybetti",
-    "ozet": "Orta Afrika ülkesi Çad'da Boko Haram terör örgütü tarafından orduya düzenlenen saldırıda 56 asker yaşamını yitirdi, 145 asker yaralandı.",
+    "ozet": "Orta Afrika ülkesi Çad'da terör örgütü Boko Haram'ın ordu birliklerine yönelik düzenlediği saldırıda 56 asker yaşamını yitirdi, 145 asker ise yaralandı.",
     "kaynak": "Hürriyet on MSN",
     "zaman": "26 Aralık 07:41",
     "url": "https://www.msn.com/tr-tr/haber/dunya/afrika-%C3%BClkesinde-ter%C3%B6r-sald%C4%B1r%C4%B1s%C4%B1-56-asker-%C3%B6ld%C3%BC-145-asker-yaraland%C4%B1/ar-AA2kmv4I"
@@ -19,47 +19,63 @@
    {
     "kategori": "Dünya",
     "onemli": true,
-    "baslik": "Al Jazeera'den Pakistan'daki Ofis Kapatma Kararına Tepki",
-    "ozet": "Al Jazeera televizyonu, Pakistan'daki bir terör saldırısının haberleştirilmesi sürecinde yaşanan anlaşmazlık sonrası başkentteki ofisinin kapatılmasını eleştirdi.",
-    "kaynak": "Yahoo",
-    "zaman": "26 Aralık 05:48",
-    "url": "https://www.yahoo.com/news/world/articles/al-jazeera-slams-pakistan-office-104822721.html"
+    "baslik": "Finlandiya Rusya'yı Yeni Hava Sahası İhlaliyle Suçladı",
+    "ozet": "Finlandiya, şüpheli bir füzeyi düşürmesinden günler sonra Rusya'nın hava sahasını tekrar ihlal ettiğini bildirdi.",
+    "kaynak": "BBC",
+    "zaman": "26 Aralık 19:48",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9rQ0hJRGdMWHRXRG9WNUcxdmE3UWMxbTE0b3lLQllfOWlYQzlRSmdKMXFRVndiUDhyRHotc1FpU2lSNkRhazZydERXU1R5UDZ0Wi12UW5teG9zYW8?oc=5"
    },
    {
     "kategori": "Dünya",
     "onemli": true,
-    "baslik": "Pakistan'da Cenaze Törenine İntihar Saldırısı",
-    "ozet": "Pakistan'ın kuzeybatısındaki Hayber Pahtunhva eyaletinde bir cenaze töreni sırasında düzenlenen intihar saldırısında 13 kişi hayatını kaybetti.",
-    "kaynak": "Milliyet",
-    "zaman": "24 Aralık 09:47",
-    "url": "https://www.milliyet.com.tr/dunya/son-dakika-pakistanda-cenaze-toreninde-intihar-saldirisi-can-kaybi-ve-yaralilar-var-7729443"
+    "baslik": "ABD'deki Camiler Cami Saldırısının Ardından Güvenliği Artırdı",
+    "ozet": "Milwaukee kentindeki bir camide gerçekleşen ölümcül saldırının ardından ABD genelindeki camiler silahlı korumalarla güvenlik tedbirlerini üst seviyeye çıkardı.",
+    "kaynak": "Roya News English",
+    "zaman": "26 Aralık 18:33",
+    "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9ZMXRsUTlYMi1GSng1elloYTRNWjhNclp3czBFN2lGdUxHaVBNenVCMkVQdXA4MEE1UTU2YzhfMEM0SFNPc0tqcQ?oc=5"
+   },
+   {
+    "kategori": "Dünya",
+    "baslik": "BM Genel Sekreteri Pakistan'daki Terör Saldırısını Kınadı",
+    "ozet": "BM Genel Sekreteri Antonio Guterres, Pakistan'ın Hayber Pahtunhva eyaletinde bir cenaze törenine düzenlenen terör saldırısını kınayarak faillerin hesap vermesini talep etti.",
+    "kaynak": "Daily Times on MSN",
+    "zaman": "26 Aralık 09:19",
+    "url": "https://www.msn.com/en-xl/asia/pakistan/un-chief-demands-accountability-following-terror-attack-in-kppublished-on-december-26-2026-149-pm/ar-AA2kmdfo"
    },
    {
     "kategori": "Güvenlik",
-    "baslik": "İstanbul'daki Silahlı Saldırı Davasında Karar",
-    "ozet": "Güngören'de bir kahvehaneye düzenlenen ve 2 kişinin ölümüyle sonuçlanan silahlı saldırıya ilişkin davada mahkeme kararını açıkladı.",
+    "baslik": "Diyarbakır'da İş Yerine Silahlı Saldırı: 1 Ölü, 1 Yaralı",
+    "ozet": "Diyarbakır'ın Yenişehir ilçesinde eski bir çalışanın iş yerine düzenlediği silahlı saldırıda bir kişi hayatını kaybetti, iş yeri sahibi yaralandı.",
     "kaynak": "Son Dakika",
-    "zaman": "23 Aralık 06:27",
-    "url": "https://www.sondakika.com/haber/haber-ultraslan-tribun-liderinin-kahvehanesine-silahli-20553180/"
+    "zaman": "26 Aralık 12:43",
+    "url": "https://www.sondakika.com/guncel/haber-diyarbakir-da-eski-calisan-is-yerine-ates-acti-1-20564571/"
    },
    {
     "kategori": "Güvenlik",
-    "baslik": "Kars'ta Silahlı Saldırı Sonucu Ölüm",
-    "ozet": "Kars'ta evinin önünde aracını temizlediği sırada silahlı saldırıya uğrayan 57 yaşındaki Alattin Y. hayatını kaybetti.",
-    "kaynak": "Cumhuriyet",
-    "zaman": "23 Aralık 10:36",
-    "url": "https://www.cumhuriyet.com.tr/turkiye/kars-ta-evinin-onunde-ugradigi-silahli-saldirida-oldu-2567484"
+    "baslik": "Aydın Söke'de Kuyumcu Dükkanına Silahlı Saldırı",
+    "ozet": "Aydın'ın Söke ilçesinde kapalı durumdaki bir kuyumcu dükkanına sabah saatlerinde silahlı saldırı gerçekleştirildi.",
+    "kaynak": "Yeni Akit",
+    "zaman": "26 Aralık 10:22",
+    "url": "https://www.yeniakit.com.tr/haber/kuyumcu-dukkanina-silahli-saldiri-2040990.html"
    },
    {
     "kategori": "Güvenlik",
-    "baslik": "Kuveyt'te DEAŞ Terör Planı Engellendi",
-    "ozet": "Kuveyt güvenlik güçleri, dini toplantıları hedef almayı amaçlayan bir DEAŞ terör planının etkisiz hale getirildiğini duyurdu.",
-    "kaynak": "TRT World",
-    "zaman": "23 Aralık 11:31",
-    "url": "https://www.trtworld.com/article/7b312170785f"
+    "baslik": "Esenyurt'ta Silahlı Saldırıya Uğrayan Genç Hayatını Kaybetti",
+    "ozet": "İstanbul Esenyurt'ta çalıştığı nalburda silahlı saldırıya uğrayan 26 yaşındaki genç, kaldırıldığı hastanede yaşamını yitirdi.",
+    "kaynak": "Haberler.com on MSN",
+    "zaman": "26 Aralık 07:06",
+    "url": "https://www.msn.com/tr-tr/haber/other/esenyurt-ta-nalburda-%C3%A7al%C4%B1%C5%9Fan-26-ya%C5%9F%C4%B1ndaki-ki%C5%9Fi-silahl%C4%B1-sald%C4%B1r%C4%B1da-%C3%B6ld%C3%BC/vi-AA2kmMrE"
+   },
+   {
+    "kategori": "Dünya",
+    "baslik": "Al Jazeera Pakistan'daki Bürosunun Kapatılmasına Tepki Gösterdi",
+    "ozet": "Al Jazeera televizyonu, silahlı eylem haberlerinin sunumuyla ilgili çıkan anlaşmazlığın ardından Pakistan yönetiminin İslamabad bürosunu kapatma kararını kınadı.",
+    "kaynak": "Yahoo",
+    "zaman": "26 Aralık 05:48",
+    "url": "https://www.yahoo.com/news/world/articles/al-jazeera-slams-pakistan-office-104822721.html"
    }
   ],
-  "ipucu": "Çad'daki saldırı bölgedeki güvenlik istikrarsızlığını derinleştirirken, Pakistan'daki ofis kapatma kararı terör haberlerinin medya üzerindeki baskılayıcı etkisini gözler önüne seriyor.",
+  "ipucu": "Çad'daki yüksek kayıplı saldırı bölgedeki terör tehdidinin boyutunu gösterirken, Finlandiya ve Rusya arasındaki hava sahası gerilimi NATO sınırındaki güvenlik risklerinin tırmandığına işaret etmektedir.",
   "kaynaklar": []
  }
 }

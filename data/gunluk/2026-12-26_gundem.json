@@ -2,64 +2,80 @@
  "tarih": "2026-12-26",
  "modul": "gundem",
  "kaynak": "zamanlanmis",
- "olusturma": "2026-12-26T15:14:59.626Z",
+ "olusturma": "2026-12-26T19:24:59.950Z",
  "veri": {
-  "baslik": "26 Aralık 2026 Gündem Özeti: Türkiye ve Dünyadan Öne Çıkan Gelişmeler",
-  "giris": "Bugün Türkiye ve dünya gündeminde güvenlik operasyonları, altyapı projeleri, sağlık uyarıları ve bölgesel gelişmeler öne çıkıyor. Son 24 saatin öne çıkan haberleri okuyucularla buluşuyor.",
+  "baslik": "26 Aralık 2026 Gündemi: Rusya'nın Füze Saldırıları, Siyasette Ziyaret Diplomasisi ve Siber Operasyonlar",
+  "giris": "26 Aralık 2026 tarihinde yurt içinde siyasi temaslar, yargı ve ekonomi alanındaki adımlar öne çıkarken uluslararası alanda Rusya'nın füze saldırıları ve Afrika'daki salgın gelişmeleri takip ediliyor. Ayrıca güvenlik güçlerinin siber suçlarla mücadelesi ve piyasalara yönelik denetimler günün ana başlıklarını oluşturuyor.",
   "haberler": [
    {
-    "kategori": "Türkiye",
+    "kategori": "Dünya",
     "onemli": true,
-    "baslik": "Cumhurbaşkanı Erdoğan İzmir'deki Yeni Projeleri Açıkladı",
-    "ozet": "Cumhurbaşkanı Erdoğan, İzmir için hazırlanan yeni projeleri kamuoyuna duyurarak bu gelişmeyi tarihi bir dönüm noktası olarak nitelendirdi.",
-    "kaynak": "NTV Haber",
-    "zaman": "26 Aralık 13:54",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVUR6dWV3aXJfN0dYWUU4TFJTeUJ5MGR2OUg2VUFCWkRBaS1FRm1lZkhNbWdTX3lOVTdiZ2h0bUlka25RaFBVdHlCRkROWUJuRkZ3cmFPRV9VekpIUzZMRnVKTWpQc0R4d2xDenZEcDBaSVhTbmZ5Tm9NLWQ5V3VQLUE4bmctSEZ0dmxub3FYWjl5eDhtbG9uUFZJMW5CV29hYXUyaFpn0gGrAUFVX3lxTFBQSlp4ZENJWGNsbV9FNWpiM3VybFhHTnh6NzN3empFSUNCMFVXdlBKYkRjbE14MDZFMkpPVzE0VkhIdlFkS3dyTVdXb1R3dl9tNGsyMnAzRDVLa1NJMnY1VURhUFo1Vnl0bXZYTXZudkR0Z1NkWDljblNDX0NCVkNFOXA0amNocFFoQzZ0dl80cFN4eHE2eXRvS25xMUh1aTJKV0JyS1RoSVBqQQ?oc=5"
-   },
-   {
-    "kategori": "Türkiye",
-    "baslik": "Uludağ'da Telesiyej Arızası: 64 Kişi Mahsur Kalmaktan Kurtarıldı",
-    "ozet": "Uludağ'da meydana gelen telesiyej arızası nedeniyle mahsur kalan 64 kişi, ekiplerin müdahalesiyle güvenli bir şekilde kurtarıldı.",
-    "kaynak": "Gazete Oksijen",
-    "zaman": "26 Aralık 12:43",
-    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUVZwODhjNjhLZWlqcnlUZjFGZnhtREltMjVsRktZOWFtS1JHUElrUDU4WWVvdmhVSUV3WXZGNzB6bnFvMjNzRlNmY19ENV80UXY4NFFzSkItSHcyTTZvWlZaSjVaYkNLd3prenVTTkhZWWJSNXEtblVUbGhvVC1MSXRPX3dKU0JpMnozalRMZGVJQQ?oc=5"
-   },
-   {
-    "kategori": "Bilim ve teknoloji",
-    "baslik": "HAVELSAN'ın Grafik Kütüphanesi KAAN P1'in İlk Uçuşunda Kullanıldı",
-    "ozet": "HAVELSAN tarafından geliştirilen yerli grafik kütüphanesi KAAN P1, gerçekleştirilen ilk uçuş testinde başarıyla kullanıldı.",
-    "kaynak": "Habertürk",
-    "zaman": "26 Aralık 11:49",
-    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNeWxRalJJWEoybHI5Y0JEeHE3TDVBaGFTUldTSkVXMVhrN0h0bktObk82RU1Md1dBRm12anJGYk1CRnhsYWJIek1BTTFLamY0Mm5hRExXbVZDN3loNk05bExuYTNYZjEwdWFhTklObTNibE1NcWVjTGlIZUpIMGVmdUR0dXVEZlF6OElmTGRQUTFVS1RWNWo4SmlDTjhrU19VbmVkZmpzeEtCQ0FpbFdjUTVIUC05TnhvVnRKbA?oc=5"
+    "baslik": "Ateşkesin sona ermesiyle Rusya füze saldırıları düzenledi",
+    "ozet": "Ateşkes sürecinin bitmesinin ardından Rusya tarafından füze saldırıları gerçekleştirildi.",
+    "kaynak": "Hürriyet",
+    "zaman": "26 Aralık 10:47",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQa09qU2o4aHNUX2dtaFNUbk5hOHR3eUxrWW83LW52VndEN3hvMmEzRFkyZlhvZEQ5U2pWQkw1bXFYQkVoQjlzUGpoekhBYzEwZXZiLWdkTHY4aUJVaGk0Y1lBOXNFb2RCd2hKZzJ1RnFGM1d1cVBOcFhpQ2RXdVU1R2x3?oc=5"
    },
    {
     "kategori": "Türkiye",
     "onemli": true,
-    "baslik": "MİT'ten Siber Suçlara Dev Operasyon",
-    "ozet": "MİT tarafından siber suçların finans merkezine yönelik düzenlenen operasyonda 18 site kapatıldı ve AlfaSystems çökertildi.",
-    "kaynak": "Sözcü Gazetesi",
-    "zaman": "26 Aralık 17:20",
-    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONDFRNHVpNlMzVkx1eHRBbWZsMWQ2bmdaS3JlTWVRYVUtbERid3Z4V0JrcTRoX1JlZDk0OUdaczhpRm1mS0xSRzFlUFh4Rm42elBuaGNMT2hUbHVKUmx4bjZ0dThKbUxoTXpESVBiTnBGd2k4UzVWdkNRZm5ja0pkSWxmQ1hHZDY5dHFzMXZHVkpERnRWOUNyblRpTmVuMHFKMVVhX2k4MlhndXQycWN0Z2VVT1BjUHNuWmZR0gHAAUFVX3lxTE9VUTFHbnhZLVF4NmpDRjc0NHQzU0NxNGVXOHhyc1VqSDZQVUpTdW5VdjI3TjNnOHNNTmRXMG1fcHlyaFFLcDRPQ2w1RW1LZDItazFOWHlRc1I3N2JzdXlnR0RKV211Rnota0tzcWZCZklidjlKWldlaFNtMDlrRnltNHBsc1hCV1N4dzZvb0oySHNCVUhkZjBvSHdHZHdydVJhTFk4ZGhFREZrYWh3WWZ2VlNGeUcyM1BwOGpBczNDTA?oc=5"
+    "baslik": "Cumhurbaşkanı Erdoğan'dan İzmir Büyükşehir Belediyesi'ne ziyaret",
+    "ozet": "Cumhurbaşkanı Recep Tayyip Erdoğan, İzmir Büyükşehir Belediyesi'ni ziyaret ederek temaslarda bulundu.",
+    "kaynak": "Hürriyet",
+    "zaman": "26 Aralık 16:46",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOeFdBTTAwNGtrLV9xb2RtYnJtLUwzbFhhZDVFSFF3NW1EU3JHT0VQaVR0eGdIbVkzaE5lM0dsZDZlV0VaV2lKQUcxdE5mcENBOE0zVlU0dVhvajFEeDVnY19OR1c4NkVHWllJSlk0STFGX2ItMFRpaGEwUkZ5SUNIdURqWGh5bEI0TWRWWU90Vkhkd0k?oc=5"
    },
    {
     "kategori": "Ekonomi",
-    "baslik": "Rekabet Kurumu'ndan 27 Restorana Fiyat Soruşturması",
-    "ozet": "Rekabet Kurumu; Burger King, Domino's, Starbucks ve Simit Sarayı'nın da aralarında bulunduğu 27 restoran hakkında fiyat soruşturması başlattı.",
+    "onemli": true,
+    "baslik": "Rekabet Kurumu 27 restoran zincirine fiyat soruşturması açtı",
+    "ozet": "Rekabet Kurumu; Burger King, Domino's, Starbucks ve Simit Sarayı'nın da aralarında yer aldığı 27 restorana yönelik fiyat incelemesi başlattı.",
     "kaynak": "Gazete Oksijen",
     "zaman": "26 Aralık 11:35",
     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcjMyNF8tRHlPb0ZUNDc0a1VGSzdHdzU4Nkx0VUUxdDhPMVdkcDFpMUUwaWNZdUFtWk51U2JOWlpmZ1J6MEZDUGtrNS1XQmxacEpfVl9MTHpremtQd2ZqNUp5bjJBQUZNODJfVkdlX0VfQkVzQi1DRTNubVA3b1NMTUlRNmNKZjZ6bl9CblZRcFB6dG5TbU1qdmRobzd5SGdCejQtSFFOX0hUbFJXQXZMOEJ5ckROLWVG?oc=5"
    },
    {
+    "kategori": "Türkiye",
+    "baslik": "MİT'ten siber suç örgütüne operasyon: 18 site kapatıldı",
+    "ozet": "Milli İstihbarat Teşkilatı tarafından siber suç ağlarına düzenlenen operasyonda 18 web sitesi erişime kapatıldı ve AlfaSystems yapısı çökertildi.",
+    "kaynak": "Sözcü Gazetesi",
+    "zaman": "26 Aralık 17:20",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONDFRNHVpNlMzVkx1eHRBbWZsMWQ2bmdaS3JlTWVRYVUtbERid3Z4V0JrcTRoX1JlZDk0OUdaczhpRm1mS0xSRzFlUFh4Rm42elBuaGNMT2hUbHVKUmx4bjZ0dThKbUxoTXpESVBiTnBGd2k4UzVWdkNRZm5ja0pkSWxmQ1hHZDY5dHFzMXZHVkpERnRWOUNyblRpTmVuMHFKMVVhX2k4MlhndXQycWN0Z2VVT1BjUHNuWmZR0gHAAUFVX3lxTE9VUTFHbnhZLVF4NmpDRjc0NHQzU0NxNGVXOHhyc1VqSDZQVUpTdW5VdjI3TjNnOHNNTmRXMG1fcHlyaFFLcDRPQ2w1RW1LZDItazFOWHlRc1I3N2JzdXlnR0RKV211Rnota0tzcWZCZklidjlKWldlaFNtMDlrRnltNHBsc1hCV1N4dzZvb0oySHNCVUhkZjBvSHdHZHdydVJhTFk4ZGhFREZrYWh3WWZ2VlNGeUcyM1BwOGpBczNDTA?oc=5"
+   },
+   {
+    "kategori": "Türkiye",
+    "baslik": "Kemal Kılıçdaroğlu'ndan siyaseti bırakma açıklaması",
+    "ozet": "Kemal Kılıçdaroğlu, sürecin tamamlanması ve geminin limana ulaşmasıyla birlikte aktif siyaseti bırakacağını ifade etti.",
+    "kaynak": "Diken",
+    "zaman": "26 Aralık 16:42",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQb2RlZUJEbTRaX2NPRmMyRV83ZFFQajNyNmpTNWJhQnZvZVdqZ0hrNEtWcURjeFFyb2N2UXRaN2xfeTZQZ2NUQjFhckdDdkxDTzF2SjBOeDhNNW9LcmF1a29EcjJlUk5rcXl0dTVkZWd6SHpLM2ZKMW0yWDg0SzdLeThfc0FHakE?oc=5"
+   },
+   {
+    "kategori": "Türkiye",
+    "baslik": "Uludağ'da telesiyej arızası: Mahsur kalan tüm tatilciler kurtarıldı",
+    "ozet": "Uludağ'da meydana gelen telesiyej arızası sonrası başlatılan 3 saatlik tahliye çalışmasıyla mahsur kalan tatilcilerin tamamı güvenli şekilde kurtarıldı.",
+    "kaynak": "NTV Haber",
+    "zaman": "26 Aralık 12:40",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPaUVTeDU4VVhJb25KUnF5VG9TZ2Fod1BlbWUzajJmbWxGNi1fQUd4VnJZelV2c05QdG9YYVI4NFBOanR4N29iSnlLb191RUlnNWdiNVBpLVZfYkxZdEM1cElkVzEwaEFOYmVTOHFJX3Rfa0ZwRHdKYmpxQTJMNVpFSXZFQ3FmUzNVUjJCbXJEcV9Gd0FIMEU1VFFscWJMdVVLdG840gGoAUFVX3lxTE44RUMtU2E5X1hTeXZoUWdBTE5yVjkwZnhPWFlDd0ZFVXh4YVVKcDhPM05BRTh4b1ZLZ3ZrSmxMZGwydHJQMm5QaHN0Y1BwLUtncFR4bjd2SXc1LXpsUDFYZ253V0hReWlHRGgwQTVKam1rZk9jbmhWZXFtaF9KNzNIN2p3WGdCWDhGVS04OS1zd3l5RkpLVVcwSjg5Z3U5RHFhYmhvZWJCeg?oc=5"
+   },
+   {
     "kategori": "Dünya",
-    "onemli": true,
-    "baslik": "Nijerya'da Difteri Salgını: 118 Can Kaybı",
-    "ozet": "Nijerya'nın Kano eyaletinde etkili olan difteri salgını nedeniyle 118 kişi hayatını kaybetti.",
+    "baslik": "Nijerya'da difteri salgını nedeniyle 118 kişi hayatını kaybetti",
+    "ozet": "Nijerya'nın Kano eyaletinde etkili olan difteri salgınında yaşamını yitirenlerin sayısı 118'e yükseldi.",
     "kaynak": "Habertürk",
     "zaman": "26 Aralık 15:07",
     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOaTZOTlVTRHB2SnRKanc3S1VMamVEVFRCOTdyQVA1MS12THFOVUZLUnJmaWcyMkxZSkdudWYwaXQwXzVtSDRFd1Q2LTRwdWhMaWtkazdwa2NfdEZiTVd0R3dVZTBQY2pzUDVSOElNTEZsLXNVdHNPdmdkWUJXZTdoZjFrMV9iRnFaYzhVQ0JDMk1vcFJySzY1T2wxWjl4TVpLR2FGdV91QkhHOVhxeVVsLXJ1UQ?oc=5"
+   },
+   {
+    "kategori": "Spor",
+    "baslik": "Fenerbahçe'den ocak ayı için yerli oyuncu hamlesi",
+    "ozet": "Fenerbahçe, ocak ayı ara transfer dönemi doğrultusunda Süper Lig'de forma giyen yerli bir oyuncuyu kadrosuna katmak için çalışmalara başladı.",
+    "kaynak": "A Spor",
+    "zaman": "26 Aralık 11:09",
+    "url": "https://www.aspor.com.tr/fenerbahce/2026/12/26/transfer-haberi-fenerbahceden-yerli-takviyesi-iste-o-isim"
    }
   ],
-  "ipucu": "Bu gelişmeler, ulusal güvenlik operasyonları ve teknolojik yerlileşme hamlelerinin yanı sıra halk sağlığı ve ekonomi alanındaki denetimlerin güncelliğini koruduğunu gösteriyor.",
+  "ipucu": "Dünya genelinde güvenlik risklerinin yeniden tırmanması, iç siyasetteki hareketlilik ve piyasa denetimleri hem küresel dengeleri hem de vatandaşların günlük yaşamını doğrudan etkilemektedir.",
   "kaynaklar": []
  }
 }

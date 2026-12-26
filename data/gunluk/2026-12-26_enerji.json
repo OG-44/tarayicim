@@ -2,68 +2,75 @@
  "tarih": "2026-12-26",
  "modul": "enerji",
  "kaynak": "zamanlanmis",
- "olusturma": "2026-12-26T15:15:20.151Z",
+ "olusturma": "2026-12-26T19:25:23.690Z",
  "veri": {
-  "baslik": "Enerji Piyasalarında 2027 Düzenlemeleri ve Küresel Arz Gelişmeleri Öne Çıkıyor",
-  "giris": "EPDK, 2027 yılı için enerji piyasalarındaki idari para cezalarını yüzde 27,83 oranında artırırken, Türkiye'de depolama yatırımları ve akaryakıt fiyatları yakından takip ediliyor. Küresel piyasalarda ise Katar'ın ABD'den LNG tedarik etmesi ve Brent petrolün 2027 beklentileri gündemdeki yerini koruyor.",
+  "baslik": "Katar'ın Ezber Bozan LNG Hamlesi ve Türkiye'nin Enerji Depolama Hedefleri Öne Çıkıyor",
+  "giris": "26 Aralık 2026 itibarıyla küresel enerji piyasalarında Hürmüz Boğazı'ndaki gerilim ve jeopolitik risklerin etkileri hissedilmeye devam ediyor. Katar'ın altyapı hasarı nedeniyle ABD'den LNG tedarik etmeye başlaması ve Türkiye'nin 2027 yılına dönük enerji depolama yatırımı hedefleri günün öne çıkan gelişmeleri oldu.",
   "haberler": [
-   {
-    "kategori": "Petrol",
-    "onemli": true,
-    "baslik": "Türkiye'de enerji depolama yatırımları 2027'de hız kazanacak",
-    "ozet": "Türkiye'de ilk enerji depolama tesislerinin devreye alınmasıyla birlikte sektörün büyümesi beklenirken, 140 gigavatsaatlik kapasite ihtiyacının yaklaşık 30 milyar dolarlık yatırım fırsatı sunacağı öngörülüyor.",
-    "kaynak": "Anadolu Ajansı on MSN",
-    "zaman": "26 Aralık 06:23",
-    "url": "https://www.msn.com/tr-tr/finans/ekonomi/t%C3%BCrkiyede-enerji-depolama-yat%C4%B1r%C4%B1mlar%C4%B1n%C4%B1n-yeni-y%C4%B1lda-artmas%C4%B1-bekleniyor/ar-AA2km5Tc"
-   },
-   {
-    "kategori": "Türkiye",
-    "onemli": true,
-    "baslik": "EPDK'den enerji piyasalarına 2027 ayarı: Cezalar artırıldı",
-    "ozet": "EPDK'nin doğal gaz, petrol, LPG ve elektrik piyasalarına ilişkin 2027 idari para cezalarını yüzde 27,83 oranında artıran tebliğleri Resmi Gazete'de yayımlandı. Yeni ceza tutarları ihlal türüne göre değişiklik gösterecek.",
-    "kaynak": "Son Dakika",
-    "zaman": "25 Aralık 04:46",
-    "url": "https://www.sondakika.com/ekonomi/haber-epdk-enerji-piyasalarindaki-idari-para-cezalarini-20560006/"
-   },
    {
     "kategori": "Doğal gaz ve LNG",
     "onemli": true,
-    "baslik": "Katar, Hürmüz krizi nedeniyle ABD'den LNG tedarik ediyor",
-    "ozet": "Dünyanın en büyük doğal gaz rezervlerinden birine sahip olan Katar, İran'ın saldırıları ve Hürmüz Boğazı'ndaki aksaklıklar nedeniyle Amerika'dan sıvılaştırılmış doğal gaz satın alarak kendi müşterilerine yönlendiriyor.",
-    "kaynak": "Patronlar Dünyası",
-    "zaman": "25 Aralık 17:55",
-    "url": "https://www.patronlardunyasi.com/dunyanin-en-buyuk-lng-ihracatcilarindan-katar-hurmuz-krizi-nedeniyle-abdden-gaz-alip-kendi-musterilerine-yeniden-satiyor"
+    "baslik": "Gaz Dengelerini Değiştiren Adım: Katar ABD'den LNG Alıyor",
+    "ozet": "Dünyanın en büyük doğal gaz üreticilerinden Katar, İran saldırılarının altyapıda yarattığı hasar ve Hürmüz Boğazı'ndaki aksaklıklar nedeniyle ABD'den LNG satın almaya başladı. Ülke, temin ettiği gazı kendi müşterilerine yeniden satıyor.",
+    "kaynak": "Ekonomim.com",
+    "zaman": "26 Aralık 10:36",
+    "url": "https://www.ekonomim.com/kuresel-ekonomi/gaz-zengini-katarin-ezber-bozan-hamlesi-abdden-gaz-alacak-haberi-939975"
+   },
+   {
+    "kategori": "Yenilenebilir",
+    "onemli": true,
+    "baslik": "Türkiye'de Enerji Depolama Sektöründe 2027 Yatırım Hedefi Büyüdü",
+    "ozet": "İlk tesislerin devreye girmesiyle gelişen Türkiye enerji depolama sektöründe, 140 gigavatsaatlik kapasite ihtiyacının 2027 yılında yaklaşık 30 milyar dolarlık yatırım fırsatı yaratması bekleniyor.",
+    "kaynak": "En Son Haber",
+    "zaman": "26 Aralık 06:41",
+    "url": "https://www.ensonhaber.com/turkiyede-enerji-depolama-yatirimlarinda-2027-hedefi-buyudu-h1594474"
    },
    {
     "kategori": "Petrol",
-    "baslik": "Güncel akaryakıt fiyatları açıklandı",
-    "ozet": "26 Aralık 2026 itibarıyla benzinin litre fiyatı 77,33875 TL, motorinin litre fiyatı ise 89,1975 TL olarak bildirildi. Akaryakıt fiyatları piyasa koşullarına göre değişim göstermeye devam ediyor.",
-    "kaynak": "Mynet Finans",
-    "zaman": "26 Aralık 05:02",
-    "url": "https://finans.mynet.com/haber/detay/ekonomi/akaryakit-fiyatlari-26-aralik-cumartesi-2026-bugunku-benzin-motorin-lpg-fiyatlari-ne-kadar/587540/"
-   },
-   {
-    "kategori": "Petrol",
-    "baslik": "Uzmanlardan 2027 petrol fiyatı tahminleri",
-    "ozet": "Viyana Enerji Araştırmaları Enstitüsü Başkanı Barkeshli, Brent petrolün 2027'de ortalama 82 dolar olabileceğini belirtirken, Primary Vision Üst Yöneticisi Johnson WTI'ın 70'li dolar seviyelerinde seyredeceğini öngördü.",
+    "baslik": "Uzmanlar 2027 Yılında Brent Petrolde Düşüş Bekliyor",
+    "ozet": "Enerji uzmanları, 2027 yılında Brent petrolün varil fiyatının ortalama 82 dolar seviyesine gerileyeceğini, WTI türü ham petrolün ise 70'li dolar seviyelerinde seyredebileceğini öngörüyor.",
     "kaynak": "Haberler.com",
     "zaman": "26 Aralık 06:05",
     "url": "https://www.haberler.com/ekonomi/brent-petrolun-varil-fiyatinin-2027-de-ortalama-82-20563325-haberi/"
    },
    {
+    "kategori": "Doğal gaz ve LNG",
+    "baslik": "Avrupa Doğal Gaz Depolarında Doluluk Oranı Yüzde 54,74 Oldu",
+    "ozet": "Ilıman hava koşulları ve artan sevkiyatlar sayesinde Avrupa'nın doğal gaz depolarındaki erime yavaşladı. Depolardaki doluluk oranı yüzde 54,74'e ulaşırken Rus LNG'sine yönelik olası yasaklar piyasalarca takip ediliyor.",
+    "kaynak": "İstanbul Ticaret Gazetesi",
+    "zaman": "26 Aralık 14:07",
+    "url": "https://istanbulticaretgazetesi.com/avrupada-dogal-gaz-stoklarindaki-erime-yavasladi-gozler-rus-lng-yasaginda"
+   },
+   {
     "kategori": "Türkiye",
-    "baslik": "Bakan Bayraktar'dan doğal gaz açıklaması",
-    "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, doğal gazın kalitesiz olduğu yönündeki iddiaları reddederek standart dışı gazın sisteme girmediğini vurguladı.",
-    "kaynak": "habergo.com.tr",
-    "zaman": "25 Aralık 15:38",
-    "url": "https://www.habergo.com.tr/haber/bakan-bayraktar-dan-dogal-gaz-iddialarina-yanit-standart-disi-gaz-sisteme-girmiyor"
+    "baslik": "EPDK 2027 Yılı İdari Para Cezalarını Yüzde 27,83 Artırdı",
+    "ozet": "EPDK'nin doğal gaz, petrol, LPG ve elektrik piyasalarında 2027 yılında uygulayacağı idari para cezalarını yüzde 27,83 oranında artıran tebliğleri Resmi Gazete'de yayımlandı.",
+    "kaynak": "Son Dakika",
+    "zaman": "25 Aralık 04:46",
+    "url": "https://www.sondakika.com/ekonomi/haber-epdk-enerji-piyasalarindaki-idari-para-cezalarini-20560006/"
+   },
+   {
+    "kategori": "Petrol",
+    "baslik": "Brent Petrol Noel Tatilinde 90,59 Dolarda Dengelendi",
+    "ozet": "Noel tatili nedeniyle işlemlerin durduğu piyasada Brent petrolün varil fiyatı 90,59 dolarda sabit kaldı. WTI ham petrolün varil fiyatı ise günü 80,63 dolardan kapattı.",
+    "kaynak": "Sözcü Gazetesi",
+    "zaman": "25 Aralık 05:04",
+    "url": "https://www.sozcu.com.tr/brent-petrol-noel-tatili-nedeniyle-90-59-dolara-tutuldu-p393558"
+   },
+   {
+    "kategori": "Türkiye",
+    "baslik": "Akaryakıtta Güncel Benzin ve Motorin Fiyatları Açıklandı",
+    "ozet": "26 Aralık 2026 tarihi itibarıyla Türkiye'de benzinin litre fiyatı 77,34 TL, motorinin litre fiyatı ise 89,20 TL olarak kaydedildi.",
+    "kaynak": "Mynet Finans",
+    "zaman": "26 Aralık 05:02",
+    "url": "https://finans.mynet.com/haber/detay/ekonomi/akaryakit-fiyatlari-26-aralik-cumartesi-2026-bugunku-benzin-motorin-lpg-fiyatlari-ne-kadar/587540/"
    }
   ],
-  "ipucu": "2027 yılına girerken yapılan yasal düzenlemeler ve cezalar piyasa disiplinini artırırken, Orta Doğu kaynaklı jeopolitik riskler ve Hürmüz Boğazı'ndaki gelişmeler küresel LNG ve petrol ticaretini doğrudan şekillendirmektedir.",
+  "ipucu": "Hürmüz Boğazı'ndaki aksaklıklar ve altyapı hasarları dev gaz üreticilerini dahi tedarik rotalarını değiştirmeye zorlarken, Türkiye'nin depolama hamlesi enerji arz güvenliğini pekiştirmeyi hedefliyor.",
   "kaynaklar": [],
   "gorsel": {
    "aciklama": "Haberlerde geçen güncel enerji göstergeleri",
-   "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 328' font-family='Segoe UI, Arial, sans-serif'><rect width='800' height='328' fill='#ffffff'/><rect width='800' height='8' fill='#c25e00'/><text x='30' y='48' font-size='22' font-weight='700' fill='#1d2b3a'>Günün enerji göstergeleri</text><rect x='30' y='72' width='360' height='108' rx='12' fill='#f6f4f1' stroke='#e2dcd3'/><text x='48' y='100' font-size='15' fill='#5a6470'>Brent petrol</text><text x='48' y='136' font-size='26' font-weight='700' fill='#c25e00'>90,59 $/varil</text><text x='48' y='164' font-size='13' fill='#5a6470'>Noel tatilindeki son kapanış seviyesi</text><rect x='410' y='72' width='360' height='108' rx='12' fill='#f6f4f1' stroke='#e2dcd3'/><text x='428' y='100' font-size='15' fill='#5a6470'>WTI ham petrol</text><text x='428' y='136' font-size='26' font-weight='700' fill='#c25e00'>80,63 $/varil</text><text x='428' y='164' font-size='13' fill='#5a6470'>Batı Teksas türü ham petrol kapanış fiyatı</text><rect x='30' y='196' width='360' height='108' rx='12' fill='#f6f4f1' stroke='#e2dcd3'/><text x='48' y='224' font-size='15' fill='#5a6470'>Benzin</text><text x='48' y='260' font-size='26' font-weight='700' fill='#c25e00'>77,34 TL/litre</text><text x='48' y='288' font-size='13' fill='#5a6470'>26 Aralık 2026 güncel fiyatı</text><rect x='410' y='196' width='360' height='108' rx='12' fill='#f6f4f1' stroke='#e2dcd3'/><text x='428' y='224' font-size='15' fill='#5a6470'>Motorin</text><text x='428' y='260' font-size='26' font-weight='700' fill='#c25e00'>89,20 TL/litre</text><text x='428' y='288' font-size='13' fill='#5a6470'>26 Aralık 2026 güncel fiyatı</text></svg>"
+   "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 452' font-family='Segoe UI, Arial, sans-serif'><rect width='800' height='452' fill='#ffffff'/><rect width='800' height='8' fill='#c25e00'/><text x='30' y='48' font-size='22' font-weight='700' fill='#1d2b3a'>Günün enerji göstergeleri</text><rect x='30' y='72' width='360' height='108' rx='12' fill='#f6f4f1' stroke='#e2dcd3'/><text x='48' y='100' font-size='15' fill='#5a6470'>Brent Petrol (Kapanış)</text><text x='48' y='136' font-size='26' font-weight='700' fill='#c25e00'>90,59 $/varil</text><text x='48' y='164' font-size='13' fill='#5a6470'>Noel tatili sabit fiyatı</text><rect x='410' y='72' width='360' height='108' rx='12' fill='#f6f4f1' stroke='#e2dcd3'/><text x='428' y='100' font-size='15' fill='#5a6470'>WTI Ham Petrol</text><text x='428' y='136' font-size='26' font-weight='700' fill='#c25e00'>80,63 $/varil</text><text x='428' y='164' font-size='13' fill='#5a6470'>Kapanış fiyatı</text><rect x='30' y='196' width='360' height='108' rx='12' fill='#f6f4f1' stroke='#e2dcd3'/><text x='48' y='224' font-size='15' fill='#5a6470'>Avrupa Gaz Depo Doluluğu</text><text x='48' y='260' font-size='26' font-weight='700' fill='#c25e00'>%54,74</text><text x='48' y='288' font-size='13' fill='#5a6470'>Aralık ayı ortalama seviyesi</text><rect x='410' y='196' width='360' height='108' rx='12' fill='#f6f4f1' stroke='#e2dcd3'/><text x='428' y='224' font-size='15' fill='#5a6470'>Benzin Litre Fiyatı</text><text x='428' y='260' font-size='26' font-weight='700' fill='#c25e00'>77,34 TL</text><text x='428' y='288' font-size='13' fill='#5a6470'>26 Aralık güncel fiyatı</text><rect x='30' y='320' width='360' height='108' rx='12' fill='#f6f4f1' stroke='#e2dcd3'/><text x='48' y='348' font-size='15' fill='#5a6470'>Motorin Litre Fiyatı</text><text x='48' y='384' font-size='26' font-weight='700' fill='#c25e00'>89,20 TL</text><text x='48' y='412' font-size='13' fill='#5a6470'>26 Aralık güncel fiyatı</text></svg>"
   }
  }
 }

@@ -2,16 +2,16 @@
  "tarih": "2026-12-26",
  "modul": "sismik",
  "kaynak": "zamanlanmis",
- "olusturma": "2026-12-26T15:15:49.178Z",
+ "olusturma": "2026-12-26T19:26:21.791Z",
  "veri": {
-  "baslik": "Sismik Sektöründe Yeni İhaleler ve Türkiye'nin Enerji Yol Haritası",
-  "giris": "26 Aralık 2026 itibarıyla deniz sismik sektöründe Hindistan'ın büyük ölçekli ihale hazırlıkları öne çıkarken, Türkiye Milli Enerji 2040 vizyonunu duyurdu. Sektörel piyasalarda ise Viridien gibi büyük oyuncular için finansal değerlendirmeler güncellendi.",
+  "baslik": "Küresel Deniz Sismiği İhaleleri ve Türkiye'nin Enerji Hamleleri Öne Çıkıyor",
+  "giris": "Hindistan Samudra Manthan projesi kapsamında dev deniz sismiği ihalesine hazırlanırken, Shearwater filolarını daraltma kararı aldı. Türkiye ise Milli Enerji 2040 stratejisi doğrultusunda Karadeniz, Somali ve Pakistan'daki sondaj faaliyetlerini sürdürüyor.",
   "haberler": [
    {
     "kategori": "Deniz sismiği",
     "onemli": true,
-    "baslik": "Hindistan'dan 3,6 milyar rupilik deniz sismik ihalesi",
-    "ozet": "Hindistan hükümeti, Samudra Manthan programı kapsamında Ocak 2027'de 3,619 milyar rupi değerinde deniz sismik araştırma sözleşmeleri imzalamayı hedefliyor.",
+    "baslik": "Hindistan Samudra Manthan Kapsamında Dev Sismik İhaleye Hazırlanıyor",
+    "ozet": "Hindistan hükümeti, yerli petrol ve gaz arama çalışmalarını hızlandırmak amacıyla Ocak 2027'de 3 bin 619 crore rupi değerindeki açık deniz sismik sörvey sözleşmelerini vermeyi hedefliyor.",
     "kaynak": "Swarajya",
     "zaman": "26 Aralık 09:20",
     "url": "https://swarajyamag.com/economy/samudra-manthan-centre-targets-january-2027-for-award-of-rs-3619-crore-offshore-seismic-survey-contracts"
@@ -19,19 +19,36 @@
    {
     "kategori": "Deniz sismiği",
     "onemli": true,
-    "baslik": "Türkiye'nin Milli Enerji 2040 yol haritası açıklandı",
-    "ozet": "Türkiye, enerji arz güvenliğini artırmak ve yurt içi üretimi genişletmek amacıyla Milli Enerji 2040 stratejik planını kamuoyuyla paylaştı.",
+    "baslik": "Türkiye 'Milli Enerji 2040' Yol Haritasını Açıkladı",
+    "ozet": "Türkiye, petrol ve doğal gaz tedarik anlaşmalarıyla arz güvenliğini güçlendirirken yurt içi üretimi genişlettiğini ve Milli Enerji 2040 yol haritasını açıkladığını duyurdu.",
     "kaynak": "Haberler.com",
     "zaman": "25 Aralık 06:05",
     "url": "https://www.haberler.com/ekonomi/turkiye-enerjide-arz-guvenligini-guclendirdi-milli-20560454-haberi/"
    },
    {
-    "kategori": "Teknoloji",
-    "baslik": "Viridien için piyasa notu düşürüldü",
-    "ozet": "AlphaValue/Baader Europe, jeofizik hizmetleri sağlayıcısı Viridien'in hisselerini 'azalt' tavsiyesiyle derecelendirdi.",
+    "kategori": "Deniz sismiği",
+    "onemli": true,
+    "baslik": "Türkiye Karadeniz, Somali ve Pakistan'da Sondaj Hamlesini Sürdürüyor",
+    "ozet": "Karadeniz'de 65 sondaj gerçekleştiren Türkiye, arama faaliyetlerinde yeni döneme girerek Somali ve Pakistan'daki enerji projelerine odaklanıyor.",
+    "kaynak": "Türkgün",
+    "zaman": "24 Aralık 14:15",
+    "url": "https://www.turkgun.com/ekonomi/sondaj-hamlesinde-yeni-donem-karadeniz-somali-pakistan-2027/429285"
+   },
+   {
+    "kategori": "Deniz sismiği",
+    "baslik": "Viridien İçin Derecelendirme Notu Düşürüldü",
+    "ozet": "AlphaValue/Baader Europe, petrol ve gaz şirketlerine jeofizik hizmetleri sunan Viridien firmasının hisse tavsiyesini 'Azalt' seviyesine düşürdü.",
     "kaynak": "MarketScreener",
     "zaman": "25 Aralık 03:27",
     "url": "https://www.marketscreener.com/news/alphavalue-baader-europe-downgrades-viridien-to-reduce-ce7959dbda8bff27"
+   },
+   {
+    "kategori": "Deniz sismiği",
+    "baslik": "Shearwater İki Sismik Araştırma Gemisini Sektör Dışına Sattı",
+    "ozet": "Oslo borsasında işlem gören Shearwater Geoservices, atıl durumdaki iki sismik sörvey gemisini sismik sektör dışında işletilmek üzere satma konusunda anlaştı.",
+    "kaynak": "TradeWinds",
+    "zaman": "24 Aralık 02:24",
+    "url": "https://www.tradewindsnews.com/offshore/rasmussen-backed-shearwater-sells-laid-up-ships-out-of-the-seismic-sector/2-1-2093281"
    },
    {
     "kategori": "Depremler",
@@ -50,7 +67,7 @@
     "url": "https://deprem.afad.gov.tr/last-earthquakes"
    }
   ],
-  "ipucu": "Hindistan'ın büyük bütçeli sismik ihaleleri küresel pazar hareketliliğini artırırken, Türkiye'nin yeni enerji vizyonu yerel arama faaliyetlerinin hızlanacağına işaret ediyor.",
+  "ipucu": "Açık deniz sismik sörvey ihaleleri ve arama faaliyetleri küresel enerji arz güvenliğini şekillendirirken, filo yapılandırmaları ve bölgesel deprem hareketlilikleri sektör tarafından yakından izlenmektedir.",
   "kaynaklar": [],
   "gorsel": {
    "aciklama": "Son 3 günde dünyada M6 ve üzeri, Türkiye çevresinde M4 ve üzeri depremler (USGS, AFAD)",
