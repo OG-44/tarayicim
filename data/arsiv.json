@@ -2,17 +2,20 @@
  "vet": [
   "Tam kan sayımı (hemogram) temelleri ve yorumu",
   "Eritrosit parametreleri ve anemi yaklaşımı",
-  "Lökogram: nötrofil, lenfosit, stres lökogramı"
+  "Lökogram: nötrofil, lenfosit, stres lökogramı",
+  "Trombositler ve koagülasyon testleri (PT, aPTT)"
  ],
  "kisisel": [
   "Beden dili: ilk izlenimin ilk saniyeleri",
   "Kişisel gelişim: küçük alışkanlıkların bileşik etkisi",
-  "Beden dili: göz teması nasıl ve ne kadar kurulur"
+  "Beden dili: göz teması nasıl ve ne kadar kurulur",
+  "Kişisel gelişim: odaklanma ve derin çalışma"
  ],
  "ingilizce": [
   "İş başvurusu ve mülakat",
   "Gemi Hayatı ve Denizcilikte Günlük İletişim",
-  "Enerji Sektörü ve Teknik İletişim"
+  "Enerji Sektörü ve Teknik İletişim",
+  "Veterinerlik Kliniğinde Acil Durum ve Hasta Takibi"
  ],
  "ingilizce_kelimeler": [
   "eligible",
@@ -29,35 +32,46 @@
   "efficient",
   "monitor",
   "output",
-  "hazard"
+  "hazard",
+  "symptom",
+  "prescribe",
+  "recovery",
+  "severe",
+  "examine"
  ],
  "gundem": [
   "24 Aralık 2026: Savunma Sanayisinde Tarihi Adımlar ve Kritik Diplomatik Gelişmeler",
   "Savunma Sanayi ve İç Siyasette Hareketli Gün",
-  "26 Aralık 2026 Gündemi: Rusya'nın Füze Saldırıları, Siyasette Ziyaret Diplomasisi ve Siber Operasyonlar"
+  "26 Aralık 2026 Gündemi: Rusya'nın Füze Saldırıları, Siyasette Ziyaret Diplomasisi ve Siber Operasyonlar",
+  "27 Aralık 2026 Gündem Özeti: Siyaset, Teknoloji ve Dünyadan Öne Çıkan Gelişmeler"
  ],
  "enerji": [
   "Küresel Enerjide Düşüş Eğilimi: Petrol ve Doğal Gaz Fiyatları Geriledi",
   "Enerji Piyasalarında 2027 Cezaları Artırıldı, Brent Petrol Noel Tatilinde Sabit Kaldı",
-  "Katar'ın Ezber Bozan LNG Hamlesi ve Türkiye'nin Enerji Depolama Hedefleri Öne Çıkıyor"
+  "Katar'ın Ezber Bozan LNG Hamlesi ve Türkiye'nin Enerji Depolama Hedefleri Öne Çıkıyor",
+  "2027 Enerji Piyasası Beklentileri ve Yeni Yıl Düzenlemeleri Şekilleniyor"
  ],
  "sismik": [
   "Deniz Sismiğinde Gemi Satışları ve Türkiye'nin Sondaj Hamleleri Öne Çıkıyor",
   "Sismik Sektöründe Stratejik Dönüşüm ve Enerji Hamleleri",
-  "Küresel Deniz Sismiği İhaleleri ve Türkiye'nin Enerji Hamleleri Öne Çıkıyor"
+  "Küresel Deniz Sismiği İhaleleri ve Türkiye'nin Enerji Hamleleri Öne Çıkıyor",
+  "Deniz Sismiği Sektöründe Yeni Sözleşmeler ve Filo Dönüşümleri"
  ],
  "malatya": [
   "Malatya'da İmar Çalışmaları, TOKİ Kurası ve Asayiş Gelişmeleri Öne Çıkıyor",
   "Malatya'da Gündem: Konteyner Çarşı Tartışmaları ve Valilikten Gözaltı Açıklaması",
-  "Malatya'da 2027 Kent Vizyonu, Hizmet Kesintileri ve Güncel Gelişmeler"
+  "Malatya'da 2027 Kent Vizyonu, Hizmet Kesintileri ve Güncel Gelişmeler",
+  "Malatya'da Günün Öne Çıkan Gelişmeleri ve Altyapı Çalışmaları"
  ],
  "m-my0xtq9n": [
   "Pakistan'da Cenaze Törenine İntihar Saldırısı ve Bölgesel Terör Tehditleri",
   "Pakistan'da Cenaze Törenine Kanlı Terör Saldırısı",
-  "Çad'da Kanlı Boko Haram Saldırısı ve Finlandiya-Rusya Hattında Hava Sahası Gerilimi"
+  "Çad'da Kanlı Boko Haram Saldırısı ve Finlandiya-Rusya Hattında Hava Sahası Gerilimi",
+  "27 Aralık 2026 Terör ve Silahlı Eylem Bülteni"
  ],
  "m-my2c7dga": [
   "Sismik Navigasyona Giriş ve Temel Akustik Konumlandırma",
-  "ORCA ve Qinsy ile Sismik Navigasyon ve Entegrasyon"
+  "ORCA ve Qinsy ile Sismik Navigasyon ve Entegrasyon",
+  "Nautilus Yazılımı ve Çok Iınlı (Multibeam) Batimetrik Haritalama"
  ]
 }

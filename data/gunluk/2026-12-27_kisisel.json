@@ -1,0 +1,94 @@
+{
+ "tarih": "2026-12-27",
+ "modul": "kisisel",
+ "kaynak": "zamanlanmis",
+ "olusturma": "2026-12-27T05:51:09.060Z",
+ "veri": {
+  "baslik": "Kişisel gelişim: odaklanma ve derin çalışma",
+  "giris": "Sismik araştırma gemisinde vardiya döngüleri ve ekran başında geçen uzun saatler zihinsel yorgunluğa yol açabilir. Derin çalışma, dikkat dağıtıcı unsurlardan arınarak bilişsel kapasitenin sınırlarında yüksek değer üretme yeteneğidir.",
+  "gorsel": {
+   "aciklama": "Derin Çalışma Protokolü",
+   "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 444' font-family='Segoe UI, Arial, sans-serif'><rect width='800' height='444' fill='#ffffff'/><rect width='800' height='8' fill='#2f8a4a'/><text x='40' y='50' font-size='22' font-weight='700' fill='#2f8a4a'>Derin Çalışma Protokolü</text><rect x='100' y='78' width='640' height='46' rx='12' fill='#f3f6f8' stroke='#2f8a4a' stroke-width='2'/><circle cx='62' cy='101' r='19' fill='#2f8a4a'/><text x='62' y='107' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>1</text><text x='120' y='107' font-size='16' fill='#1d2b3a'>Çalışma alanını dış seslerden izole et</text><line x1='420' y1='126' x2='420' y2='142' stroke='#2f8a4a' stroke-width='3'/><polygon points='412,140 428,140 420,150' fill='#2f8a4a'/><rect x='100' y='152' width='640' height='46' rx='12' fill='#ffffff' stroke='#2f8a4a' stroke-width='2'/><circle cx='62' cy='175' r='19' fill='#2f8a4a'/><text x='62' y='181' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>2</text><text x='120' y='181' font-size='16' fill='#1d2b3a'>Bildirimleri ve gereksiz sekme ve uygulamaları kapat</text><line x1='420' y1='200' x2='420' y2='216' stroke='#2f8a4a' stroke-width='3'/><polygon points='412,214 428,214 420,224' fill='#2f8a4a'/><rect x='100' y='226' width='640' height='46' rx='12' fill='#f3f6f8' stroke='#2f8a4a' stroke-width='2'/><circle cx='62' cy='249' r='19' fill='#2f8a4a'/><text x='62' y='255' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>3</text><text x='120' y='255' font-size='16' fill='#1d2b3a'>Pomodoro veya 90 dakikalık odak blokları belirle</text><line x1='420' y1='274' x2='420' y2='290' stroke='#2f8a4a' stroke-width='3'/><polygon points='412,288 428,288 420,298' fill='#2f8a4a'/><rect x='100' y='300' width='640' height='46' rx='12' fill='#ffffff' stroke='#2f8a4a' stroke-width='2'/><circle cx='62' cy='323' r='19' fill='#2f8a4a'/><text x='62' y='329' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>4</text><text x='120' y='329' font-size='16' fill='#1d2b3a'>Zorlu veri analizine öncelik ver</text><line x1='420' y1='348' x2='420' y2='364' stroke='#2f8a4a' stroke-width='3'/><polygon points='412,362 428,362 420,372' fill='#2f8a4a'/><rect x='100' y='374' width='640' height='46' rx='12' fill='#f3f6f8' stroke='#2f8a4a' stroke-width='2'/><circle cx='62' cy='397' r='19' fill='#2f8a4a'/><text x='62' y='403' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>5</text><text x='120' y='403' font-size='16' fill='#1d2b3a'>Kısa molalarla zihni dinlendir</text></svg>"
+  },
+  "bolumler": [
+   {
+    "baslik": "Mitler ve Bilimsel Gerçekler",
+    "maddeler": [
+     "Multitasking (aynı anda birden fazla iş yapmak) verimliliği artırır, yanlıştır; beyin görevler arası geçişte enerji kaybeder.",
+     "Sürekli ulaşılabilir olmak başarıyı getirir, yanlıştır; kesintisiz odak derin kavrayış sağlar.",
+     "Cal Newport Deep Work kitabında, yüzeysel işlerin zihni körelttiğini kanıtlamıştır.",
+     "Harvard araştırmaları, dikkat dağınıklığından sonra odaklanmaya dönmenin ortalama 23 dakika sürdüğünü göstermektedir."
+    ]
+   },
+   {
+    "baslik": "Gemi ve Vardiya Hayatında Uygulama",
+    "maddeler": [
+     "Online navigasyon yazılımlarını incelerken sosyal medya pencerelerini tamamen kapatın.",
+     "Köprü üstü veya ofis ortamında gürültüyü engellemek için aktif gürültü önleyici kulaklık kullanın.",
+     "Sismik veri toplama süreçlerindeki karmaşık hataları çözerken tek bir probleme odaklanın.",
+     "Vardiya değişiminden önceki son 1 saatte en kritik analitik görevinizi tamamlayın."
+    ]
+   }
+  ],
+  "tablo": {
+   "ad": "Derin ve Yüzeysel Çalışma Karşılaştırması",
+   "basliklar": [
+    "YAP",
+    "YAPMA"
+   ],
+   "satirlar": [
+    [
+     "Tek seferde tek bir navigasyon verisine odaklan",
+     "Aynı anda hem rapor yazıp hem sohbet grubunu takip et"
+    ],
+    [
+     "Bildirimleri tamamen sessize al",
+     "Her bildirim geldiğinde işi bırakıp ekrana bak"
+    ],
+    [
+     "Zor görevleri zindeliğin en yüksek olduğu anlara koy",
+     "Yorgun anlarda en karmaşık veri analizini dene"
+    ]
+   ]
+  },
+  "vaka": {
+   "soru": "Sismik veri akışını izlerken hem e-postaları yanıtlıyor hem de rota anomalilerini kontrol ediyorsunuz. Bu durum analizinizi nasıl etkiler?",
+   "cevap": "Görevler arası geçiş bilişsel maliyet yaratır, hata yapma riskinizi artırır ve süreci uzatır."
+  },
+  "sorular": [
+   {
+    "soru": "Dikkat dağılmasından sonra tam odaklanmaya dönmek ortalama ne kadar sürer?",
+    "secenekler": [
+     "2 dakika",
+     "5 dakika",
+     "15 dakika",
+     "23 dakika"
+    ],
+    "dogru": 3,
+    "aciklama": "Araştırmalar, kesintiye uğrayan bir göreve odaklanmanın ortalama 23 dakika sürdüğünü kanıtlamıştır."
+   },
+   {
+    "soru": "Derin çalışma kavramını popülarize eden yazar kimdir?",
+    "secenekler": [
+     "Cal Newport",
+     "Malcolm Gladwell",
+     "Daniel Goleman",
+     "Simon Sinek"
+    ],
+    "dogru": 0,
+    "aciklama": "Deep Work kitabının yazarı Cal Newport'tur."
+   }
+  ],
+  "ipucu": "Navigasyon ekranında çalışırken telefonunuzu başka bir odaya veya çekmeceye sessizde kaldırın.",
+  "gorev": "Bugünkü vardiyanda 45 dakika boyunca tek bir ekrana veya mesleki dokümana, dış dünyayla bağlantını keserek tamamen odaklan.",
+  "kaynaklar": [
+   {
+    "ad": "Derin Çalışma (Deep Work) - Cal Newport"
+   },
+   {
+    "ad": "The Distracted Mind - Adam Gazzaley ve Larry D. Rosen"
+   }
+  ],
+  "uyari": null
+ }
+}

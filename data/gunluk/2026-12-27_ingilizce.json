@@ -1,0 +1,125 @@
+{
+ "tarih": "2026-12-27",
+ "modul": "ingilizce",
+ "kaynak": "zamanlanmis",
+ "olusturma": "2026-12-27T05:50:49.276Z",
+ "veri": {
+  "baslik": "Veterinerlik Kliniğinde Acil Durum ve Hasta Takibi",
+  "giris": "Bugünkü dersimizde, veterinerlik kliniğinde hasta hayvanların takibi ve acil müdahale süreçlerinde kullanılan pratik İngilizce kalıpları öğreneceğiz.",
+  "gorsel": {
+   "aciklama": "Klinik İletişim Adımları",
+   "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 370' font-family='Segoe UI, Arial, sans-serif'><rect width='800' height='370' fill='#ffffff'/><rect width='800' height='8' fill='#2a55cc'/><text x='40' y='50' font-size='22' font-weight='700' fill='#2a55cc'>Klinik İletişim Adımları</text><rect x='100' y='78' width='640' height='46' rx='12' fill='#f3f6f8' stroke='#2a55cc' stroke-width='2'/><circle cx='62' cy='101' r='19' fill='#2a55cc'/><text x='62' y='107' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>1</text><text x='120' y='107' font-size='16' fill='#1d2b3a'>Hayvanın genel durumunu sormak</text><line x1='420' y1='126' x2='420' y2='142' stroke='#2a55cc' stroke-width='3'/><polygon points='412,140 428,140 420,150' fill='#2a55cc'/><rect x='100' y='152' width='640' height='46' rx='12' fill='#ffffff' stroke='#2a55cc' stroke-width='2'/><circle cx='62' cy='175' r='19' fill='#2a55cc'/><text x='62' y='181' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>2</text><text x='120' y='181' font-size='16' fill='#1d2b3a'>Semptomları dikkatle dinlemek</text><line x1='420' y1='200' x2='420' y2='216' stroke='#2a55cc' stroke-width='3'/><polygon points='412,214 428,214 420,224' fill='#2a55cc'/><rect x='100' y='226' width='640' height='46' rx='12' fill='#f3f6f8' stroke='#2a55cc' stroke-width='2'/><circle cx='62' cy='249' r='19' fill='#2a55cc'/><text x='62' y='255' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>3</text><text x='120' y='255' font-size='16' fill='#1d2b3a'>Tedavi planını net bir şekilde açıklamak</text><line x1='420' y1='274' x2='420' y2='290' stroke='#2a55cc' stroke-width='3'/><polygon points='412,288 428,288 420,298' fill='#2a55cc'/><rect x='100' y='300' width='640' height='46' rx='12' fill='#ffffff' stroke='#2a55cc' stroke-width='2'/><circle cx='62' cy='323' r='19' fill='#2a55cc'/><text x='62' y='329' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>4</text><text x='120' y='329' font-size='16' fill='#1d2b3a'>Hasta sahibini sakinleştirmek</text></svg>"
+  },
+  "kelimeler": [
+   {
+    "kelime": "symptom",
+    "okunus": "/ˈsɪmptəm/",
+    "tur": "isim",
+    "anlam": "belirti, semptom",
+    "ornek": "When did you first notice this symptom in your cat?",
+    "ornek_tr": "Kedinizde bu belirtiyi ilk ne zaman farkettiniz?"
+   },
+   {
+    "kelime": "prescribe",
+    "okunus": "/prɪˈskraɪb/",
+    "tur": "fiil",
+    "anlam": "reçete yazmak",
+    "ornek": "The doctor will prescribe some antibiotics for the infection.",
+    "ornek_tr": "Doktor enfeksiyon için bazı antibiyotikler reçete edecek."
+   },
+   {
+    "kelime": "recovery",
+    "okunus": "/rɪˈkʌvəri/",
+    "tur": "isim",
+    "anlam": "iyileşme, sağlığına kavuşma",
+    "ornek": "A quiet environment is important for a fast recovery.",
+    "ornek_tr": "Hızlı bir iyileşme için sakin bir ortam önemlidir."
+   },
+   {
+    "kelime": "severe",
+    "okunus": "/sɪˈvɪər/",
+    "tur": "sıfat",
+    "anlam": "şiddetli, ciddi",
+    "ornek": "The dog was brought in with severe stomach pain.",
+    "ornek_tr": "Köpek şiddetli karın ağrısı ile getirildi."
+   },
+   {
+    "kelime": "examine",
+    "okunus": "/ɪɡˈzæmɪn/",
+    "tur": "fiil",
+    "anlam": "muayene etmek, incelemek",
+    "ornek": "Let me examine the puppy's paw carefully.",
+    "ornek_tr": "Yavru köpeğin patisini dikkatlice muayene etmeme izin verin."
+   }
+  ],
+  "cumleler": [
+   {
+    "en": "Can you describe the symptoms your pet is showing?",
+    "tr": "Evcil hayvanınızın gösterdiği belirtileri tanımlayabilir misiniz?",
+    "not": "Hasta sahibinden bilgi alırken kullanılan standart bir soru kalıbıdır."
+   },
+   {
+    "en": "We need to examine the animal immediately.",
+    "tr": "Hayvanı hemen muayene etmemiz gerekiyor.",
+    "not": "Acil durumlarda hızlı hareket etmek gerektiğini belirtir."
+   },
+   {
+    "en": "The recovery process will take about a week.",
+    "tr": "İyileşme süreci yaklaşık bir hafta sürecek.",
+    "not": "Tedavi sonrası süreç hakkında bilgi verirken kullanılır."
+   },
+   {
+    "en": "I will prescribe a special diet for your dog.",
+    "tr": "Köpeğiniz için özel bir diyet reçete edeceğim.",
+    "not": "Beslenme veya ilaç tavsiyesinde bulunurken söylenir."
+   },
+   {
+    "en": "Please keep the cat indoors during the recovery period.",
+    "tr": "Lütfen iyileşme döneminde kediyi içeride tutun.",
+    "not": "Hasta sahibine ev içi bakım talimatı verirken kullanılır."
+   }
+  ],
+  "alistirma": [
+   {
+    "tip": "bosluk",
+    "soru": "When did you first notice this ___ in your cat?",
+    "cevap": "symptom"
+   },
+   {
+    "tip": "bosluk",
+    "soru": "Let me ___ the puppy's paw carefully.",
+    "cevap": "examine"
+   },
+   {
+    "tip": "bosluk",
+    "soru": "The doctor will ___ some antibiotics for the infection.",
+    "cevap": "prescribe"
+   },
+   {
+    "tip": "ceviri",
+    "soru": "Çevir: Köpek şiddetli karın ağrısı ile getirildi.",
+    "cevap": "The dog was brought in with severe stomach pain."
+   },
+   {
+    "tip": "ceviri",
+    "soru": "Çevir: Hızlı bir iyileşme için sakin bir ortam önemlidir.",
+    "cevap": "A quiet environment is important for a fast recovery."
+   },
+   {
+    "tip": "ceviri",
+    "soru": "Çevir: Hayvanı hemen muayene etmemiz gerekiyor.",
+    "cevap": "We need to examine the animal immediately."
+   }
+  ],
+  "kaynaklar": [
+   {
+    "ad": "Cambridge Dictionary",
+    "url": "https://dictionary.cambridge.org/"
+   },
+   {
+    "ad": "Oxford Learner's Dictionaries",
+    "url": "https://www.oxfordlearnersdictionaries.com/"
+   }
+  ]
+ }
+}

@@ -1,0 +1,65 @@
+{
+ "tarih": "2026-12-27",
+ "modul": "m-my0xtq9n",
+ "kaynak": "zamanlanmis",
+ "olusturma": "2026-12-27T05:51:50.437Z",
+ "veri": {
+  "baslik": "27 Aralık 2026 Terör ve Silahlı Eylem Bülteni",
+  "giris": "Son 24 saat içerisinde Çad, Pakistan ve yurt içinde meydana gelen silahlı saldırı ve terör olayları günün öne çıkan gelişmeleri arasında yer alıyor. Çad'daki askeri devriyeye düzenlenen Boko Haram saldırısında bilanço ağır olurken, Diyarbakır ve Aydın'daki silahlı saldırılar güvenlik güçlerince inceleniyor.",
+  "haberler": [
+   {
+    "kategori": "Dünya",
+    "onemli": true,
+    "baslik": "Çad'da Boko Haram saldırısı: 56 asker hayatını kaybetti",
+    "ozet": "Orta Afrika ülkesi Çad'da terör örgütü Boko Haram'ın askeri devriyeye düzenlediği saldırıda 56 asker yaşamını yitirdi, 145 asker yaralandı ve çatışmalarda 200'den fazla örgüt mensubu öldürüldü.",
+    "kaynak": "Yeni Şafak",
+    "zaman": "26 Aralık 23:00",
+    "url": "https://www.yenisafak.com/dunya/cadda-kanli-saldiri-56-asker-oldu-145-yarali-4886328"
+   },
+   {
+    "kategori": "Dünya",
+    "onemli": true,
+    "baslik": "BM Genel Sekreteri'nden Pakistan'daki terör saldırısına kınama",
+    "ozet": "BM Genel Sekreteri Antonio Guterres, Pakistan'ın Hayber Pahtunhva eyaletinde bir cenaze törenine düzenlenen ölümcül terör saldırısını şiddetle kınayarak sorumluların hesap vermesini istedi.",
+    "kaynak": "Daily Times on MSN",
+    "zaman": "26 Aralık 09:19",
+    "url": "https://www.msn.com/en-xl/asia/pakistan/un-chief-demands-accountability-following-terror-attack-in-kppublished-on-december-26-2026-149-pm/ar-AA2kmdfo"
+   },
+   {
+    "kategori": "Güvenlik",
+    "onemli": true,
+    "baslik": "Diyarbakır'da eski çalışandan fabrika sahiplerine silahlı saldırı",
+    "ozet": "Diyarbakır Organize Sanayi Bölgesi'nde eski bir çalışan tarafından fabrika sahiplerine düzenlenen silahlı saldırıda bir kişi hayatını kaybetti, bir kişi yaralandı.",
+    "kaynak": "Cumhuriyet",
+    "zaman": "26 Aralık 13:27",
+    "url": "https://www.cumhuriyet.com.tr/turkiye/eski-calisandan-fabrika-sahiplerine-silahli-saldiri-1-olu-1-yarali-2568305"
+   },
+   {
+    "kategori": "Dünya",
+    "baslik": "Pakistan'ın Al Jazeera kararına kanal yönetiminden tepki",
+    "ozet": "Katar merkezli televizyon ağı Al Jazeera, Pakistan'ın bir militan saldırısının haberleştirilmesindeki anlaşmazlık nedeniyle başkentteki ofisini kapatma kararını eleştirdi.",
+    "kaynak": "Yahoo",
+    "zaman": "26 Aralık 05:48",
+    "url": "https://www.yahoo.com/news/world/articles/al-jazeera-slams-pakistan-office-104822721.html"
+   },
+   {
+    "kategori": "Güvenlik",
+    "baslik": "Aydın Söke'de kuyumcu dükkanına silahlı saldırı",
+    "ozet": "Aydın'ın Söke ilçesinde kapalı durumdaki bir kuyumcu dükkanına sabah saatlerinde silahlı saldırı düzenlendi ve iş yerinde hasar meydana geldi.",
+    "kaynak": "Son Dakika",
+    "zaman": "26 Aralık 10:19",
+    "url": "https://www.sondakika.com/guncel/haber-aydin-soke-de-kapali-kuyumcu-dukkanina-sabah-20564219/"
+   },
+   {
+    "kategori": "Güvenlik",
+    "baslik": "Zeytinburnu'nda silahlı saldırı olayı",
+    "ozet": "İstanbul'un Zeytinburnu ilçesinde, tehdit mesajları aldığı iddia edilen 24 yaşındaki bir kişinin bulunduğu adrese silahlı saldırı düzenlendi; polis şüpheliyi arıyor.",
+    "kaynak": "Sonsöz Gazetesi",
+    "zaman": "26 Aralık 03:02",
+    "url": "https://sonsoz.com.tr/zeytinburnunda-silahli-saldiri-motosikletli-supheli-araniyor"
+   }
+  ],
+  "ipucu": "Bu gelişmeler, uluslararası alanda terör örgütlerinin askeri hedeflere yönelik saldırılarının devam ettiğini ve bölgesel güvenlik ile basın özgürlüğü tartışmalarını tetiklediğini gösteriyor. Yurt içindeki silahlı eylemler ise adli ve güvenlik birimlerinin odaklandığı başlıca olaylar arasında bulunuyor.",
+  "kaynaklar": []
+ }
+}

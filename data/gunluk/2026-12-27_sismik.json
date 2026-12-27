@@ -1,0 +1,60 @@
+{
+ "tarih": "2026-12-27",
+ "modul": "sismik",
+ "kaynak": "zamanlanmis",
+ "olusturma": "2026-12-27T05:51:32.443Z",
+ "veri": {
+  "baslik": "Deniz Sismiği Sektöründe Yeni Sözleşmeler ve Filo Dönüşümleri",
+  "giris": "27 Aralık 2027 tarihi itibarıyla deniz sismiği sektöründe Hindistan'ın yeni 3D veri projeleri ve filo elden çıkarma hamleleri öne çıkmaktadır. Sektördeki bu gelişmeler küresel arama faaliyetlerinin yönünü şekillendirmektedir.",
+  "haberler": [
+   {
+    "kategori": "Deniz sismiği",
+    "onemli": true,
+    "baslik": "Shearwater, Atıl Durumdaki İki Sismik Gemisini Sektör Dışına Sattı",
+    "ozet": "Oslo borsasında işlem gören Shearwater Geoservices, soğukta bekletilen iki sismik araştırma gemisini elden çıkarmak için bir anlaşma imzaladı. Gemiler, uzmanlık alanı olan sismik sektörün dışında operasyonlarını sürdürecek.",
+    "kaynak": "TradeWinds",
+    "zaman": "24 Aralık 02:24",
+    "url": "https://www.tradewindsnews.com/offshore/rasmussen-backed-shearwater-sells-laid-up-ships-out-of-the-seismic-sector/2-1-2093281"
+   },
+   {
+    "kategori": "Deniz sismiği",
+    "onemli": true,
+    "baslik": "Hindistan'ın Samudra Manthan Girişimiyle 40.000 Kilometrekarelik Sismik Sözleşmeler Hedefleniyor",
+    "ozet": "Hindistan, Samudra Manthan projesi kapsamında 40.000 kilometrekarelik 3D sismik veri ihalesini Ocak 2027'de sonuçlandırmayı hedefliyor. Bu hamle, ülkenin açık deniz petrol ve gaz arama kapasitesini artırmayı amaçlıyor.",
+    "kaynak": "Swarajya",
+    "zaman": "26 Aralık 09:20",
+    "url": "https://swarajyamag.com/economy/samudra-manthan-centre-targets-january-2027-for-award-of-rs-3619-crore-offshore-seismic-survey-contracts"
+   },
+   {
+    "kategori": "Deniz sismiği",
+    "baslik": "Viridien İçin Not İndirimi",
+    "ozet": "AlphaValue ve Baader Europe, önde gelen uluslararası jeofizik servis sağlayıcılarından biri olan Viridien'in hisse notunu düşürdü.",
+    "kaynak": "MarketScreener",
+    "zaman": "25 Aralık 03:27",
+    "url": "https://www.marketscreener.com/news/alphavalue-baader-europe-downgrades-viridien-to-reduce-ce7959dbda8bff27"
+   },
+   {
+    "kategori": "Depremler",
+    "baslik": "M4.2 deprem: Buzau (Romanya)",
+    "ozet": "8 km derinlikte, 25 Aralık 18:53 (TSİ). Veri: AFAD.",
+    "kaynak": "AFAD",
+    "zaman": "25 Aralık 18:53",
+    "url": "https://deprem.afad.gov.tr/last-earthquakes"
+   },
+   {
+    "kategori": "Depremler",
+    "baslik": "M4.1 deprem: Buzau (Romanya)",
+    "ozet": "7 km derinlikte, 25 Aralık 22:14 (TSİ). Veri: AFAD.",
+    "kaynak": "AFAD",
+    "zaman": "25 Aralık 22:14",
+    "url": "https://deprem.afad.gov.tr/last-earthquakes"
+   }
+  ],
+  "ipucu": "Deniz sismiği sektöründeki filo optimizasyonları ve büyük ölçekli bölgesel sismik veri sözleşmeleri, enerji arama pazarının gelecekteki rotasını belirlemektedir.",
+  "kaynaklar": [],
+  "gorsel": {
+   "aciklama": "Son 3 günde dünyada M6 ve üzeri, Türkiye çevresinde M4 ve üzeri depremler (USGS, AFAD)",
+   "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 300' font-family='Segoe UI, Arial, sans-serif'><rect width='800' height='300' fill='#ffffff'/><rect width='800' height='8' fill='#0e6e86'/><text x='30' y='48' font-size='22' font-weight='700' fill='#1d2b3a'>Son 3 günün önemli depremleri</text><text x='30' y='98' font-size='14' fill='#1d2b3a'>Buzau (Romanya)</text><rect x='380' y='80' width='154' height='26' rx='6' fill='#0e6e86'/><text x='542' y='99' font-size='15' font-weight='700' fill='#1d2b3a'>M4.2</text><text x='30' y='115' font-size='13' fill='#5a6470'>25 Aralık 18:53 · 8 km</text><text x='30' y='144' font-size='14' fill='#1d2b3a'>Buzau (Romanya)</text><rect x='380' y='126' width='150' height='26' rx='6' fill='#0e6e86'/><text x='538' y='145' font-size='15' font-weight='700' fill='#1d2b3a'>M4.1</text><text x='30' y='161' font-size='13' fill='#5a6470'>25 Aralık 22:14 · 7 km</text></svg>"
+  }
+ }
+}

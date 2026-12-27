@@ -1,0 +1,65 @@
+{
+ "tarih": "2026-12-27",
+ "modul": "gundem",
+ "kaynak": "zamanlanmis",
+ "olusturma": "2026-12-27T05:50:23.129Z",
+ "veri": {
+  "baslik": "27 Aralık 2026 Gündem Özeti: Siyaset, Teknoloji ve Dünyadan Öne Çıkan Gelişmeler",
+  "giris": "Bugün Türkiye ve dünyada siyaset, yerel yatırımlar, teknoloji dünyasındaki yenilikler ve uluslararası gelişmeler öne çıkıyor. Derlenen haberler, son 24 saatin en güncel ve güvenilir başlıklarını tarafsız bir şekilde aktarıyor.",
+  "haberler": [
+   {
+    "kategori": "Türkiye",
+    "onemli": true,
+    "baslik": "Cumhurbaşkanı Erdoğan'dan İzmir Ziyareti",
+    "ozet": "Cumhurbaşkanı Recep Tayyip Erdoğan, İzmir Büyükşehir Belediyesi'ni ziyaret etti ve kentteki temaslarını sürdürdü.",
+    "kaynak": "Hürriyet",
+    "zaman": "26 Aralık 16:46",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOeFdBTTAwNGtrLV9xb2RtYnJtLUwzbFhhZDVFSFF3NW1EU3JHT0VQaVR0eGdIbVkzaE5lM0dsZDZlV0VaV2lKQUcxdE5mcENBOE0zVlU0dVhvajFEeDVnY19OR1c4NkVHWllJSlk0STFGX2ItMFRpaGEwUkZ5SUNIdURqWGh5bEI0TWRWWU90Vkhkd0k?oc=5"
+   },
+   {
+    "kategori": "Türkiye",
+    "baslik": "İzmir'de 'Yarısı Bizden' Kampanyası Başlıyor",
+    "ozet": "Cumhurbaşkanı Erdoğan, 'Yarısı Bizden' kampanyasının İzmir'de de başlatılacağını duyurdu.",
+    "kaynak": "TRT Haber",
+    "zaman": "26 Aralık 13:31",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMDRhSDdnRDBXaUJpNXRLM21EYlJ5RlJtYWhOVVB0eTRCOEJJOWRfWlhldVZmT251QjJaMW13ejg3d2tZTE5mNk82TVFfRmEzU2NBMjA4cjFOVmY5amZyUnhOZHJjY283Nk9aS25KYjVmWGJaU2JRQVNxUVlGQUZrSldoMmNvdUdJN0dDYlFPdjZ1a2xVWHRIZ1BKbFlLVktHczN0MktfWEx0bmpyYkYyWXdIS19pWkFpeGtyQmk3cw?oc=5"
+   },
+   {
+    "kategori": "Bilim ve teknoloji",
+    "onemli": true,
+    "baslik": "Yapay Zekâ Dolandırıcılığına Karşı Uyarı",
+    "ozet": "Dolandırıcıların yeni yöntemi olan yapay zekâ tabanlı ses ve yüz taklitlerine karşı vatandaşların dikkatli olması istendi.",
+    "kaynak": "Milliyet",
+    "zaman": "27 Aralık 06:42",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOX3VEN3R4X0ZlM3dUbEZtcWtJUWtZZXNLWE1BTUJNQUk3enBuUS0zcU9nYURpM3hEV3BuTWJGUzV1MTZSSUdSMUZDSG16OWk5SUxEX2ZreFJ0MkFGMnE4RllSRy13cUVvN2h5cUVZU3RqcUNteS12QXR3N1BEZkkxUlBkYWlRR2cyN2tSU211QlNPa2Y4cUdBRXJzTHpidzhyZWdrRmN6MnpqQUMyMWFRcg?oc=5"
+   },
+   {
+    "kategori": "Dünya",
+    "baslik": "İsrail'de Hükümet Karşıtı Protestolar",
+    "ozet": "İsrail'de hükümet politikalarına tepki gösteren vatandaşlar sokaklara dökülerek protesto düzenledi.",
+    "kaynak": "Habertürk",
+    "zaman": "27 Aralık 03:09",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPdGpHd3RHNDMxNjhseXBYZG9XU25kamVpaFl0UHBMTy12MUhBdXdlVEJrWXdHdnM2dzBpeXQ1SlFJNG11N3R5UjJva0VIQl85S3hnRHZhc2p0Q2FoSTRYNGQwVGNjMHBNSFJaSnJubEZ1QVdLNzZMN3ZPY3QxWjk1ZjJn?oc=5"
+   },
+   {
+    "kategori": "Dünya",
+    "onemli": true,
+    "baslik": "Rusya'dan Yoğun Füze Saldırıları",
+    "ozet": "Ateşkesin sona ermesinin ardından Rusya güçleri, bölgeye yeniden şiddetli füze saldırıları düzenledi.",
+    "kaynak": "Hürriyet",
+    "zaman": "26 Aralık 10:47",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQa09qU2o4aHNUX2dtaFNUbk5hOHR3eUxrWW83LW52VndEN3hvMmEzRFkyZlhvZEQ5U2pWQkw1bXFYQkVoQjlzUGpoekhBYzEwZXZiLWdkTHY4aUJVaGk0Y1lBOXNFb2RCd2hKZzJ1RnFGM1d1cVBOcFhpQ2RXdVU1R2x3?oc=5"
+   },
+   {
+    "kategori": "Bilim ve teknoloji",
+    "baslik": "Wi-Fi Modemiyle Duvarın Arkasını Görmek Mümkün mü?",
+    "ozet": "Bilim insanları, sadece bir Wi-Fi modemi kullanarak duvarın arkasındaki nesne veya kişilerin tespit edilebileceğini gösteren araştırmaları ele aldı.",
+    "kaynak": "BBC",
+    "zaman": "26 Aralık 11:27",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE56R0RZN3JqdVJGS1g0MHVlQ3cyMnNId1lhMm91ZDdxcGY4RjZOT0g5ajdfRE05VDkxSjN5Q0UwdFgyOTdKZUdpdEdJYkU1dXctbVl6MVVuckFxTF84NkHSAWNBVV95cUxQRGhJSU9NVUxWX2xlVVlwcVNsVVpNdEwwOElsbVkycGYybXh0RkU3TmFkSUtGSHMwU3hpSnUxcDJvZE15OGVnZk1DUHJUakdkYWIzLTRCejVacUticnZmTTI4U00?oc=5"
+   }
+  ],
+  "ipucu": "Bu gelişmeler; yerel dönüşüm projeleri, yapay zekâ güvenliği ve uluslararası çatışmaların seyri açısından günün en kritik konularını oluşturuyor.",
+  "kaynaklar": []
+ }
+}

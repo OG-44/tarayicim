@@ -1,0 +1,84 @@
+{
+ "tarih": "2026-12-27",
+ "modul": "m-my2c7dga",
+ "kaynak": "zamanlanmis",
+ "olusturma": "2026-12-27T05:51:55.766Z",
+ "veri": {
+  "baslik": "Nautilus Yazılımı ve Çok Iınlı (Multibeam) Batimetrik Haritalama",
+  "giris": "Bugünkü NAV modülümüzde, sismik operasyonlarda deniz tabanını yüksek çözünürlükle modellememizi sağlayan Nautilus yazılımı ve Multibeam (Çok Iınlı Sonar) sistemlerini inceliyoruz. Bu teknolojilerin entegrasyonu, jeofiziksel veri toplama süreçlerinde hassasiyeti artırarak operasyonel başarıyı garantiler.",
+  "gorsel": {
+   "aciklama": "Multibeam Veri Akış ve İşleme Adımları",
+   "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 444' font-family='Segoe UI, Arial, sans-serif'><rect width='800' height='444' fill='#ffffff'/><rect width='800' height='8' fill='#1d2b3a'/><text x='40' y='50' font-size='22' font-weight='700' fill='#1d2b3a'>Multibeam Veri Akış ve İşleme Adımları</text><rect x='100' y='78' width='640' height='46' rx='12' fill='#f3f6f8' stroke='#1d2b3a' stroke-width='2'/><circle cx='62' cy='101' r='19' fill='#1d2b3a'/><text x='62' y='107' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>1</text><text x='120' y='107' font-size='16' fill='#1d2b3a'>Transdüser kalibrasyonu ve PATCH testi</text><line x1='420' y1='126' x2='420' y2='142' stroke='#1d2b3a' stroke-width='3'/><polygon points='412,140 428,140 420,150' fill='#1d2b3a'/><rect x='100' y='152' width='640' height='46' rx='12' fill='#ffffff' stroke='#1d2b3a' stroke-width='2'/><circle cx='62' cy='175' r='19' fill='#1d2b3a'/><text x='62' y='181' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>2</text><text x='120' y='181' font-size='16' fill='#1d2b3a'>Ses hızı profili (SVP) ölçümü ve girişi</text><line x1='420' y1='200' x2='420' y2='216' stroke='#1d2b3a' stroke-width='3'/><polygon points='412,214 428,214 420,224' fill='#1d2b3a'/><rect x='100' y='226' width='640' height='46' rx='12' fill='#f3f6f8' stroke='#1d2b3a' stroke-width='2'/><circle cx='62' cy='249' r='19' fill='#1d2b3a'/><text x='62' y='255' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>3</text><text x='120' y='255' font-size='16' fill='#1d2b3a'>Nautilus ile ham akustik veri toplama</text><line x1='420' y1='274' x2='420' y2='290' stroke='#1d2b3a' stroke-width='3'/><polygon points='412,288 428,288 420,298' fill='#1d2b3a'/><rect x='100' y='300' width='640' height='46' rx='12' fill='#ffffff' stroke='#1d2b3a' stroke-width='2'/><circle cx='62' cy='323' r='19' fill='#1d2b3a'/><text x='62' y='329' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>4</text><text x='120' y='329' font-size='16' fill='#1d2b3a'>Gürültü filtreleme ve ayıklama</text><line x1='420' y1='348' x2='420' y2='364' stroke='#1d2b3a' stroke-width='3'/><polygon points='412,362 428,362 420,372' fill='#1d2b3a'/><rect x='100' y='374' width='640' height='46' rx='12' fill='#f3f6f8' stroke='#1d2b3a' stroke-width='2'/><circle cx='62' cy='397' r='19' fill='#1d2b3a'/><text x='62' y='403' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>5</text><text x='120' y='403' font-size='16' fill='#1d2b3a'>DTM (Sayısal Arazi Modeli) oluşturma</text></svg>"
+  },
+  "bolumler": [
+   {
+    "baslik": "Nautilus Yazılımının Temel İşlevleri",
+    "maddeler": [
+     "Sismik ve hidrografik sensörleri tek bir arayüzde birleştirir.",
+     "Gerçek zamanlı kalite kontrol (QC) ve hata kontrolü sağlar.",
+     "Açık deniz operasyonlarında rota planlama ve navigasyon takibi yapar.",
+     "Farklı üreticilerin donanımlarıyla sorunsuz entegrasyon sunar."
+    ]
+   },
+   {
+    "baslik": "Multibeam Batimetri ve Jeofiziksel Önemi",
+    "maddeler": [
+     "Tek bir geçişte deniz tabanının geniş bir şeridini haritalandırır.",
+     "Sığ su kazıları ve derin deniz jeofizik araştırmalarında kritik rol oynar.",
+     "Deniz tabanı topoğrafyasını 3 boyutlu olarak yüksek detayla gösterir.",
+     "Tehlikelerin (batık, kaya vb.) erken tespitini sağlayarak güvenliği artırır."
+    ]
+   }
+  ],
+  "tablo": {
+   "ad": "Tek Iınlı (Singlebeam) ve Çok Iınlı (Multibeam) Sonar Karşılaştırması",
+   "basliklar": [
+    "Özellik",
+    "Singlebeam Sonar",
+    "Multibeam Sonar"
+   ],
+   "satirlar": [
+    [
+     "Kapsama Alanı",
+     "Yalnızca rota altındaki hat",
+     "Geniş şerit (swath) kaplama"
+    ],
+    [
+     "Veri Yoğunluğu",
+     "Düşük",
+     "Çok Yüksek"
+    ],
+    [
+     "Kullanım Amacı",
+     "Genel su derinliği ölçümü",
+     "Detaylı batimetrik haritalama"
+    ]
+   ]
+  },
+  "vaka": {
+   "soru": "Derin deniz sismik arama operasyonunda, Multibeam verilerinde ani derinlik atlamaları ve bozulmalar gözlemlenmiştir. Bu durumun en olası sebebi nedir?",
+   "cevap": "Su kolonundaki sıcaklık veya tuzluluk değişimlerinden kaynaklanan hatalı ses hızı profili (SVP) girdisi."
+  },
+  "sorular": [
+   {
+    "soru": "Multibeam sistemlerinde sensör hizalama hatalarını gidermek için hangi test uygulanır?",
+    "secenekler": [
+     "PATCH Testi",
+     "GPS Statik Testi",
+     "Gyro Kalibrasyonu",
+     "SVP Dengelemesi"
+    ],
+    "dogru": 0,
+    "aciklama": "PATCH testi, roll, pitch, yaw ve zamanlama hatalarını kalibre etmek için uygulanan standart bir multibeam testidir."
+   }
+  ],
+  "ipucu": "Nautilus kullanırken veri toplama öncesinde mutlaka güncel bir ses hızı profili (SVP) girin; aksi takdirde batimetrik haritalarda derinlik sapmaları kaçınılmaz olur.",
+  "gorev": "Bugün bir multibeam veri setindeki ses hızı düzeltmelerinin harita doğruluğuna etkisini araştır ve not al.",
+  "kaynaklar": [
+   {
+    "ad": "IHO Manual on Hydrography"
+   }
+  ],
+  "uyari": "Multibeam transdüser kalibrasyonu yapılmadan alınan batimetrik veriler yasal ve teknik olarak geçersiz kabul edilebilir."
+ }
+}

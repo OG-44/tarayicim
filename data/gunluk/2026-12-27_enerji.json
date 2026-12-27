@@ -1,0 +1,69 @@
+{
+ "tarih": "2026-12-27",
+ "modul": "enerji",
+ "kaynak": "zamanlanmis",
+ "olusturma": "2026-12-27T05:51:21.921Z",
+ "veri": {
+  "baslik": "2027 Enerji Piyasası Beklentileri ve Yeni Yıl Düzenlemeleri Şekilleniyor",
+  "giris": "27 Aralık 2026 itibarıyla küresel petrol ve doğal gaz piyasalarında 2027 öngörüleri ön plana çıkarken, Türkiye'de EPDK yeni yıl bedellerini açıkladı. Katar'daki altyapı sorunları nedeniyle küresel LNG ticaretinde dikkat çekici gelişmeler yaşanıyor.",
+  "haberler": [
+   {
+    "kategori": "Türkiye",
+    "onemli": true,
+    "baslik": "EPDK 2027 Yılı Elektrik ve Doğal Gaz Bedellerini Açıkladı",
+    "ozet": "Enerji Piyasası Düzenleme Kurumu (EPDK), 2027 yılında elektrikte uygulanacak serbest tüketici limitini, BOTAŞ'ın gelir tavanını ve tüm enerji kollarındaki yeni bedelleri kamuoyuna duyurdu.",
+    "kaynak": "Ekonomim.com",
+    "zaman": "26 Aralık 19:16",
+    "url": "https://www.ekonomim.com/sektorler/enerji/elektrikten-akaryakita-epdk-belirledi-yeni-yilda-uygulanacak-bedeller-aciklandi-haberi-940031"
+   },
+   {
+    "kategori": "Petrol",
+    "onemli": true,
+    "baslik": "Brent Petrolün 2027 Yılı Ortalama Fiyat Beklentisi 82 Dolar",
+    "ozet": "Viyana Enerji Araştırmaları Enstitüsü, Brent petrolün varil fiyatının 2027 yılında ortalama 82 dolar seviyesinde gerçekleşmesini bekliyor.",
+    "kaynak": "Haberler.com",
+    "zaman": "26 Aralık 06:05",
+    "url": "https://www.haberler.com/ekonomi/brent-petrolun-varil-fiyatinin-2027-de-ortalama-82-20563325-haberi/"
+   },
+   {
+    "kategori": "Doğal gaz ve LNG",
+    "onemli": true,
+    "baslik": "Dünyanın En Büyük Gaz Üreticilerinden Katar ABD'den LNG Tedarik Edecek",
+    "ozet": "Katar, Hürmüz Boğazı'ndaki aksaklıklar ve altyapı hasarları nedeniyle ABD'den sıvılaştırılmış doğal gaz (LNG) ithal etme kararı aldı.",
+    "kaynak": "Ekonomim.com",
+    "zaman": "26 Aralık 10:36",
+    "url": "https://www.ekonomim.com/kuresel-ekonomi/gaz-zengini-katarin-ezber-bozan-hamlesi-abdden-gaz-alacak-haberi-939975"
+   },
+   {
+    "kategori": "Yenilenebilir",
+    "baslik": "Türkiye'de Enerji Depolama Yatırımlarında 30 Milyar Dolarlık Hedef",
+    "ozet": "Türkiye'de ilk depolama tesislerinin devreye girmesiyle birlikte sektörün 2027'de hız kazanması ve 140 gigavatsaatlik kapasite için 30 milyar dolarlık yatırım fırsatı sunması bekleniyor.",
+    "kaynak": "En Son Haber",
+    "zaman": "26 Aralık 06:41",
+    "url": "https://www.ensonhaber.com/turkiyede-enerji-depolama-yatirimlarinda-2027-hedefi-buyudu-h1594474"
+   },
+   {
+    "kategori": "Doğal gaz ve LNG",
+    "baslik": "Avrupa'da Doğal Gaz Depolarındaki Erime Yavaşladı",
+    "ozet": "Avrupa'nın doğal gaz depolarındaki erime aralık ayında yavaşlayarak doluluk oranını yüzde 54,74 seviyesine taşıdı; ancak Rus LNG yasağı riskleri sürdürüyor.",
+    "kaynak": "İstanbul Ticaret Gazetesi",
+    "zaman": "26 Aralık 14:07",
+    "url": "https://istanbulticaretgazetesi.com/avrupada-dogal-gaz-stoklarindaki-erime-yavasladi-gozler-rus-lng-yasaginda"
+   },
+   {
+    "kategori": "Türkiye",
+    "baslik": "Akaryakıt Fiyatlarında Değişiklik Yaşanmadı",
+    "ozet": "27 Aralık 2026 tarihi itibarıyla EPDK verilerine göre benzin ve motorin fiyatlarında bir değişiklik olmayıp mevcut seviyeler korunuyor.",
+    "kaynak": "nirvanahaber.com",
+    "zaman": "26 Aralık 11:00",
+    "url": "https://nirvanahaber.com/haber/akaryakit-fiyatlari-27-aralik-2026"
+   }
+  ],
+  "ipucu": "Yeni yıl öncesinde EPDK kararlarının açıklanması ve 2027 yılı emtia fiyat tahminleri, hem iç piyasadaki tüketicileri hem de yatırımcıların stratejilerini doğrudan şekillendirmektedir. Küresel arz zincirindeki jeopolitik riskler ise fiyat volatilitesini canlı tutuyor.",
+  "kaynaklar": [],
+  "gorsel": {
+   "aciklama": "Haberlerde geçen güncel enerji göstergeleri",
+   "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 328' font-family='Segoe UI, Arial, sans-serif'><rect width='800' height='328' fill='#ffffff'/><rect width='800' height='8' fill='#c25e00'/><text x='30' y='48' font-size='22' font-weight='700' fill='#1d2b3a'>Günün enerji göstergeleri</text><rect x='30' y='72' width='360' height='108' rx='12' fill='#f6f4f1' stroke='#e2dcd3'/><text x='48' y='100' font-size='15' fill='#5a6470'>Benzin (İstanbul)</text><text x='48' y='136' font-size='26' font-weight='700' fill='#c25e00'>77,34 TL/litre</text><text x='48' y='164' font-size='13' fill='#5a6470'>Güncel EPDK verileri</text><rect x='410' y='72' width='360' height='108' rx='12' fill='#f6f4f1' stroke='#e2dcd3'/><text x='428' y='100' font-size='15' fill='#5a6470'>Motorin (İstanbul)</text><text x='428' y='136' font-size='26' font-weight='700' fill='#c25e00'>89,20 TL/litre</text><text x='428' y='164' font-size='13' fill='#5a6470'>Güncel EPDK verileri</text><rect x='30' y='196' width='360' height='108' rx='12' fill='#f6f4f1' stroke='#e2dcd3'/><text x='48' y='224' font-size='15' fill='#5a6470'>Avrupa Gaz Deposu Doluluğu</text><text x='48' y='260' font-size='26' font-weight='700' fill='#c25e00'>%54,74</text><text x='48' y='288' font-size='13' fill='#5a6470'>Aralık ayı sonu itibarıyla</text></svg>"
+  }
+ }
+}

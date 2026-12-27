@@ -1,0 +1,65 @@
+{
+ "tarih": "2026-12-27",
+ "modul": "malatya",
+ "kaynak": "zamanlanmis",
+ "olusturma": "2026-12-27T05:51:41.541Z",
+ "veri": {
+  "baslik": "Malatya'da Günün Öne Çıkan Gelişmeleri ve Altyapı Çalışmaları",
+  "giris": "Malatya genelinde 27 Aralık 2026 tarihinde planlı elektrik kesintileri, ihracat uyarıları ve kent içi ulaşım yatırımları gündemi belirliyor. Şehirde vatandaşların günlük yaşamını etkileyen hava koşulları ve belediye hizmetleri sürerken, tarım ve ticaret alanında kritik uyarılar yapılıyor.",
+  "haberler": [
+   {
+    "kategori": "Ekonomi ve kent",
+    "onemli": true,
+    "baslik": "Kuru Kayısı İhracatında Kükürt ve Zirai İlaç Uyarısı",
+    "ozet": "Malatya Ticaret Borsası Başkanı, kuru kayısıdaki kükürt oranları ve zirai ilaç kalıntılarının Avrupa Birliği ihracatında büyük risk oluşturduğunu belirterek kritik bir uyarıda bulundu. 2027 yılında bu durumun önemli bir krize dönüşebileceği ifade edildi.",
+    "kaynak": "Gazete Vatan",
+    "zaman": "26 Aralık 03:28",
+    "url": "https://www.gazetevatan.com/galeri/avrupadan-malatyaya-ihtar-yasak-kapida-2027de-krize-donusebilir-2480991"
+   },
+   {
+    "kategori": "Hava ve hizmetler",
+    "onemli": true,
+    "baslik": "Malatya'da 5 İlçede Planlı Elektrik Kesintisi",
+    "ozet": "Malatya genelinde 27 Aralık 2026 Pazar günü 5 ilçede toplam 52 mahallede uzun süreli elektrik kesintisi yaşanacak. Fırat EDAŞ tarafından yürütülen çalışmalar kapsamında vatandaşların kesinti saatlerine dikkat etmesi istendi.",
+    "kaynak": "Malatya Pencere",
+    "zaman": "26 Aralık 17:54",
+    "url": "https://malatyapencere.com/malatya-27-aralik-2026-elektrik-kesintisi/"
+   },
+   {
+    "kategori": "Gündem",
+    "onemli": true,
+    "baslik": "Geçici Ticaret Merkezi'nde Tahliye Süreci ve Eylemler Sürüyor",
+    "ozet": "Malatya'da deprem sonrasında kurulan geçici ticaret merkezleri ve çarşılarda tahliye süreci başladı. Ek süre talep eden esnafın büyükşehir belediye binası önündeki eylemleri devam ediyor.",
+    "kaynak": "malatyanethaber",
+    "zaman": "25 Aralık 09:59",
+    "url": "https://www.malatyanethaber.com.tr/malatya-buyuksehir-belediyesi-onunde-eylem/118881/"
+   },
+   {
+    "kategori": "Ekonomi ve kent",
+    "baslik": "Malatya'da Yeni Yol Çalışmasıyla Ulaşım Rahatlayacak",
+    "ozet": "Kent genelinde hayata geçirilen 9,6 kilometrelik yeni yol projesiyle üç mahallede ulaşımın önemli ölçüde rahatlaması hedefleniyor. Çalışmaların tamamlanmasıyla bölgedeki trafik akışının güvenli hale gelmesi bekleniyor.",
+    "kaynak": "Gazete Vatan",
+    "zaman": "27 Aralık 08:41",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcHlFSnlpbEpzTUxORUJwWVRDdFVXVkRfM1FGWm9DTlRweVVuZGNlR0YtMWdOeEJsLXBGY2FHR2pvUHpiSEVPbms0VUJoTExxTFAzNFJseGZrYkVpcWtBZzNFVmNIWXRPQ0EtV0V1aFNYQVFubDk5dkxnRzVpMFdJNlpqWHlkUXVuOHNqN1dzM2w0UVJKQU9OS2Jyb3lVTFFBU3dob1ZGaE1vUFhaZlgtV2hFX1FMWmdzNFJOYnlB?oc=5"
+   },
+   {
+    "kategori": "Hava ve hizmetler",
+    "baslik": "Malatya'da Günlük Hava Durumu Tahmini",
+    "ozet": "Malatya ve ilçelerinde hava sıcaklığının gün boyunca 0.3 ile 11.9 derece arasında değişmesi bekleniyor. Meteorolojik tahminlere göre bölgede genel olarak mevsim normallerinde bir hava hakim olacak.",
+    "kaynak": "Yerköy Gazetesi",
+    "zaman": "25 Aralık 20:46",
+    "url": "https://www.yerkoygazetesi.com.tr/malatya-hava-durumu-166586.html"
+   },
+   {
+    "kategori": "Yaşam",
+    "baslik": "Malatya'dan Van'daki Depremzedelere Destek Seferberliği",
+    "ozet": "Van'da meydana gelen depremlerin ardından Malatya Valiliği ve AFAD koordinesinde başlatılan yardım seferberliği aralıksız sürüyor. Deprem bölgesindeki vatandaşların ihtiyaçları için yardımlar ulaştırılmaya devam ediyor.",
+    "kaynak": "malatyanethaber",
+    "zaman": "25 Aralık 15:40",
+    "url": "https://www.malatyanethaber.com.tr/6-subat-ta-kosan-van-a-malatya-dan-kardeslik-eli-yardimlar-suruyor/118897/"
+   }
+  ],
+  "ipucu": "Bu gelişmeler, Malatya'nın tarımsal ihracat potansiyelini koruması, altyapı çalışmalarının şehir içi hareketliliğe etkileri ve deprem sonrası toplumsal yaşamın normalleşme süreçleri açısından büyük önem taşımaktadır.",
+  "kaynaklar": []
+ }
+}

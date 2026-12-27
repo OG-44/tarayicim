@@ -1,0 +1,110 @@
+{
+ "tarih": "2026-12-27",
+ "modul": "vet",
+ "kaynak": "zamanlanmis",
+ "olusturma": "2026-12-27T05:50:45.674Z",
+ "veri": {
+  "baslik": "Trombositler ve koagülasyon testleri (PT, aPTT)",
+  "giris": "Yeni mezun bir veteriner hekim için hemostaz değerlendirmesi, acil ve cerrahi hastaların yönetiminde hayati önem taşlar. Trombosit sayısı ve pıhtılaşma testleri (PT, aPTT), primer ve sekonder hemostaz bozukluklarını ayırt etmek için temel araçlardır.",
+  "gorsel": {
+   "aciklama": "Hemostaz Değerlendirme Akışı",
+   "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 444' font-family='Segoe UI, Arial, sans-serif'><rect width='800' height='444' fill='#ffffff'/><rect width='800' height='8' fill='#0b7f82'/><text x='40' y='50' font-size='22' font-weight='700' fill='#0b7f82'>Hemostaz Değerlendirme Akışı</text><rect x='100' y='78' width='640' height='46' rx='12' fill='#f3f6f8' stroke='#0b7f82' stroke-width='2'/><circle cx='62' cy='101' r='19' fill='#0b7f82'/><text x='62' y='107' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>1</text><text x='120' y='107' font-size='16' fill='#1d2b3a'>Anemnez ve peteşe/ekimoz kontrolü</text><line x1='420' y1='126' x2='420' y2='142' stroke='#0b7f82' stroke-width='3'/><polygon points='412,140 428,140 420,150' fill='#0b7f82'/><rect x='100' y='152' width='640' height='46' rx='12' fill='#ffffff' stroke='#0b7f82' stroke-width='2'/><circle cx='62' cy='175' r='19' fill='#0b7f82'/><text x='62' y='181' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>2</text><text x='120' y='181' font-size='16' fill='#1d2b3a'>Trombosit sayımı ve yayma değerlendirmesi</text><line x1='420' y1='200' x2='420' y2='216' stroke='#0b7f82' stroke-width='3'/><polygon points='412,214 428,214 420,224' fill='#0b7f82'/><rect x='100' y='226' width='640' height='46' rx='12' fill='#f3f6f8' stroke='#0b7f82' stroke-width='2'/><circle cx='62' cy='249' r='19' fill='#0b7f82'/><text x='62' y='255' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>3</text><text x='120' y='255' font-size='16' fill='#1d2b3a'>PT ve aPTT koagülasyon testleri</text><line x1='420' y1='274' x2='420' y2='290' stroke='#0b7f82' stroke-width='3'/><polygon points='412,288 428,288 420,298' fill='#0b7f82'/><rect x='100' y='300' width='640' height='46' rx='12' fill='#ffffff' stroke='#0b7f82' stroke-width='2'/><circle cx='62' cy='323' r='19' fill='#0b7f82'/><text x='62' y='329' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>4</text><text x='120' y='329' font-size='16' fill='#1d2b3a'>Aşırı kanama için spesifik faktör testi</text><line x1='420' y1='348' x2='420' y2='364' stroke='#0b7f82' stroke-width='3'/><polygon points='412,362 428,362 420,372' fill='#0b7f82'/><rect x='100' y='374' width='640' height='46' rx='12' fill='#f3f6f8' stroke='#0b7f82' stroke-width='2'/><circle cx='62' cy='397' r='19' fill='#0b7f82'/><text x='62' y='403' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>5</text><text x='120' y='403' font-size='16' fill='#1d2b3a'>Uygun tedavi ve kan ürünleri seçimi</text></svg>"
+  },
+  "bolumler": [
+   {
+    "baslik": "Trombositler ve Trombositopeni Nedenleri",
+    "maddeler": [
+     "Köpek ve kedilerde normal trombosit sayısı genellikle 200.000 - 500.000/mcL arasındadır.",
+     "Trombositopeni nedenleri: İmmün trombositopeni (ITP), DIC, enfeksiyonlar (Anaplasma, Ehrlichia), ve kemik iliği baskılanması.",
+     "Trombosit sayısı < 50.000/mcL altında spontan peteşi ve ekimozlar görülebilir.",
+     "Kan yaymasında trombosit kümelenmesi (özellikle kedilerde) yalancı trombositopeniye yol açabilir."
+    ]
+   },
+   {
+    "baslik": "PT ve aPTT Testlerinin Yorumu",
+    "maddeler": [
+     "Prorombin Zamanı (PT): Ekstrinsik ve ortak yolağı (Faktör VII, X, V, II, Fibrinojen) değerlendirir.",
+     "Aktive Parsiyel Tromboplastin Zamanı (aPTT): İntrinsik ve ortak yolağı (Faktör XII, XI, IX, VIII, X, V, II, Fibrinojen) değerlendirir.",
+     "Rodentisit (K vitamini antagonisti) zehirlenmesinde ilk uzayan test genellikle PT'dir.",
+     "Karaciğer yetmezliği ve yaygın damar içi pıhtılaşma (DIC) durumunda hem PT hem aPTT uzayabilir."
+    ]
+   }
+  ],
+  "tablo": {
+   "ad": "Koagülasyon ve Trombosit Referans Aralıkları",
+   "basliklar": [
+    "Parametre",
+    "Köpek",
+    "Kedi"
+   ],
+   "satirlar": [
+    [
+     "Trombosit (/mcL)",
+     "200.000 - 500.000",
+     "300.000 - 700.000"
+    ],
+    [
+     "PT (saniye)",
+     "7 - 10",
+     "7 - 10"
+    ],
+    [
+     "aPTT (saniye)",
+     "9 - 15",
+     "16 - 25"
+    ]
+   ]
+  },
+  "vaka": {
+   "soru": "3 yaşlı erkek Cocker Spaniel köpek, diş etlerinde kanama ve deride peteşeler ile getirildi. Kan muayenesinde trombosit sayısı 25.000/mcL, PT ve aPTT normal bulundu. Olası tanınız nedir?",
+   "cevap": "Primer hemostaz bozukluğu, özellikle İmmün Trombositopeni (ITP). PT ve aPTT'nin normal olması sekonder hemostazın (koagülasyon faktörleri) sağlam olduğunu gösterir."
+  },
+  "sorular": [
+   {
+    "soru": "Aşağıdakilerden hangisi PT'yi uzatan en yaygın toksik nedenlerden biridir?",
+    "secenekler": [
+     "Organofosfat zehirlenmesi",
+     "Rodentisit (K vitamini antagonisti) zehirlenmesi",
+     "Etilen glikol zehirlenmesi",
+     "Parasetamol zehirlenmesi"
+    ],
+    "dogru": 1,
+    "aciklama": "Rodentisitler K vitamini epoksit redüktaz enzimini bloke ederek K vitamini bağımlı faktörleri tüketir ve ilk olarak PT'yi uzatır."
+   },
+   {
+    "soru": "Kedilerde kan alımı sırasında sıklıkla karşılaşılan ve yalancı trombositopeniye neden olan durum nedir?",
+    "secenekler": [
+     "Trombosit kümelenmesi (agregasyonu)",
+     "Hemoliz",
+     "Lipemi",
+     "İdrar kontaminasyonu"
+    ],
+    "dogru": 0,
+    "aciklama": "Kedilerin trombositleri aktive olmaya çok meyillidir; bu nedenle tüpte kümelenerek otomatik cihazlarca düşük sayılabilir."
+   },
+   {
+    "soru": "Aşağıdaki testlerden hangisi intrinsik koagülasyon yolağını değerlendirir?",
+    "secenekler": [
+     "PT",
+     "aPTT",
+     "Trombosit sayımı",
+     "Fibrinojen"
+    ],
+    "dogru": 1,
+    "aciklama": "aPTT (Aktive Parsiyel Tromboplastin Zamanı) intrinsik ve ortak yolağı değerlendirir."
+   }
+  ],
+  "ipucu": "Kedilerde kan alırken damar içi travmayı minimal tutun ve EDTA'lı tüpe aldktan sonra hemen nazikçe karıştırın.",
+  "gorev": null,
+  "kaynaklar": [
+   {
+    "ad": "Merck Veterinary Manual",
+    "url": "https://www.merckvetmanual.com/"
+   },
+   {
+    "ad": "Plumb's Veterinary Drug Handbook"
+   }
+  ],
+  "uyari": "Referans aralıkları ve laboratuvar protokolleri kullanılan cihaz ve reagente göre değişiklik gösterebilir; sonuçları laboratuvarınızın kendi aralıklarıyla değerlendirin."
+ }
+}
