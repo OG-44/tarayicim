@@ -2,16 +2,16 @@
  "tarih": "2026-12-27",
  "modul": "sismik",
  "kaynak": "zamanlanmis",
- "olusturma": "2026-12-27T05:51:32.443Z",
+ "olusturma": "2026-12-27T07:42:08.953Z",
  "veri": {
-  "baslik": "Deniz Sismiği Sektöründe Yeni Sözleşmeler ve Filo Dönüşümleri",
-  "giris": "27 Aralık 2027 tarihi itibarıyla deniz sismiği sektöründe Hindistan'ın yeni 3D veri projeleri ve filo elden çıkarma hamleleri öne çıkmaktadır. Sektördeki bu gelişmeler küresel arama faaliyetlerinin yönünü şekillendirmektedir.",
+  "baslik": "Sismik Sektöründe Yıl Sonu Gelişmeleri ve Yeni Projeler",
+  "giris": "27 Aralık 2026 itibarıyla deniz sismiği pazarında filo operasyonları yeniden şekillenirken, Hindistan'ın açık deniz veri toplama ihaleleri için ocak ayı hedeflendi. Türkiye ve çevresindeki sismik hareketlilik ile enerji hamleleri de gündemdeki yerini koruyor.",
   "haberler": [
    {
     "kategori": "Deniz sismiği",
     "onemli": true,
-    "baslik": "Shearwater, Atıl Durumdaki İki Sismik Gemisini Sektör Dışına Sattı",
-    "ozet": "Oslo borsasında işlem gören Shearwater Geoservices, soğukta bekletilen iki sismik araştırma gemisini elden çıkarmak için bir anlaşma imzaladı. Gemiler, uzmanlık alanı olan sismik sektörün dışında operasyonlarını sürdürecek.",
+    "baslik": "Shearwater, Uzun Süredir Bekleyen İki Sismik Gemisini Sektör Dışına Sattı",
+    "ozet": "Oslo borsasında işlem gören Shearwater Geoservices, uzun süredir operasyon dışı tutulan iki sismik araştırma gemisini elden çıkardı. Gemiler, sismik uzmanlık alanı dışında faaliyet göstermek üzere devredildi.",
     "kaynak": "TradeWinds",
     "zaman": "24 Aralık 02:24",
     "url": "https://www.tradewindsnews.com/offshore/rasmussen-backed-shearwater-sells-laid-up-ships-out-of-the-seismic-sector/2-1-2093281"
@@ -19,19 +19,27 @@
    {
     "kategori": "Deniz sismiği",
     "onemli": true,
-    "baslik": "Hindistan'ın Samudra Manthan Girişimiyle 40.000 Kilometrekarelik Sismik Sözleşmeler Hedefleniyor",
-    "ozet": "Hindistan, Samudra Manthan projesi kapsamında 40.000 kilometrekarelik 3D sismik veri ihalesini Ocak 2027'de sonuçlandırmayı hedefliyor. Bu hamle, ülkenin açık deniz petrol ve gaz arama kapasitesini artırmayı amaçlıyor.",
+    "baslik": "Hindistan 'Samudra Manthan' Kapsamında Açık Deniz Sismik İhalelerini Ocak 2027'de Hedefliyor",
+    "ozet": "Hindistan, yerli petrol ve gaz arama faaliyetlerini hızlandırmak amacıyla Samudra Manthan projesi kapsamında 40.000 kilometrekarelik 3B sismik veri ihalesini Ocak 2027'de sonuçlandırmayı planlıyor.",
     "kaynak": "Swarajya",
     "zaman": "26 Aralık 09:20",
     "url": "https://swarajyamag.com/economy/samudra-manthan-centre-targets-january-2027-for-award-of-rs-3619-crore-offshore-seismic-survey-contracts"
    },
    {
     "kategori": "Deniz sismiği",
-    "baslik": "Viridien İçin Not İndirimi",
-    "ozet": "AlphaValue ve Baader Europe, önde gelen uluslararası jeofizik servis sağlayıcılarından biri olan Viridien'in hisse notunu düşürdü.",
+    "baslik": "AlphaValue/Baader Europe, Viridien'in Notunu 'Azalt' Seviyesine Düşürdü",
+    "ozet": "Önde gelen uluslararası jeofizik ve sismik hizmet sağlayıcılarından Viridien için piyasa değerlendirmeleri güncellendi. Şirketin hisse tavsiyesi düşürüldü.",
     "kaynak": "MarketScreener",
     "zaman": "25 Aralık 03:27",
     "url": "https://www.marketscreener.com/news/alphavalue-baader-europe-downgrades-viridien-to-reduce-ce7959dbda8bff27"
+   },
+   {
+    "kategori": "Deniz sismiği",
+    "baslik": "Türkiye'nin Sondaj ve Enerji Hamlelerinde Yeni Dönem",
+    "ozet": "Türkiye Karadeniz'de sondaj faaliyetlerini sürdürürken, Somali ve Pakistan gibi uluslararası alanlardaki enerji ve arama hamlelerine de devam ediyor.",
+    "kaynak": "Türkgün",
+    "zaman": "24 Aralık 14:15",
+    "url": "https://www.turkgun.com/ekonomi/sondaj-hamlesinde-yeni-donem-karadeniz-somali-pakistan-2027/429285"
    },
    {
     "kategori": "Depremler",
@@ -50,7 +58,7 @@
     "url": "https://deprem.afad.gov.tr/last-earthquakes"
    }
   ],
-  "ipucu": "Deniz sismiği sektöründeki filo optimizasyonları ve büyük ölçekli bölgesel sismik veri sözleşmeleri, enerji arama pazarının gelecekteki rotasını belirlemektedir.",
+  "ipucu": "Deniz sismiği pazarındaki filo optimizasyonları ve yeni arama ihaleleri, küresel enerji yatırımlarının yönünü belirlemede kritik rol oynamaktadır. Yerel sismik hareketler ise hem risk yönetimi hem de sismoloji açısından yakından izlenmektedir.",
   "kaynaklar": [],
   "gorsel": {
    "aciklama": "Son 3 günde dünyada M6 ve üzeri, Türkiye çevresinde M4 ve üzeri depremler (USGS, AFAD)",

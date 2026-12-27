@@ -2,64 +2,64 @@
  "tarih": "2026-12-27",
  "modul": "gundem",
  "kaynak": "zamanlanmis",
- "olusturma": "2026-12-27T05:50:23.129Z",
+ "olusturma": "2026-12-27T07:41:42.352Z",
  "veri": {
-  "baslik": "27 Aralık 2026 Gündem Özeti: Siyaset, Teknoloji ve Dünyadan Öne Çıkan Gelişmeler",
-  "giris": "Bugün Türkiye ve dünyada siyaset, yerel yatırımlar, teknoloji dünyasındaki yenilikler ve uluslararası gelişmeler öne çıkıyor. Derlenen haberler, son 24 saatin en güncel ve güvenilir başlıklarını tarafsız bir şekilde aktarıyor.",
+  "baslik": "27 Aralık 2026 Gündem Özeti: Siyaset, Ekonomi ve Dünyadan Öne Çıkan Gelişmeler",
+  "giris": "Bugün Türkiye ve dünya gündeminde siyasi mesajlar, dış ilişkilerdeki gelişmeler ve ekonomik yansımalar öne çıkıyor. Son 24 saatin öne çıkan haberleri ve detayları bültenimizde.",
   "haberler": [
    {
     "kategori": "Türkiye",
     "onemli": true,
-    "baslik": "Cumhurbaşkanı Erdoğan'dan İzmir Ziyareti",
-    "ozet": "Cumhurbaşkanı Recep Tayyip Erdoğan, İzmir Büyükşehir Belediyesi'ni ziyaret etti ve kentteki temaslarını sürdürdü.",
-    "kaynak": "Hürriyet",
-    "zaman": "26 Aralık 16:46",
-    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOeFdBTTAwNGtrLV9xb2RtYnJtLUwzbFhhZDVFSFF3NW1EU3JHT0VQaVR0eGdIbVkzaE5lM0dsZDZlV0VaV2lKQUcxdE5mcENBOE0zVlU0dVhvajFEeDVnY19OR1c4NkVHWllJSlk0STFGX2ItMFRpaGEwUkZ5SUNIdURqWGh5bEI0TWRWWU90Vkhkd0k?oc=5"
+    "baslik": "MHP Lideri Bahçeli'den 'Barış 2027' Mesajı",
+    "ozet": "MHP Genel Başkanı Devlet Bahçeli, kamuoyuna yönelik 'Barış 2027' mesajını paylaştı.",
+    "kaynak": "Habertürk",
+    "zaman": "27 Aralık 08:11",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVXdRbUZFSWF6c3ZZdTNMdkdFZjdWVDRFRkJSd1FFWm4zek9hdGhJaE9fejlGVDZ1WUtNMXBNU1FITUVnV3dXYVVVazF3Y3JxOFFWNGVMS2dLZURYcUJjVE5Ua2ZOYV94U3gxSXhTNk0zczItMktORkVNX0ZwdE4tOVo4c0k1ZE11TnRndmo1blVRUndQcGhYQWR1YUdXWUEzdExySWNBRTFvbWtxdGY5Q21B?oc=5"
    },
    {
     "kategori": "Türkiye",
-    "baslik": "İzmir'de 'Yarısı Bizden' Kampanyası Başlıyor",
-    "ozet": "Cumhurbaşkanı Erdoğan, 'Yarısı Bizden' kampanyasının İzmir'de de başlatılacağını duyurdu.",
-    "kaynak": "TRT Haber",
-    "zaman": "26 Aralık 13:31",
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMDRhSDdnRDBXaUJpNXRLM21EYlJ5RlJtYWhOVVB0eTRCOEJJOWRfWlhldVZmT251QjJaMW13ejg3d2tZTE5mNk82TVFfRmEzU2NBMjA4cjFOVmY5amZyUnhOZHJjY283Nk9aS25KYjVmWGJaU2JRQVNxUVlGQUZrSldoMmNvdUdJN0dDYlFPdjZ1a2xVWHRIZ1BKbFlLVktHczN0MktfWEx0bmpyYkYyWXdIS19pWkFpeGtyQmk3cw?oc=5"
-   },
-   {
-    "kategori": "Bilim ve teknoloji",
     "onemli": true,
-    "baslik": "Yapay Zekâ Dolandırıcılığına Karşı Uyarı",
-    "ozet": "Dolandırıcıların yeni yöntemi olan yapay zekâ tabanlı ses ve yüz taklitlerine karşı vatandaşların dikkatli olması istendi.",
-    "kaynak": "Milliyet",
-    "zaman": "27 Aralık 06:42",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOX3VEN3R4X0ZlM3dUbEZtcWtJUWtZZXNLWE1BTUJNQUk3enBuUS0zcU9nYURpM3hEV3BuTWJGUzV1MTZSSUdSMUZDSG16OWk5SUxEX2ZreFJ0MkFGMnE4RllSRy13cUVvN2h5cUVZU3RqcUNteS12QXR3N1BEZkkxUlBkYWlRR2cyN2tSU211QlNPa2Y4cUdBRXJzTHpidzhyZWdrRmN6MnpqQUMyMWFRcg?oc=5"
-   },
-   {
-    "kategori": "Dünya",
-    "baslik": "İsrail'de Hükümet Karşıtı Protestolar",
-    "ozet": "İsrail'de hükümet politikalarına tepki gösteren vatandaşlar sokaklara dökülerek protesto düzenledi.",
-    "kaynak": "Habertürk",
-    "zaman": "27 Aralık 03:09",
-    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPdGpHd3RHNDMxNjhseXBYZG9XU25kamVpaFl0UHBMTy12MUhBdXdlVEJrWXdHdnM2dzBpeXQ1SlFJNG11N3R5UjJva0VIQl85S3hnRHZhc2p0Q2FoSTRYNGQwVGNjMHBNSFJaSnJubEZ1QVdLNzZMN3ZPY3QxWjk1ZjJn?oc=5"
-   },
-   {
-    "kategori": "Dünya",
-    "onemli": true,
-    "baslik": "Rusya'dan Yoğun Füze Saldırıları",
-    "ozet": "Ateşkesin sona ermesinin ardından Rusya güçleri, bölgeye yeniden şiddetli füze saldırıları düzenledi.",
+    "baslik": "Cumhurbaşkanı Erdoğan İzmir İçin 7 Projeyi Açıkladı",
+    "ozet": "Cumhurbaşkanı Erdoğan, İzmir'de yeni bir hizmet seferberliği başlatıldığını belirterek toplam 7 projeyi kamuoyuna duyurdu.",
     "kaynak": "Hürriyet",
-    "zaman": "26 Aralık 10:47",
-    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQa09qU2o4aHNUX2dtaFNUbk5hOHR3eUxrWW83LW52VndEN3hvMmEzRFkyZlhvZEQ5U2pWQkw1bXFYQkVoQjlzUGpoekhBYzEwZXZiLWdkTHY4aUJVaGk0Y1lBOXNFb2RCd2hKZzJ1RnFGM1d1cVBOcFhpQ2RXdVU1R2x3?oc=5"
+    "zaman": "27 Aralık 07:18",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPb1Mxay11WTdQNTVtS0pacThUYUFaV3diQlc4UkJtdUp2OGNYZ0ExQlNUNVRzT1dmdzhFelZaajJRa0lja09uaE1Gcmg5c2VrdHNpTlZXOUlYVklkNm9hYVE2djM1dGF0aVhScnpGdkZ2blREcm5kdWxrdnBERng5OXI5amc0LUUySURWN3lKNV9DaHlJS1FCTEF0QXJlT0M4aTlGN3hqck05NktUbGtlb2NyWTlsakpTSFUzR19xRzJ3U2s?oc=5"
    },
    {
-    "kategori": "Bilim ve teknoloji",
-    "baslik": "Wi-Fi Modemiyle Duvarın Arkasını Görmek Mümkün mü?",
-    "ozet": "Bilim insanları, sadece bir Wi-Fi modemi kullanarak duvarın arkasındaki nesne veya kişilerin tespit edilebileceğini gösteren araştırmaları ele aldı.",
-    "kaynak": "BBC",
-    "zaman": "26 Aralık 11:27",
-    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE56R0RZN3JqdVJGS1g0MHVlQ3cyMnNId1lhMm91ZDdxcGY4RjZOT0g5ajdfRE05VDkxSjN5Q0UwdFgyOTdKZUdpdEdJYkU1dXctbVl6MVVuckFxTF84NkHSAWNBVV95cUxQRGhJSU9NVUxWX2xlVVlwcVNsVVpNdEwwOElsbVkycGYybXh0RkU3TmFkSUtGSHMwU3hpSnUxcDJvZE15OGVnZk1DUHJUakdkYWIzLTRCejVacUticnZmTTI4U00?oc=5"
+    "kategori": "Dünya",
+    "onemli": true,
+    "baslik": "Ateşkesin Ardından Rusya Kiev'i Vurdu",
+    "ozet": "Bölgede ateşkesin sona ermesinin hemen ardından Rus güçleri Ukrayna'nın başkenti Kiev'e saldırı düzenledi.",
+    "kaynak": "Hürriyet",
+    "zaman": "27 Aralık 01:54",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcEtzTVNjR3oyMWdjemJlMnprTlFLZEtiTGY3cGxkaE9ISVVvRGlZSDV3ZldWNHdjcXRyOTlwWkhTeE82VFJvTUw3a3VZMnFaZHl6aXI3MVduUG1vM2JwMW1sNDY2by1NWHdIVkpkUVA1NGliUHVFMTdfVzc2LXoycU5LRzRkTWUz?oc=5"
+   },
+   {
+    "kategori": "Ekonomi",
+    "baslik": "Özel Sağlık Sigortalarına Yüzde 60 Zam",
+    "ozet": "Özel sağlık sigortasını hiç kullanmamış olan sigortalılara dahi yüzde 60 oranında zam uygulandı.",
+    "kaynak": "Sözcü Gazetesi",
+    "zaman": "27 Aralık 09:24",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOR2JvYjZIWnhINlZCZ3BEMWJUMmI4RHhuTWRuS25GY0RJd3lqb2RPUkRsbXVUV2RicktVY0dQNk03UFpvT3lBNzVxTXpzaEFYR21uQmxqLUpXbkxPYndDbU5MUV82MmR6ejJXc1B4XzFFcGItTURTUVZBV3p6emVER2RYdENlczVDS3VMc2JyUXEwWnRFRGpwYUVR?oc=5"
+   },
+   {
+    "kategori": "Dünya",
+    "baslik": "Rapçi Tiakola'nın Konserinde İzdiham",
+    "ozet": "Rap sanatçısı Tiakola'nın konserinde yaşanan büyük izdiham sonucunda 10 kişi hayatını kaybetti, çok sayıda kişi yaralandı.",
+    "kaynak": "BirGün Gazetesi",
+    "zaman": "27 Aralık 05:55",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdGpySWd2RmR2b01oWlduNHRnbFNqdVZSZEpoN2Z5WW5NdTNiVFY5SG1DRWxQVEFJQ1RvTDZ6SWhIcjJWTjR0MTdGYm9ZZDNtbzBpRkUyVV9MZzNFa05FeUpiYm9DT1YyWFAyQi1qeDA5YVlsZVFFTTZTSWc5Y1Z2REtJajd5aHNkaWdSYkczMjFHcDZGS1drbUZnWnNYQQ?oc=5"
+   },
+   {
+    "kategori": "Spor",
+    "baslik": "Galatasaray'dan Fenerbahçe'ye Transfer Hamlesi",
+    "ozet": "Galatasaray, ezeli rakibi Fenerbahçe'den kadrosuna katacağı yeni oyuncu için hazırlıklarını sürdürüyor.",
+    "kaynak": "Hürriyet",
+    "zaman": "27 Aralık 08:05",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYzdtMGZjLXJab3A3bm5KZnVWUVNwZ3dBUXZQbmVsSUJqdDJXT0hPcVQ5ZWFMQlZlRE80MnZIVHFkdXkzUVFPaEtLUkNEZkRRaURvRlBRcHh6X2ppcEo4OGxTRWp2SVRpeWRIZ2d2bjNRMG5TLU5KUDVocnpYamFIVlRPS1FGMkF4WExCdi13Uk1OcHI1UXZfNUpxSGVuVHpSSlJLZWVqQWk?oc=5"
    }
   ],
-  "ipucu": "Bu gelişmeler; yerel dönüşüm projeleri, yapay zekâ güvenliği ve uluslararası çatışmaların seyri açısından günün en kritik konularını oluşturuyor.",
+  "ipucu": "Bu gelişmeler, bölgesel güvenlik dengeleri, iç siyasetin yönü ve vatandaşların günlük yaşamını doğrudan etkileyen ekonomik kararlar açısından önem taşımaktadır.",
   "kaynaklar": []
  }
 }
