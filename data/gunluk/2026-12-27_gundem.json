@@ -2,80 +2,72 @@
  "tarih": "2026-12-27",
  "modul": "gundem",
  "kaynak": "zamanlanmis",
- "olusturma": "2026-12-27T11:26:55.952Z",
+ "olusturma": "2026-12-27T15:25:38.961Z",
  "veri": {
-  "baslik": "27 Aralık 2026 Gündemi: Küresel Siber Alarm, Bilimsel Gelişmeler ve Hava Durumu Uyarıları",
-  "giris": "27 Aralık 2026 tarihinde dünya genelinde siber güvenlik alarmları ve tıp alanındaki önemli buluşlar ön plana çıkıyor. Türkiye'de ise afet sonrası tamamlanan hasar tespit çalışmaları, meteorolojik uyarılar ve yeni ekonomik kararlar gündemi oluşturuyor.",
+  "baslik": "27 Aralık 2026 Gündemi: Afet Bölgesi Kararı, Küba'dan Sağlık Açıklaması ve Bölgesel Gelişmeler Öne Çıkıyor",
+  "giris": "27 Aralık 2026 tarihinde Türkiye'de Muradiye'nin afet bölgesi ilan edilmesi ve meteorolojinin sarı kodlu uyarıları öne çıkarken, ekonomi alanında serbest tüketici elektrik limiti düşürüldü. Uluslararası alanda ise Küba'nın Alzheimer tedavisi açıklaması ile İran'ın savunma üretimi planları dikkat çekti.",
   "haberler": [
    {
     "kategori": "Türkiye",
     "onemli": true,
-    "baslik": "Van'daki Depremlerin Hasar Tespiti Tamamlandı",
-    "ozet": "Murat Kurum, Van'da meydana gelen depremlerin ardından yürütülen hasar tespit çalışmalarının sona erdiğini bildirdi.",
-    "kaynak": "Cumhuriyet",
-    "zaman": "27 Aralık 10:26",
-    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOYTlaOXBiREpaY1JaTVZXUGRkSXU0MDJCdmpLaHNZWTRjSl85ODlTZGpGVlNBd09EMFZ4OVpkc25acjNiRWRoUWpKemsxQ2pLblZvWlJoc3ZkTjZqNFBQb2xabHRNVE41VEdUVjE3cjNGTzBRMHNtOF9nZGx1TTdQZHpLNW5OVmpseE1CV0h3aENVR1dYU0lkVUE4U1JyeTBtNHQ5WHpRMFIzTmlRcFJoMVliMWxNTGxhWVdpRg?oc=5"
+    "baslik": "Muradiye Afet Bölgesi İlan Edildi",
+    "ozet": "Depremin meydana geldiği Muradiye bölgesinin afet bölgesi ilan edildiği açıklandı.",
+    "kaynak": "BirGün Gazetesi",
+    "zaman": "27 Aralık 12:38",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcHM1TXFvd0VHNHN1LWN5X2dkYmdLQ3FmajBPSmppekJXUTZyZFBxM0stSFEwVWxEcVFyYVV6YUpqeDNZMmdldUxaNktJRVNCbE13TFAwM0xhV3g0SFRCSVRlWnRWM3VNeUJMaHVvWi1TUHBCTXBjU3hUNVZwZUpWMHpxbmxSTWVWR2FOemlJWXN3UQ?oc=5"
    },
    {
     "kategori": "Türkiye",
-    "baslik": "Beş İl İçin Sarı Kodlu Hava Uyarısı",
-    "ozet": "Sağanak, rüzgar ve kar yağışı beklenirken Antalya'da etkili olan kuvvetli yağışlar nedeniyle araçlar sular altında kaldı.",
+    "baslik": "Meteoroloji'den 5 İl İçin Sarı Kodlu Hava Uyarı",
+    "ozet": "Türkiye genelinde sağanak, kuvvetli rüzgar ve kar yağışı beklenirken 5 il için sarı kodlu uyarı verildi. Antalya'da şiddetli sağanak nedeniyle araçlar suya gömüldü.",
     "kaynak": "Hürriyet",
-    "zaman": "27 Aralık 14:03",
+    "zaman": "27 Aralık 15:53",
     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOcTcwZW5hUHFTYXlhYTFMVEVlVllkVVl1eDEySWM2T0ZabzN1dkxnOEFIV003MjlTQXBDdlFrdmc1RW1hVkFkX2RXOWx5NmRtbGtJemh1VThDTHhUU0x1VjNZMUF4di03Q2E0SWt6QlNLRFd5bWstMnlkZmtCMV81NGpuUXZlZDFOQjN2b3NTWXlKN3JRbXBSSEoxY3lzRHNDNUo4cU9uU1k?oc=5"
    },
    {
-    "kategori": "Türkiye",
-    "baslik": "Devlet Bahçeli'den 'Barış 2027' Açıklaması",
-    "ozet": "MHP Genel Başkanı Devlet Bahçeli kamuoyuna 'Barış 2027' başlıklı bir mesaj iletti.",
-    "kaynak": "Habertürk",
-    "zaman": "27 Aralık 08:11",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVXdRbUZFSWF6c3ZZdTNMdkdFZjdWVDRFRkJSd1FFWm4zek9hdGhJaE9fejlGVDZ1WUtNMXBNU1FITUVnV3dXYVVVazF3Y3JxOFFWNGVMS2dLZURYcUJjVE5Ua2ZOYV94U3gxSXhTNk0zczItMktORkVNX0ZwdE4tOVo4c0k1ZE11TnRndmo1blVRUndQcGhYQWR1YUdXWUEzdExySWNBRTFvbWtxdGY5Q21B?oc=5"
-   },
-   {
     "kategori": "Dünya",
-    "baslik": "İran Füze ve İHA Üretimine Devam Edecek",
-    "ozet": "İran Cumhurbaşkanı, füze ve insansız hava aracı üretiminin kesintisiz bir şekilde sürmesi için gerekli planlamaların yapıldığını ilan etti.",
+    "onemli": true,
+    "baslik": "İran Füze ve İHA Üretimini Kesintisiz Sürdürecek",
+    "ozet": "İran Cumhurbaşkanı, füze ve İHA üretiminin kesintisiz şekilde devam etmesini sağlayacak bir planlama yaptıklarını açıkladı.",
     "kaynak": "Habertürk",
     "zaman": "27 Aralık 12:05",
     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOYXNUV0lNdncxSDFqNURHRlRZMGwxTUVtZWJnc3VJUk1KWGY2REpxUG5ERXAycUVoSjdsWkZIdkt0ZVh1cmI0NmxLb2UxM0dqT29aV0lPMjV2UEZKTS0wQXh5X1R6SWZzVy1nQzVJaXhyNnJkTmdqNmlYRjdSZldRc21tU3RWZW14QnE5RmtPS25uN0d6VTFPOGNfaW4wTUFsd002S0R5aGViMnJJR0Y5RE02dWZiR2pDZ1NJNEFiYzBHV3JxNkdsMlBUblJRZ0ZIWTgw?oc=5"
    },
    {
-    "kategori": "Bilim ve teknoloji",
-    "onemli": true,
-    "baslik": "Dünya Genelinde Siber Saldırı Alarmı",
-    "ozet": "Küresel ölçekte yaşanan siber saldırı riski sebebiyle para transferleri durduruldu ve internet bankacılığı hizmetleri askıya alındı.",
-    "kaynak": "Sözcü Gazetesi",
-    "zaman": "27 Aralık 12:54",
-    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPeENZWktiNmU3cC1iRl9LTVZia2JNWnNTdjBnMHpHYzlxSEk0cHppd1EzbU1HUHF4VUZMN2FzbEcyeWxKNFNzOUpWaDdzaDJfNEJib0VZejlfdlk2dllnZVd0RG9wVEJCempJRlQ1TjlQeHNIOTA4N1hWbE15TVpYY2hXSlF0R2ZOOG5vV1NMTkJSVHhwb3lHajc1LUZWdUJUU2ktQWRSU01EZTZVZHZjWlpjcjdpWlRNSDhSb0dn?oc=5"
-   },
-   {
     "kategori": "Ekonomi",
     "baslik": "Serbest Tüketici Elektrik Limiti Düşürüldü",
-    "ozet": "Elektrik piyasasında serbest tüketici hakkından yararlanma limitinde indirime gidildi.",
+    "ozet": "Elektrik piyasasında serbest tüketici olma sınırının düşürüldüğü bildirildi.",
     "kaynak": "Diken",
     "zaman": "27 Aralık 09:20",
     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBNak5QRTV0elo4YnZBcnFtSmJrbS01VkdrZ0JvR0VrVEM4RW9JeXh2cmtoUjROQkgtVGNQQ3d0OFNXTkpmR1VUQm9nU0lTamktX2VmYmJpamJlRWNLU2xPSHVXNjZQV0xiUktyaUdkaG9yQkdFRk44?oc=5"
    },
    {
-    "kategori": "Spor",
-    "baslik": "Tolgay Arslan Futbolu Bırakarak Sportif Direktör Oldu",
-    "ozet": "Yeşil sahalara veda eden Tolgay Arslan, kariyerine sportif direktör olarak devam etme kararı aldı.",
-    "kaynak": "Fanatik",
-    "zaman": "27 Aralık 10:42",
-    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOcC1vVGc4aHJra1JaTUFiQ212ZU81U1dvblllY01Dc3I3MGJsd1ItREVqUXZNN1hZOTVjeFNjWXZxdE1aQW16TmhjS2ZsWExFX2JOQWRBdzRWaW5VT1lIUE13TVJNN1hCZ18wN2hmLTlLRFpHc19WcGJPNnpnUG56WUZrODFtdUZQY0JWdlZGalVPUm1TOFgxWV9HNDFwWmZDdGRsYXZnQ3JJbXhvMWp1dEQzdjFKSTVNd09BQw?oc=5"
+    "kategori": "Bilim ve teknoloji",
+    "baslik": "Çin'de Ödeme Kuruluşlarına Yapay Zeka Destekli Saldırı",
+    "ozet": "Çin'de faaliyet gösteren ödeme kuruluşlarının yapay zeka destekli bir siber saldırının hedefi olduğu duyuruldu.",
+    "kaynak": "Bloomberght",
+    "zaman": "27 Aralık 10:20",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNalZ0WnNMMW9wVnQ2WUpfTFlqQ2tQTmFKbG1aRFZVY0FNRUF4bGVRUVBfWU16LS1JS0xRTjRnWnNZQS1kS2tLSzcyeHJZOVhxRW96VmdxalZuU1RWYzlJMm42MmNnSXB2WlJXR29kWFJ3OWNjQ3JMRHhDdXhvam1GdVdKVDVWenYwVTlVN3NzZVlEbkVWSi1qSU8wU0c?oc=5"
    },
    {
     "kategori": "Bilim ve teknoloji",
     "onemli": true,
     "baslik": "Küba Alzheimer Tedavisini Bulduğunu Duyurdu",
-    "ozet": "ABD ambargosu altındaki Küba, Alzheimer hastalığının tedavisine yönelik yeni bir buluş gerçekleştirdiğini açıkladı.",
+    "ozet": "ABD ambargosu altında bulunan Küba, Alzheimer hastalığına karşı bir tedavi geliştirdiğini açıkladı.",
     "kaynak": "T24",
     "zaman": "27 Aralık 10:35",
     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMTUwUm1LbGJqSng2OVJSbDJTLWszQlIwX1JTdHNFZUdzSlluSVRhOUFJMTl1bGF3NDhuOGRoYllMM3JTNXlFN3ZYNE1YNzdRZUFxcUpiSmltNk5Hb25CcmNyVldCZVNKOXdGWmFnSUpCRlcwUGl2aDQ0RXdGMHYzOHZCOEpxcm5ITGp2XzhqVVlvbDMycjQ1N1NaWlBNaUUyUVRRag?oc=5"
+   },
+   {
+    "kategori": "Spor",
+    "baslik": "Eski Futbolcu Godfrey Stephen Hayatını Kaybetti",
+    "ozet": "Gaziantep FK'nın eski oyuncusu Godfrey Stephen'ın yaşamını yitirdiği bildirildi.",
+    "kaynak": "Hürriyet",
+    "zaman": "27 Aralık 15:01",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOXzJocy05Y2E1WFk4VXFucXNZM2ZjempLWVJ5OHhVQS1tMDRsOXNuOGpKZXMzc2xkQXg2TFUybTh5cG9zak5uSjFqcXY5TGdEQWx3SHVTR0hfdGJBNjVyQWZQbG1GUkd2Wmtla0toSTRJX3hRdjF5eW1BcnZyX0FrRXNmWXdYa1JSVU1OQkYtTkFNQzRyZVctV3czQ2dyeEhBSjRneWZTcDNuVHBWQV9vVUFkbEEydw?oc=5"
    }
   ],
-  "ipucu": "Siber altyapı güvenliği ve tıp alanındaki kritik yenilikler küresel yaşamı doğrudan etkilerken, yurt içindeki doğal afet tedbirleri ve düzenlemeler vatandaşların günlük yaşamında belirleyici olmaktadır.",
+  "ipucu": "Yurt içindeki afet tedbirleri ile küresel boyuttaki sağlık, siber güvenlik ve savunma sanayii haberleri günün stratejik gündemini oluşturuyor.",
   "kaynaklar": []
  }
 }

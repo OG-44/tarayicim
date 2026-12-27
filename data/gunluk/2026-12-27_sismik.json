@@ -2,44 +2,28 @@
  "tarih": "2026-12-27",
  "modul": "sismik",
  "kaynak": "zamanlanmis",
- "olusturma": "2026-12-27T11:29:06.387Z",
+ "olusturma": "2026-12-27T15:28:13.761Z",
  "veri": {
-  "baslik": "Küresel Sismik Piyasada Sözleşme Hamleleri ve Türkiye'de Sismik Hareketlilik",
-  "giris": "27 Aralık 2026 itibarıyla küresel deniz sismiği sektöründe Hindistan'ın Samudra Manthan projesi kapsamındaki dev ihale hedefleri ve filo düzenlemeleri öne çıkıyor. Yurt içinde ise Milli Enerji 2040 stratejisinin yanı sıra Şanlıurfa, Malatya ve Van'daki sismik hareketlilikler takip ediliyor.",
+  "baslik": "Mısır ve Hindistan Açık Deniz Sismik Çalışmalarına Hız Veriyor",
+  "giris": "27 Aralık 2026 tarihinde deniz sismik sektöründe Mısır ve Hindistan'ın açık deniz arama hamleleri öne çıkıyor. Yurt içinde ve Doğu Akdeniz çevresinde ise yerel ölçekli deprem hareketlilikleri kaydedildi.",
   "haberler": [
    {
     "kategori": "Deniz sismiği",
     "onemli": true,
-    "baslik": "Hindistan 3,619 Milyar Rupilik Açık Deniz Sismik Sörvey Sözleşmelerini Hedefliyor",
-    "ozet": "Hindistan hükümeti, Samudra Manthan programı kapsamında yerli petrol ve gaz arama çalışmalarını hızlandırmak amacıyla 3.619 crore rupi değerindeki açık deniz sismik araştırma sözleşmelerini Ocak 2027'de vermeyi planlıyor.",
-    "kaynak": "Swarajya",
-    "zaman": "26 Aralık 09:20",
-    "url": "https://swarajyamag.com/economy/samudra-manthan-centre-targets-january-2027-for-award-of-rs-3619-crore-offshore-seismic-survey-contracts"
+    "baslik": "Mısır Doğu Akdeniz ve Süveyş Körfezi'nde Sismik Sörveyleri Genişletiyor",
+    "ozet": "Mısır, petrol ve doğalgaz yatırımlarını artırmak amacıyla Doğu Akdeniz ve Süveyş Körfezi dâhil kilit arama alanlarında sismik veri toplama projelerini genişlettiğini duyurdu.",
+    "kaynak": "Sada Elbalad English",
+    "zaman": "27 Aralık 04:45",
+    "url": "https://see.news/egypt-expands-seismic-surveys-to-attract-oil-and-gas-investment"
    },
    {
     "kategori": "Deniz sismiği",
     "onemli": true,
-    "baslik": "Türkiye Milli Enerji 2040 Yol Haritasını Duyurdu",
-    "ozet": "Türkiye yılın ikinci yarısında petrol ve doğal gaz tedarik anlaşmalarıyla arz güvenliğini pekiştirerek yurt içi üretimi genişletti ve Milli Enerji 2040 yol haritasını açıkladı.",
-    "kaynak": "Haberler.com",
-    "zaman": "25 Aralık 06:05",
-    "url": "https://www.haberler.com/ekonomi/turkiye-enerjide-arz-guvenligini-guclendirdi-milli-20560454-haberi/"
-   },
-   {
-    "kategori": "Deniz sismiği",
-    "baslik": "Shearwater Atıl Sismik Gemilerini Sektör Dışına Satıyor",
-    "ozet": "Bergen merkezli Shearwater Geoservices, soğuk kızakta bekleyen iki sismik sörvey gemisini sismik sektörü dışındaki operasyonlarda kullanılmak üzere satmak için anlaşma sağladı.",
-    "kaynak": "TradeWinds",
-    "zaman": "24 Aralık 02:24",
-    "url": "https://www.tradewindsnews.com/offshore/rasmussen-backed-shearwater-sells-laid-up-ships-out-of-the-seismic-sector/2-1-2093281"
-   },
-   {
-    "kategori": "Deniz sismiği",
-    "baslik": "Viridien'in Hisse Notu Düşürüldü",
-    "ozet": "AlphaValue/Baader Europe, petrol ve gaz şirketlerine jeofizik hizmetleri sunan Viridien'in yatırım tavsiyesi notunu 'Azalt' seviyesine indirdi.",
-    "kaynak": "MarketScreener",
-    "zaman": "25 Aralık 03:27",
-    "url": "https://www.marketscreener.com/news/alphavalue-baader-europe-downgrades-viridien-to-reduce-ce7959dbda8bff27"
+    "baslik": "Hindistan 3,6 Milyar Rupilik Açık Deniz Sismik Sözleşmelerini Hedefliyor",
+    "ozet": "Samudra Manthan arama programı kapsamında Hindistan, 40.000 kilometrekarelik alanı kapsayan 3D açık deniz sismik sörvey sözleşmelerini Ocak 2027'de tamamlamayı planlıyor.",
+    "kaynak": "Swarajya",
+    "zaman": "26 Aralık 09:20",
+    "url": "https://swarajyamag.com/economy/samudra-manthan-centre-targets-january-2027-for-award-of-rs-3619-crore-offshore-seismic-survey-contracts"
    },
    {
     "kategori": "Depremler",
@@ -58,7 +42,7 @@
     "url": "https://deprem.afad.gov.tr/last-earthquakes"
    }
   ],
-  "ipucu": "Açık deniz sismik sörvey yatırımları ve ülke stratejileri küresel arama-üretim pazarını yönlendirirken, bölgesel deprem hareketlilikleri AFAD ve Kandilli verileri üzerinden yakından izlenmektedir.",
+  "ipucu": "Açık deniz petrol ve gaz aramalarında geniş çaplı 3D sismik sörvey ihaleleri, küresel enerji arama yatırımlarının ivme kazandığını gösteriyor.",
   "kaynaklar": [],
   "gorsel": {
    "aciklama": "Son 3 günde dünyada M6 ve üzeri, Türkiye çevresinde M4 ve üzeri depremler (USGS, AFAD)",

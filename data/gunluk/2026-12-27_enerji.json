@@ -2,76 +2,84 @@
  "tarih": "2026-12-27",
  "modul": "enerji",
  "kaynak": "zamanlanmis",
- "olusturma": "2026-12-27T11:28:04.218Z",
+ "olusturma": "2026-12-27T15:26:38.993Z",
  "veri": {
-  "baslik": "EPDK 2027 Yılı Düzenlemelerini Açıklarken Küresel Doğal Gaz Piyasasında Hareketlilik Tırmanıyor",
-  "giris": "EPDK, 2027 yılına ait serbest tüketici limitleri ve lisans bedelleri kararlarını Resmi Gazete'de yayımladı. Küresel tarafta ise AB'nin kısıtlamaları öncesi Rus LNG sevkiyatları ve Katar'ın ABD'den gaz alımı öne çıkıyor.",
+  "baslik": "EPDK 2027 Düzenlemelerini İlan Etti, Küresel LNG Tedarik Hattında Hareketlilik Sürüyor",
+  "giris": "EPDK, 2027 yılına yönelik serbest tüketici limitini 300 kWh'ye düşürürken sanayi bölgelerinin elektrik dağıtım bedellerini belirledi. Uluslararası piyasalarda ise AB'nin 1 Ocak Rus LNG yasağı öncesi sevkiyatlar hız kazanırken Katar Hürmüz Boğazı'ndaki gerilim nedeniyle ABD'den LNG ithalatına yöneldi.",
   "haberler": [
    {
-    "kategori": "Doğal gaz ve LNG",
+    "kategori": "Türkiye",
     "onemli": true,
-    "baslik": "AB'nin Rus LNG İthalat Yasağında Son Günlere Girildi",
-    "ozet": "Avrupa Birliği'nin Rusya'dan LNG ithalatına getirdiği yasak 1 Ocak 2027 itibarıyla yürürlüğe giriyor. Söz konusu yasağın uzun vadeli sözleşmeleri de kapsayacak olması kış sezonunda enerji piyasalarında yeni bir dönem başlatıyor.",
-    "kaynak": "EKOTÜRK",
-    "zaman": "27 Aralık 04:32",
-    "url": "https://www.ekoturk.com/sektorler/avrupada-rus-lngsi-icin-son-gunler-enerji-arzinda-kis-endisesi"
-   },
-   {
-    "kategori": "Elektrik",
-    "onemli": true,
-    "baslik": "EPDK Elektrikte Serbest Tüketici Limitini 300 kWh'e Düşürdü",
-    "ozet": "EPDK'nin aldığı kararla 2027 yılında uygulanacak elektrik serbest tüketici limiti 500 kWh seviyesinden 300 kWh seviyesine indirildi.",
+    "baslik": "EPDK 2027 yılı elektrik serbest tüketici limitini 300 kWh'ye düşürdü",
+    "ozet": "EPDK tarafından alınan kararla elektrik piyasasında 2027 yılında uygulanacak serbest tüketici limiti 500 kilovatsaatten 300 kilovatsaate indirildi.",
     "kaynak": "KARAR",
-    "zaman": "26 Aralık 16:58",
+    "zaman": "27 Aralık 06:58",
     "url": "https://www.karar.com/ekonomi-haberleri/epdkden-enerji-piyasasina-yonelik-yeni-kararlar-elektrikte-serbest-2092871"
    },
    {
     "kategori": "Doğal gaz ve LNG",
     "onemli": true,
-    "baslik": "Katar Hürmüz Gerilimi Nedeniyle ABD'den LNG İthal Edecek",
-    "ozet": "Dünyanın en büyük doğal gaz üreticilerinden Katar, Hürmüz Boğazı'ndaki çatışmalar ve altyapı hasarı nedeniyle ABD'den LNG satın alma kararı aldı.",
+    "baslik": "AB'nin Rus LNG yasağı öncesinde tanker sevkiyatları hızlandı",
+    "ozet": "Rusya'dan LNG taşıyan tankerler, Avrupa Birliği'nin 1 Ocak 2027'de yürürlüğe girecek ithalat yasağı öncesinde teslimatlarını tamamlamak için zamanla yarışıyor.",
+    "kaynak": "İstanbul Ticaret Gazetesi",
+    "zaman": "27 Aralık 09:16",
+    "url": "https://istanbulticaretgazetesi.com/rus-lng-tankerleri-zamanla-yarisiyor-avrupada-yasak-1-ocakta-basliyor"
+   },
+   {
+    "kategori": "Doğal gaz ve LNG",
+    "onemli": true,
+    "baslik": "Katar Hürmüz Boğazı'ndaki gerilim nedeniyle ABD'den LNG alacak",
+    "ozet": "Doğal gaz zengini Katar, İran saldırıları nedeniyle altyapısının zarar görmesi ve Hürmüz Boğazı'ndaki gerilim sebebiyle ABD'den LNG tedarik etme kararı aldı.",
     "kaynak": "Sanayi Gazetesi",
     "zaman": "26 Aralık 13:05",
     "url": "https://sanayigazetesi.com.tr/dunya/dogal-gaz-zengini-katar-abdden-lng-alacak-274475"
    },
    {
-    "kategori": "Petrol",
-    "baslik": "Akaryakıt Fiyatları 27 Aralık İtibarıyla Sabit Seyrediyor",
-    "ozet": "27 Aralık 2026 tarihi itibarıyla benzin fiyatı litre başına 77,34 TL, motorin fiyatı ise 89,20 TL seviyesinde kaydedildi.",
+    "kategori": "Türkiye",
+    "baslik": "EPDK OSB ve endüstri bölgelerinin 2027 elektrik dağıtım bedellerini belirledi",
+    "ozet": "EPDK, organize sanayi bölgeleri ve endüstri bölgelerinde 2027'de uygulanacak elektrik dağıtım sistemi kullanım ile emreamade kapasite bedellerini ilan etti.",
+    "kaynak": "Ekonomim.com",
+    "zaman": "27 Aralık 04:45",
+    "url": "https://www.ekonomim.com/ekonomi/osblerin-2027-yili-elektrik-dagitim-bedelleri-belirlendi-haberi-940053"
+   },
+   {
+    "kategori": "Türkiye",
+    "baslik": "27 Aralık 2026 güncel akaryakıt fiyatları açıklandı",
+    "ozet": "27 Aralık 2026 itibarıyla benzinin litre fiyatı 77,34 TL, motorinin litre fiyatı ise 89,20 TL seviyesinde kaydedildi.",
     "kaynak": "Mynet Finans",
     "zaman": "27 Aralık 05:19",
     "url": "https://finans.mynet.com/haber/detay/ekonomi/akaryakit-fiyatlari-27-aralik-pazar-2026-bugunku-benzin-motorin-lpg-fiyatlari-ne-kadar/587597/"
    },
    {
     "kategori": "Petrol",
-    "baslik": "2027 Yılı Brent Petrol Fiyat Tahmini 82 Dolar Oldu",
-    "ozet": "Viyana Enerji Araştırmaları Enstitüsü, Brent petrolün 2027 yılında ortalama 82 dolar seviyesinde gerçekleşmesini beklediğini duyurdu.",
+    "baslik": "2027 için ortalama Brent petrol beklentisi 82 dolar oldu",
+    "ozet": "Enerji uzmanları, Brent petrolün varil fiyatının 2027 yılında ortalama 82 dolar seviyesinde gerçekleşeceğini tahmin ediyor.",
     "kaynak": "Haberler.com",
     "zaman": "26 Aralık 06:05",
     "url": "https://www.haberler.com/ekonomi/brent-petrolun-varil-fiyatinin-2027-de-ortalama-82-20563325-haberi/"
    },
    {
-    "kategori": "Elektrik",
-    "baslik": "EPDK 2027 Yılı Elektrik Lisans Bedellerini Belirledi",
-    "ozet": "Resmi Gazete'de yayımlanan karara göre elektrik piyasasında üretim faaliyeti ön lisans ve lisans bedelleri kurulu güce bağlı olarak 118 bin TL ile 5 milyon 722 bin TL arasında belirlendi.",
-    "kaynak": "AKŞAM",
-    "zaman": "27 Aralık 04:14",
-    "url": "https://www.aksam.com.tr/ekonomi/epdk-2027-lisans-bedellerini-belirledi-elektrik-uretiminde-yeni-ucret-tarifesi/haber-1725682"
+    "kategori": "Doğal gaz ve LNG",
+    "baslik": "Avrupa'da doğal gaz depolarındaki erime yavaşladı",
+    "ozet": "Ilıman hava şartları ve LNG sevkiyatları ile Avrupa'nın doğal gaz depolarındaki doluluk oranı yüzde 54,74 seviyesine ulaştı.",
+    "kaynak": "İstanbul Ticaret Gazetesi",
+    "zaman": "26 Aralık 14:07",
+    "url": "https://istanbulticaretgazetesi.com/avrupada-dogal-gaz-stoklarindaki-erime-yavasladi-gozler-rus-lng-yasaginda"
    },
    {
-    "kategori": "Türkiye",
-    "baslik": "EPDK Petrol ve LPG Piyasası Lisans Ücretlerini Açıkladı",
-    "ozet": "Enerji Piyasası Düzenleme Kurumu, petrol ve sıvılaştırılmış petrol gazları piyasalarında 2027 yılında geçerli olacak lisans ve izin bedellerini yayımladı.",
-    "kaynak": "Sözcü Gazetesi",
-    "zaman": "27 Aralık 04:45",
-    "url": "https://www.sozcu.com.tr/epdk-nin-2027-yili-petrol-ve-lpg-piyasasi-lisans-bedelleri-belli-oldu-p393985"
+    "kategori": "Petrol",
+    "baslik": "Hindistan 2027'de ham petrol tedarikini çeşitlendirmeye odaklanıyor",
+    "ozet": "Hindistan petrol ve gaz sektörü, 2027 yılında enerji güvenliğini artırma, ham petrol tedarik kaynaklarını çeşitlendirme ve rafinaj kapasitesini büyütme hedeflerini öne çıkarıyor.",
+    "kaynak": "Rediff Money",
+    "zaman": "27 Aralık 06:01",
+    "url": "https://money.rediff.com/news/market/india-s-oil-gas-outlook-2027-building-strategic-resilience/60880820261227"
    }
   ],
-  "ipucu": "EPDK'nin elektrikteki limit indirimi tüketici serbestliğini genişletirken, AB'nin Rus LNG yasağı ve Orta Doğu'daki altyapı riski kış dönemi küresel gaz fiyatları ve arz güvenliği üzerinde kritik rol oynuyor.",
+  "ipucu": "EPDK'nin serbest tüketici limitini düşürmesi Türkiye iç piyasasında tüketici hareketliliğini artırabilir. Küresel tarafta ise AB yasağı ve Orta Doğu'daki altyapı riski LNG ticaret rotalarını yeniden şekillendiriyor.",
   "kaynaklar": [],
   "gorsel": {
    "aciklama": "Haberlerde geçen güncel enerji göstergeleri",
-   "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 452' font-family='Segoe UI, Arial, sans-serif'><rect width='800' height='452' fill='#ffffff'/><rect width='800' height='8' fill='#c25e00'/><text x='30' y='48' font-size='22' font-weight='700' fill='#1d2b3a'>Günün enerji göstergeleri</text><rect x='30' y='72' width='360' height='108' rx='12' fill='#f6f4f1' stroke='#e2dcd3'/><text x='48' y='100' font-size='15' fill='#5a6470'>Benzin Litre Fiyatı</text><text x='48' y='136' font-size='26' font-weight='700' fill='#c25e00'>77,34 TL</text><text x='48' y='164' font-size='13' fill='#5a6470'>27 Aralık 2026 güncel fiyatı</text><rect x='410' y='72' width='360' height='108' rx='12' fill='#f6f4f1' stroke='#e2dcd3'/><text x='428' y='100' font-size='15' fill='#5a6470'>Motorin Litre Fiyatı</text><text x='428' y='136' font-size='26' font-weight='700' fill='#c25e00'>89,20 TL</text><text x='428' y='164' font-size='13' fill='#5a6470'>27 Aralık 2026 güncel fiyatı</text><rect x='30' y='196' width='360' height='108' rx='12' fill='#f6f4f1' stroke='#e2dcd3'/><text x='48' y='224' font-size='15' fill='#5a6470'>2027 Brent Petrol Beklentisi</text><text x='48' y='260' font-size='26' font-weight='700' fill='#c25e00'>82 $/varil</text><text x='48' y='288' font-size='13' fill='#5a6470'>Viyana Enerji Araştırmaları Enstitüsü tahmini</text><rect x='410' y='196' width='360' height='108' rx='12' fill='#f6f4f1' stroke='#e2dcd3'/><text x='428' y='224' font-size='15' fill='#5a6470'>Elektrik Serbest Tüketici Limiti</text><text x='428' y='260' font-size='26' font-weight='700' fill='#c25e00'>300 kWh</text><text x='428' y='288' font-size='13' fill='#5a6470'>EPDK 2027 yeni sınırı</text><rect x='30' y='320' width='360' height='108' rx='12' fill='#f6f4f1' stroke='#e2dcd3'/><text x='48' y='348' font-size='15' fill='#5a6470'>Avrupa Doğal Gaz Depo Doluluğu</text><text x='48' y='384' font-size='26' font-weight='700' fill='#c25e00'>%54,74</text><text x='48' y='412' font-size='13' fill='#5a6470'>Aralık ayı güncel doluluk oranı</text></svg>"
+   "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 452' font-family='Segoe UI, Arial, sans-serif'><rect width='800' height='452' fill='#ffffff'/><rect width='800' height='8' fill='#c25e00'/><text x='30' y='48' font-size='22' font-weight='700' fill='#1d2b3a'>Günün enerji göstergeleri</text><rect x='30' y='72' width='360' height='108' rx='12' fill='#f6f4f1' stroke='#e2dcd3'/><text x='48' y='100' font-size='15' fill='#5a6470'>Benzin (litre)</text><text x='48' y='136' font-size='26' font-weight='700' fill='#c25e00'>77,34 TL</text><text x='48' y='164' font-size='13' fill='#5a6470'>27 Aralık 2026 güncel fiyatı</text><rect x='410' y='72' width='360' height='108' rx='12' fill='#f6f4f1' stroke='#e2dcd3'/><text x='428' y='100' font-size='15' fill='#5a6470'>Motorin (litre)</text><text x='428' y='136' font-size='26' font-weight='700' fill='#c25e00'>89,20 TL</text><text x='428' y='164' font-size='13' fill='#5a6470'>27 Aralık 2026 güncel fiyatı</text><rect x='30' y='196' width='360' height='108' rx='12' fill='#f6f4f1' stroke='#e2dcd3'/><text x='48' y='224' font-size='15' fill='#5a6470'>2027 Tahmini Brent Petrol</text><text x='48' y='260' font-size='26' font-weight='700' fill='#c25e00'>82 $/varil</text><text x='48' y='288' font-size='13' fill='#5a6470'>Uzman yıl ortalaması tahmini</text><rect x='410' y='196' width='360' height='108' rx='12' fill='#f6f4f1' stroke='#e2dcd3'/><text x='428' y='224' font-size='15' fill='#5a6470'>Avrupa Gaz Depo Doluluğu</text><text x='428' y='260' font-size='26' font-weight='700' fill='#c25e00'>%54,74</text><text x='428' y='288' font-size='13' fill='#5a6470'>Aralık sonu doluluk oranı</text><rect x='30' y='320' width='360' height='108' rx='12' fill='#f6f4f1' stroke='#e2dcd3'/><text x='48' y='348' font-size='15' fill='#5a6470'>Elektrik Serbest Tüketici Limiti</text><text x='48' y='384' font-size='26' font-weight='700' fill='#c25e00'>300 kWh</text><text x='48' y='412' font-size='13' fill='#5a6470'>2027 yılı yeni limiti</text></svg>"
   }
  }
 }

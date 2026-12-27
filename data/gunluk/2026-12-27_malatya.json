@@ -2,64 +2,79 @@
  "tarih": "2026-12-27",
  "modul": "malatya",
  "kaynak": "zamanlanmis",
- "olusturma": "2026-12-27T07:42:19.793Z",
+ "olusturma": "2026-12-27T15:29:03.809Z",
  "veri": {
-  "baslik": "Malatya'da Günün Öne Çıkan Gelişmeleri ve Pütürge Depremi",
-  "giris": "Malatya genelinde 27 Aralık 2026 tarihinde Pütürge merkezli deprem ve planlı elektrik kesintileri yaşanırken, kış şartları ve kente yönelik ekonomik çalışmalar gündemdeki yerini koruyor. Şehirdeki gelişmeler vatandaşlar tarafından yakından takip ediliyor.",
+  "baslik": "Malatya'da Deprem Sarsıntısı, Sanayi Elektriğinde Zam ve Şehir Genelinde Kapsamlı Denetimler",
+  "giris": "27 Aralık 2026 tarihinde Malatya'da hissedilen sarsıntı paniğe neden olurken, kent genelinde hava durumu uyarıları ve elektrik kesintileri gündemdeki yerini aldı. Yerel ekonomide kayısı fiyatlarındaki artış ve sanayi elektriğindeki yeni tarifeler öne çıkarken belediye yatırımları ve denetimler de hız kazandı.",
   "haberler": [
    {
     "kategori": "Gündem",
     "onemli": true,
-    "baslik": "Malatya Pütürge'de Deprem",
-    "ozet": "Malatya'nın Pütürge ilçesinde 3,1 büyüklüğünde bir deprem meydana geldi. Sarsıntı bölgede hissedildi.",
-    "kaynak": "Haberci TV",
-    "zaman": "27 Aralık 07:15",
-    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOYWZuYmFvWHJmNmI4OG9EZVFnRE1tbDVyMlJYSm1KWVFZTXJsbDJOSjhYakt3cTZKdGt5REIxcjgwTzJmLUZEZkNaODJVVDQ2MEMxUk9qZzBqWkZWWU1lcFN1SG1Fc1Y0UFNweDRrRUlvamxaeDVXN3lydE94Mm1zWHl5ZjFtRE5Idkx3bHdmdw?oc=5"
+    "baslik": "Malatya ve Bölgede Deprem Hissedildi",
+    "ozet": "AFAD ve Kandilli Rasathanesi verilerine göre Malatya ve çevre illerde sarsıntı meydana geldi. Bölgede yaşayan vatandaşlar kısa süreli endişe yaşarken depremin detayları takip ediliyor.",
+    "kaynak": "Habertürk",
+    "zaman": "27 Aralık 05:28",
+    "url": "https://www.haberturk.com/bilgi/foto/sanliurfa-ve-malatya-da-deprem-27-aralik-2026-afad-ve-kandilli-verileri-ile-az-once-deprem-mi-oldu-nerede-kac-buyuklugunde-son-depremler-listesi-3938123"
    },
    {
     "kategori": "Hava ve hizmetler",
-    "onemli": true,
-    "baslik": "5 İlçede Planlı Elektrik Kesintisi",
-    "ozet": "Malatya genelinde 27 Aralık Pazar günü 5 ilçeye bağlı toplam 52 mahallede planlı elektrik kesintisi uygulanacak.",
-    "kaynak": "Busabah Malatya",
-    "zaman": "26 Aralık 08:32",
-    "url": "https://www.busabahmalatya.com/malatyada-yarin-5-ilcede-52-mahallede-8-saatlik-elektrik-kesintisi-saatler-belli-oldu"
+    "baslik": "Malatya Genelinde Buzlanma ve Rüzgâr Uyarısı",
+    "ozet": "Meteoroloji verilerine göre 27 Aralık günü Malatya ve 13 ilçesinde soğuk hava ile birlikte buzlanma ve kuvvetli rüzgâr bekleniyor. Yetkililer olumsuzluklara karşı dikkatli olunması çağrısında bulundu.",
+    "kaynak": "Malatya Pencere",
+    "zaman": "27 Aralık 04:38",
+    "url": "https://malatyapencere.com/27-aralik-malatyada-hava-nasil-olacak/"
    },
    {
     "kategori": "Hava ve hizmetler",
-    "baslik": "Malatya İçin Hava Durumu Uyarısı",
-    "ozet": "Malatya'da hava koşullarının değişmesiyle birlikte aynı gün içinde yağmur, kar ve buzlanmanın etkili olması bekleniyor.",
+    "baslik": "6 İlçede Geniş Çaplı Elektrik Kesintisi Programı",
+    "ozet": "Fırat EDAŞ planlı bakım ve altyapı çalışmaları nedeniyle Malatya'nın 6 ilçesinde elektrik kesintisi uygulanacağını duyurdu. Kesintilerin gün içinde belirli saat aralıklarında süreceği bildirildi.",
     "kaynak": "Malatya Sonsöz Haber",
-    "zaman": "27 Aralık 07:16",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOR0U2TXZNaXdzamdUMF9VaGluQTktaHZVaTFwYkFVT2tNOUpfYi1sLWpCVWFuSzZTVXliclp3SnNScTduSVgyVXQwbzJwYWRFRlpjckFxS1dzRTBQdUVtWVZnc3ZBdEJtMWlhZURpLXVtbFZBR0c1SEZvUlltUEhVb29CNFlDbjJOazJKOFk1OFN5MW4zaW56TDN2SVJUSnROQTlWRlFRVzhBdmFEdGJRYktlMNIBuAFBVV95cUxNcHVWa05tZ1JHZGFXNTBsN1Voc2IxTkYzWW01LWJsQkVKLTdYeTNVOTVwUTk1aUFKaFU2NUxYeG9xN01HQmE2VnU2UzBqdlFFZUJjaHVvckpWWVF0bm82T2VRU0ZKNGtvZnNlOVhMNk51alluOXVNV2MwRWlCN1VTYjl5NzBCTVZvb3haaUZwY1lGZmFHMVJBYzhCLWZXbG9oY0Z0VFlRLWJwd0NZN1I4WDBPSkZOOHZQ?oc=5"
+    "zaman": "27 Aralık 15:20",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUnRRU3d1c2JXSWprOWwwQkc0a3p2dUFZWFg2Z2Q2TXh2aWhUYnR6QWYwbGVmV2phREhVeHdRU0p4ZXU4TmY1MlFCM0JtazFvT29HUFA3VEJSYmxUbGVidmVKOWJqQ2tTaUdscG0zeXNTT0FCeUhIdi1TVTlqWFpQcGlSX19McUg0aW9pVzBJSDBxUXZWMWZqdXhaLWlpYlA5YVQtaEZ3Z2lTNV92c2traUpCVkRGQdIBuwFBVV95cUxQRW5URnhpX0s1TjZfMkZEbWRjekxGai1vdi0zV1pydDVxTlFMaDZ6Ujh2UHktTC1PWWZ4M3ZKbVpXd2Z5bXRCYnA1ek9FYnVvdGVscU1jSmExU1ZKeGRFemJwemQwcDQtdzVjOTk5VEFhUUh6RzAwSEFtWDNSaXdZYzhhci1WT0lmQ01UZ0k4ZmJkcW1mc0dsTzI1bXpUbVlmakxsNFh1Rk13eEY4d2x0dGFwb3pYM3htbnZN?oc=5"
+   },
+   {
+    "kategori": "Ekonomi ve kent",
+    "onemli": true,
+    "baslik": "Sanayi Elektrik Tarifelerine Zam Yapıldı",
+    "ozet": "Malatya'da sanayi tesislerinin kullandığı elektrik tarifelerinde yeni fiyatlandırmaya gidildi. Açıklanan zamlı rakamlar üretim sektörünün maliyet tablolarına yansıyacak.",
+    "kaynak": "Bu Sabah Malatya",
+    "zaman": "27 Aralık 18:10",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTWR0N1VXc0NaWk1LYTNRd1RudmZZc3pHVFlZWFVlMVltT25yeWxhQi1hZXlYd3BjMkxkeTRvZm83am1SUG5yelVaM2dwS0JZc2RiOGcxNUIyekNFMnhuY1FNT2xmMVh0U2c2eDQyUUdOamZ3Ujcyamw0eXN4Z2tiZm5GbWNZeEttMlhTVHp2c0cwRW4zdXdUeDUyRkc?oc=5"
+   },
+   {
+    "kategori": "Ekonomi ve kent",
+    "baslik": "Kayısı Piyasasında Fiyat Yükselişi Dikkat Çekiyor",
+    "ozet": "Kentin en önemli gelir kaynağı olan Malatya kayısı piyasasında yeni rakamlar belirlendi. Ürün fiyatlarındaki artış üreticiler ve tüccarlar tarafından yakından takip ediliyor.",
+    "kaynak": "Bu Sabah Malatya",
+    "zaman": "27 Aralık 11:47",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPQnhJQ0FhR1lMNXNxUkx1NjVJR2hIOHlmRWk1aVVQOVl3a0hOc0R4UU9Pb2FoSDVMM1NRS1dhOV8tTlVaXzRINGVaRkt0Q0N3UWJld3BZdEtHOU16ZHU2ZmgxQWRqcmp2UnREaFg2M3dFWnNHQjdEQ2l3dWw5Qmg0bk5DWEJ6UnQ1QVhQY0stTjBZSW5aYkRCeDZMeGtaQQ?oc=5"
    },
    {
     "kategori": "Yaşam",
-    "baslik": "Silahlı Kavgada Yaralananlar Var",
-    "ozet": "Malatya'da çıkan silahlı kavgada 2 kişi yaralandı. Olay yerine sağlık ve polis ekipleri sevk edildi.",
-    "kaynak": "Milliyet",
-    "zaman": "27 Aralık 09:44",
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMUJpUVNuN2ptNHgyYVRGSEZWQkUwU0c0MUN0cURCT2NmRzM2LWJiRERlM0U0SnhNX0hiVHk5TTQzZDRKQ2p1SGxJUEp0QWNYSEdNZWNISlVmU0ZDS0d2TEVhdlI0a2tPYWZvbktLM2JFdUVleVFSZWZ4RGl4cFRQRDQ5dzhzU3o5NzljdTN1Y3A0X3BBQVF5SmlranczeVpBZG9z?oc=5"
+    "baslik": "Malatya'ya 13 Yeni Kütüphane Kurulacak",
+    "ozet": "Büyükşehir Belediyesi kentin eğitim ve kültür altyapısını güçlendirmek amacıyla 13 yeni kütüphane projesini hayata geçiriyor. Projelerin öğrenci ve araştırmacılara hizmet vermesi hedefleniyor.",
+    "kaynak": "Bu Sabah Malatya",
+    "zaman": "27 Aralık 15:32",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWTR6MjBQZ2xVcC1Dd2tBMDRSVUhFcEI0dlF0ZGhfWHRVY0t2N0tNc05Bd21ieWZwQVBqeUF5MnBSTkNUT3NfUU5PdnBKMW1LNldsVnNQelZzMDgyXzFQYVRyYWUwbW5fSTFtckdDUTRkQjhkbmdOSHl1X05UOUEyRHRNUHRvcmZWekxsNjlLLV9HdWJOeWFsVlJpUjRBbDJHcDQzMg?oc=5"
    },
    {
-    "kategori": "Ekonomi ve kent",
-    "baslik": "İŞKUR'dan İş Arayanlara Yeni Liste",
-    "ozet": "İŞKUR, Malatya'da iş arayan vatandaşlar için yeni personel alım listesini yayımladı. Liste üzerinden başvurular yapılabiliyor.",
+    "kategori": "Yaşam",
+    "baslik": "Malatya Ampute Futbol Takımı Sahadan Galip Ayrıldı",
+    "ozet": "Ampute Futbol Süper Ligi mücadelesinde Malatya Büyükşehir Belediyesi, rakibi karşısında 2-1'lik skorla galip gelerek kritik bir galibiyet elde etti.",
+    "kaynak": "İhlas Haber Ajansı",
+    "zaman": "27 Aralık 17:04",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSHBaSzBTSVBfUEdDeWFvdDM2U1ZrMzRfdzdWT2RxLUxJQWVDZmRDaEFrS3NSbVhSOUVrWGZGVUZncjlLeTY0cWQ3clVZUGZVaVh2MmRpcXhaSlJHcEFhMGkwcV9ZQXR3aXhWODd2Nmp0a25nR2I2VFQ2RWpBRTQ2MTF6UGZLdTZocG1BVi1oeDZKclZBME5TcHM1YlQ5N3BHUk5wX0t5VTBONjBGaFg3dFVZV3NpYmtFa2M1ZzlZUQ?oc=5"
+   },
+   {
+    "kategori": "Gündem",
+    "baslik": "13 İlçede Yılbaşı Öncesi Sıkı Denetim",
+    "ozet": "Zabıta ve emniyet ekipleri yılbaşı öncesinde marketler, pazarlar ve satış noktalarında eş zamanlı denetim gerçekleştirerek fiyat etiketi ve ruhsat kontrolleri yaptı.",
     "kaynak": "Malatya Sonsöz Haber",
-    "zaman": "27 Aralık 10:16",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRG95MEtHNjhlOWw2ZjRUSFJYM291V3VZeVNyNXJXVDY5cUd0aTJMTUNnRWhRemhFYml6NHd5Z2p2Yk1QX3BUeEpDWGRYdThaZEI1d2s4UE9XQ2o5N2xNV1JpOEZpbmlHQWRCQUZuV2RfZDZES2FsR21Ta0NCWVVnMlNndG5hMnF2RHRNUXZFcVZnMHZkZnNGLWpFc3U3Q0XSAaQBQVVfeXFMUC1HUmlEa0UzQ0x1TE9FblpXM21XQXFJc3M0Z1dtUDUyMDdqVUExQ2lvVURkclhWVndUTHh4UWRQelR3NjMxa1g0djJ4Wk9fYWI5UGRDWnFoMjEzZ3MwdFE0SC1kN1Z6ZTdpNF81QWVZa0xDVk5QbktGM0FUN05La1NxUnlQNXpIeUJvN2Q5Q21tMk1BRmFNYXlqZFRIR21HWC0xVUE?oc=5"
-   },
-   {
-    "kategori": "Ekonomi ve kent",
-    "onemli": true,
-    "baslik": "Malatya Kayısısı İçin Çin Hedefi",
-    "ozet": "Malatya kayısısının Çin pazarındaki payını artırmak amacıyla nisan ayında yeni bir ihracat hareketliliği başlatılacak.",
-    "kaynak": "Malatya Haber, Malatya Haberi, Malatya Son Dakika Haberleri",
-    "zaman": "27 Aralık 10:01",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORzdTT2N5bVBmS3MySkREWTJPVFl0NkFua256VnkwWjg3VHNPNWZiWk43ZVJKZ1BmbHluNkxjcVNmMG1URnI3dlJlQi1uOTQ2SGRhVG9ST3k2a2VQbFYzVDNvd0RPNlN4TmtUZHg2ckY5V21QYmxpVWtldnZURjJYLWRJWGVxeEdnRWxHcTFHSFYzQnVpV29kV2hZRXdLNGIyQWlacHZVbzQyU3ljYXRBaDBOSVpKS1JKSlHSAbcBQVVfeXFMT1J6MTFBNXE2bzFKdklBRzBwVGFIODVFakp5bEZUemJhSk9URm9mLXI3WjhoaGgwaEhGa0cwWUNFVjh4YjF4UzBtTWZyTTFQLVJhR1NzaHA2MHhDbWtrTWdWQzQtSUNfTURQZU9zYmRQU1hFSzNUWDRJNkR2S203M0d1bjFTWHBzU1FKQkZFRUZvWmZEdU01R0tfdXNZNVk3SGhkUFpPYmdLSU9iU24xeWFEMzZkSjVR?oc=5"
+    "zaman": "27 Aralık 12:44",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQMmk3aEZFUjE0UjY0NnV5d2l4bm1DS3ZqNmdmZF9DVW90akkzTk1MaG81N0RNakdwZnExdVRuMUxtaUxlY3hGMk0tLU5Ka2JLV3pmZGRIdVFUbURmWjlPMFVXUTFfbGZuRXI5TkNmYUlyNzZJZEhpb0s1YlNkRWJfVTl4TEp6SDFOeG96Y1R4Q1phOFA4UFhNRNIBngFBVV95cUxOeklIY080a0JJdm5QczNPN2lzRlI4ZUdLNGFTamZjdGFaS2pkS29leml5LXNiTHVZNmN1SWsxeXN2YUVUdVZKeFBUN1FaU1ItcW5UNUN1MVJPeTdCcE5DNHRpVHN0M2xTNzN3ZnFyalhSTzhQcnJ5aXg0VjFreFZONVkyNndCUi1admFkbU93YWRUNXNsV0xSeUpvR0ZVUQ?oc=5"
    }
   ],
-  "ipucu": "Bu gelişmeler, Malatya'da günlük yaşamı etkileyen altyapı kesintileri, güvenlik olayları ve ekonomik faaliyetler hakkında anlık bilgi sunarak vatandaşların hazırlıklı olmasını sağlamaktadır.",
+  "ipucu": "Deprem gelişmesi ve kış şartlarına dair uyarılar kentteki güvenlik ile altyapı risklerini öne çıkarırken, sanayi elektriğindeki fiyat artışları ve piyasa hareketliliği Malatya ekonomisi açısından kritik önem taşıyor.",
   "kaynaklar": []
  }
 }

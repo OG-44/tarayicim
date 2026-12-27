@@ -2,25 +2,25 @@
  "tarih": "2026-12-27",
  "modul": "m-my0xtq9n",
  "kaynak": "zamanlanmis",
- "olusturma": "2026-12-27T11:31:22.025Z",
+ "olusturma": "2026-12-27T15:30:12.058Z",
  "veri": {
-  "baslik": "27 Aralık 2026 Terör ve Silahlı Eylem Gündemi",
-  "giris": "Bugün güvenlik güçlerinin operasyonları ve dünya genelinde yaşanan çatışmalar öne çıkarken, Kağıthane'deki saldırı hazırlıkları ve Çad'daki Boko Haram saldırısı günün en önemli gelişmeleri arasında yer aldı.",
+  "baslik": "27 Aralık 2026: Çad'da Kanlı Terör Saldırısı ve Bölgesel Güvenlik Alarmı",
+  "giris": "Çad'da Boko Haram terör örgütünün düzenlediği saldırıda 56 asker hayatını kaybederken, Doğu Avrupa'da Rusya kaynaklı hava sahası ihlalleri güvenlik endişelerini tırmandırdı. Türkiye'de ise emniyet güçleri Kağıthane'de organize suç örgütlerinin silahlı eylem planını engelledi.",
   "haberler": [
    {
     "kategori": "Güvenlik",
     "onemli": true,
-    "baslik": "Kağıthane'de iki silahlı saldırı hazırlığı önlendi",
-    "ozet": "Kağıthane'de eldivenli 2 şüphelinin yakalanmasıyla suç örgütünün saldırı planı engellendi; soruşturmada 33 gün önce önlenen diğer saldırı girişimiyle bağlantı çözüldü.",
-    "kaynak": "Hürriyet on MSN",
-    "zaman": "27 Aralık 05:07",
-    "url": "https://www.msn.com/tr-tr/haber/gundem/ka%C4%9F%C4%B1thanede-33-g%C3%BCn-arayla-2-silahl%C4%B1-sald%C4%B1r%C4%B1-haz%C4%B1rl%C4%B1%C4%9F%C4%B1-%C3%B6nlendi-kuyumcu-sald%C4%B1r%C4%B1s%C4%B1-ba%C4%9Flant%C4%B1s%C4%B1-%C3%A7%C3%B6z%C3%BCld%C3%BC/ar-AA2kpAXJ"
+    "baslik": "Kağıthane'de Suç Örgütünün Silahlı Eylem Hazırlığı Önledi",
+    "ozet": "İstanbul Kağıthane'de eldivenli iki şüphelinin yakalanmasıyla Gündoğmuşlar suç örgütünün Anucur grubuna yönelik saldırı planı güvenlik güçlerince engellendi.",
+    "kaynak": "Hürriyet",
+    "zaman": "27 Aralık 08:07",
+    "url": "https://www.hurriyet.com.tr/gundem/kagithanede-33-gun-arayla-2-silahli-saldiri-hazirligi-onlendi-kuyumcu-saldirisi-baglantisi-cozuldu-43428633"
    },
    {
     "kategori": "Dünya",
     "onemli": true,
-    "baslik": "Çad'da Boko Haram saldırısı: 56 asker öldü",
-    "ozet": "Orta Afrika ülkesi Çad'da terör örgütü Boko Haram'ın askeri devriyeye düzenlediği saldırıda 56 asker yaşamını yitirdi, 145 asker yaralandı.",
+    "baslik": "Çad'da Boko Haram Saldırısı: 56 Asker Hayatını Kaybetti",
+    "ozet": "Çad'da Boko Haram terör örgütünün askeri devriyeye düzenlediği saldırıda 56 asker öldü, 145 asker yaralandı. Çatışmalarda 200'den fazla terörist etkisiz hale getirildi.",
     "kaynak": "Yeni Şafak",
     "zaman": "26 Aralık 23:00",
     "url": "https://www.yenisafak.com/dunya/cadda-kanli-saldiri-56-asker-oldu-145-yarali-4886328"
@@ -28,38 +28,54 @@
    {
     "kategori": "Dünya",
     "onemli": true,
-    "baslik": "BM Genel Sekreteri'nden Pakistan'daki saldırıya kınama",
-    "ozet": "BM Genel Sekreteri Antonio Guterres, Pakistan'ın Khyber Pakhtunkhwa eyaletindeki cenaze törenine düzenlenen ölümcül terör saldırısını şiddetle kınayarak hesap sorulmasını istedi.",
+    "baslik": "Polonya Hava Sahası Rus Dronu Tarafından İhlal Edildi",
+    "ozet": "Polonyalı yetkililer, ülke hava sahasının bir Rus insansız hava aracı tarafından ihlal edildiğini bildirdi.",
+    "kaynak": "TVP World",
+    "zaman": "27 Aralık 13:37",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVjFodnRKWUJIVFlxaGNhU0ljLURGWGpQdDJIRnZwd0xMUlNwNE92N0xUMGtKcHVkeGRpVU1IdG5hbGRFNzRiU3lfa3lFb3hsOGZwU1JzQ09UZnlLMXIyWjZXSUxxak16dGRhbWVSVEc4TTN2TVEweGhqTUtyalM1b3hrZjhqeXZJ?oc=5"
+   },
+   {
+    "kategori": "Dünya",
+    "baslik": "BM Genel Sekreteri Pakistan'daki Terör Saldırısını Kınadı",
+    "ozet": "BM Genel Sekreteri Antonio Guterres, Pakistan'ın Hayber Pahtunhva eyaletindeki bir cenaze merasimine düzenlenen ölümcül terör saldırısını kınayarak faillerin sorumlu tutulmasını istedi.",
     "kaynak": "Daily Times on MSN",
     "zaman": "26 Aralık 09:19",
     "url": "https://www.msn.com/en-xl/asia/pakistan/un-chief-demands-accountability-following-terror-attack-in-kppublished-on-december-26-2026-149-pm/ar-AA2kmdfo"
    },
    {
-    "kategori": "Son Dakika",
-    "baslik": "Diyarbakır'da fabrikaya silahlı saldırı: 1 ölü, 1 yaralı",
-    "ozet": "Diyarbakır Organize Sanayi Bölgesi'nde eski bir çalışanın fabrika sahiplerine yönelik düzenlediği silahlı saldırıda 1 kişi hayatını kaybetti, 1 kişi yaralandı.",
-    "kaynak": "Cumhuriyet",
-    "zaman": "26 Aralık 13:27",
-    "url": "https://www.cumhuriyet.com.tr/turkiye/eski-calisandan-fabrika-sahiplerine-silahli-saldiri-1-olu-1-yarali-2568305"
-   },
-   {
     "kategori": "Güvenlik",
-    "baslik": "Bakırköy'deki silahlı saldırı soruşturmasında 6 zanlı adliyede",
-    "ozet": "Bakırköy'de bir işletme önünde 2 kişinin silahla öldürülmesiyle ilgili yürütülen soruşturmada 6 şüpheli daha adliyeye sevk edildi.",
-    "kaynak": "Son Dakika",
-    "zaman": "26 Aralık 13:31",
-    "url": "https://www.sondakika.com/guncel/haber-bakirkoy-deki-silahli-saldiri-sorusturmasinda-6-20564662/"
+    "baslik": "Diyarbakır'da Eski İş Yerine Silahlı Saldırı Zanlısı Tutuklandı",
+    "ozet": "Diyarbakır'da eski çalıştığı iş yerine silahlı saldırı düzenleyerek 1 kişinin ölümüne ve 1 kişinin yaralanmasına yol açan şüpheli tutuklandı.",
+    "kaynak": "Cumhuriyet",
+    "zaman": "26 Aralık 22:27",
+    "url": "https://www.cumhuriyet.com.tr/turkiye/eski-isyerine-silahli-saldiri-duzenledi-4-5-saat-sonra-teslim-oldu-2568480"
    },
    {
     "kategori": "Dünya",
-    "baslik": "İsrail'den Lübnan'a hava saldırısı",
-    "ozet": "İsrail ordusu, ateşkes ve Çerçeve Anlaşması'na rağmen Lübnan'ın Baalbek bölgesinde daha önce tehdit ettiği bir binayı hava saldırısıyla vurdu.",
+    "baslik": "İsveç'te Silahlı Saldırı: 2 Ölü",
+    "ozet": "İsveç'in başkenti Stockholm'ün güneyindeki Tallkrogen semtinde düzenlenen silahlı saldırıda 2 kişi hayatını kaybetti.",
+    "kaynak": "Cumhuriyet",
+    "zaman": "26 Aralık 21:28",
+    "url": "https://www.cumhuriyet.com.tr/dunya/isvec-te-silahli-saldiri-2-kisi-oldu-2568470"
+   },
+   {
+    "kategori": "Son Dakika",
+    "baslik": "ABD New Jersey'de Alışveriş Merkezinde Silah Paniği",
+    "ozet": "ABD'nin New Jersey eyaletindeki bir alışveriş merkezinde silah sesleri üzerine polis ekipleri sevk edildi; olayda yaralanan olmadı.",
     "kaynak": "Türkgün",
-    "zaman": "26 Aralık 16:44",
-    "url": "https://www.turkgun.com/dunya/israilden-lubnana-yeni-saldiri-tehdit-ettigi-binayi-vurdu/429901"
+    "zaman": "27 Aralık 06:31",
+    "url": "https://www.turkgun.com/dunya/abdnin-new-jersey-eyaletinde-alisveris-merkezinde-silahli-saldiri-panigi/429898"
+   },
+   {
+    "kategori": "Dünya",
+    "baslik": "Al Jazeera, Pakistan'ın Ofis Kapatma Kararına Tepki Gösterdi",
+    "ozet": "Al Jazeera kanalı, militan saldırısı haberleri üzerine çıkan anlaşmazlığın ardından Pakistan yönetiminin İslamabad bürosunu kapatma kararını eleştirdi.",
+    "kaynak": "Yahoo",
+    "zaman": "26 Aralık 05:48",
+    "url": "https://www.yahoo.com/news/world/articles/al-jazeera-slams-pakistan-office-104822721.html"
    }
   ],
-  "ipucu": "Bu gelişmeler, bölgesel çatışmaların ve organize suç örgütlerine yönelik güvenlik operasyonlarının uluslararası ve ulusal düzeyde yakından takip edildiğini göstermektedir.",
+  "ipucu": "Afrika ve Doğu Avrupa'daki tırmanan askeri ve terör tehditleri uluslararası güvenlik teyakkuzunu artırırken, kent merkezlerindeki organize suç eylemleri kolluk kuvvetlerinin erken müdahalesiyle kontrol altında tutulmaya çalışılıyor.",
   "kaynaklar": []
  }
 }
