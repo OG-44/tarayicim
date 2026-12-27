@@ -2,80 +2,48 @@
  "tarih": "2026-12-27",
  "modul": "m-my0xtq9n",
  "kaynak": "zamanlanmis",
- "olusturma": "2026-12-27T15:30:12.058Z",
+ "olusturma": "2026-12-27T19:27:38.594Z",
  "veri": {
-  "baslik": "27 Aralık 2026: Çad'da Kanlı Terör Saldırısı ve Bölgesel Güvenlik Alarmı",
-  "giris": "Çad'da Boko Haram terör örgütünün düzenlediği saldırıda 56 asker hayatını kaybederken, Doğu Avrupa'da Rusya kaynaklı hava sahası ihlalleri güvenlik endişelerini tırmandırdı. Türkiye'de ise emniyet güçleri Kağıthane'de organize suç örgütlerinin silahlı eylem planını engelledi.",
+  "baslik": "27 Aralık 2026 Terör ve Güvenlik Bülteni",
+  "giris": "Bugün Çad'daki büyük Boko Haram saldırısı ve Diyarbakır'daki silahlı saldırı olayı öne çıkmaktadır. Uluslararası alanda ise Pakistan'daki terör saldırısı ve medya yansımaları takip edilmektedir.",
   "haberler": [
    {
     "kategori": "Güvenlik",
     "onemli": true,
-    "baslik": "Kağıthane'de Suç Örgütünün Silahlı Eylem Hazırlığı Önledi",
-    "ozet": "İstanbul Kağıthane'de eldivenli iki şüphelinin yakalanmasıyla Gündoğmuşlar suç örgütünün Anucur grubuna yönelik saldırı planı güvenlik güçlerince engellendi.",
-    "kaynak": "Hürriyet",
-    "zaman": "27 Aralık 08:07",
-    "url": "https://www.hurriyet.com.tr/gundem/kagithanede-33-gun-arayla-2-silahli-saldiri-hazirligi-onlendi-kuyumcu-saldirisi-baglantisi-cozuldu-43428633"
-   },
-   {
-    "kategori": "Dünya",
-    "onemli": true,
-    "baslik": "Çad'da Boko Haram Saldırısı: 56 Asker Hayatını Kaybetti",
-    "ozet": "Çad'da Boko Haram terör örgütünün askeri devriyeye düzenlediği saldırıda 56 asker öldü, 145 asker yaralandı. Çatışmalarda 200'den fazla terörist etkisiz hale getirildi.",
-    "kaynak": "Yeni Şafak",
-    "zaman": "26 Aralık 23:00",
-    "url": "https://www.yenisafak.com/dunya/cadda-kanli-saldiri-56-asker-oldu-145-yarali-4886328"
-   },
-   {
-    "kategori": "Dünya",
-    "onemli": true,
-    "baslik": "Polonya Hava Sahası Rus Dronu Tarafından İhlal Edildi",
-    "ozet": "Polonyalı yetkililer, ülke hava sahasının bir Rus insansız hava aracı tarafından ihlal edildiğini bildirdi.",
-    "kaynak": "TVP World",
-    "zaman": "27 Aralık 13:37",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVjFodnRKWUJIVFlxaGNhU0ljLURGWGpQdDJIRnZwd0xMUlNwNE92N0xUMGtKcHVkeGRpVU1IdG5hbGRFNzRiU3lfa3lFb3hsOGZwU1JzQ09UZnlLMXIyWjZXSUxxak16dGRhbWVSVEc4TTN2TVEweGhqTUtyalM1b3hrZjhqeXZJ?oc=5"
-   },
-   {
-    "kategori": "Dünya",
-    "baslik": "BM Genel Sekreteri Pakistan'daki Terör Saldırısını Kınadı",
-    "ozet": "BM Genel Sekreteri Antonio Guterres, Pakistan'ın Hayber Pahtunhva eyaletindeki bir cenaze merasimine düzenlenen ölümcül terör saldırısını kınayarak faillerin sorumlu tutulmasını istedi.",
-    "kaynak": "Daily Times on MSN",
-    "zaman": "26 Aralık 09:19",
-    "url": "https://www.msn.com/en-xl/asia/pakistan/un-chief-demands-accountability-following-terror-attack-in-kppublished-on-december-26-2026-149-pm/ar-AA2kmdfo"
-   },
-   {
-    "kategori": "Güvenlik",
-    "baslik": "Diyarbakır'da Eski İş Yerine Silahlı Saldırı Zanlısı Tutuklandı",
-    "ozet": "Diyarbakır'da eski çalıştığı iş yerine silahlı saldırı düzenleyerek 1 kişinin ölümüne ve 1 kişinin yaralanmasına yol açan şüpheli tutuklandı.",
+    "baslik": "Diyarbakır'da eski işyerine silahlı saldırı: 1 ölü, 1 yaralı",
+    "ozet": "Diyarbakır'da eski çalıştığı işyerine silahlı saldırı düzenleyen şüpheli, Remziye Cengiz'in ölümüne ve kardeşinin yaralanmasına neden olduktan sonra tutuklandı.",
     "kaynak": "Cumhuriyet",
-    "zaman": "26 Aralık 22:27",
+    "zaman": "27 Aralık 12:27",
     "url": "https://www.cumhuriyet.com.tr/turkiye/eski-isyerine-silahli-saldiri-duzenledi-4-5-saat-sonra-teslim-oldu-2568480"
    },
    {
     "kategori": "Dünya",
-    "baslik": "İsveç'te Silahlı Saldırı: 2 Ölü",
-    "ozet": "İsveç'in başkenti Stockholm'ün güneyindeki Tallkrogen semtinde düzenlenen silahlı saldırıda 2 kişi hayatını kaybetti.",
-    "kaynak": "Cumhuriyet",
-    "zaman": "26 Aralık 21:28",
-    "url": "https://www.cumhuriyet.com.tr/dunya/isvec-te-silahli-saldiri-2-kisi-oldu-2568470"
-   },
-   {
-    "kategori": "Son Dakika",
-    "baslik": "ABD New Jersey'de Alışveriş Merkezinde Silah Paniği",
-    "ozet": "ABD'nin New Jersey eyaletindeki bir alışveriş merkezinde silah sesleri üzerine polis ekipleri sevk edildi; olayda yaralanan olmadı.",
-    "kaynak": "Türkgün",
-    "zaman": "27 Aralık 06:31",
-    "url": "https://www.turkgun.com/dunya/abdnin-new-jersey-eyaletinde-alisveris-merkezinde-silahli-saldiri-panigi/429898"
+    "onemli": true,
+    "baslik": "Çad'da Boko Haram saldırısı: 56 asker hayatını kaybetti",
+    "ozet": "Orta Afrika ülkesi Çad'da terör örgütü Boko Haram'ın orduya düzenlediği saldırı sonucu 56 asker yaşamını yitirdi, 145 asker yaralandı.",
+    "kaynak": "İhlas Haber Ajansı",
+    "zaman": "26 Aralık 17:38",
+    "url": "https://www.iha.com.tr/haber-cadda-teror-saldirisi-56-asker-oldu-145-asker-yaralandi-1000020949"
    },
    {
     "kategori": "Dünya",
-    "baslik": "Al Jazeera, Pakistan'ın Ofis Kapatma Kararına Tepki Gösterdi",
-    "ozet": "Al Jazeera kanalı, militan saldırısı haberleri üzerine çıkan anlaşmazlığın ardından Pakistan yönetiminin İslamabad bürosunu kapatma kararını eleştirdi.",
+    "baslik": "Al Jazeera'dan Pakistan'ın büro kapatma kararına eleştiri",
+    "ozet": "Katar merkezli Al Jazeera televizyon ağı, militan saldırısının haberleştirilmesiyle ilgili yaşanan anlaşmazlığın ardından Pakistan'ın başkentteki bürosunu kapatma kararını eleştirdi.",
     "kaynak": "Yahoo",
     "zaman": "26 Aralık 05:48",
     "url": "https://www.yahoo.com/news/world/articles/al-jazeera-slams-pakistan-office-104822721.html"
+   },
+   {
+    "kategori": "Dünya",
+    "onemli": true,
+    "baslik": "BM Genel Sekreteri Guterres'ten Pakistan'daki saldırıya kınama",
+    "ozet": "BM Genel Sekreteri Antonio Guterres, Pakistan'ın Khyber Pakhtunkhwa eyaletindeki bir cenaze törenine düzenlenen ölümcül terör saldırısını kınayarak hesap sorulmasını istedi.",
+    "kaynak": "Daily Times on MSN",
+    "zaman": "26 Aralık 09:19",
+    "url": "https://www.msn.com/en-xl/asia/pakistan/un-chief-demands-accountability-following-terror-attack-in-kppublished-on-december-26-2026-149-pm/ar-AA2kmdfo"
    }
   ],
-  "ipucu": "Afrika ve Doğu Avrupa'daki tırmanan askeri ve terör tehditleri uluslararası güvenlik teyakkuzunu artırırken, kent merkezlerindeki organize suç eylemleri kolluk kuvvetlerinin erken müdahalesiyle kontrol altında tutulmaya çalışılıyor.",
+  "ipucu": "Bu gelişmeler, bölgesel güvenlik tehditlerinin ve terör örgütlerinin askeri birlikler ile sivillere yönelik saldırılarının devam ettiğini göstermektedir. Uluslararası kurumlar ve medya kuruluşları bu olaylar üzerinden diplomatik ve ifade özgürlüğü tartışmaları yaşamaktadır.",
   "kaynaklar": []
  }
 }

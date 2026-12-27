@@ -2,28 +2,52 @@
  "tarih": "2026-12-27",
  "modul": "sismik",
  "kaynak": "zamanlanmis",
- "olusturma": "2026-12-27T15:28:13.761Z",
+ "olusturma": "2026-12-27T19:27:23.750Z",
  "veri": {
-  "baslik": "Mısır ve Hindistan Açık Deniz Sismik Çalışmalarına Hız Veriyor",
-  "giris": "27 Aralık 2026 tarihinde deniz sismik sektöründe Mısır ve Hindistan'ın açık deniz arama hamleleri öne çıkıyor. Yurt içinde ve Doğu Akdeniz çevresinde ise yerel ölçekli deprem hareketlilikleri kaydedildi.",
+  "baslik": "Deniz Sismiği Sektöründe Yeni SÖzleşmeler ve Hint Okyanusu'ndaki Hamleler Gündemde",
+  "giris": "27 Aralık 2026 itibarıyla dünya deniz sismiği sektöründe yeni sörvey sözleşmeleri ve fiyat düzenlemeleri öne çıkıyor. Ayrıca Türkiye'nin enerji hamleleri ve bölgesel deprem hareketliliği yakından takip ediliyor.",
   "haberler": [
    {
     "kategori": "Deniz sismiği",
     "onemli": true,
-    "baslik": "Mısır Doğu Akdeniz ve Süveyş Körfezi'nde Sismik Sörveyleri Genişletiyor",
-    "ozet": "Mısır, petrol ve doğalgaz yatırımlarını artırmak amacıyla Doğu Akdeniz ve Süveyş Körfezi dâhil kilit arama alanlarında sismik veri toplama projelerini genişlettiğini duyurdu.",
-    "kaynak": "Sada Elbalad English",
-    "zaman": "27 Aralık 04:45",
-    "url": "https://see.news/egypt-expands-seismic-surveys-to-attract-oil-and-gas-investment"
+    "baslik": "Bangladeş Açık Deniz Sörvey Verisi Fiyatlarında Büyük İndirim Yaptı",
+    "ozet": "Petrobangla, Bengal Körfezi'ndeki petrol ve gaz arama çalışmaları için deniz tabanı sörvey verisi fiyatlarını yüzde 98'den fazla düşürdü. Ancak yapılan dev indirime rağmen henüz yeni bir teklif veren yabancı şirket olmadı.",
+    "kaynak": "bdnews24.com",
+    "zaman": "27 Aralık 04:14",
+    "url": "https://bdnews24.com/bangladesh/xq6h38nps9"
    },
    {
     "kategori": "Deniz sismiği",
     "onemli": true,
-    "baslik": "Hindistan 3,6 Milyar Rupilik Açık Deniz Sismik Sözleşmelerini Hedefliyor",
-    "ozet": "Samudra Manthan arama programı kapsamında Hindistan, 40.000 kilometrekarelik alanı kapsayan 3D açık deniz sismik sörvey sözleşmelerini Ocak 2027'de tamamlamayı planlıyor.",
-    "kaynak": "Swarajya",
-    "zaman": "26 Aralık 09:20",
-    "url": "https://swarajyamag.com/economy/samudra-manthan-centre-targets-january-2027-for-award-of-rs-3619-crore-offshore-seismic-survey-contracts"
+    "baslik": "Samudra Manthan Kapsamında 3D Sismik Veri Sözleşmeleri Ocak 2027'de Verilebilir",
+    "ozet": "Hindistan'ın açık deniz arama programı Samudra Manthan, 40.000 kilometrekarelik 3D sismik veri sözleşmelerinin Ocak 2027'de verilmesini hedefliyor. Bu hamle, ülkenin iç üretim kapasitesini artırmayı amaçlıyor.",
+    "kaynak": "The Hindu BusinessLine",
+    "zaman": "26 Aralık 03:50",
+    "url": "https://www.thehindubusinessline.com/news/samudra-manthan-contracts-for-40000-sq-km-3d-seismic-data-likely-in-jan-2027/article71859575.ece"
+   },
+   {
+    "kategori": "Deniz sismiği",
+    "baslik": "Shearwater, Atıl Durumdaki İki Sismik Gemisini Sektör Dışına Sattı",
+    "ozet": "Oslo borsasında işlem gören Shearwater Geoservices, atıl durumdaki iki sismik araştırma gemisini elden çıkarmak için anlaşma imzaladı. Gemiler, uzmanlık alanı olan sismik sektörünün dışında faaliyet göstermeye devam edecek.",
+    "kaynak": "TradeWinds",
+    "zaman": "24 Aralık 02:24",
+    "url": "https://www.tradewindsnews.com/offshore/rasmussen-backed-shearwater-sells-laid-up-ships-out-of-the-seismic-sector/2-1-2093281"
+   },
+   {
+    "kategori": "Deniz sismiği",
+    "baslik": "AlphaValue/Baader Europe Viridien Hisselerini 'Azalt' Seviyesine Düşürdü",
+    "ozet": "Uluslararası jeofizik hizmetleri sağlayıcısı Viridien, finansal değerlendirmeler sonucunda düşüş yönlü not güncellemesi aldı. Şirket, petrol ve gaz şirketlerine yönelik ürün ve hizmet sunmaya devam ediyor.",
+    "kaynak": "MarketScreener",
+    "zaman": "25 Aralık 03:27",
+    "url": "https://www.marketscreener.com/news/alphavalue-baader-europe-downgrades-viridien-to-reduce-ce7959dbda8bff27"
+   },
+   {
+    "kategori": "Deniz sismiği",
+    "baslik": "Milli Enerji 2040 Yol Haritası Açıklandı",
+    "ozet": "Türkiye, yılın ikinci yarısında enerji arz güvenliğini güçlendirmek amacıyla petrol ve doğal gaz tedarik anlaşmaları yaptı ve yurt içi üretimi genişletti. Bu kapsamda hazırlanan Milli Enerji 2040 yol haritası kamuoyuna duyuruldu.",
+    "kaynak": "Haberler.com",
+    "zaman": "25 Aralık 06:05",
+    "url": "https://www.haberler.com/ekonomi/turkiye-enerjide-arz-guvenligini-guclendirdi-milli-20560454-haberi/"
    },
    {
     "kategori": "Depremler",
@@ -42,7 +66,7 @@
     "url": "https://deprem.afad.gov.tr/last-earthquakes"
    }
   ],
-  "ipucu": "Açık deniz petrol ve gaz aramalarında geniş çaplı 3D sismik sörvey ihaleleri, küresel enerji arama yatırımlarının ivme kazandığını gösteriyor.",
+  "ipucu": "Deniz sismiği pazarında veri maliyetlerinin düşürülmesi ve yeni sörvey ihale takvimleri, küresel arama faaliyetlerinin yönünü belirlemede kritik rol oynamaktadır. Bölgesel deprem hareketlilikleri ise sismolojik veri akışının sürekliliğini hatırlatmaktadır.",
   "kaynaklar": [],
   "gorsel": {
    "aciklama": "Son 3 günde dünyada M6 ve üzeri, Türkiye çevresinde M4 ve üzeri depremler (USGS, AFAD)",

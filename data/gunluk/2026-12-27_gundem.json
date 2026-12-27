@@ -2,72 +2,64 @@
  "tarih": "2026-12-27",
  "modul": "gundem",
  "kaynak": "zamanlanmis",
- "olusturma": "2026-12-27T15:25:38.961Z",
+ "olusturma": "2026-12-27T19:26:49.532Z",
  "veri": {
-  "baslik": "27 Aralık 2026 Gündemi: Afet Bölgesi Kararı, Küba'dan Sağlık Açıklaması ve Bölgesel Gelişmeler Öne Çıkıyor",
-  "giris": "27 Aralık 2026 tarihinde Türkiye'de Muradiye'nin afet bölgesi ilan edilmesi ve meteorolojinin sarı kodlu uyarıları öne çıkarken, ekonomi alanında serbest tüketici elektrik limiti düşürüldü. Uluslararası alanda ise Küba'nın Alzheimer tedavisi açıklaması ile İran'ın savunma üretimi planları dikkat çekti.",
+  "baslik": "27 Aralık 2026 Gündem: Türkiye ve Dünyadan Öne Çıkan Gelişmeler",
+  "giris": "Bugün Türkiye genelinde olumsuz hava koşulları ve önemli asayiş olayları öne çıkarken, dünya genelinde ise uluslararası ilişkiler ve bilim dünyasındaki gelişmeler dikkat çekti. Son 24 saat içinde yaşanan bu gelişmeler, hem yerel hem de küresel gündemin ana hatlarını oluşturdu.",
   "haberler": [
    {
     "kategori": "Türkiye",
     "onemli": true,
+    "baslik": "Meteoroloji'den Sağanak ve Kar Uyarısı",
+    "ozet": "Meteoroloji Genel Müdürlüğü'nün uyarılarının ardından Antalya ve Muğla'da etkili olan sağanak yağış sokakları su altında bıraktı. Ülke genelinde kuvvetli rüzgar ve kar yağışı bekleniyor.",
+    "kaynak": "Hürriyet",
+    "zaman": "27 Aralık 22:07",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZnJ6czFYa1U1dmlFNnZaNmFmS29UYnVUbWdlMkh6TElGLW81LWttZ19QZDlDR1dSbVNJZ2lmSDFBQS1mMHZXUjNVUVI2b19GTk04dUg5YzhRWEo1S1M4ZGNYbUxEZGRFaGVSMGNNc3N5QUJnckt4MEF1UnZLSEtWMXpFZDlGMXdCRnV3MkxJbG9aOTZIODVZN0RQR1NCM3lmUEFjc05BcWVOaWpfZ1Zn?oc=5"
+   },
+   {
+    "kategori": "Türkiye",
     "baslik": "Muradiye Afet Bölgesi İlan Edildi",
-    "ozet": "Depremin meydana geldiği Muradiye bölgesinin afet bölgesi ilan edildiği açıklandı.",
+    "ozet": "Geçtiğimiz günlerde depremin sarsıntılarıyla yaşayan Muradiye bölgesi, yaraların sarılması amacıyla resmi olarak afet bölgesi ilan edildi.",
     "kaynak": "BirGün Gazetesi",
     "zaman": "27 Aralık 12:38",
     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcHM1TXFvd0VHNHN1LWN5X2dkYmdLQ3FmajBPSmppekJXUTZyZFBxM0stSFEwVWxEcVFyYVV6YUpqeDNZMmdldUxaNktJRVNCbE13TFAwM0xhV3g0SFRCSVRlWnRWM3VNeUJMaHVvWi1TUHBCTXBjU3hUNVZwZUpWMHpxbmxSTWVWR2FOemlJWXN3UQ?oc=5"
    },
    {
-    "kategori": "Türkiye",
-    "baslik": "Meteoroloji'den 5 İl İçin Sarı Kodlu Hava Uyarı",
-    "ozet": "Türkiye genelinde sağanak, kuvvetli rüzgar ve kar yağışı beklenirken 5 il için sarı kodlu uyarı verildi. Antalya'da şiddetli sağanak nedeniyle araçlar suya gömüldü.",
-    "kaynak": "Hürriyet",
-    "zaman": "27 Aralık 15:53",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOcTcwZW5hUHFTYXlhYTFMVEVlVllkVVl1eDEySWM2T0ZabzN1dkxnOEFIV003MjlTQXBDdlFrdmc1RW1hVkFkX2RXOWx5NmRtbGtJemh1VThDTHhUU0x1VjNZMUF4di03Q2E0SWt6QlNLRFd5bWstMnlkZmtCMV81NGpuUXZlZDFOQjN2b3NTWXlKN3JRbXBSSEoxY3lzRHNDNUo4cU9uU1k?oc=5"
-   },
-   {
     "kategori": "Dünya",
     "onemli": true,
-    "baslik": "İran Füze ve İHA Üretimini Kesintisiz Sürdürecek",
-    "ozet": "İran Cumhurbaşkanı, füze ve İHA üretiminin kesintisiz şekilde devam etmesini sağlayacak bir planlama yaptıklarını açıkladı.",
+    "baslik": "Sırbistan'da Erken Cumhurbaşkanlığı Seçimi",
+    "ozet": "Sırbistan'da kritik erken cumhurbaşkanı seçimi için ülke genelinde oy verme işlemi resmi olarak başladı. Vatandaşlar yeni liderlerini seçmek üzere sandık başına gidiyor.",
     "kaynak": "Habertürk",
-    "zaman": "27 Aralık 12:05",
-    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOYXNUV0lNdncxSDFqNURHRlRZMGwxTUVtZWJnc3VJUk1KWGY2REpxUG5ERXAycUVoSjdsWkZIdkt0ZVh1cmI0NmxLb2UxM0dqT29aV0lPMjV2UEZKTS0wQXh5X1R6SWZzVy1nQzVJaXhyNnJkTmdqNmlYRjdSZldRc21tU3RWZW14QnE5RmtPS25uN0d6VTFPOGNfaW4wTUFsd002S0R5aGViMnJJR0Y5RE02dWZiR2pDZ1NJNEFiYzBHV3JxNkdsMlBUblJRZ0ZIWTgw?oc=5"
-   },
-   {
-    "kategori": "Ekonomi",
-    "baslik": "Serbest Tüketici Elektrik Limiti Düşürüldü",
-    "ozet": "Elektrik piyasasında serbest tüketici olma sınırının düşürüldüğü bildirildi.",
-    "kaynak": "Diken",
-    "zaman": "27 Aralık 09:20",
-    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBNak5QRTV0elo4YnZBcnFtSmJrbS01VkdrZ0JvR0VrVEM4RW9JeXh2cmtoUjROQkgtVGNQQ3d0OFNXTkpmR1VUQm9nU0lTamktX2VmYmJpamJlRWNLU2xPSHVXNjZQV0xiUktyaUdkaG9yQkdFRk44?oc=5"
-   },
-   {
-    "kategori": "Bilim ve teknoloji",
-    "baslik": "Çin'de Ödeme Kuruluşlarına Yapay Zeka Destekli Saldırı",
-    "ozet": "Çin'de faaliyet gösteren ödeme kuruluşlarının yapay zeka destekli bir siber saldırının hedefi olduğu duyuruldu.",
-    "kaynak": "Bloomberght",
-    "zaman": "27 Aralık 10:20",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNalZ0WnNMMW9wVnQ2WUpfTFlqQ2tQTmFKbG1aRFZVY0FNRUF4bGVRUVBfWU16LS1JS0xRTjRnWnNZQS1kS2tLSzcyeHJZOVhxRW96VmdxalZuU1RWYzlJMm42MmNnSXB2WlJXR29kWFJ3OWNjQ3JMRHhDdXhvam1GdVdKVDVWenYwVTlVN3NzZVlEbkVWSi1qSU8wU0c?oc=5"
+    "zaman": "27 Aralık 10:58",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPR2h4b1BGWnhIeHJPRjZ6WlUtTkFlZEJDMnNpNV96OFpfdjRJTUliRzZ6Z3U1Y2k4OHo3cTJiajY3RHoxM0R0UXB4N3VWVWZ0dF9LWFo5b25Wb0tUSEVKT084aVdTd29PM2ZWUVZKdm83UDZENFNLbDFTVGdCMTZjNHE4MTM4dXlHVmx3dUFob3V1cDNIbHIzRVhnYlNZTnlpT2x4S3k3d0tMcTEt?oc=5"
    },
    {
     "kategori": "Bilim ve teknoloji",
     "onemli": true,
-    "baslik": "Küba Alzheimer Tedavisini Bulduğunu Duyurdu",
-    "ozet": "ABD ambargosu altında bulunan Küba, Alzheimer hastalığına karşı bir tedavi geliştirdiğini açıkladı.",
+    "baslik": "Küba'dan Alzheimer Tedavisi Açıklaması",
+    "ozet": "ABD ambargosu altında bulunan Küba, Alzheimer hastalığının tedavisini bulduklarını duyurdu. Gelişme tıp dünyasında büyük yankı uyandırdı.",
     "kaynak": "T24",
     "zaman": "27 Aralık 10:35",
     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMTUwUm1LbGJqSng2OVJSbDJTLWszQlIwX1JTdHNFZUdzSlluSVRhOUFJMTl1bGF3NDhuOGRoYllMM3JTNXlFN3ZYNE1YNzdRZUFxcUpiSmltNk5Hb25CcmNyVldCZVNKOXdGWmFnSUpCRlcwUGl2aDQ0RXdGMHYzOHZCOEpxcm5ITGp2XzhqVVlvbDMycjQ1N1NaWlBNaUUyUVRRag?oc=5"
    },
    {
     "kategori": "Spor",
-    "baslik": "Eski Futbolcu Godfrey Stephen Hayatını Kaybetti",
-    "ozet": "Gaziantep FK'nın eski oyuncusu Godfrey Stephen'ın yaşamını yitirdiği bildirildi.",
-    "kaynak": "Hürriyet",
-    "zaman": "27 Aralık 15:01",
-    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOXzJocy05Y2E1WFk4VXFucXNZM2ZjempLWVJ5OHhVQS1tMDRsOXNuOGpKZXMzc2xkQXg2TFUybTh5cG9zak5uSjFqcXY5TGdEQWx3SHVTR0hfdGJBNjVyQWZQbG1GUkd2Wmtla0toSTRJX3hRdjF5eW1BcnZyX0FrRXNmWXdYa1JSVU1OQkYtTkFNQzRyZVctV3czQ2dyeEhBSjRneWZTcDNuVHBWQV9vVUFkbEEydw?oc=5"
+    "baslik": "Melissa Vargas Dünyanın En İyisi Seçildi",
+    "ozet": "Milli voleybolcumuz Melissa Vargas, uluslararası alanda gösterdiği üstün performansla dünyanın en iyi voleybolcusu unvanına layık görüldü.",
+    "kaynak": "Fenerbahce.org",
+    "zaman": "27 Aralık 15:21",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxObFpta3VwemYyTkZ2MU5GSGJqbEdLR25FT3RtMzd6S1JGbWQ2b0hSemExZlp4NU1HQ3hYc0R3azlQMHdTRGZZeUhFMGFYY1JWQXlLOWxqbW1SU2g5YmN3c0pCek45dkJjcHNXRVhUZTlMVHdyczhpU1JkWDVHUHFKZS1LTWZFRjBFbXNvbWVvbUNzMjNRTHBhb09qVS02cWtDWFB5Z3JYSGtsLUI4TUJTUkxzWUJOSEppZkYyaDdwNzVTeHQ2WXJkVlJpSWw?oc=5"
+   },
+   {
+    "kategori": "Ekonomi",
+    "baslik": "Türkiye'de Altın Üretimi Beklentisi",
+    "ozet": "Ekonomi sektörü verilerine göre, Türkiye'de yıl boyunca gerçekleştirilecek faaliyetler sonucunda 35 ton altın üretilmesi bekleniyor.",
+    "kaynak": "Diken",
+    "zaman": "27 Aralık 12:23",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5MQXVVTE9Xc05uZnBhY3hkNWJqc3I4QmtQZEl0WUMyakdSSUh5eFpTY0pCaFFYNVhaNmQtRGwxWWV4MW1DdWNmbmdQc2NJYkRLUy1UbjA3ekN6U0VBZ0dIRDFsc3ZRbnVUcklQRWV1b0tsRzdQWlA3blVR?oc=5"
    }
   ],
-  "ipucu": "Yurt içindeki afet tedbirleri ile küresel boyuttaki sağlık, siber güvenlik ve savunma sanayii haberleri günün stratejik gündemini oluşturuyor.",
+  "ipucu": "Bu gelişmeler, hava muhalefetlerinin yerel yaşam üzerindeki etkilerini, uluslararası siyasetteki hareketliliği ve sağlık alanındaki yeni umut vadeden bilimsel iddiaları gözler önüne sermektedir.",
   "kaynaklar": []
  }
 }
