@@ -2,76 +2,76 @@
  "tarih": "2026-12-27",
  "modul": "enerji",
  "kaynak": "zamanlanmis",
- "olusturma": "2026-12-27T07:41:55.159Z",
+ "olusturma": "2026-12-27T11:28:04.218Z",
  "veri": {
-  "baslik": "EPDK'den 2027 Yılı Enerji Piyasası Tarifeleri ve Lisans Bedellerine Güncelleme",
-  "giris": "Enerji Piyasası Düzenleme Kurumu (EPDK), elektrik, doğal gaz, petrol ve LPG piyasalarında 2027 yılında uygulanacak lisans, sertifika, iletim ve dağıtım bedellerini belirleyerek Resmi Gazete'de yayımladı. Öte yandan küresel piyasalarda Brent petrolün 2027'de ortalama 82 dolar seviyesinde seredeceği öngörülüyor.",
+  "baslik": "EPDK 2027 Yılı Düzenlemelerini Açıklarken Küresel Doğal Gaz Piyasasında Hareketlilik Tırmanıyor",
+  "giris": "EPDK, 2027 yılına ait serbest tüketici limitleri ve lisans bedelleri kararlarını Resmi Gazete'de yayımladı. Küresel tarafta ise AB'nin kısıtlamaları öncesi Rus LNG sevkiyatları ve Katar'ın ABD'den gaz alımı öne çıkıyor.",
   "haberler": [
+   {
+    "kategori": "Doğal gaz ve LNG",
+    "onemli": true,
+    "baslik": "AB'nin Rus LNG İthalat Yasağında Son Günlere Girildi",
+    "ozet": "Avrupa Birliği'nin Rusya'dan LNG ithalatına getirdiği yasak 1 Ocak 2027 itibarıyla yürürlüğe giriyor. Söz konusu yasağın uzun vadeli sözleşmeleri de kapsayacak olması kış sezonunda enerji piyasalarında yeni bir dönem başlatıyor.",
+    "kaynak": "EKOTÜRK",
+    "zaman": "27 Aralık 04:32",
+    "url": "https://www.ekoturk.com/sektorler/avrupada-rus-lngsi-icin-son-gunler-enerji-arzinda-kis-endisesi"
+   },
    {
     "kategori": "Elektrik",
     "onemli": true,
-    "baslik": "EPDK 2027 Elektrik Piyasası Lisans Bedellerini Belirledi",
-    "ozet": "EPDK'nin Resmi Gazete'de yayımlanan kararına göre, 2027 yılında elektrik piyasası üretim ön lisans ve lisans alma bedelleri 118 bin lira ile 5 milyon 722 bin lira arasında uygulanacak. Yeni tarifeler 1 Ocak 2027 itibarıyla yürürlüğe girecek.",
-    "kaynak": "Memurlar.Net",
-    "zaman": "26 Aralık 14:20",
-    "url": "https://www.memurlar.net/haber/1188561/epdk-elektrik-piyasasinda-2027-icin-lisans-bedellerini-belirledi.html"
+    "baslik": "EPDK Elektrikte Serbest Tüketici Limitini 300 kWh'e Düşürdü",
+    "ozet": "EPDK'nin aldığı kararla 2027 yılında uygulanacak elektrik serbest tüketici limiti 500 kWh seviyesinden 300 kWh seviyesine indirildi.",
+    "kaynak": "KARAR",
+    "zaman": "26 Aralık 16:58",
+    "url": "https://www.karar.com/ekonomi-haberleri/epdkden-enerji-piyasasina-yonelik-yeni-kararlar-elektrikte-serbest-2092871"
    },
    {
     "kategori": "Doğal gaz ve LNG",
     "onemli": true,
-    "baslik": "BOTAŞ'ın 2027 Yılı Doğal Gaz İletim Bedelleri Üst Sınırları Netleşti",
-    "ozet": "EPDK, Boru Hatları ile Petrol Taşıma AŞ'nin (BOTAŞ) 2027 yılında uygulayacağı doğal gaz iletim bedellerinin üst sınırlarını belirledi. Konuya ilişkin Kurul kararları Resmi Gazete'de yayımlandı.",
-    "kaynak": "Anadolu Ajansı",
-    "zaman": "26 Aralık 19:00",
-    "url": "https://www.aa.com.tr/tr/enerjiterminali/dogal-gaz/botasin-2027-dogal-gaz-iletim-bedelleri-belirlendi/61765"
+    "baslik": "Katar Hürmüz Gerilimi Nedeniyle ABD'den LNG İthal Edecek",
+    "ozet": "Dünyanın en büyük doğal gaz üreticilerinden Katar, Hürmüz Boğazı'ndaki çatışmalar ve altyapı hasarı nedeniyle ABD'den LNG satın alma kararı aldı.",
+    "kaynak": "Sanayi Gazetesi",
+    "zaman": "26 Aralık 13:05",
+    "url": "https://sanayigazetesi.com.tr/dunya/dogal-gaz-zengini-katar-abdden-lng-alacak-274475"
    },
    {
     "kategori": "Petrol",
-    "onemli": true,
-    "baslik": "Uzmanlardan 2027 Yılı İçin Brent Petrol Beklentisi: Ortalama 82 Dolar",
-    "ozet": "Viyana Enerji Araştırmaları Enstitüsü Başkanı Barkeshli, Brent petrolün varil fiyatının 2027'de ortalama 82 dolar seviyesinde gerçekleşebileceğini öngördü. Primary Vision Üst Yöneticisi Johnson ise WTI'ın 70'li dolar seviyelerinde seyredeceğini belirtti.",
+    "baslik": "Akaryakıt Fiyatları 27 Aralık İtibarıyla Sabit Seyrediyor",
+    "ozet": "27 Aralık 2026 tarihi itibarıyla benzin fiyatı litre başına 77,34 TL, motorin fiyatı ise 89,20 TL seviyesinde kaydedildi.",
+    "kaynak": "Mynet Finans",
+    "zaman": "27 Aralık 05:19",
+    "url": "https://finans.mynet.com/haber/detay/ekonomi/akaryakit-fiyatlari-27-aralik-pazar-2026-bugunku-benzin-motorin-lpg-fiyatlari-ne-kadar/587597/"
+   },
+   {
+    "kategori": "Petrol",
+    "baslik": "2027 Yılı Brent Petrol Fiyat Tahmini 82 Dolar Oldu",
+    "ozet": "Viyana Enerji Araştırmaları Enstitüsü, Brent petrolün 2027 yılında ortalama 82 dolar seviyesinde gerçekleşmesini beklediğini duyurdu.",
     "kaynak": "Haberler.com",
     "zaman": "26 Aralık 06:05",
     "url": "https://www.haberler.com/ekonomi/brent-petrolun-varil-fiyatinin-2027-de-ortalama-82-20563325-haberi/"
    },
    {
-    "kategori": "Doğal gaz ve LNG",
-    "baslik": "Katar'dan Ezber Bozan Hamle: ABD'den Sıvılaştırılmış Doğal Gaz Alacak",
-    "ozet": "Dünyanın en büyük doğal gaz rezervlerindenine sahip Katar, İran saldırılarının altyapıda yarattığı hasar ve Hürmüz Boğazı'ndaki aksaklıklar nedeniyle ABD'den sıvılaştırılmış doğal gaz (LNG) tedarik edecek.",
-    "kaynak": "Ekonomim.com",
-    "zaman": "26 Aralık 10:36",
-    "url": "https://www.ekonomim.com/kuresel-ekonomi/gaz-zengini-katarin-ezber-bozan-hamlesi-abdden-gaz-alacak-haberi-939975"
+    "kategori": "Elektrik",
+    "baslik": "EPDK 2027 Yılı Elektrik Lisans Bedellerini Belirledi",
+    "ozet": "Resmi Gazete'de yayımlanan karara göre elektrik piyasasında üretim faaliyeti ön lisans ve lisans bedelleri kurulu güce bağlı olarak 118 bin TL ile 5 milyon 722 bin TL arasında belirlendi.",
+    "kaynak": "AKŞAM",
+    "zaman": "27 Aralık 04:14",
+    "url": "https://www.aksam.com.tr/ekonomi/epdk-2027-lisans-bedellerini-belirledi-elektrik-uretiminde-yeni-ucret-tarifesi/haber-1725682"
    },
    {
     "kategori": "Türkiye",
-    "baslik": "27 Aralık 2026 Tarihli Güncel Akaryakıt Fiyatları Değişmedi",
-    "ozet": "EPDK verilerine göre 27 Aralık 2026 tarihinde akaryakıt fiyatlarında değişiklik olmadı; benzin 77,34 TL, motorin ise 89,20 TL seviyesinde kaldı.",
-    "kaynak": "nirvanahaber.com",
-    "zaman": "27 Aralık 01:00",
-    "url": "https://nirvanahaber.com/haber/akaryakit-fiyatlari-27-aralik-2026"
-   },
-   {
-    "kategori": "Doğal gaz ve LNG",
-    "baslik": "Avrupa'da Doğal Gaz Depolarındaki Erime Yavaşladı",
-    "ozet": "Avrupa'nın doğal gaz depolarındaki erime aralık ayında yavaşlarken doluluk oranı yüzde 54,74'e ulaştı. Piyasalarda Rus LNG ithalatına yönelik yasaklar ve Orta Doğu'daki jeopolitik riskler yakından takip ediliyor.",
-    "kaynak": "İstanbul Ticaret Gazetesi",
-    "zaman": "26 Aralık 14:07",
-    "url": "https://istanbulticaretgazetesi.com/avrupada-dogal-gaz-stoklarindaki-erime-yavasladi-gozler-rus-lng-yasaginda"
-   },
-   {
-    "kategori": "Petrol",
-    "baslik": "EPDK'nin 2027 Yılı Petrol ve LPG Piyasası Lisans Bedelleri Belli Oldu",
-    "ozet": "EPDK, petrol ve sıvılaştırılmış petrol gazları (LPG) piyasalarında 2027 yılında uygulanacak lisans ve izin bedellerini belirledi. İlgili düzenlemeler Resmi Gazete'de yayımlandı.",
+    "baslik": "EPDK Petrol ve LPG Piyasası Lisans Ücretlerini Açıkladı",
+    "ozet": "Enerji Piyasası Düzenleme Kurumu, petrol ve sıvılaştırılmış petrol gazları piyasalarında 2027 yılında geçerli olacak lisans ve izin bedellerini yayımladı.",
     "kaynak": "Sözcü Gazetesi",
-    "zaman": "26 Aralık 14:43",
+    "zaman": "27 Aralık 04:45",
     "url": "https://www.sozcu.com.tr/epdk-nin-2027-yili-petrol-ve-lpg-piyasasi-lisans-bedelleri-belli-oldu-p393985"
    }
   ],
-  "ipucu": "Yıl sonuna yaklaşırken EPDK'nin 2027 yılı piyasa bedellerini ve lisans ücretlerini netleştirmesi, enerji sektöründeki yeni dönemin maliyet yapısını şekillendiriyor. Küresel cephede ise Katar'ın LNG hamlesi ve Orta Doğu'daki arz güvenliği riskleri piyasaların odağında kalmaya devam ediyor.",
+  "ipucu": "EPDK'nin elektrikteki limit indirimi tüketici serbestliğini genişletirken, AB'nin Rus LNG yasağı ve Orta Doğu'daki altyapı riski kış dönemi küresel gaz fiyatları ve arz güvenliği üzerinde kritik rol oynuyor.",
   "kaynaklar": [],
   "gorsel": {
    "aciklama": "Haberlerde geçen güncel enerji göstergeleri",
-   "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 328' font-family='Segoe UI, Arial, sans-serif'><rect width='800' height='328' fill='#ffffff'/><rect width='800' height='8' fill='#c25e00'/><text x='30' y='48' font-size='22' font-weight='700' fill='#1d2b3a'>Günün enerji göstergeleri</text><rect x='30' y='72' width='360' height='108' rx='12' fill='#f6f4f1' stroke='#e2dcd3'/><text x='48' y='100' font-size='15' fill='#5a6470'>Benzin (EPDK verisi)</text><text x='48' y='136' font-size='26' font-weight='700' fill='#c25e00'>77,34 TL</text><text x='48' y='164' font-size='13' fill='#5a6470'>27 Aralık 2026 tarihi itibarıyla güncel…</text><rect x='410' y='72' width='360' height='108' rx='12' fill='#f6f4f1' stroke='#e2dcd3'/><text x='428' y='100' font-size='15' fill='#5a6470'>Motorin (EPDK verisi)</text><text x='428' y='136' font-size='26' font-weight='700' fill='#c25e00'>89,20 TL</text><text x='428' y='164' font-size='13' fill='#5a6470'>27 Aralık 2026 tarihi itibarıyla güncel…</text><rect x='30' y='196' width='360' height='108' rx='12' fill='#f6f4f1' stroke='#e2dcd3'/><text x='48' y='224' font-size='15' fill='#5a6470'>Avrupa Doğal Gaz Depo Doluluğu</text><text x='48' y='260' font-size='26' font-weight='700' fill='#c25e00'>%54,74</text><text x='48' y='288' font-size='13' fill='#5a6470'>Aralık ayında depolardaki erimenin…</text></svg>"
+   "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 452' font-family='Segoe UI, Arial, sans-serif'><rect width='800' height='452' fill='#ffffff'/><rect width='800' height='8' fill='#c25e00'/><text x='30' y='48' font-size='22' font-weight='700' fill='#1d2b3a'>Günün enerji göstergeleri</text><rect x='30' y='72' width='360' height='108' rx='12' fill='#f6f4f1' stroke='#e2dcd3'/><text x='48' y='100' font-size='15' fill='#5a6470'>Benzin Litre Fiyatı</text><text x='48' y='136' font-size='26' font-weight='700' fill='#c25e00'>77,34 TL</text><text x='48' y='164' font-size='13' fill='#5a6470'>27 Aralık 2026 güncel fiyatı</text><rect x='410' y='72' width='360' height='108' rx='12' fill='#f6f4f1' stroke='#e2dcd3'/><text x='428' y='100' font-size='15' fill='#5a6470'>Motorin Litre Fiyatı</text><text x='428' y='136' font-size='26' font-weight='700' fill='#c25e00'>89,20 TL</text><text x='428' y='164' font-size='13' fill='#5a6470'>27 Aralık 2026 güncel fiyatı</text><rect x='30' y='196' width='360' height='108' rx='12' fill='#f6f4f1' stroke='#e2dcd3'/><text x='48' y='224' font-size='15' fill='#5a6470'>2027 Brent Petrol Beklentisi</text><text x='48' y='260' font-size='26' font-weight='700' fill='#c25e00'>82 $/varil</text><text x='48' y='288' font-size='13' fill='#5a6470'>Viyana Enerji Araştırmaları Enstitüsü tahmini</text><rect x='410' y='196' width='360' height='108' rx='12' fill='#f6f4f1' stroke='#e2dcd3'/><text x='428' y='224' font-size='15' fill='#5a6470'>Elektrik Serbest Tüketici Limiti</text><text x='428' y='260' font-size='26' font-weight='700' fill='#c25e00'>300 kWh</text><text x='428' y='288' font-size='13' fill='#5a6470'>EPDK 2027 yeni sınırı</text><rect x='30' y='320' width='360' height='108' rx='12' fill='#f6f4f1' stroke='#e2dcd3'/><text x='48' y='348' font-size='15' fill='#5a6470'>Avrupa Doğal Gaz Depo Doluluğu</text><text x='48' y='384' font-size='26' font-weight='700' fill='#c25e00'>%54,74</text><text x='48' y='412' font-size='13' fill='#5a6470'>Aralık ayı güncel doluluk oranı</text></svg>"
   }
  }
 }

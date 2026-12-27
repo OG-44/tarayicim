@@ -2,64 +2,80 @@
  "tarih": "2026-12-27",
  "modul": "gundem",
  "kaynak": "zamanlanmis",
- "olusturma": "2026-12-27T07:41:42.352Z",
+ "olusturma": "2026-12-27T11:26:55.952Z",
  "veri": {
-  "baslik": "27 Aralık 2026 Gündem Özeti: Siyaset, Ekonomi ve Dünyadan Öne Çıkan Gelişmeler",
-  "giris": "Bugün Türkiye ve dünya gündeminde siyasi mesajlar, dış ilişkilerdeki gelişmeler ve ekonomik yansımalar öne çıkıyor. Son 24 saatin öne çıkan haberleri ve detayları bültenimizde.",
+  "baslik": "27 Aralık 2026 Gündemi: Küresel Siber Alarm, Bilimsel Gelişmeler ve Hava Durumu Uyarıları",
+  "giris": "27 Aralık 2026 tarihinde dünya genelinde siber güvenlik alarmları ve tıp alanındaki önemli buluşlar ön plana çıkıyor. Türkiye'de ise afet sonrası tamamlanan hasar tespit çalışmaları, meteorolojik uyarılar ve yeni ekonomik kararlar gündemi oluşturuyor.",
   "haberler": [
    {
     "kategori": "Türkiye",
     "onemli": true,
-    "baslik": "MHP Lideri Bahçeli'den 'Barış 2027' Mesajı",
-    "ozet": "MHP Genel Başkanı Devlet Bahçeli, kamuoyuna yönelik 'Barış 2027' mesajını paylaştı.",
+    "baslik": "Van'daki Depremlerin Hasar Tespiti Tamamlandı",
+    "ozet": "Murat Kurum, Van'da meydana gelen depremlerin ardından yürütülen hasar tespit çalışmalarının sona erdiğini bildirdi.",
+    "kaynak": "Cumhuriyet",
+    "zaman": "27 Aralık 10:26",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOYTlaOXBiREpaY1JaTVZXUGRkSXU0MDJCdmpLaHNZWTRjSl85ODlTZGpGVlNBd09EMFZ4OVpkc25acjNiRWRoUWpKemsxQ2pLblZvWlJoc3ZkTjZqNFBQb2xabHRNVE41VEdUVjE3cjNGTzBRMHNtOF9nZGx1TTdQZHpLNW5OVmpseE1CV0h3aENVR1dYU0lkVUE4U1JyeTBtNHQ5WHpRMFIzTmlRcFJoMVliMWxNTGxhWVdpRg?oc=5"
+   },
+   {
+    "kategori": "Türkiye",
+    "baslik": "Beş İl İçin Sarı Kodlu Hava Uyarısı",
+    "ozet": "Sağanak, rüzgar ve kar yağışı beklenirken Antalya'da etkili olan kuvvetli yağışlar nedeniyle araçlar sular altında kaldı.",
+    "kaynak": "Hürriyet",
+    "zaman": "27 Aralık 14:03",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOcTcwZW5hUHFTYXlhYTFMVEVlVllkVVl1eDEySWM2T0ZabzN1dkxnOEFIV003MjlTQXBDdlFrdmc1RW1hVkFkX2RXOWx5NmRtbGtJemh1VThDTHhUU0x1VjNZMUF4di03Q2E0SWt6QlNLRFd5bWstMnlkZmtCMV81NGpuUXZlZDFOQjN2b3NTWXlKN3JRbXBSSEoxY3lzRHNDNUo4cU9uU1k?oc=5"
+   },
+   {
+    "kategori": "Türkiye",
+    "baslik": "Devlet Bahçeli'den 'Barış 2027' Açıklaması",
+    "ozet": "MHP Genel Başkanı Devlet Bahçeli kamuoyuna 'Barış 2027' başlıklı bir mesaj iletti.",
     "kaynak": "Habertürk",
     "zaman": "27 Aralık 08:11",
     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVXdRbUZFSWF6c3ZZdTNMdkdFZjdWVDRFRkJSd1FFWm4zek9hdGhJaE9fejlGVDZ1WUtNMXBNU1FITUVnV3dXYVVVazF3Y3JxOFFWNGVMS2dLZURYcUJjVE5Ua2ZOYV94U3gxSXhTNk0zczItMktORkVNX0ZwdE4tOVo4c0k1ZE11TnRndmo1blVRUndQcGhYQWR1YUdXWUEzdExySWNBRTFvbWtxdGY5Q21B?oc=5"
    },
    {
-    "kategori": "Türkiye",
-    "onemli": true,
-    "baslik": "Cumhurbaşkanı Erdoğan İzmir İçin 7 Projeyi Açıkladı",
-    "ozet": "Cumhurbaşkanı Erdoğan, İzmir'de yeni bir hizmet seferberliği başlatıldığını belirterek toplam 7 projeyi kamuoyuna duyurdu.",
-    "kaynak": "Hürriyet",
-    "zaman": "27 Aralık 07:18",
-    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPb1Mxay11WTdQNTVtS0pacThUYUFaV3diQlc4UkJtdUp2OGNYZ0ExQlNUNVRzT1dmdzhFelZaajJRa0lja09uaE1Gcmg5c2VrdHNpTlZXOUlYVklkNm9hYVE2djM1dGF0aVhScnpGdkZ2blREcm5kdWxrdnBERng5OXI5amc0LUUySURWN3lKNV9DaHlJS1FCTEF0QXJlT0M4aTlGN3hqck05NktUbGtlb2NyWTlsakpTSFUzR19xRzJ3U2s?oc=5"
+    "kategori": "Dünya",
+    "baslik": "İran Füze ve İHA Üretimine Devam Edecek",
+    "ozet": "İran Cumhurbaşkanı, füze ve insansız hava aracı üretiminin kesintisiz bir şekilde sürmesi için gerekli planlamaların yapıldığını ilan etti.",
+    "kaynak": "Habertürk",
+    "zaman": "27 Aralık 12:05",
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOYXNUV0lNdncxSDFqNURHRlRZMGwxTUVtZWJnc3VJUk1KWGY2REpxUG5ERXAycUVoSjdsWkZIdkt0ZVh1cmI0NmxLb2UxM0dqT29aV0lPMjV2UEZKTS0wQXh5X1R6SWZzVy1nQzVJaXhyNnJkTmdqNmlYRjdSZldRc21tU3RWZW14QnE5RmtPS25uN0d6VTFPOGNfaW4wTUFsd002S0R5aGViMnJJR0Y5RE02dWZiR2pDZ1NJNEFiYzBHV3JxNkdsMlBUblJRZ0ZIWTgw?oc=5"
    },
    {
-    "kategori": "Dünya",
+    "kategori": "Bilim ve teknoloji",
     "onemli": true,
-    "baslik": "Ateşkesin Ardından Rusya Kiev'i Vurdu",
-    "ozet": "Bölgede ateşkesin sona ermesinin hemen ardından Rus güçleri Ukrayna'nın başkenti Kiev'e saldırı düzenledi.",
-    "kaynak": "Hürriyet",
-    "zaman": "27 Aralık 01:54",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcEtzTVNjR3oyMWdjemJlMnprTlFLZEtiTGY3cGxkaE9ISVVvRGlZSDV3ZldWNHdjcXRyOTlwWkhTeE82VFJvTUw3a3VZMnFaZHl6aXI3MVduUG1vM2JwMW1sNDY2by1NWHdIVkpkUVA1NGliUHVFMTdfVzc2LXoycU5LRzRkTWUz?oc=5"
+    "baslik": "Dünya Genelinde Siber Saldırı Alarmı",
+    "ozet": "Küresel ölçekte yaşanan siber saldırı riski sebebiyle para transferleri durduruldu ve internet bankacılığı hizmetleri askıya alındı.",
+    "kaynak": "Sözcü Gazetesi",
+    "zaman": "27 Aralık 12:54",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPeENZWktiNmU3cC1iRl9LTVZia2JNWnNTdjBnMHpHYzlxSEk0cHppd1EzbU1HUHF4VUZMN2FzbEcyeWxKNFNzOUpWaDdzaDJfNEJib0VZejlfdlk2dllnZVd0RG9wVEJCempJRlQ1TjlQeHNIOTA4N1hWbE15TVpYY2hXSlF0R2ZOOG5vV1NMTkJSVHhwb3lHajc1LUZWdUJUU2ktQWRSU01EZTZVZHZjWlpjcjdpWlRNSDhSb0dn?oc=5"
    },
    {
     "kategori": "Ekonomi",
-    "baslik": "Özel Sağlık Sigortalarına Yüzde 60 Zam",
-    "ozet": "Özel sağlık sigortasını hiç kullanmamış olan sigortalılara dahi yüzde 60 oranında zam uygulandı.",
-    "kaynak": "Sözcü Gazetesi",
-    "zaman": "27 Aralık 09:24",
-    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOR2JvYjZIWnhINlZCZ3BEMWJUMmI4RHhuTWRuS25GY0RJd3lqb2RPUkRsbXVUV2RicktVY0dQNk03UFpvT3lBNzVxTXpzaEFYR21uQmxqLUpXbkxPYndDbU5MUV82MmR6ejJXc1B4XzFFcGItTURTUVZBV3p6emVER2RYdENlczVDS3VMc2JyUXEwWnRFRGpwYUVR?oc=5"
-   },
-   {
-    "kategori": "Dünya",
-    "baslik": "Rapçi Tiakola'nın Konserinde İzdiham",
-    "ozet": "Rap sanatçısı Tiakola'nın konserinde yaşanan büyük izdiham sonucunda 10 kişi hayatını kaybetti, çok sayıda kişi yaralandı.",
-    "kaynak": "BirGün Gazetesi",
-    "zaman": "27 Aralık 05:55",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdGpySWd2RmR2b01oWlduNHRnbFNqdVZSZEpoN2Z5WW5NdTNiVFY5SG1DRWxQVEFJQ1RvTDZ6SWhIcjJWTjR0MTdGYm9ZZDNtbzBpRkUyVV9MZzNFa05FeUpiYm9DT1YyWFAyQi1qeDA5YVlsZVFFTTZTSWc5Y1Z2REtJajd5aHNkaWdSYkczMjFHcDZGS1drbUZnWnNYQQ?oc=5"
+    "baslik": "Serbest Tüketici Elektrik Limiti Düşürüldü",
+    "ozet": "Elektrik piyasasında serbest tüketici hakkından yararlanma limitinde indirime gidildi.",
+    "kaynak": "Diken",
+    "zaman": "27 Aralık 09:20",
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBNak5QRTV0elo4YnZBcnFtSmJrbS01VkdrZ0JvR0VrVEM4RW9JeXh2cmtoUjROQkgtVGNQQ3d0OFNXTkpmR1VUQm9nU0lTamktX2VmYmJpamJlRWNLU2xPSHVXNjZQV0xiUktyaUdkaG9yQkdFRk44?oc=5"
    },
    {
     "kategori": "Spor",
-    "baslik": "Galatasaray'dan Fenerbahçe'ye Transfer Hamlesi",
-    "ozet": "Galatasaray, ezeli rakibi Fenerbahçe'den kadrosuna katacağı yeni oyuncu için hazırlıklarını sürdürüyor.",
-    "kaynak": "Hürriyet",
-    "zaman": "27 Aralık 08:05",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYzdtMGZjLXJab3A3bm5KZnVWUVNwZ3dBUXZQbmVsSUJqdDJXT0hPcVQ5ZWFMQlZlRE80MnZIVHFkdXkzUVFPaEtLUkNEZkRRaURvRlBRcHh6X2ppcEo4OGxTRWp2SVRpeWRIZ2d2bjNRMG5TLU5KUDVocnpYamFIVlRPS1FGMkF4WExCdi13Uk1OcHI1UXZfNUpxSGVuVHpSSlJLZWVqQWk?oc=5"
+    "baslik": "Tolgay Arslan Futbolu Bırakarak Sportif Direktör Oldu",
+    "ozet": "Yeşil sahalara veda eden Tolgay Arslan, kariyerine sportif direktör olarak devam etme kararı aldı.",
+    "kaynak": "Fanatik",
+    "zaman": "27 Aralık 10:42",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOcC1vVGc4aHJra1JaTUFiQ212ZU81U1dvblllY01Dc3I3MGJsd1ItREVqUXZNN1hZOTVjeFNjWXZxdE1aQW16TmhjS2ZsWExFX2JOQWRBdzRWaW5VT1lIUE13TVJNN1hCZ18wN2hmLTlLRFpHc19WcGJPNnpnUG56WUZrODFtdUZQY0JWdlZGalVPUm1TOFgxWV9HNDFwWmZDdGRsYXZnQ3JJbXhvMWp1dEQzdjFKSTVNd09BQw?oc=5"
+   },
+   {
+    "kategori": "Bilim ve teknoloji",
+    "onemli": true,
+    "baslik": "Küba Alzheimer Tedavisini Bulduğunu Duyurdu",
+    "ozet": "ABD ambargosu altındaki Küba, Alzheimer hastalığının tedavisine yönelik yeni bir buluş gerçekleştirdiğini açıkladı.",
+    "kaynak": "T24",
+    "zaman": "27 Aralık 10:35",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMTUwUm1LbGJqSng2OVJSbDJTLWszQlIwX1JTdHNFZUdzSlluSVRhOUFJMTl1bGF3NDhuOGRoYllMM3JTNXlFN3ZYNE1YNzdRZUFxcUpiSmltNk5Hb25CcmNyVldCZVNKOXdGWmFnSUpCRlcwUGl2aDQ0RXdGMHYzOHZCOEpxcm5ITGp2XzhqVVlvbDMycjQ1N1NaWlBNaUUyUVRRag?oc=5"
    }
   ],
-  "ipucu": "Bu gelişmeler, bölgesel güvenlik dengeleri, iç siyasetin yönü ve vatandaşların günlük yaşamını doğrudan etkileyen ekonomik kararlar açısından önem taşımaktadır.",
+  "ipucu": "Siber altyapı güvenliği ve tıp alanındaki kritik yenilikler küresel yaşamı doğrudan etkilerken, yurt içindeki doğal afet tedbirleri ve düzenlemeler vatandaşların günlük yaşamında belirleyici olmaktadır.",
   "kaynaklar": []
  }
 }
