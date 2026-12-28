@@ -1,0 +1,131 @@
+{
+ "tarih": "2026-12-28",
+ "modul": "vet",
+ "kaynak": "zamanlanmis",
+ "olusturma": "2026-12-28T08:08:55.624Z",
+ "veri": {
+  "baslik": "Serum biyokimya paneline genel bakış",
+  "giris": "Serum biyokimyasal analizi, organ sistemlerinin fonksiyonel durumunu değerlendirmek ve elektrolit dengesizliklerini saptamak için kritik bir tanı aracıdır. Sonuçlar değerlendirilirken hastanın klinik tablosu, hidrasyon durumu ve hemogram bulguları ile birlikte bütüncül bir yaklaşım sergilenmelidir. Laboratuvara özel referans aralıklarının esas alınması tanı doğruluğu açısından elzemdir.",
+  "gorsel": {
+   "aciklama": "Biyokimya Paneli Yorumlama Adımları",
+   "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 444' font-family='Segoe UI, Arial, sans-serif'><rect width='800' height='444' fill='#ffffff'/><rect width='800' height='8' fill='#0b7f82'/><text x='40' y='50' font-size='22' font-weight='700' fill='#0b7f82'>Biyokimya Paneli Yorumlama Adımları</text><rect x='100' y='78' width='640' height='46' rx='12' fill='#f3f6f8' stroke='#0b7f82' stroke-width='2'/><circle cx='62' cy='101' r='19' fill='#0b7f82'/><text x='62' y='107' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>1</text><text x='120' y='107' font-size='16' fill='#1d2b3a'>Preanalitik hataları ve hemoliz durumunu kontrol et.</text><line x1='420' y1='126' x2='420' y2='142' stroke='#0b7f82' stroke-width='3'/><polygon points='412,140 428,140 420,150' fill='#0b7f82'/><rect x='100' y='152' width='640' height='46' rx='12' fill='#ffffff' stroke='#0b7f82' stroke-width='2'/><circle cx='62' cy='175' r='19' fill='#0b7f82'/><text x='62' y='181' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>2</text><text x='120' y='181' font-size='16' fill='#1d2b3a'>Hidrasyon durumunu (BUN, KREAT, TP) değerlendir.</text><line x1='420' y1='200' x2='420' y2='216' stroke='#0b7f82' stroke-width='3'/><polygon points='412,214 428,214 420,224' fill='#0b7f82'/><rect x='100' y='226' width='640' height='46' rx='12' fill='#f3f6f8' stroke='#0b7f82' stroke-width='2'/><circle cx='62' cy='249' r='19' fill='#0b7f82'/><text x='62' y='255' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>3</text><text x='120' y='255' font-size='16' fill='#1d2b3a'>Karaciğer enzimlerini (ALT, ALP, GGT) incele.</text><line x1='420' y1='274' x2='420' y2='290' stroke='#0b7f82' stroke-width='3'/><polygon points='412,288 428,288 420,298' fill='#0b7f82'/><rect x='100' y='300' width='640' height='46' rx='12' fill='#ffffff' stroke='#0b7f82' stroke-width='2'/><circle cx='62' cy='323' r='19' fill='#0b7f82'/><text x='62' y='329' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>4</text><text x='120' y='329' font-size='16' fill='#1d2b3a'>Böbrek parametrelerini ve IRIS evresini belirle.</text><line x1='420' y1='348' x2='420' y2='364' stroke='#0b7f82' stroke-width='3'/><polygon points='412,362 428,362 420,372' fill='#0b7f82'/><rect x='100' y='374' width='640' height='46' rx='12' fill='#f3f6f8' stroke='#0b7f82' stroke-width='2'/><circle cx='62' cy='397' r='19' fill='#0b7f82'/><text x='62' y='403' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>5</text><text x='120' y='403' font-size='16' fill='#1d2b3a'>Elektrolit ve asit-baz dengesini kontrol et.</text></svg>"
+  },
+  "bolumler": [
+   {
+    "baslik": "Böbrek Parametreleri ve Hidrasyon",
+    "maddeler": [
+     "BUN (Kan Üre Azotu) ve Kreatinin: Azotemi varlığında prerenal (dehidrasyon, hipovolemi), renal (parenkimal hasar) ve postrenal (tıkanıklık, rüptür) ayrımı idrar spesifik gravitesi (USG) ile yapılmalıdır.",
+     "SDMA (Simetrik Dimetilarjinin): Böbrek fonksiyon kaybını kreatinine göre daha erken safhada (%25-40 fonksiyon kaybında) gösterir ve kas kitlesinden etkilenmez.",
+     "Fosfor: Böbrek atılımı azaldığında yükselir; IRIS evrelemesine göre hedef fosfor seviyelerinin takibi böbrek hastalığı yönetiminde kritik öneme sahiptir."
+    ]
+   },
+   {
+    "baslik": "Karaciğer Enzimleri ve Sentez Göstergeleri",
+    "maddeler": [
+     "ALT ve AST (Hepatosellüler Hasar Enzimleri): Karaciğer hücresi zarlarının geçirgenlik artışı veya nekrozunda yükselir; ALT köpekte karaciğere daha spesifiktir.",
+     "ALP ve GGT (Kolestaz Enzimleri): Safra akış bozukluğunda (kolestaz) ve köpekte glukokortikoid etkisiyle artar. Kedilerde ALP yarılanma ömrü kısa olduğundan küçük artışlar bile klinik olarak önemlidir.",
+     "Albumin, Glukoz ve Kolesterol: Karaciğerin sentez kapasitesini gösterir. Karaciğer parankiminin %70-75'i kaybedilmeden genellikle belirgin düşüş göstermezler."
+    ]
+   }
+  ],
+  "tablo": {
+   "ad": "Sık Bakılan Biyokimya Parametreleri ve Klinik Yorumları",
+   "basliklar": [
+    "Parametre",
+    "Referans (Köpek)",
+    "Referans (Kedi)",
+    "Artış Nedenleri",
+    "Azalış Nedenleri"
+   ],
+   "satirlar": [
+    [
+     "Kreatinin",
+     "0.5 - 1.5 mg/dL",
+     "0.8 - 2.0 mg/dL",
+     "Renal yetmezlik, prerenal azotemi, üretral obstrüksiyon",
+     "Kas kaybı (kaşeksi), belirgin hiperhidrasyon"
+    ],
+    [
+     "ALT",
+     "10 - 100 U/L",
+     "12 - 130 U/L",
+     "Hepatik nekroz, toksinler, travma, hepatit",
+     "Klinik olarak önemsiz"
+    ],
+    [
+     "ALP",
+     "23 - 212 U/L",
+     "14 - 111 U/L",
+     "Kolestaz, Cushing, steroid kullanımı, kemik büyümesi",
+     "Klinik olarak önemsiz"
+    ],
+    [
+     "Albumin",
+     "2.7 - 3.8 g/dL",
+     "2.8 - 3.9 g/dL",
+     "Dehidrasyon (hemokonsantrasyon)",
+     "PLE, PLN, karaciğer yetmezliği, kanama"
+    ],
+    [
+     "Fosfor",
+     "2.5 - 6.0 mg/dL",
+     "3.0 - 6.1 mg/dL",
+     "Böbrek yetmezliği, hipoparatiroidizm, genç büyüme dönemi",
+     "Hiperparatiroidizm, eklampsi, insülin tedavisi"
+    ]
+   ]
+  },
+  "vaka": {
+   "soru": "4 yaşında kısırlaştırılmış erkek kedi, 2 gündür kusma ve iştahsızlık şikayetiyle getiriliyor. Biyokimya panelinde Kreatinin: 4.8 mg/dL, BUN: 85 mg/dL, Potasyum: 6.2 mEq/L bulunuyor. İdrar kesesi palpasyonda çok sert ve genişlemiş. Bu tabloyu nasıl yorumlarsınız ve ilk müdahale ne olmalıdır?",
+   "cevap": "Hastada postrenal azotemi ve üriner obstrüksiyona bağlı hiperkalemi mevcuttur. İlk olarak üretral kateterizasyon ile obstrüksiyon giderilmeli, idrar akışı sağlanmalı, kardiyak aritmi riski açısından hasta monitörize edilerek IV sıvı tedavisine başlanmalıdır."
+  },
+  "sorular": [
+   {
+    "soru": "Kedilerde ALP (Alkalen Fosfataz) enziminin artışı ile ilgili aşağıdakilerden hangisi doğrudur?",
+    "secenekler": [
+     "Yarılanma ömrü çok kısa olduğu için hafif yükselmeler bile klinik olarak önemlidir.",
+     "Glukokortikoidler kedilerde belirgin isoenzim indüksiyonu yapar.",
+     "Sadece kemik büyümesinde yükselir, karaciğer hastalığını gösteremez.",
+     "Yarılanma ömrü 72 saattir, bu yüzden geç yanıt verir."
+    ],
+    "dogru": 0,
+    "aciklama": "Kedilerde ALP enzimatik yarılanma ömrü oldukça kısadır (~6 saat). Bu nedenle kedilerdeki küçük ALP artışları dahi klinik olarak önemli kolestaz veya hepatik lipidoz göstergesi olarak kabul edilir."
+   },
+   {
+    "soru": "BUN ve Kreatinin düzeyleri yüksek (azotemik) ancak İdrar Spesifik Gravitesi (USG) köpekte > 1.030, kedide > 1.035 saptanan bir hastada öncelikli olarak hangi tip azotemi düşünülmelidir?",
+    "secenekler": [
+     "Renal Azotemi",
+     "Prerenal Azotemi",
+     "Postrenal Azotemi",
+     "Hepatojenik Azotemi"
+    ],
+    "dogru": 1,
+    "aciklama": "Böbreklerin idrarı konsantre etme yeteneği korunmuşsa (köpekte >1.030, kedide >1.035) azoteminin ana nedeni böbrek öncesi perfuzyon bozuklukları (dehidrasyon, hipovolemi) yani prerenal azotemidir."
+   },
+   {
+    "soru": "Aşağıdaki serum biyokimya parametre çiftlerinden hangisi karaciğerin 'sentez/fonksiyon' kapasitesini değerlendirmede direkt kullanılır?",
+    "secenekler": [
+     "ALT ve AST",
+     "ALP ve GGT",
+     "Albumin ve Glukoz",
+     "Amilaz ve Lipaz"
+    ],
+    "dogru": 2,
+    "aciklama": "ALT, AST, ALP ve GGT hücresel hasar veya kolestazı gösteren enzimlerdir. Karaciğerin sentez kapasitesini doğrudan yansıtan temel parametreler ise Albumin, Glukoz, Kolesterol ve Üre (BUN)'dir."
+   }
+  ],
+  "ipucu": "Azotemik bir hastada böbrek fonksiyonlarını doğru değerlendirebilmek için biyokimya panelini mutlaka tedaviye (özellikle IV sıvı) başlamadan önce alınan idrar örneğinin spesifik gravitesi (USG) ile birlikte yorumlayın.",
+  "gorev": null,
+  "kaynaklar": [
+   {
+    "ad": "MSD Veterinary Manual",
+    "url": "https://www.msdvetmanual.com/"
+   },
+   {
+    "ad": "IRIS (International Renal Interest Society) Guidelines",
+    "url": "http://www.iris-kidney.com/"
+   }
+  ],
+  "uyari": "Referans aralıkları kullanılan laboratuvar cihazına, test yöntemine ve türe/ırka göre değişkenlik gösterir. Tedavi ve doz kararlarında güncel farmakolojik kaynaklar (Plumb's vb.) ve hastanın klinik durumu esas alınmalıdır."
+ }
+}

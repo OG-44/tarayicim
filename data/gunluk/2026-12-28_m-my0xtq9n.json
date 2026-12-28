@@ -1,0 +1,81 @@
+{
+ "tarih": "2026-12-28",
+ "modul": "m-my0xtq9n",
+ "kaynak": "zamanlanmis",
+ "olusturma": "2026-12-28T08:12:02.856Z",
+ "veri": {
+  "baslik": "Dünya ve Türkiye'de Silahlı Saldırılar ve Terör Olayları",
+  "giris": "Son 24 saat içerisinde Çad'daki Boko Haram terör eylemi ve ABD'nin Küba açıklamaları uluslararası alanda öne çıktı. Ayrıca ABD, İsveç, Nijerya ve Türkiye'de gerçekleşen silahlı saldırılar ve engellenen çete eylemleri güvenlik gündemini oluşturdu.",
+  "haberler": [
+   {
+    "kategori": "Son Dakika",
+    "onemli": true,
+    "baslik": "Çad'da Boko Haram Saldırısı: 56 Asker Öldü, 145 Yaralı",
+    "ozet": "Terör örgütü Boko Haram'ın Çad Gölü bölgesinde düzenlediği kanlı saldırıda 56 asker yaşamını yitirdi, 145 asker yaralandı.",
+    "kaynak": "CNN TÜRK",
+    "zaman": "27 Aralık 14:50",
+    "url": "https://www.cnnturk.com/video/dunya/cadda-kanli-boko-haram-saldirisi-56-olu-145-yarali-3514328"
+   },
+   {
+    "kategori": "Dünya",
+    "onemli": true,
+    "baslik": "ABD Başkanı Trump'tan Küba'daki Askeri Tesislere Saldırı Açıklaması",
+    "ozet": "ABD Başkanı Donald Trump, Amerikan ordusunun Havana'daki askeri tesis ve deniz tersanesini hedef aldığını açıkladı.",
+    "kaynak": "Haberler.com",
+    "zaman": "27 Aralık 15:55",
+    "url": "https://www.haberler.com/haber/abd-kuba-savasi-son-dakika-amerika-kuba-arasinda-20567919-haberi/"
+   },
+   {
+    "kategori": "Güvenlik",
+    "onemli": true,
+    "baslik": "California'da Mabet Saldırısı: 7 Yaralı",
+    "ozet": "ABD'nin California eyaletindeki Gurdwara Sri Guru Hargobind Sahib Ji mabedinde düzenlenen silahlı saldırıda 7 kişi yaralandı, bir şüpheli gözaltına alındı.",
+    "kaynak": "Outlook India",
+    "zaman": "27 Aralık 16:58",
+    "url": "https://www.outlookindia.com/international/california-mass-shooting-seven-injured-one-suspect-arrested-after-attack-on-gurudwara"
+   },
+   {
+    "kategori": "Güvenlik",
+    "baslik": "Kağıthane'de Çetelerin Silahlı Saldırı Hazırlığı Engellendi",
+    "ozet": "İstanbul Kağıthane'de eldivenli iki şüphelinin yakalanmasıyla bir suç örgütünün rakip gruba yönelik silahlı saldırı planı önlendi ve geçmişteki başka bir eylemle bağlantısı kuruldu.",
+    "kaynak": "Hürriyet on MSN",
+    "zaman": "27 Aralık 08:13",
+    "url": "https://www.msn.com/tr-tr/haber/gundem/ka%C4%9F%C4%B1thanede-33-g%C3%BCn-arayla-2-silahl%C4%B1-sald%C4%B1r%C4%B1-haz%C4%B1rl%C4%B1%C4%9F%C4%B1-%C3%B6nlendi-kuyumcu-sald%C4%B1r%C4%B1s%C4%B1-ba%C4%9Flant%C4%B1s%C4%B1-%C3%A7%C3%B6z%C3%BCld%C3%BC/ar-AA2kpAXJ"
+   },
+   {
+    "kategori": "Güvenlik",
+    "baslik": "New Jersey'de Alışveriş Merkezinde Silahlı Saldırı Paniği",
+    "ozet": "ABD'nin New Jersey eyaletindeki bir alışveriş merkezinde silahlı saldırı meydana geldi. Olayda yararlanan olmadığı belirtildi.",
+    "kaynak": "Hürriyet on MSN",
+    "zaman": "27 Aralık 10:30",
+    "url": "https://www.msn.com/tr-tr/haber/dunya/abdde-al%C4%B1%C5%9Fveri%C5%9F-merkezine-silahl%C4%B1-sald%C4%B1r%C4%B1/ar-AA2kowWa"
+   },
+   {
+    "kategori": "Dünya",
+    "baslik": "Nijerya'nın Benue Eyaletinde Silahlı Saldırı: 10 Ölü",
+    "ozet": "Nijerya'nın Benue eyaletine bağlı Ugboju bölgesinde silahlı kişilerin bir köye düzenlediği baskında en az 10 kişi hayatını kaybetti, 6 kişi yaralandı.",
+    "kaynak": "The Punch on MSN",
+    "zaman": "27 Aralık 20:06",
+    "url": "https://www.msn.com/en-xl/africa/nigeria/gunmen-kill-10-in-fresh-benue-attack/ar-AA2krcGg"
+   },
+   {
+    "kategori": "Güvenlik",
+    "baslik": "Stockholm'de Silahlı Saldırı: 2 Ölü",
+    "ozet": "İsveç'in başkenti Stockholm'ün Tallkrogen semtinde silahlı saldırı sonucu 2 kişi hayatını kaybetti, olayla ilgili 2 şüpheli gözaltına alındı.",
+    "kaynak": "Son Dakika",
+    "zaman": "27 Aralık 10:54",
+    "url": "https://www.sondakika.com/dunya/haber-stockholm-de-2-kisinin-oldugu-saldiri-sonrasi-2-20566464/"
+   },
+   {
+    "kategori": "Güvenlik",
+    "baslik": "Diyarbakır OSB'de Fabrika Sahiplerine Silahlı Saldırı: 1 Ölü, 1 Yaralı",
+    "ozet": "Diyarbakır Organize Sanayi Bölgesi'nde eski bir çalışan tarafından gerçekleştirilen silahlı saldırıda fabrika sahibinin kız kardeşi yaşamını yitirdi, fabrika sahibi yaralandı.",
+    "kaynak": "Cumhuriyet",
+    "zaman": "26 Aralık 13:27",
+    "url": "https://www.cumhuriyet.com.tr/turkiye/eski-calisandan-fabrika-sahiplerine-silahli-saldiri-1-olu-1-yarali-2568305"
+   }
+  ],
+  "ipucu": "Terör örgütlerinin askeri unsurlara yönelik kitlesel eylemleri ile organize suç ve bireysel silahlı saldırılar küresel güvenlik risklerinin artarak devam ettiğini gösteriyor.",
+  "kaynaklar": []
+ }
+}

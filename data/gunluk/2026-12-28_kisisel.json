@@ -1,0 +1,101 @@
+{
+ "tarih": "2026-12-28",
+ "modul": "kisisel",
+ "kaynak": "zamanlanmis",
+ "olusturma": "2026-12-28T08:10:00.575Z",
+ "veri": {
+  "baslik": "Beden dili: eller ne söyler",
+  "giris": "Ellerimiz, beyindeki motor kortekste en geniş alana sahip organlarımızdan biridir ve zihinsel durumumuzu kelimelerden daha hızlı dışa vurur. Sismik araştırma gemisinde vardiya tesliminde veya dar kontrol odasında doğru el jestleri, özgüven ve şeffaflık aktarır. Ellerin evrensel dilini anlamak ve ortam şartlarına göre doğru okumak mesleki saygınlığınızı artırır.",
+  "gorsel": {
+   "aciklama": "Vardiyada ve İletişimde El Kullanım Sırası",
+   "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 444' font-family='Segoe UI, Arial, sans-serif'><rect width='800' height='444' fill='#ffffff'/><rect width='800' height='8' fill='#2f8a4a'/><text x='40' y='50' font-size='22' font-weight='700' fill='#2f8a4a'>Vardiyada ve İletişimde El Kullanım Sırası</text><rect x='100' y='78' width='640' height='46' rx='12' fill='#f3f6f8' stroke='#2f8a4a' stroke-width='2'/><circle cx='62' cy='101' r='19' fill='#2f8a4a'/><text x='62' y='107' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>1</text><text x='120' y='107' font-size='16' fill='#1d2b3a'>Ellerini görünür kıl, masanın altına saklama.</text><line x1='420' y1='126' x2='420' y2='142' stroke='#2f8a4a' stroke-width='3'/><polygon points='412,140 428,140 420,150' fill='#2f8a4a'/><rect x='100' y='152' width='640' height='46' rx='12' fill='#ffffff' stroke='#2f8a4a' stroke-width='2'/><circle cx='62' cy='175' r='19' fill='#2f8a4a'/><text x='62' y='181' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>2</text><text x='120' y='181' font-size='16' fill='#1d2b3a'>Avuç içlerini hafifçe açık tutarak şeffaflık sağla.</text><line x1='420' y1='200' x2='420' y2='216' stroke='#2f8a4a' stroke-width='3'/><polygon points='412,214 428,214 420,224' fill='#2f8a4a'/><rect x='100' y='226' width='640' height='46' rx='12' fill='#f3f6f8' stroke='#2f8a4a' stroke-width='2'/><circle cx='62' cy='249' r='19' fill='#2f8a4a'/><text x='62' y='255' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>3</text><text x='120' y='255' font-size='16' fill='#1d2b3a'>Odaklanma veya otorite anında çatı duruşu yap.</text><line x1='420' y1='274' x2='420' y2='290' stroke='#2f8a4a' stroke-width='3'/><polygon points='412,288 428,288 420,298' fill='#2f8a4a'/><rect x='100' y='300' width='640' height='46' rx='12' fill='#ffffff' stroke='#2f8a4a' stroke-width='2'/><circle cx='62' cy='323' r='19' fill='#2f8a4a'/><text x='62' y='329' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>4</text><text x='120' y='329' font-size='16' fill='#1d2b3a'>Özgüven eksikliği yaratan kenetlemeyi azalt.</text><line x1='420' y1='348' x2='420' y2='364' stroke='#2f8a4a' stroke-width='3'/><polygon points='412,362 428,362 420,372' fill='#2f8a4a'/><rect x='100' y='374' width='640' height='46' rx='12' fill='#f3f6f8' stroke='#2f8a4a' stroke-width='2'/><circle cx='62' cy='397' r='19' fill='#2f8a4a'/><text x='62' y='403' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>5</text><text x='120' y='403' font-size='16' fill='#1d2b3a'>Gemi ortamında soğuk etkenini analizden ayır.</text></svg>"
+  },
+  "bolumler": [
+   {
+    "baslik": "Eller ve Beyin Bağlantısı: Neden Eller Saklanmamalı?",
+    "maddeler": [
+     "İnsan beyni, evrimsel süreçte görünmeyen elleri bir tehdit veya bilgi saklama algısı olarak kodlar; mülakatta veya vardiyada elleri saklamak güvensizlik yaratır.",
+     "Avuç içlerinin yukarı veya hafifçe karşıya açık tutulması (Open Palms), tarihsel olarak şeffaflık ve iş birliğine açıklık göstergesidir.",
+     "Paul Ekman'ın araştırmalarına göre eller, kelimeleri destekleyen illüstratör jestlerle kullanıldığında aktarılan teknik bilginin inandırıcılığı artar."
+    ]
+   },
+   {
+    "baslik": "Yüksek Özgüven ve Stres Göstergeleri",
+    "maddeler": [
+     "Çatı (Steeple) duruşu: Parmak uçlarının birbirine değdiği bu duruş, yüksek yetkinlik ve özgüven işaretidir; köprüüstü sunumlarında etkilidir.",
+     "Baskı altında ellerin birbirine ovuşturulması veya parmak boğumlarının sıkılması, beynin kendini sakinleştirme (pacifying) mekanizmasıdır.",
+     "Yaygın mit: Elleri göğüste birleştirmek her zaman savunma demek değildir; gemi gibi soğuk ortamlarda sadece vücut ısısını koruma davranışı olabilir."
+    ]
+   }
+  ],
+  "tablo": {
+   "ad": "El Pozisyonları ve İletişimsel Anlamları",
+   "basliklar": [
+    "El Pozisyonu",
+    "Bilinçaltı Anlamı",
+    "Gemi / İş Yeri Kullanımı"
+   ],
+   "satirlar": [
+    [
+     "Açık Avuç İçleri",
+     "Şeffaflık, dürüstlük ve iş birliği",
+     "Vardiya tesliminde teknik durum aktarırken"
+    ],
+    [
+     "Çatı Pozisyonu (Steeple)",
+     "Yüksek özgüven ve yetkinlik",
+     "Sismik veri analizi sunarken veya kararlarda"
+    ],
+    [
+     "Cepte / Gizlenmiş Eller",
+     "Çekingenlik veya bilgi saklama",
+     "Amirler ile konuşurken kaçınılmalı"
+    ],
+    [
+     "Parmak Ovuşturma / Kenetleme",
+     "Stres, kaygı ve kendini sakinleştirme",
+     "Kritik karar anlarında bilinçli azaltılmalı"
+    ]
+   ]
+  },
+  "vaka": {
+   "soru": "Sismik navigasyon vardiyasındasınız. Kaptan kontrol odasına girdiğinde ellerinizi cebinize sokarak navigasyon ekranı hakkında bilgi veriyorsunuz. Kaptan ilgisiz olduğunuzu düşünüyor. Bu durumu nasıl düzeltirsiniz?",
+   "cevap": "Elleri cebe sokmak ilgisizlik veya özgüven eksikliği mesajı verir. Eller derhal cepten çıkarılmalı, konsol üzerine görünür biçimde konulmalı ve teknik detaylar açıklanırken hafif açık avuç içi jestleriyle konuşma desteklenmelidir."
+  },
+  "sorular": [
+   {
+    "soru": "Beden dili araştırmalarına göre konuşma sırasında ellerin masanın altında saklanması karşı tarafta evrimsel olarak nasıl bir etki yaratır?",
+    "secenekler": [
+     "Yüksek otorite ve gizem algısı yaratır.",
+     "Karşı tarafta güvensizlik ve bilinçaltı tehdit algısı oluşturur.",
+     "Konuşmacının konuya çok odaklandığını gösterir.",
+     "İletişimde hiçbir olumsuz etki yaratmaz."
+    ],
+    "dogru": 1,
+    "aciklama": "İnsan beyni görünmeyen elleri evrimsel olarak potansiyel bir tehdit olarak değerlendirir ve güven hissini azaltır."
+   },
+   {
+    "soru": "Joe Navarro'nun beden dili çalışmalarında bahsettiği, yüksek özgüven ve yetkinlik göstergesi olan 'Çatı' (Steeple) duruşu nasıldır?",
+    "secenekler": [
+     "Ellerin cebe sokulup başparmakların dışarıda bırakılması",
+     "İki elin parmak uçlarının birbirine dokunarak çatı şekli oluşturması",
+     "Ellerin arkada bağlanıp göğsün öne çıkarılması",
+     "Kolların göğüs hizasında sıkıca çapraz yapılması"
+    ],
+    "dogru": 1,
+    "aciklama": "Parmak uçlarının temasıyla oluşturulan çatı pozisyonu, kişinin kendine ve sunduğu bilgiye olan yüksek güvenini simgeler."
+   }
+  ],
+  "ipucu": "Gemi kontrol odasında vardiya devrederken ellerinizi navigasyon konsolunun üzerinde görünür tutun; açık avuç içinizi göstererek verdiğiniz verilerin şeffaflığını pekiştirin.",
+  "gorev": "Bugün vardiya süresince biriyle konuşurken ellerinizi en az 3 dakika boyunca ceplerinizden çıkarıp görünür tutun; önemli bir noktayı vurgularken parmak ucu çatı (steeple) duruşunu deneyimleyin.",
+  "kaynaklar": [
+   {
+    "ad": "Joe Navarro - What Every Body is Saying (Beden Dili)"
+   },
+   {
+    "ad": "Paul Ekman Group - Nonverbal Communication & Gestures"
+   }
+  ],
+  "uyari": null
+ }
+}

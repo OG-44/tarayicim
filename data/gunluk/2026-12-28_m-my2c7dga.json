@@ -1,0 +1,87 @@
+{
+ "tarih": "2026-12-28",
+ "modul": "m-my2c7dga",
+ "kaynak": "zamanlanmis",
+ "olusturma": "2026-12-28T08:12:41.626Z",
+ "veri": {
+  "baslik": "Sismik Alıcı Kablo (Streamer) Konumlandırma ve Akustik Ağ QA/QC",
+  "giris": "Sismik deniz aramalarında veri kalitesi, alıcı kabloların (streamer) su altındaki hassas konumlandırılmasına doğrudan bağlıdır. Akustik ağlar, GPS destekli kuyruk şamandıraları (tailbuoys) ve kablo üzeri pusula verileri entegre edilerek kablo geometrisi gerçek zamanlı belirlenir. Bu derste, sismik navigasyonda alıcı konumlandırma teknikleri ve Kalite Kontrol (QC) süreçleri incelenmektedir.",
+  "gorsel": {
+   "aciklama": "Sismik Kablo Konumlandırma Akış Şeması",
+   "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 444' font-family='Segoe UI, Arial, sans-serif'><rect width='800' height='444' fill='#ffffff'/><rect width='800' height='8' fill='#1d2b3a'/><text x='40' y='50' font-size='22' font-weight='700' fill='#1d2b3a'>Sismik Kablo Konumlandırma Akış Şeması</text><rect x='100' y='78' width='640' height='46' rx='12' fill='#f3f6f8' stroke='#1d2b3a' stroke-width='2'/><circle cx='62' cy='101' r='19' fill='#1d2b3a'/><text x='62' y='107' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>1</text><text x='120' y='107' font-size='16' fill='#1d2b3a'>Kuyruk şamandırası DGPS verisinin alımı</text><line x1='420' y1='126' x2='420' y2='142' stroke='#1d2b3a' stroke-width='3'/><polygon points='412,140 428,140 420,150' fill='#1d2b3a'/><rect x='100' y='152' width='640' height='46' rx='12' fill='#ffffff' stroke='#1d2b3a' stroke-width='2'/><circle cx='62' cy='175' r='19' fill='#1d2b3a'/><text x='62' y='181' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>2</text><text x='120' y='181' font-size='16' fill='#1d2b3a'>Kablo üstü pusula ve akustik sensör ölçümü</text><line x1='420' y1='200' x2='420' y2='216' stroke='#1d2b3a' stroke-width='3'/><polygon points='412,214 428,214 420,224' fill='#1d2b3a'/><rect x='100' y='226' width='640' height='46' rx='12' fill='#f3f6f8' stroke='#1d2b3a' stroke-width='2'/><circle cx='62' cy='249' r='19' fill='#1d2b3a'/><text x='62' y='255' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>3</text><text x='120' y='255' font-size='16' fill='#1d2b3a'>Kalman filtresi ile veri kombinasyonu</text><line x1='420' y1='274' x2='420' y2='290' stroke='#1d2b3a' stroke-width='3'/><polygon points='412,288 428,288 420,298' fill='#1d2b3a'/><rect x='100' y='300' width='640' height='46' rx='12' fill='#ffffff' stroke='#1d2b3a' stroke-width='2'/><circle cx='62' cy='323' r='19' fill='#1d2b3a'/><text x='62' y='329' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>4</text><text x='120' y='329' font-size='16' fill='#1d2b3a'>Gerçek zamanlı kablo geometrisi hesaplama</text><line x1='420' y1='348' x2='420' y2='364' stroke='#1d2b3a' stroke-width='3'/><polygon points='412,362 428,362 420,372' fill='#1d2b3a'/><rect x='100' y='374' width='640' height='46' rx='12' fill='#f3f6f8' stroke='#1d2b3a' stroke-width='2'/><circle cx='62' cy='397' r='19' fill='#1d2b3a'/><text x='62' y='403' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>5</text><text x='120' y='403' font-size='16' fill='#1d2b3a'>QA/QC tolerans kontrolü ve hat uyarısı</text></svg>"
+  },
+  "bolumler": [
+   {
+    "baslik": "Kablo Konumlandırmada Kullanılan Sensör Teknolojileri",
+    "maddeler": [
+     "Pusulalar (Digital Compasses): Alıcı kablo boyunca belirli aralıklarla yerleştirilerek kablonun yönsel doğrultusunu (azimut) ölçer.",
+     "Akustik Çapraz Bağlantı Sensörleri (Cross-line Acoustics): Kablolar arası mesafeleri akustik sinyallerle ölçerek bağıl konumlandırma sağlar.",
+     "Kuyruk Şamandıraları (Tailbuoy DGPS): Kablo uç noktalarının mutlak coğrafi konumunu sürekli GNSS/DGPS ile doğrular.",
+     "Kuşlar (Depth/Steering Birds): Kablo derinliğini ve yatay konumunu kontrol ederek hedeflenen kablo geometrisini korur."
+    ]
+   },
+   {
+    "baslik": "Navigasyon Veri İşleme ve Kalite Kontrolü (QC)",
+    "maddeler": [
+     "Gerçek Zamanlı Kalman Filtreleme: Farklı sensör verilerini birleştirerek istatistiksel olarak en olası alıcı konumlarını türetir.",
+     "Ağ Ayarlaması (Network Adjustment): Akustik ve pusula gözlemlerini en küçük kareler yöntemiyle çözerek konum hatalarını minimize eder.",
+     "Yatay Sapma (Feathering) Analizi: Deniz akıntılarının kabloyu hedeflenen hat dışına sürükleme derecesini anlık takip eder."
+    ]
+   }
+  ],
+  "tablo": {
+   "ad": "Kablo Konumlandırma Sensör Karşılaştırması",
+   "basliklar": [
+    "Sensör Tipi",
+    "Ölçüm Türü",
+    "Tipik Doğruluk",
+    "Ana Kullanım Amacı"
+   ],
+   "satirlar": [
+    [
+     "Pusula (Compass)",
+     "Açısal Doğrultu (Azimut)",
+     "±0.5° - 1.0°",
+     "Kablo şeklinin yönsel hesabı"
+    ],
+    [
+     "Akustik Transdüser",
+     "Kablolar Arası Mesafe",
+     "±0.1 m - 0.5 m",
+     "Yatay bağıl konumlandırma"
+    ],
+    [
+     "Kuyruk Şamandırası DGPS",
+     "Mutlak Koordinat (XY)",
+     "±0.5 m - 1.0 m",
+     "Kablo ucu doğrulama"
+    ]
+   ]
+  },
+  "vaka": {
+   "soru": "Güçlü yan akıntılar nedeniyle 8 km uzunluğundaki bir sismik alıcı kabloda 12 derecelik bir sapma açısı (feather angle) oluşmuştur. Bu durum veri toplama sürecini nasıl etkiler ve navigasyon operatörü ne yapmalıdır?",
+   "cevap": "Yüksek sapma açısı, alıcıların planlanan kapsama alanından uzaklaşmasına ve veri boşluklarına (coverage gaps) neden olur. Navigasyon operatörü; yönlendirme kuşları (steering birds) ile kablo açılarını aktif olarak düzeltmeli, yazılım üzerinde kaplanan alan analizini (coverage analysis) izlemeli ve kapsanmayan alanlar için dolgu hattı (infill line) planlamalıdır."
+  },
+  "sorular": [
+   {
+    "soru": "Sismik alıcı kablonun (streamer) en uç noktasının mutlak coğrafi konumunu doğrulamak için hangi ekipman kullanılır?",
+    "secenekler": [
+     "Kuyruk Şamandırası (Tailbuoy DGPS)",
+     "Derinlik Kuşu (Depth Bird)",
+     "Tek Hatlı İskandil (Singlebeam)",
+     "Pusula Sensörü (Digital Compass)"
+    ],
+    "dogru": 0,
+    "aciklama": "Kuyruk şamandırası (Tailbuoy), üzerinde taşıdığı DGPS/GNSS alıcıları sayesinde sismik kablonun uç noktasının mutlak coğrafi konumunu sağlar."
+   }
+  ],
+  "ipucu": "Sismik navigasyon yazılımlarında akıntı etkisine bağlı oluşan 'feather angle' değerlerini izlemek için alarm eşikleri tanımlayarak veri kaybı yaşanmadan müdahale edebilirsiniz.",
+  "gorev": "Yazılımınız üzerindeki akustik çapraz mesafe verilerinin ve pusula açılarının ağ ayarlaması (network adjustment) sonrası kalan artık hatalarını (residuals) inceleyiniz.",
+  "kaynaklar": [
+   {
+    "ad": "IOGP - Guidelines for the use of High-Precision Positioning in Seismic Surveys"
+   }
+  ],
+  "uyari": "Su sütunundaki ses hızı profili (SVP) güncellenmezse, alıcılar arası akustik mesafe ölçümlerinde kırılma hataları oluşur ve tüm kablo geometrisi yanlış hesaplanır."
+ }
+}

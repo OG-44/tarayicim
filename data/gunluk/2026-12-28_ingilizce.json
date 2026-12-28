@@ -1,0 +1,125 @@
+{
+ "tarih": "2026-12-28",
+ "modul": "ingilizce",
+ "kaynak": "zamanlanmis",
+ "olusturma": "2026-12-28T08:09:24.329Z",
+ "veri": {
+  "baslik": "Kamu Hizmetlerinde İletişim ve Resmi İşlemler",
+  "giris": "Bu derste kamu kurumlarında ve resmi dairelerde form doldurma, randevu alma ve talepte bulunma gibi süreçlerde kullanabileceğiniz ifadeleri öğreneceksiniz.",
+  "gorsel": {
+   "aciklama": "Resmi İşlem Adımları",
+   "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 370' font-family='Segoe UI, Arial, sans-serif'><rect width='800' height='370' fill='#ffffff'/><rect width='800' height='8' fill='#2a55cc'/><text x='40' y='50' font-size='22' font-weight='700' fill='#2a55cc'>Resmi İşlem Adımları</text><rect x='100' y='78' width='640' height='46' rx='12' fill='#f3f6f8' stroke='#2a55cc' stroke-width='2'/><circle cx='62' cy='101' r='19' fill='#2a55cc'/><text x='62' y='107' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>1</text><text x='120' y='107' font-size='16' fill='#1d2b3a'>Kimlik doğrulama ve form doldurma</text><line x1='420' y1='126' x2='420' y2='142' stroke='#2a55cc' stroke-width='3'/><polygon points='412,140 428,140 420,150' fill='#2a55cc'/><rect x='100' y='152' width='640' height='46' rx='12' fill='#ffffff' stroke='#2a55cc' stroke-width='2'/><circle cx='62' cy='175' r='19' fill='#2a55cc'/><text x='62' y='181' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>2</text><text x='120' y='181' font-size='16' fill='#1d2b3a'>Gerekli belgeleri yetkiliye teslim etme</text><line x1='420' y1='200' x2='420' y2='216' stroke='#2a55cc' stroke-width='3'/><polygon points='412,214 428,214 420,224' fill='#2a55cc'/><rect x='100' y='226' width='640' height='46' rx='12' fill='#f3f6f8' stroke='#2a55cc' stroke-width='2'/><circle cx='62' cy='249' r='19' fill='#2a55cc'/><text x='62' y='255' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>3</text><text x='120' y='255' font-size='16' fill='#1d2b3a'>Hizmet bedelini ve harçları ödeme</text><line x1='420' y1='274' x2='420' y2='290' stroke='#2a55cc' stroke-width='3'/><polygon points='412,288 428,288 420,298' fill='#2a55cc'/><rect x='100' y='300' width='640' height='46' rx='12' fill='#ffffff' stroke='#2a55cc' stroke-width='2'/><circle cx='62' cy='323' r='19' fill='#2a55cc'/><text x='62' y='329' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>4</text><text x='120' y='329' font-size='16' fill='#1d2b3a'>Başvuru takip numarasını kaydetme</text></svg>"
+  },
+  "kelimeler": [
+   {
+    "kelime": "applicant",
+    "okunus": "/ˈæp.lɪ.kənt/",
+    "tur": "isim",
+    "anlam": "başvuru sahibi",
+    "ornek": "Each applicant must sign the form at the bottom.",
+    "ornek_tr": "Her başvuru sahibi formu alt kısımdan imzalamalıdır."
+   },
+   {
+    "kelime": "submit",
+    "okunus": "/səbˈmɪt/",
+    "tur": "fiil",
+    "anlam": "sunmak, teslim etmek",
+    "ornek": "You need to submit your original documents to the office.",
+    "ornek_tr": "Orijinal belgelerinizi ofise teslim etmeniz gerekiyor."
+   },
+   {
+    "kelime": "appointment",
+    "okunus": "/əˈpɔɪnt.mənt/",
+    "tur": "isim",
+    "anlam": "randevu",
+    "ornek": "I have an appointment at the consulate tomorrow morning.",
+    "ornek_tr": "Yarın sabah konsoloslukta bir randevum var."
+   },
+   {
+    "kelime": "valid",
+    "okunus": "/ˈvæl.ɪd/",
+    "tur": "sıfat",
+    "anlam": "geçerli",
+    "ornek": "Please make sure your ID card is valid.",
+    "ornek_tr": "Lütfen kimlik kartınızın geçerli olduğundan emin olun."
+   },
+   {
+    "kelime": "inquire",
+    "okunus": "/ɪnˈkwaɪər/",
+    "tur": "fiil",
+    "anlam": "bilgi almak, sormak",
+    "ornek": "I called the municipality to inquire about my application status.",
+    "ornek_tr": "Başvuru durumum hakkında bilgi almak için belediyeyi aradım."
+   }
+  ],
+  "cumleler": [
+   {
+    "en": "Could you please tell me which window I should go to?",
+    "tr": "Hangi gişeye gitmem gerektiğini söyleyebilir misiniz?",
+    "not": "Resmi dairelerde yön ve gişe bilgisi alırken kullanılan nazik bir kalıptır."
+   },
+   {
+    "en": "I would like to submit an application for a residence permit.",
+    "tr": "Oturma izni başvurusu yapmak istiyorum.",
+    "not": "Resmi kurumlarda başvuru isteğini açıkça belirtme kalıbı."
+   },
+   {
+    "en": "What documents are required for this procedure?",
+    "tr": "Bu işlem için hangi belgeler gereklidir?",
+    "not": "Gerekli evrakları öğrenmek için sorulan standart soru."
+   },
+   {
+    "en": "How long does it take to process this request?",
+    "tr": "Bu talebin işlenmesi ne kadar sürer?",
+    "not": "İşlemin tamamlama süresini sorgulamak için kullanılır."
+   },
+   {
+    "en": "Is there an additional fee associated with this service?",
+    "tr": "Bu hizmetle ilgili ek bir ücret var mı?",
+    "not": "Harç veya ekstra hizmet ödemesini sorgulama ifadesi."
+   }
+  ],
+  "alistirma": [
+   {
+    "tip": "bosluk",
+    "soru": "Please make sure your passport is still ___ before traveling.",
+    "cevap": "valid"
+   },
+   {
+    "tip": "bosluk",
+    "soru": "Every ___ must complete the online registration form.",
+    "cevap": "applicant"
+   },
+   {
+    "tip": "bosluk",
+    "soru": "You need to ___ all required paperwork by Friday.",
+    "cevap": "submit"
+   },
+   {
+    "tip": "ceviri",
+    "soru": "Çevir: Yarın saat 10:00'da resmi bir randevum var.",
+    "cevap": "I have an official appointment tomorrow at 10:00."
+   },
+   {
+    "tip": "ceviri",
+    "soru": "Çevir: Başvurumun durumunu sormak için buradayım.",
+    "cevap": "I am here to inquire about the status of my application."
+   },
+   {
+    "tip": "ceviri",
+    "soru": "Çevir: Bu işlem için hangi belgeler gereklidir?",
+    "cevap": "What documents are required for this procedure?"
+   }
+  ],
+  "kaynaklar": [
+   {
+    "ad": "Cambridge Dictionary",
+    "url": "https://dictionary.cambridge.org/"
+   },
+   {
+    "ad": "Oxford Learner's Dictionaries",
+    "url": "https://www.oxfordlearnersdictionaries.com/"
+   }
+  ]
+ }
+}

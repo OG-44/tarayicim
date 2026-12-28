@@ -1,0 +1,80 @@
+{
+ "tarih": "2026-12-28",
+ "modul": "gundem",
+ "kaynak": "zamanlanmis",
+ "olusturma": "2026-12-28T08:03:46.670Z",
+ "veri": {
+  "baslik": "28 Aralık 2026 Gündemi: Küresel Gerilimler ve Ekonomik Gelişmeler Öne Çıkıyor",
+  "giris": "28 Aralık 2026 tarihi itibarıyla uluslararası siyasette ABD'nin Küba hamlesi ve Beyrut'taki patlamalar öne çıkarken, iç piyasada Merkez Bankası'nın teknoloji uyarısı ve altın fiyatlarındaki düşüş takip ediliyor. Savunma sanayisindeki dev iş birliği ve ertelenen kupa finali de günün diğer dikkat çeken gelişmeleri arasında yer alıyor.",
+  "haberler": [
+   {
+    "kategori": "Dünya",
+    "onemli": true,
+    "baslik": "ABD'den Küba'ya Nokta Atışı Saldırı",
+    "ozet": "ABD güçlerinin Küba'da belirlenen hedeflere yönelik nokta atışı bir operasyon düzenlediği bildirildi.",
+    "kaynak": "Bloomberght",
+    "zaman": "28 Aralık 10:15",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE02WGdiSnZvWjZyVzFidVA2NjkyTWZLclg4NURKVGJIVmlwLWJldXdPZ285NXBwczNQR3hhMmhNVlUtZHpIUVN2TkNhSG9oUlRKVGhrVllURzB4R3Y3MTVSZklIcE9VQXZiV2ZUWll6eklTUQ?oc=5"
+   },
+   {
+    "kategori": "Ekonomi",
+    "onemli": true,
+    "baslik": "Trump'tan Fed Açıklaması: 'En Tehlikeli Düşman'",
+    "ozet": "Donald Trump, ABD Merkez Bankası'nı (Fed) sert sözlerle hedef alarak kurumun ülkenin en tehlikeli düşmanı olduğunu iddia etti.",
+    "kaynak": "Hürriyet",
+    "zaman": "28 Aralık 04:21",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNd2tCQkN3eW9GLWVSZ1RqV0xGNS1xeDhUZTRKQ0xIQndmWlRtYnZWSGU5dXNRWTN4Snl1NjJPMS1IaU1BM3pTX3Y1eEw3N19RdnNmQ1hoNDVIZ3NXa25sMy11TGx5b3dNekR5QVNWaHh0NEtjLUptWFZlTElrVWViYUthMThwdWc0Q0ZKLTJUN2FSaFFhdjR5emRBYXdnbkZqRUFVYg?oc=5"
+   },
+   {
+    "kategori": "Ekonomi",
+    "baslik": "Merkez Bankası'ndan Yapay Zekâ ve İhracat Uyarısı",
+    "ozet": "Merkez Bankası, yapay zekâ alanındaki teknolojik rüzgarın kaçırılması durumunda ihracattaki pazar payının eriyebileceği uyarısını yaptı.",
+    "kaynak": "Bigpara",
+    "zaman": "28 Aralık 09:37",
+    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQbVFsSm5ueXh6NmxPTTN2RHI5X1gyZi03a3diZ1ZDZWR3MHlxVWlPTzZXSWF2cWJRS2lmS3B1cWVITGRueHVmaS0ycGp0SHFBY0RkWDIxdnpvUklJdGVzOTN6NjEycWpNVUNELW9JbW1sNGpQU2VaOVVEMEI0cGVRU1JnNHhBd3kxYUJ3YkxIVGN5QzAxRWt5cjBMUDhOU0N3SlZYVDI0Z0RqTXBFa2NkSG1rYmdLQU4xLTVWWV9oS3FHNGt0Qkh0OEpGV2RlbzIxbHlhUUFmTGQtdTlLVmxFUGl4MlpiSUQtU1NhTQ?oc=5"
+   },
+   {
+    "kategori": "Dünya",
+    "baslik": "Beyrut'un Dahiye Bölgesinde Patlama Sesleri",
+    "ozet": "Lübnan'ın başkenti Beyrut'ta bulunan Dahiye semtinde şiddetli patlama seslerinin duyulduğu aktarıldı.",
+    "kaynak": "Habertürk",
+    "zaman": "28 Aralık 03:19",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMkd4RGd5MFAzSVFjTHhpNUFuYlJOeXp5dWwxUXVHY2pISDBCa3Z5R1kxM0ZWbmRjLXpiUmVHVUNHa2xXRV9FZGQ3b2M5ZkdHOUl2Mi1lZWRUYTVkWHZHREp5Ri14S1ZFV3FraDMyeTV1ZXgzbWNKZG1oN1NIV3BpQUpVbFlyYml4NUNjYU5GU1BBMkx6Njhram55RVhzQWhSbVNUYU5aWExvNWdBN2RF?oc=5"
+   },
+   {
+    "kategori": "Bilim ve teknoloji",
+    "baslik": "ASELSAN ve TUSAŞ Dev Proje İçin İmzaları Attı",
+    "ozet": "Türkiye'nin iki önemli savunma sanayii kuruluşu ASELSAN ile TUSAŞ arasında yeni bir iş birliği anlaşması imzalandı.",
+    "kaynak": "Bigpara",
+    "zaman": "28 Aralık 09:22",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdHN4My1WR25JYnRpc0tEUnExbndSTEhCSnRvY0dmR1h5S1pxR0EwZm83U1lkTnNYNDFWZnJwQlZBV25aY0NVM2doT0Nvcm1aeFBuMTVyRkZZNjE5eE8zazNlV0tUV0tBS3B1b1Q3S0VybGU4UlhCZTJTaTAzZ3hRZ0dFR2hBdkZEM1QtVzZONFVrSkV1X29zNDFfd3hVV2VHQUUtX2VTbw?oc=5"
+   },
+   {
+    "kategori": "Ekonomi",
+    "baslik": "Piyasalarda Altın Fiyatlarında Sert Düşüş",
+    "ozet": "Ekonomik gelişmelerin etkisiyle altın fiyatlarında belirgin bir gerileme kaydedildi.",
+    "kaynak": "BirGün Gazetesi",
+    "zaman": "28 Aralık 09:26",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5tY0RTQUkxWktxbjZmOXpxeHFyaEZTQmJGcklSNURQYjlCUTQ5VE5ITUxfajdubkZaYzBCTWtvczJKRFdUNlBPNDk5QVVqZHZ4WElRNHVFXzRxeUFQampxM3RZLXA?oc=5"
+   },
+   {
+    "kategori": "Türkiye",
+    "baslik": "AVM'lerde Cuma Namazına İlişkin Genelge Yayımlandı",
+    "ozet": "Bakanlık tarafından yayımlanan yeni genelge ile alışveriş merkezlerindeki cuma namazı düzenlemelerine yönelik kararlar duyuruldu.",
+    "kaynak": "Sözcü Gazetesi",
+    "zaman": "28 Aralık 08:46",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOeEs3akhqQ2NseU5scHFrZ2N3MkdPNzhPNkQ4d0ZJSkRHUjEtZVpDY0xUYmxLaE5iSFRicV9MYWJLODBBQWdxRWstejl0enprXzNKWGdRYU5vdUhtV21CVGJJcmw3TTA2aE5fSXViaEV3MUdoUEVMS3BKS0d3NDkwNy10UUJ2UWp2dG1YR3RDaWw?oc=5"
+   },
+   {
+    "kategori": "Spor",
+    "baslik": "Kadınlar Basketbol Türkiye Kupası Finali Ertelendi",
+    "ozet": "Galatasaray ile Fenerbahçe arasında oynanan Kadınlar Türkiye Kupası final mücadelesi salonda çıkan olaylar nedeniyle ertelendi.",
+    "kaynak": "Anadolu Ajansı",
+    "zaman": "28 Aralık 01:10",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdk12LVpEYi1YVVRxbUY3Y3pCWWVYSW42RTFKdWJ5Y3ZRRWU3azMtWDVSVHgxNnJqVUxiOXZEankyMXFfSThMdTh3Zk5XT3pIdHQxTWpBalJxOXV1QjZsbEY5RzI1X2xfZld0V3I0RG5ZU1NRaE5RYVFJdmxKdTVHUzJmVG54NzNVeHVsbExEY21qNHJvek1yWEJsT1Q4UkdJbjdtVGRhLWIzcDA?oc=5"
+   }
+  ],
+  "ipucu": "ABD'nin askeri adımları ve Fed'e yönelik açıklamalar küresel dengeler ve finans piyasaları üzerinde doğrudan etki yaratırken, yerli savunma ve teknoloji hamleleri Türkiye'nin stratejik konumunu güçlendirmektedir.",
+  "kaynaklar": []
+ }
+}

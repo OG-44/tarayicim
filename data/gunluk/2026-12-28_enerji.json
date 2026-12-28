@@ -1,0 +1,77 @@
+{
+ "tarih": "2026-12-28",
+ "modul": "enerji",
+ "kaynak": "zamanlanmis",
+ "olusturma": "2026-12-28T08:10:40.973Z",
+ "veri": {
+  "baslik": "Küresel Gerilimler ve EPDK Kararları Enerji Piyasalarına Yön Veriyor",
+  "giris": "Hürmüz Boğazı'ndaki gerilimler petrol fiyatlarını 90 dolar seviyesinin üzerinde tutarken, AB'nin 1 Ocak'ta başlayacak Rus LNG yasağı öncesi sevkiyat trafiği hız kazandı. Türkiye'de ise EPDK, 2027 yılı için elektrik serbest tüketici limitini 300 kWh'e düşürdü.",
+  "haberler": [
+   {
+    "kategori": "Elektrik",
+    "onemli": true,
+    "baslik": "EPDK 2027 Elektrik Serbest Tüketici Limitini 300 kWh'e Düşürdü",
+    "ozet": "EPDK, 2027 yılında uygulanacak elektrik serbest tüketici limitini 500 kWh'ten 300 kWh'e düşürdü. Düzenleme ile elektrik piyasasındaki lisans ve tüketici haklarına ilişkin esaslar Resmi Gazete'de yayımlanarak yenilendi.",
+    "kaynak": "KARAR",
+    "zaman": "27 Aralık 06:58",
+    "url": "https://www.karar.com/ekonomi-haberleri/epdkden-enerji-piyasasina-yonelik-yeni-kararlar-elektrikte-serbest-2092871"
+   },
+   {
+    "kategori": "Petrol",
+    "onemli": true,
+    "baslik": "Brent Petrol Hürmüz Gerilimi İle 90,88 Dolar Seviyesinde",
+    "ozet": "Brent petrolün varil fiyatı, Hürmüz Boğazı'ndaki tanker saldırıları ve jeopolitik risklerin etkisiyle 90,88 dolardan işlem görüyor. Piyasalarda bir yandan ABD-İran temasları takip edilirken diğer yandan 2027 arz fazlası öngörüleri değerlendiriliyor.",
+    "kaynak": "forbes",
+    "zaman": "27 Aralık 14:41",
+    "url": "https://www.forbes.com.tr/ekonomi/petrol-stabil-kalmaya-devam-ediyor-28-aralik-brent-petrol-varil-fiyato"
+   },
+   {
+    "kategori": "Doğal gaz ve LNG",
+    "onemli": true,
+    "baslik": "AB İthalat Yasağı Öncesi Rus LNG Tankerlerinde Zamanla Yarış",
+    "ozet": "Avrupa Birliği'nin 1 Ocak 2027'de yürürlüğe girecek Rus LNG ithalat yasağı öncesinde Rusya'dan gaz taşıyan tankerler sevkiyatları yetiştirmeye çalışıyor. Süreç, sigorta kısıtlamaları ve Avrupa stoklarındaki durum altında ilerliyor.",
+    "kaynak": "İstanbul Ticaret Gazetesi",
+    "zaman": "27 Aralık 09:16",
+    "url": "https://istanbulticaretgazetesi.com/rus-lng-tankerleri-zamanla-yarisiyor-avrupada-yasak-1-ocakta-basliyor"
+   },
+   {
+    "kategori": "Doğal gaz ve LNG",
+    "baslik": "Katar Hürmüz Boğazı Gerilimi Nedeniyle ABD'den LNG İthal Edecek",
+    "ozet": "Dünyanın en büyük doğal gaz üreticilerinden Katar, Hürmüz Boğazı'ndaki gerilim ve İran saldırıları sonucu altyapının hasar görmesi nedeniyle ABD'den LNG alımı yapmaya hazırlanıyor.",
+    "kaynak": "Sanayi Gazetesi",
+    "zaman": "26 Aralık 13:05",
+    "url": "https://sanayigazetesi.com.tr/dunya/dogal-gaz-zengini-katar-abdden-lng-alacak-274475"
+   },
+   {
+    "kategori": "Türkiye",
+    "baslik": "Yurt İçi Akaryakıt Fiyatlarında Son Durum",
+    "ozet": "28 Aralık 2026 itibarıyla benzin litre fiyatı 77,34 TL, motorin litre fiyatı ise 89,20 TL seviyesinde kaydedildi. Pompa fiyatlarında motorin benzinin üzerinde seyretmeye devam ediyor.",
+    "kaynak": "Mynet Finans",
+    "zaman": "27 Aralık 15:12",
+    "url": "https://finans.mynet.com/haber/detay/ekonomi/akaryakit-fiyatlari-28-aralik-pazartesi-2026-bugunku-benzin-motorin-lpg-fiyatlari-ne-kadar/587654/"
+   },
+   {
+    "kategori": "Doğal gaz ve LNG",
+    "baslik": "Avrupa Doğal Gaz Depolarında Doluluk %54,74 Seviyesinde",
+    "ozet": "Avrupa'da ılıman havanın etkisiyle doğal gaz depolarındaki erime yavaşladı ve stok doluluk oranı yüzde 54,74'e ulaştı. Buna karşın Orta Doğu'daki riskler ve Rus LNG yasağı kriz endişelerini koruyor.",
+    "kaynak": "İstanbul Ticaret Gazetesi",
+    "zaman": "26 Aralık 14:07",
+    "url": "https://istanbulticaretgazetesi.com/avrupada-dogal-gaz-stoklarindaki-erime-yavasladi-gozler-rus-lng-yasaginda"
+   },
+   {
+    "kategori": "Petrol",
+    "baslik": "Rystad Energy 2027 Yılı Enerji Piyasaları Tahminlerini Açıkladı",
+    "ozet": "Rystad Energy, toparlanan arz, jeopolitik gerilimler ve hızlanan elektrikleşmenin 2027 yılında küresel enerji piyasalarını arz fazlası konumuna taşıyabileceğini öngördü.",
+    "kaynak": "OilPrice.com",
+    "zaman": "27 Aralık 17:01",
+    "url": "https://oilprice.com/Energy/Energy-General/12-Predictions-for-Global-Energy-Markets-in-2027.html"
+   }
+  ],
+  "ipucu": "Hürmüz Boğazı'ndaki gerilimler ile AB'nin 1 Ocak Rus LNG ithalat yasağı küresel arz güvenliğini zorlarken; EPDK'nin serbest tüketici limitini düşürmesi Türkiye elektrik piyasasında serbest piyasaya erişimi genişletiyor.",
+  "kaynaklar": [],
+  "gorsel": {
+   "aciklama": "Haberlerde geçen güncel enerji göstergeleri",
+   "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 452' font-family='Segoe UI, Arial, sans-serif'><rect width='800' height='452' fill='#ffffff'/><rect width='800' height='8' fill='#c25e00'/><text x='30' y='48' font-size='22' font-weight='700' fill='#1d2b3a'>Günün enerji göstergeleri</text><rect x='30' y='72' width='360' height='108' rx='12' fill='#f6f4f1' stroke='#e2dcd3'/><text x='48' y='100' font-size='15' fill='#5a6470'>Brent petrol</text><text x='48' y='136' font-size='26' font-weight='700' fill='#c25e00'>90,88 $/varil</text><text x='48' y='164' font-size='13' fill='#5a6470'>Hürmüz Boğazı gerilimi etkisi</text><rect x='410' y='72' width='360' height='108' rx='12' fill='#f6f4f1' stroke='#e2dcd3'/><text x='428' y='100' font-size='15' fill='#5a6470'>Benzin (Litre)</text><text x='428' y='136' font-size='26' font-weight='700' fill='#c25e00'>77,34 TL</text><text x='428' y='164' font-size='13' fill='#5a6470'>28 Aralık 2026 EPDK verisi</text><rect x='30' y='196' width='360' height='108' rx='12' fill='#f6f4f1' stroke='#e2dcd3'/><text x='48' y='224' font-size='15' fill='#5a6470'>Motorin (Litre)</text><text x='48' y='260' font-size='26' font-weight='700' fill='#c25e00'>89,20 TL</text><text x='48' y='288' font-size='13' fill='#5a6470'>28 Aralık 2026 EPDK verisi</text><rect x='410' y='196' width='360' height='108' rx='12' fill='#f6f4f1' stroke='#e2dcd3'/><text x='428' y='224' font-size='15' fill='#5a6470'>Avrupa Gaz Depo Doluluğu</text><text x='428' y='260' font-size='26' font-weight='700' fill='#c25e00'>%54,74</text><text x='428' y='288' font-size='13' fill='#5a6470'>Stok erimesi yavaşladı</text><rect x='30' y='320' width='360' height='108' rx='12' fill='#f6f4f1' stroke='#e2dcd3'/><text x='48' y='348' font-size='15' fill='#5a6470'>2027 Serbest Tüketici Limiti</text><text x='48' y='384' font-size='26' font-weight='700' fill='#c25e00'>300 kWh</text><text x='48' y='412' font-size='13' fill='#5a6470'>EPDK yeni kararı</text></svg>"
+  }
+ }
+}
