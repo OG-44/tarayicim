@@ -2,88 +2,64 @@
  "tarih": "2026-12-28",
  "modul": "gundem",
  "kaynak": "zamanlanmis",
- "olusturma": "2026-12-28T11:44:59.387Z",
+ "olusturma": "2026-12-28T15:39:27.999Z",
  "veri": {
-  "baslik": "28 Aralık 2026 Gündemi: Dünyada Sıcak Gelişmeler ve Ekonomi Verileri Öne Çıkıyor",
-  "giris": "28 Aralık 2026 tarihinde küresel siyasette ve askeri alanda hareketli saatler yaşanırken, yurt içinde ekonomik göstergeler ve kamu idaresi kararları öne çıktı. ABD'nin Küba'ya yönelik açıklamaları ve Beyrut'taki patlamalar dış gündemin ilk sıralarında yer aldı.",
+  "baslik": "28 Aralık 2026: Ekonomi Güven Endeksi ve Küresel Gelişmeler",
+  "giris": "Türkiye'de ekonomik güven endeksindeki gerileme ve Avrupa Birliği ile ticaret politikaları gündemin merkezinde yer alıyor. Dünya genelinde ise sağlık krizleri ve bölgesel çatışmalar dikkat çekiyor.",
   "haberler": [
    {
-    "kategori": "Dünya",
+    "kategori": "Ekonomi",
     "onemli": true,
-    "baslik": "ABD Başkanı Trump'tan Küba Açıklaması",
-    "ozet": "ABD Başkanı Donald Trump, Küba'ya yönelik bir saldırı düzenlediklerini kamuoyuna duyurdu.",
-    "kaynak": "Anadolu Ajansı",
-    "zaman": "28 Aralık 14:03",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMlJNcHlPVUpHMzFWcUFOSFlnekZqTkFIeERJV2djbnl4aThuWVZjeHZSdnNyYXlUTy1tUWRoZE5BdnRPMU8xSmJ5RWY5dXE5eGQ3ZFV4Um96NG9uTnYtdFU5S21XTUdfSEU5ZmROaVVVblN3Q3ZMOWJHOGFOS3RsVEtSaGx1WWxlNGNTcXZ4M01YbmFRdjBZMklTNnk?oc=5"
-   },
-   {
-    "kategori": "Dünya",
-    "onemli": true,
-    "baslik": "Beyrut'ta Şiddetli Patlamalar",
-    "ozet": "Lübnan'ın başkenti Beyrut'ta kent genelinde art arda patlamalar meydana geldi.",
-    "kaynak": "Hürriyet",
-    "zaman": "28 Aralık 10:09",
-    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBqS2xZbWM1cjlta04zWVY1YUg4dmVfak5PZHFYeEcteVVhaUE5djRpTU05TUVhcVR5emhQeUVaWXFCcE9vb2pfREs1X0piZkktdGVYUHFQci1lQVg5THVVeXQzcFhoa3FUNUYzdFFaQUlCeFl2UEJ6aDBkWQ?oc=5"
+    "baslik": "Ekonomik güven endeksi aralık ayında geriledi",
+    "ozet": "TÜİK verilerine göre ekonomik güven endeksi, aralık ayında bir önceki aya göre yüzde 2,6 azalarak 95,9 seviyesine düştü.",
+    "kaynak": "Bigpara",
+    "zaman": "28 Aralık 05:26",
+    "url": "https://bigpara.hurriyet.com.tr/haberler/genel-haberler/ekonomi-guven-endeksi-geriledi_ID102313192/"
    },
    {
     "kategori": "Ekonomi",
     "onemli": true,
-    "baslik": "Ekonomik Güven Endeksi Düşüşünü Sürdürdü",
-    "ozet": "TÜİK verilerine göre ekonomik güven endeksi aralık ayında yüzde 2,6 gerileyerek 95,9 seviyesine düştü.",
+    "baslik": "Ekonomi Koordinasyon Kurulu toplandı",
+    "ozet": "Cumhurbaşkanı Yardımcısı Cevdet Yılmaz başkanlığında toplanan kurul, küresel ticaret görünümü ve AB'nin korumacı ticaret politikalarını değerlendirdi.",
     "kaynak": "Ekonomim.com",
-    "zaman": "28 Aralık 05:08",
-    "url": "https://www.ekonomim.com/ekonomi/tuik-acikladi-ekonomik-guven-endeksi-yilin-son-ayinda-da-geriledi-haberi-940182"
+    "zaman": "28 Aralık 04:39",
+    "url": "https://www.ekonomim.com/ekonomi/ekonomi-koordinasyon-kurulu-bugun-kritik-basliklarla-toplaniyor-haberi-940167"
    },
    {
     "kategori": "Türkiye",
-    "baslik": "Ticaret Bakanlığı'ndan AVM'lere Cuma Namazı Genelgesi",
-    "ozet": "Ticaret Bakanlığı tarafından alışveriş merkezlerine yönelik olarak cuma namazına ilişkin yeni bir genelge yayımlandı.",
-    "kaynak": "BirGün Gazetesi",
-    "zaman": "28 Aralık 09:26",
-    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQU1pPTEZzbXdCMTNrVkNnTWpqbzM0Nl9pQXd6Y3NhaFk1Y08wYXNGMkZuUkVraXV6RGhOTWIyd1E0UWtLN3dNdHNkNF8zY1JrTDhWWm1qbzFzdXlsNjdUM3Ayd3lvN2xzdlpHZUFKU3k1T25TRlc5a1NaQmJKTDh6T1VVMDFFVTZjZ0tBdDgzTFM5MXc?oc=5"
-   },
-   {
-    "kategori": "Türkiye",
-    "baslik": "'Arek Cevizi' Soruşturmasında 5 Tutuklama",
-    "ozet": "Akın Gürlek, 3 ayrı ilde yürütülen 'arek cevizi' soruşturmasında 5 şüphelinin tutuklandığını bildirdi.",
+    "baslik": "KPSS yerleştirme sonuçları açıklandı",
+    "ozet": "KPSS yerleştirme sonuçlarına göre 1 milyon 519 bin adaydan sadece 3 bin 778'i yerleşmeye hak kazandı.",
     "kaynak": "Cumhuriyet",
-    "zaman": "28 Aralık 11:44",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOSHVPVmZJT0NnSnYwWkRHRnAzZzRuYXQ5LVhQckVlLUV6M0puQ3plM015b29WLXQ3WUpoYktYYVR4UTUwYVk4cEFKU2V3RVlyenN0Y2ROZUFDSnFLUEMxMXVLNDFSYkxLXy0wUGtXcXV3V3hSay1Gc1hXUF9RcE44R3o4dnZSUlZDdVlibW1NQXAzelZ6SEt4UHNYUDJhVDc1YUhoeW1jdF94aFZQVmt4WDA2X0t2amU2TWc?oc=5"
+    "zaman": "28 Aralık 17:10",
+    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPV09BbnFEODcxdVFqaTlUWlQxTzZUdEZqc3hXM2Jxb1ZJTUpoNjUzaTZCazJLQ3BOYi1NZWk3VmVTSlZwVUNDdVdrYlhsb2RsUU1fcXpNd3ZyMGRtNlVGRnpSRVI4Q0FBQ0hCaERZc0g5TEFGcnViTU4zTzM1OXV2Q3Jad09OYzd1T295TUhiOWxEN21MQkJDR1I0OWdhSEpLaVBPS1ExalZQaDVwS2dWMHVDMXdaa0o5SUJfdHU2XzhNaFVFdEt3MnhWeGlCSVN0NzFtakRmYjE?oc=5"
    },
    {
     "kategori": "Dünya",
-    "baslik": "Brezilya'da İlk Kez 5. Seviye Isı Alarmı",
-    "ozet": "Brezilya'da etkili olan aşırı sıcaklar nedeniyle 5. seviye ısı alarmı tarihinde ilk kez devreye sokuldu.",
-    "kaynak": "Habertürk",
-    "zaman": "28 Aralık 08:53",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbEFrYndGbEJUVEx1QVVhMGFycnQ5Rlp3YWd6VkJ6eWI5QnRzLW8wSThJSk5aVEI0d3hmeXB0REwzc09jcmhDX1ctT0RIdzQ4N3pyS3lxWGtlUl9BNk9SSHBEc0I1eFFzeWQ4ZllhTTU5RFh3dDM2OV9PNGZybWF3dFZlNjBVTGx6ODZyVTZfR3A2TDlLVU41UUxuRUw4R3VP?oc=5"
-   },
-   {
-    "kategori": "Ekonomi",
-    "baslik": "SPK Tasfiye Edilen Fon Ödemelerini Açıkladı",
-    "ozet": "Sermaye Piyasası Kurulu, tasfiye sürecine giren yatırım fonlarında hak sahiplerine 199,5 milyar TL ödeme yapıldığını duyurdu.",
-    "kaynak": "Bloomberght",
-    "zaman": "28 Aralık 10:46",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOOEtTYmhHbUdMeDUybGVFSjZnSjRMR1FGZTRYak5nWi12ZEhzRERrbUNBRXR4U0JpOW8wMkVINDctZEJvVWx0VlZ0NjNjT0cySzFVRnJ3bWRtdXhJbDE3aWNaY3Vpdkt4U1pQMi1ac28wOGpaS1F4ZFNRM3BNajA1NndINkJja2hYYm03bldUWXRibEd5YTVJbE1rVF9ac3JnQ0hOYzBR?oc=5"
+    "onemli": true,
+    "baslik": "Fransa'da hastanelerde salgın alarmı",
+    "ozet": "Fransa'da grip ve diğer salgın hastalıkların yayılmasıyla hastanelerdeki vaka sayılarının iki katına çıktığı bildirildi.",
+    "kaynak": "Milliyet",
+    "zaman": "28 Aralık 13:14",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeXAwUTZfLVJhRzdRVTkzbHRkeUdMTmhBZklrVmhUU0ZscU1jOUpfUXNxVVRiV0U3bV9WRTV6aWJZYndoYnYyTDV6c0I2R2s3Y1JGSV9FbGphYm92WnFIZVhXWHBUSlYxcWsxd0x4RW0zNTEzanFkNjlGaTM2ZEFxZk85dUxfVHNBeHZfRTRPX0VsbEN1ZVp3ekhpVlZKYW9fY0JjcVhKT1I?oc=5"
    },
    {
     "kategori": "Bilim ve teknoloji",
-    "baslik": "Trump Çip İhracatı Kısıtlamasını İmzalamıyor",
-    "ozet": "ABD Başkanı Trump'ın çip ihracatına kısıtlama getirmeyi öngören yasa tasarısını imzalamayacağı belirtildi.",
-    "kaynak": "Bloomberght",
-    "zaman": "28 Aralık 06:32",
-    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMFRmWE9FZmgyTXVDZXV2QjhkRUtEMVhOcXo2b2JXajMzRERpMm0xTjJwOGM0SU9qeGJiTGpMa2ZtZXV1U0hkbmsxQWxvT3R3Q1h3UExsQ29LeE1jZW5WbUFWNjh1bEdmRUROVWNsai1lQjBpRFNKdUYxdFpmTVhwMWRGN3NNYXk3UmhkYl8tY0d0b1Na?oc=5"
+    "baslik": "Uluslararası Uzay İstasyonu'nda 288'inci yürüyüş",
+    "ozet": "Uzayda gerçekleştirilen 288'inci uzay yürüyüşü toplamda 6 saat 9 dakika sürdü.",
+    "kaynak": "NTV Haber",
+    "zaman": "28 Aralık 06:43",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTFNuMUZxOEtQbDhoUkFMcE15WmdobVpEOEZ1cU5vcm5LM0lfUzBuemUwY1JHcUppem5pMXZUcFg5aXgyZG5SbU95TE1FYWZOcEZQWUtieXpmUDhJcmFoLXJReDQtSFNtcnViWjZkZGQxcWpJaEh4akMtZVBaZU1zMldtQ2dwUFhla2wxZQ?oc=5"
    },
    {
     "kategori": "Spor",
-    "baslik": "EuroLeague'de Fenerbahçe'nin Rakibi Panathinaikos",
-    "ozet": "THY EuroLeague organizasyonunda Fenerbahçe'nin yeni rakibi Panathinaikos oldu.",
-    "kaynak": "Milliyet",
-    "zaman": "28 Aralık 09:37",
-    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPN2J4R2VYdk5hclZ0NDVVWFY4ZWY1dXQ2T1JoNnFyZWFfNkdOeEJ1dVVrZ1pSTGVBX25ldG5jbVFaMmV5S2tGNVVLQUtwWVc4Q2RPWFR3NHJkRUVqNjlaejVGb2JLMXNuTXhKV3NkemFNdS1JTG9rSkdMeDVIRFY5T2pyWnR0SE0waVdMamJrNUJCdjBG?oc=5"
+    "baslik": "Fenerbahçe ve Mert Hakan Yandaş yollarını ayırdı",
+    "ozet": "Fenerbahçe, altı yılı aşkın süredir takımda forma giyen Mert Hakan Yandaş ile yollarını ayırdığını duyurdu.",
+    "kaynak": "Transfermarkt",
+    "zaman": "28 Aralık 11:33",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNNnZzNXpUVl82MVNlM1RFVk9OcUFJRDJBTFFqS2V3WkR6d2duTTM5OVpPbDE0RVN5QnY3TTJUR0FIZDF0QVBPekZ5M1N3TGdzZURVbDltWnZhYVRoUEloSENOMUdLSXdKQ2xtSnNURURuZkJtTnlMRFZvM1JnUk56TFRiT09nRHhmVWExWDQyeEZ1NXpNMGFzc21aMlMweFhPMTNNXzR5MDNiSnhuYmJKN0tLSzZLUlVYY19Wc0diMXdSSHZfcG5uRkFfSQ?oc=5"
    }
   ],
-  "ipucu": "Küresel ölçekte askeri hamleler ve jeopolitik gerilimler tırmanırken yurt içinde ekonomik güven endeksinin gerilemesi piyasalar ve tüketici algısı açısından kritik önem taşıyor.",
+  "ipucu": "Ekonomik güven endeksindeki düşüş ve AB ile yaşanan ticaret politikası gerilimleri, Türkiye'nin yeni yıl öncesi ekonomik görünümünü belirleyen kritik faktörler arasında yer alıyor.",
   "kaynaklar": []
  }
 }

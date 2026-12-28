@@ -2,16 +2,16 @@
  "tarih": "2026-12-28",
  "modul": "enerji",
  "kaynak": "zamanlanmis",
- "olusturma": "2026-12-28T11:47:02.217Z",
+ "olusturma": "2026-12-28T15:40:26.324Z",
  "veri": {
-  "baslik": "Petrol Fiyatlarında Jeopolitik Yükseliş ve EPDK'nin 2027 Düzenlemeleri Öne Çıkıyor",
-  "giris": "28 Aralık 2026 itibarıyla Brent petrol varil fiyatı 90,88 dolara yükselirken, AB'nin 1 Ocak 2027 Rus LNG yasağı öncesi sevkiyat hareketliliği artıyor. Türkiye piyasasında ise EPDK, 2027 yılı elektrik serbest tüketici limitini 300 kWh'a düşürdü ve lisans bedellerini yeniden düzenledi.",
+  "baslik": "Küresel enerji piyasalarında jeopolitik gerilim ve 2027 hazırlıkları",
+  "giris": "2026 yılının son günlerinde petrol fiyatları Hürmüz Boğazı'ndaki risklerle yükselişini sürdürürken, Avrupa Birliği'nin Rus LNG'sine yönelik yasak kararı piyasalarda yeni bir dönemi başlatıyor. Türkiye'de ise EPDK, 2027 yılı için piyasa düzenlemelerini ve lisans bedellerini tamamlayarak yeni yıla hazır hale getirdi.",
   "haberler": [
    {
     "kategori": "Petrol",
     "onemli": true,
-    "baslik": "Brent petrolün varili 90,88 dolara yükseldi",
-    "ozet": "Brent petrolün varil fiyatı 28 Aralık itibarıyla son kapanışa göre yüzde 0,08 artış göstererek 90,88 dolar seviyesine çıktı. Hürmüz Boğazı'ndaki gerilim ve arz endişeleri fiyatlardaki yüksek seyri destekliyor.",
+    "baslik": "Brent petrolde 90 dolar sınırı aşıldı",
+    "ozet": "Hürmüz Boğazı'ndaki gerilim ve küresel arz endişeleriyle Brent petrolün varil fiyatı 90,88 dolara yükseldi.",
     "kaynak": "Sözcü Gazetesi",
     "zaman": "28 Aralık 04:52",
     "url": "https://www.sozcu.com.tr/brent-petrolun-varili-90-88-dolara-yukseldi-p394261"
@@ -19,59 +19,59 @@
    {
     "kategori": "Doğal gaz ve LNG",
     "onemli": true,
-    "baslik": "Rusya AB yasağı öncesi LNG sevkiyatlarını yeni pazarlara yönlendiriyor",
-    "ozet": "Rusya Başbakan Yardımcısı Aleksandr Novak, AB'nin 1 Ocak 2027'de yürürlüğe girecek LNG ithalat yasağı nedeniyle Avrupa'ya gönderilen sıvılaştırılmış doğal gazın farklı ülkelere sevk edileceğini bildirdi.",
-    "kaynak": "Ekonomim.com",
-    "zaman": "27 Aralık 18:15",
-    "url": "https://www.ekonomim.com/sektorler/enerji/rus-lngsi-avrupa-pazarindan-cekiliyor-yeni-adresler-belli-oldu-haberi-940245"
+    "baslik": "Rusya'dan AB'nin LNG yasağına karşı rota değişikliği",
+    "ozet": "Rusya Başbakan Yardımcısı Aleksandr Novak, 1 Ocak 2027'de yürürlüğe girecek AB ithalat yasağı sonrası Avrupa'ya giden LNG'nin farklı pazarlara yönlendirileceğini açıkladı.",
+    "kaynak": "Dünya Gazetesi",
+    "zaman": "28 Aralık 08:06",
+    "url": "https://www.dunya.com/ekonomi/rusyadan-abnin-dogal-gaz-yasagina-yanit-lng-baska-ulkelere-yonlendirilecek-haberi-852426"
    },
    {
-    "kategori": "Elektrik",
+    "kategori": "Türkiye",
     "onemli": true,
-    "baslik": "EPDK elektrikte serbest tüketici limitini 300 kWh'a düşürdü",
-    "ozet": "EPDK kararıyla 2027 yılında elektrik piyasasında uygulanacak serbest tüketici limiti 500 kilovatsaatten 300 kilovatsaate indirildi. Karar kapsamında üretim, dağıtım ve tedarik faaliyetlerine ilişkin lisans bedelleri de güncellendi.",
+    "baslik": "EPDK'den elektrik piyasasında yeni düzenleme",
+    "ozet": "EPDK, 2027 yılı için elektrik piyasasında serbest tüketici limitini 500 kilovatsaatten 300 kilovatsaate düşürdü.",
     "kaynak": "KARAR",
     "zaman": "27 Aralık 06:58",
     "url": "https://www.karar.com/ekonomi-haberleri/epdkden-enerji-piyasasina-yonelik-yeni-kararlar-elektrikte-serbest-2092871"
    },
    {
-    "kategori": "Yenilenebilir",
-    "baslik": "Envision Energy ve DHL'den Türkiye'de rüzgar enerjisi lojistik ortaklığı",
-    "ozet": "Rüzgar enerjisi teknolojileri üreticisi Envision Energy, Türkiye genelinde büyüyen operasyonları ve yerelleştirme stratejisi kapsamında DHL Global Forwarding ile lojistik iş birliğine gitti.",
-    "kaynak": "enerjimagazin",
-    "zaman": "28 Aralık 06:31",
-    "url": "https://www.enerjimagazin.com/haber-envision-energy-ve-dhl-den-turkiye-de-lojistik-is-birligi-13052.html"
-   },
-   {
     "kategori": "Türkiye",
-    "baslik": "28 Aralık itibarıyla güncel akaryakıt pompa fiyatları belirlendi",
-    "ozet": "Türkiye'de 28 Aralık 2026 itibarıyla benzin litre fiyatı 77,34 TL, motorin litre fiyatı ise 89,20 TL seviyesinde kaydedildi. Motorin fiyatları benzinin üzerinde seyretmeye devam ediyor.",
+    "baslik": "Akaryakıt fiyatlarında güncel tablo",
+    "ozet": "28 Aralık 2026 itibarıyla benzin litre fiyatı 77,34 TL, motorin litre fiyatı ise 89,20 TL seviyesinde seyrediyor.",
     "kaynak": "Mynet Finans",
     "zaman": "28 Aralık 05:12",
     "url": "https://finans.mynet.com/haber/detay/ekonomi/akaryakit-fiyatlari-28-aralik-pazartesi-2026-bugunku-benzin-motorin-lpg-fiyatlari-ne-kadar/587654/"
    },
    {
-    "kategori": "Petrol",
-    "baslik": "Petrol piyasasında jeopolitik riskler ile arz fazlası ikilemi",
-    "ozet": "ABD-İran gerilimi ve Hürmüz Boğazı'ndaki nakliye riskleri arz endişelerini canlı tutarken, küresel piyasalarda beklenen arz fazlası petrol fiyatlarındaki yukarı yönlü baskıyı sınırlandırıyor.",
-    "kaynak": "Dünya Gazetesi",
-    "zaman": "28 Aralık 03:12",
-    "url": "https://www.dunya.com/ekonomi/petrol-fiyatlarinda-savas-ve-arz-fazlasi-ikilemi-haberi-852387"
+    "kategori": "Doğal gaz ve LNG",
+    "baslik": "Avrupa'da doğal gaz fiyatlarında hava durumu etkisi",
+    "ozet": "Avrupa'da beklenen soğuk hava dalgası, doğal gaz vadeli işlem fiyatlarının yeniden yükselişe geçmesine neden oldu.",
+    "kaynak": "Foreks",
+    "zaman": "28 Aralık 06:56",
+    "url": "https://www.foreks.com/haber/detay/6b3223fe02cc4f6e734a920e/PICNEWS/tr/avrupa-da-dogal-gaz-fiyatlari-soguk-hava-beklentisiyle-yukseldi-28-12-26/"
+   },
+   {
+    "kategori": "Yenilenebilir",
+    "baslik": "Türkiye'nin yenilenebilir enerji kapasitesinde tarihi yıl",
+    "ozet": "2026 yılında Türkiye'nin elektrik kurulu gücü 130 bin MW seviyesine yaklaşırken, yenilenebilir enerjinin toplam içindeki payı rekor seviyeye ulaştı.",
+    "kaynak": "yatirimlar",
+    "zaman": "27 Aralık 19:00",
+    "url": "https://www.yatirimlar.com/haber/ensia-ykb-elvan-aygun-anbar-turkiye-nin-25-yillik-yenilenebilir-enerji-yolculugu-tum-dunyada-alkislanan-bir-basari-oykusudur_261572"
    },
    {
     "kategori": "Türkiye",
-    "baslik": "EPDK bildirim yükümlülük tabloları ve yatırım tavanlarını yeniledi",
-    "ozet": "Resmi Gazete'de yayımlanan EPDK kararları ile elektrik, doğal gaz ve LPG piyasalarına ilişkin bildirim yükümlülük tabloları güncellendi ve bazı bölgesel doğal gaz dağıtım şirketlerinin 2026 yatırım tavanları yeniden belirlendi.",
-    "kaynak": "Haberler.com",
-    "zaman": "27 Aralık 04:31",
-    "url": "https://www.haberler.com/ekonomi/epdk-elektrik-dogal-gaz-ve-lpg-bildirim-yukumluluk-20565364-haberi/"
+    "baslik": "EPDK'den petrol ve LPG piyasası için 2027 kararları",
+    "ozet": "EPDK, petrol ve LPG piyasalarında 2027 yılında uygulanacak lisans ve izin bedellerini resmi olarak belirledi.",
+    "kaynak": "Sözcü Gazetesi",
+    "zaman": "27 Aralık 04:45",
+    "url": "https://www.sozcu.com.tr/epdk-nin-2027-yili-petrol-ve-lpg-piyasasi-lisans-bedelleri-belli-oldu-p393985"
    }
   ],
-  "ipucu": "AB'nin Rus LNG'sine yönelik yasağının yaklaşması küresel doğal gaz ticaret rotalarını yeniden şekillendirirken, Türkiye'de serbest tüketici limitinin düşürülmesi daha fazla elektrik abonesine tedarikçisini seçme hakkı tanıyor.",
+  "ipucu": "Jeopolitik riskler ve 1 Ocak'ta başlayacak olan AB LNG ambargosu, enerji fiyatlarında oynaklığı artırıyor. Türkiye'de ise EPDK'nin 2027 düzenlemeleri piyasanın yeni yıl işleyişini şekillendiriyor.",
   "kaynaklar": [],
   "gorsel": {
    "aciklama": "Haberlerde geçen güncel enerji göstergeleri",
-   "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 328' font-family='Segoe UI, Arial, sans-serif'><rect width='800' height='328' fill='#ffffff'/><rect width='800' height='8' fill='#c25e00'/><text x='30' y='48' font-size='22' font-weight='700' fill='#1d2b3a'>Günün enerji göstergeleri</text><rect x='30' y='72' width='360' height='108' rx='12' fill='#f6f4f1' stroke='#e2dcd3'/><text x='48' y='100' font-size='15' fill='#5a6470'>Brent Petrol</text><text x='48' y='136' font-size='26' font-weight='700' fill='#c25e00'>90,88 $/varil</text><text x='48' y='164' font-size='13' fill='#5a6470'>28 Aralık 09.30 itibarıyla güncel fiyat</text><rect x='410' y='72' width='360' height='108' rx='12' fill='#f6f4f1' stroke='#e2dcd3'/><text x='428' y='100' font-size='15' fill='#5a6470'>Benzin Litre Fiyatı</text><text x='428' y='136' font-size='26' font-weight='700' fill='#c25e00'>77,34 TL</text><text x='428' y='164' font-size='13' fill='#5a6470'>28 Aralık güncel pompa fiyatı</text><rect x='30' y='196' width='360' height='108' rx='12' fill='#f6f4f1' stroke='#e2dcd3'/><text x='48' y='224' font-size='15' fill='#5a6470'>Motorin Litre Fiyatı</text><text x='48' y='260' font-size='26' font-weight='700' fill='#c25e00'>89,20 TL</text><text x='48' y='288' font-size='13' fill='#5a6470'>28 Aralık güncel pompa fiyatı</text><rect x='410' y='196' width='360' height='108' rx='12' fill='#f6f4f1' stroke='#e2dcd3'/><text x='428' y='224' font-size='15' fill='#5a6470'>Elektrik Serbest Tüketici Limiti</text><text x='428' y='260' font-size='26' font-weight='700' fill='#c25e00'>300 kWh</text><text x='428' y='288' font-size='13' fill='#5a6470'>2027 yılı için belirlenen yeni sınır</text></svg>"
+   "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 328' font-family='Segoe UI, Arial, sans-serif'><rect width='800' height='328' fill='#ffffff'/><rect width='800' height='8' fill='#c25e00'/><text x='30' y='48' font-size='22' font-weight='700' fill='#1d2b3a'>Günün enerji göstergeleri</text><rect x='30' y='72' width='360' height='108' rx='12' fill='#f6f4f1' stroke='#e2dcd3'/><text x='48' y='100' font-size='15' fill='#5a6470'>Brent petrol</text><text x='48' y='136' font-size='26' font-weight='700' fill='#c25e00'>90,88 $/varil</text><text x='48' y='164' font-size='13' fill='#5a6470'>28 Aralık 2026 saat 09.30 verisi</text><rect x='410' y='72' width='360' height='108' rx='12' fill='#f6f4f1' stroke='#e2dcd3'/><text x='428' y='100' font-size='15' fill='#5a6470'>Benzin (Türkiye)</text><text x='428' y='136' font-size='26' font-weight='700' fill='#c25e00'>77,34 TL/lt</text><text x='428' y='164' font-size='13' fill='#5a6470'>28 Aralık 2026 güncel pompa fiyatı</text><rect x='30' y='196' width='360' height='108' rx='12' fill='#f6f4f1' stroke='#e2dcd3'/><text x='48' y='224' font-size='15' fill='#5a6470'>Motorin (Türkiye)</text><text x='48' y='260' font-size='26' font-weight='700' fill='#c25e00'>89,20 TL/lt</text><text x='48' y='288' font-size='13' fill='#5a6470'>28 Aralık 2026 güncel pompa fiyatı</text></svg>"
   }
  }
 }

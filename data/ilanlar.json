@@ -99,7 +99,7 @@
   "url": "https://www.karar.com/guncel-haberler/tcdd-77-isci-alacak-basvurular-25-aralikta-sona-erecek-2091603",
   "ozet": "57 tren teşkil işçisi ve 20 istasyon operasyon işçisi. İŞKUR e-Şube'den başvuruluyor, KPSS yok, noter kurası 14 Ocak 2027'de.",
   "sartlar": "Kaynaklara göre meslek lisesi ve ön lisans mezunları; doğum tarihi aralığı 21.12.1996 - 25.12.2008. Lisans mezununun başvurup başvuramayacağını İŞKUR ilanından kontrol et.",
-  "sonucBeklenen": "14 Ocak 2027 saat 10.00'da yapılacak kura çekiminin ardından TCDD resmi internet sitesi (tcdd.gov.tr)",
+  "sonucBeklenen": "14 Ocak 2027 saat 10.00'daki kura çekiminin ardından TCDD resmi internet sitesinde (tcdd.gov.tr)",
   "eklenme": "2026-12-24T03:40:00.000Z",
   "kaynak": "elle"
  },
@@ -250,6 +250,21 @@
   "sartlar": "",
   "sonucBeklenen": "",
   "eklenme": "2026-12-28T11:15:31.001Z",
+  "kaynak": "zamanlanmis"
+ },
+ {
+  "id": "saglik-bakanligi-36-temizlik-gorevlisi-2026-12",
+  "baslik": "36 Temizlik Görevlisi",
+  "kurum": "Sağlık Bakanlığı",
+  "alan": "isci",
+  "tur": "Kura",
+  "il": "Malatya",
+  "sonBasvuru": "2026-12-28",
+  "url": "https://www.malatyatime.com/haber/saglik-bakanligi-malatyaya-36-surekli-isci-alacak-basvurular-bugun-basladi-120550",
+  "ozet": "Sağlık Bakanlığı tarafından Malatya'ya 36 sürekli işçi alımı yapılacaktır. Başvurular 22-28 Aralık 2026 tarihleri arasında İŞKUR üzerinden alınmaktadır.",
+  "sartlar": "Lisans mezunlarının başvurabileceği belirtilmiştir, noter kurası ile belirlenecektir.",
+  "sonucBeklenen": "",
+  "eklenme": "2026-12-28T15:39:19.612Z",
   "kaynak": "zamanlanmis"
  }
 ]
