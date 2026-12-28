@@ -2,55 +2,64 @@
  "tarih": "2026-12-28",
  "modul": "malatya",
  "kaynak": "zamanlanmis",
- "olusturma": "2026-12-28T11:16:50.703Z",
+ "olusturma": "2026-12-28T11:48:03.965Z",
  "veri": {
-  "baslik": "Malatya'da Güncel Gelişmeler: Elektrik Kesintileri, Spor ve İhracat Hedefleri",
-  "giris": "28 Aralık 2026 tarihinde Malatya'da planlı altyapı çalışmalarına bağlı elektrik kesintileri yaşanırken, spor müsabakaları ve tarımsal ihracat beklentileri gündemde yer aldı.",
+  "baslik": "Malatya'da Elektrik Kesintisi ve Güvenlik Uyarıları Gündemde",
+  "giris": "Malatya'da 29 Aralık Salı günü geniş çaplı planlı elektrik kesintisi yaşanacak. Ayrıca şehir genelinde yaşanan doğal gaz kaynaklı zehirlenme vakaları vatandaşları tedbirli olmaya çağırıyor.",
   "haberler": [
    {
     "kategori": "Hava ve hizmetler",
     "onemli": true,
-    "baslik": "Salı Günü 6 İlçede Planlı Elektrik Kesintisi",
-    "ozet": "Fırat EDAŞ’ın yayımladığı programa göre Malatya’nın 6 ilçesindeki 159 mahallede salı günü elektrik kesintileri yapılacak ve kesintiler 8 saate kadar sürebilecek.",
+    "baslik": "Malatya'nın 6 ilçesinde geniş çaplı elektrik kesintisi",
+    "ozet": "Fırat EDAŞ tarafından yapılan açıklamaya göre, 29 Aralık Salı günü 6 ilçede 159 mahallede planlı elektrik kesintisi uygulanacak. Kesintilerin bazı bölgelerde 8 saate kadar sürmesi bekleniyor.",
     "kaynak": "Malatyadan",
     "zaman": "28 Aralık 03:10",
     "url": "https://www.malatyadan.com/haber/malatyada-sali-gunu-159-mahallede-elektrik-kesintisi-planlandi"
    },
    {
-    "kategori": "Hava ve hizmetler",
-    "baslik": "Malatya'da Hava Durumu",
-    "ozet": "Malatya'da havanın hafif yağmurlu olması ve sıcaklığın 3 ile 6 derece arasında seyretmesi bekleniyor.",
-    "kaynak": "Mynet",
-    "zaman": "28 Aralık 05:00",
-    "url": "https://www.mynet.com/hava-durumu/malatya-15-gunluk-hava-durumu"
+    "kategori": "Yaşam",
+    "onemli": true,
+    "baslik": "Doğal gaz kaynaklı zehirlenme vakası",
+    "ozet": "Malatya'da yaşanan doğal gaz sızıntısı nedeniyle aynı aileden 3 kişi hastaneye kaldırılarak tedavi altına alındı.",
+    "kaynak": "İlke Haber Ajansı",
+    "zaman": "28 Aralık 12:53",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOckRiWXkyZV9ZSGhwWTFhalJ0X2c4a09vMGgwb3FTS1NGd1RWVTI5eEZ0dzBtckJ3SGVDMVB4ei02VEZMTGdvb3R1eWFCb2JyaUlfY3dOb0tSamVYb3hZV1RIbVNHNzZnd2xoNUY4dUVCZDVSRERIenVsVDNIZWZHMWpsVEFRM3libzdnVUN0TXg?oc=5"
+   },
+   {
+    "kategori": "Gündem",
+    "onemli": true,
+    "baslik": "Niyazi Mısri Camii'nin yeniden inşası için protokol imzalandı",
+    "ozet": "Depremlerde yıkılan Malatya'nın sembol yapılarından Niyazi Mısri Camii'nin yeniden inşa edilmesi için resmi protokol imzalanarak süreç başlatıldı.",
+    "kaynak": "Bu Sabah Malatya",
+    "zaman": "28 Aralık 13:00",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdnlXd3E3OGlnYzd1YVl1S0MxejQtNHRULVMxalN0dEVfbHdiN2FtLWlYYWRyVG5oZTltY29qc3RyZTZNSThPMURiQ3B5QUlxX0gzVlRmdTFSR0ZpZ21SRVpOLUJxZkJOMVd2a0J6WjRWTEgwZ2l4aG1ZOEJwb3BxUEl3SWUycEtkcmFoRkR3?oc=5"
    },
    {
     "kategori": "Ekonomi ve kent",
-    "onemli": true,
-    "baslik": "Malatya Kayısısında 200 Milyon Dolarlık İhracat Hedefi",
-    "ozet": "İklimsel olumsuzluklara rağmen kuru kayısıda pazar kayıplarının onarılmaya çalışıldığı ve 200 milyon dolarlık ihracat beklentisi olduğu açıklandı.",
-    "kaynak": "İhlas Haber Ajansı on MSN",
-    "zaman": "28 Aralık 02:34",
-    "url": "https://www.msn.com/tr-tr/finans/ekonomi/malatya-kay%C4%B1s%C4%B1s%C4%B1nda-200-milyon-dolarl%C4%B1k-ihracat-beklentisi/ar-AA2ksaMf"
+    "baslik": "Malatya çarşısı için tarih verildi",
+    "ozet": "Malatya çarşısının inşasının 15 Ocak tarihinde tamamlanması hedefleniyor.",
+    "kaynak": "Bu Sabah Malatya",
+    "zaman": "28 Aralık 13:30",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPc0l6WXdjdnYwY1kwX2VvaEpPTlY5QnpUQ1V5RzVrU0dfSkUyNnNzaTdHbE1Dd3ZwUUNra2JwNTNIRUZXX21iT0duWTlQczFSNE9GczVQc3hLRTZRN1VzcGJxM0lTQUk0M0hFLUF3Rk9JbkJCRTc4WXc2RE9CRFpVMkZMXzFwNEhwT3lERmVMUHNaeWdmNXFRVC1Qcw?oc=5"
+   },
+   {
+    "kategori": "Ekonomi ve kent",
+    "baslik": "Kayısı ihracatında yeni yol haritası",
+    "ozet": "Malatya'nın önemli gelir kaynaklarından olan kayısı ihracatının geliştirilmesi için yeni bir yol haritası belirlendi.",
+    "kaynak": "Bu Sabah Malatya",
+    "zaman": "28 Aralık 10:55",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSW16M2t2ZkZXcWFYN2ptSzNqel9oNkp4elh3XzMwOHNPN2VRUnJ3Q2dpYWNuZG1pRXpaeVlnX1BQckt2N0pIN1daSlE4ZGUyT1BFc09aQ3c4WXozeEdmZW5TRHZqdzhYcHJXWjZ3WFljSU5sYU5UMk9ONWZWbzV6ZlViRmhXVVpnVF9J?oc=5"
    },
    {
     "kategori": "Yaşam",
-    "baslik": "Ampute Futbol Takımından Galibiyet",
-    "ozet": "Malatya Büyükşehir Belediyesi Ampute Futbol Takımı, Konya karşısında ilk yarıyı geride kapattığı maçı ikinci bulduğu gollerle çevirerek kazandı.",
-    "kaynak": "Busabah Malatya",
-    "zaman": "27 Aralık 11:44",
-    "url": "https://www.busabahmalatya.com/malatya-buyuksehir-belediyesi-konya-karsisinda-bir-dakikada-maci-cevirdi-2-1"
-   },
-   {
-    "kategori": "Yaşam",
-    "baslik": "Süper Amatör Lig'de 6'ncı Hafta Tamamlandı",
-    "ozet": "Malatya Seyfullah Özdemir Süper Amatör Ligi’nde 6. hafta karşılaşmaları farklı skorlarla sona erdi.",
-    "kaynak": "İhlas Haber Ajansı on MSN",
-    "zaman": "28 Aralık 02:21",
-    "url": "https://www.msn.com/tr-tr/spor/other/malatya-s%C3%BCper-amat%C3%B6r-lig-de-6-nc%C4%B1-hafta-tamamland%C4%B1/ar-AA2krVo3"
+    "baslik": "Eczacı Odası'ndan bitkisel ürün uyarısı",
+    "ozet": "Malatya Eczacı Odası, internet üzerinden satılan ve eczane denetiminde olmayan bitkisel takviyelerin sağlık açısından ciddi riskler taşıdığı konusunda vatandaşları uyardı.",
+    "kaynak": "Malatya Sonsöz Haber",
+    "zaman": "28 Aralık 10:05",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZFZrMGNRVTVVclZCSDRyeEhqZVJMOW9mT0RLVC1zSFI5djV5Xzh3WFh2NUNOZGJkVXBNLWpQeUw0bmJrVExULV96bkNnb0NJYWNVajdmTWdDZzRPR2RqS29iaF9rZnd3a1BVQWo3dGZOeDA2YnFDYW1wZDVNSHFOV3pmcXhjYkI0NG9vdG9FaEVXc0ZYYUNaMNIBngFBVV95cUxOT2tQNDhSaVJ3TmJuY2ltYlk5V1pSeThpRGFTeDgzQ3BtTnU3eUotSWNydXlpVEYyQS1NVUJpeUlfWTNoQWFlQXVEYWtITGhjZjFwWmJuQkdWTzVSZ1U3al85ODd1S2FTR3U3WnQyR2dtZnhJYW5tTkk0OFN4eVh5QkxNcURaVmdYWm1fTWFpMVEwanU2S1pINWdfRGtmdw?oc=5"
    }
   ],
-  "ipucu": "Bu gelişmeler, şehirdeki altyapı planlamaları, ekonomik hedefler ve günlük yaşamı etkileyen hizmetler hakkında vatandaşları bilgilendirmektedir.",
+  "ipucu": "Elektrik kesintileri günlük yaşamı ve ticari faaliyetleri etkileyeceği için planlı hareket edilmesi önem arz etmektedir. Kış aylarında artan doğal gaz kullanımı nedeniyle güvenlik önlemlerine dikkat edilmelidir.",
   "kaynaklar": []
  }
 }

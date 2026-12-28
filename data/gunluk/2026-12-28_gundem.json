@@ -2,63 +2,88 @@
  "tarih": "2026-12-28",
  "modul": "gundem",
  "kaynak": "zamanlanmis",
- "olusturma": "2026-12-28T11:15:52.715Z",
+ "olusturma": "2026-12-28T11:44:59.387Z",
  "veri": {
-  "baslik": "28 Aralık 2026 Gündem Bülteni: Türkiye ve Dünyadan Öne Çıkan Gelişmeler",
-  "giris": "Bugün ekonomik göstergelerdeki gerilemeler, uluslararası gelişmeler ve spor dünyasındaki son kararlar gündemin ön sıralarında yer alıyor. Türkiye ve dünyadan derlenen tarafsız haberler okuyuculara aktarılıyor.",
+  "baslik": "28 Aralık 2026 Gündemi: Dünyada Sıcak Gelişmeler ve Ekonomi Verileri Öne Çıkıyor",
+  "giris": "28 Aralık 2026 tarihinde küresel siyasette ve askeri alanda hareketli saatler yaşanırken, yurt içinde ekonomik göstergeler ve kamu idaresi kararları öne çıktı. ABD'nin Küba'ya yönelik açıklamaları ve Beyrut'taki patlamalar dış gündemin ilk sıralarında yer aldı.",
   "haberler": [
+   {
+    "kategori": "Dünya",
+    "onemli": true,
+    "baslik": "ABD Başkanı Trump'tan Küba Açıklaması",
+    "ozet": "ABD Başkanı Donald Trump, Küba'ya yönelik bir saldırı düzenlediklerini kamuoyuna duyurdu.",
+    "kaynak": "Anadolu Ajansı",
+    "zaman": "28 Aralık 14:03",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMlJNcHlPVUpHMzFWcUFOSFlnekZqTkFIeERJV2djbnl4aThuWVZjeHZSdnNyYXlUTy1tUWRoZE5BdnRPMU8xSmJ5RWY5dXE5eGQ3ZFV4Um96NG9uTnYtdFU5S21XTUdfSEU5ZmROaVVVblN3Q3ZMOWJHOGFOS3RsVEtSaGx1WWxlNGNTcXZ4M01YbmFRdjBZMklTNnk?oc=5"
+   },
+   {
+    "kategori": "Dünya",
+    "onemli": true,
+    "baslik": "Beyrut'ta Şiddetli Patlamalar",
+    "ozet": "Lübnan'ın başkenti Beyrut'ta kent genelinde art arda patlamalar meydana geldi.",
+    "kaynak": "Hürriyet",
+    "zaman": "28 Aralık 10:09",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBqS2xZbWM1cjlta04zWVY1YUg4dmVfak5PZHFYeEcteVVhaUE5djRpTU05TUVhcVR5emhQeUVaWXFCcE9vb2pfREs1X0piZkktdGVYUHFQci1lQVg5THVVeXQzcFhoa3FUNUYzdFFaQUlCeFl2UEJ6aDBkWQ?oc=5"
+   },
    {
     "kategori": "Ekonomi",
     "onemli": true,
-    "baslik": "Ekonomik güven endeksi aralık ayında geriledi",
-    "ozet": "TÜİK verilerine göre ekonomik güven endeksi aralık ayında yüzde 2,6 düşerek 95,9 seviyesine geriledi ve son 2,5 yılın en düşük düzeyini gördü.",
+    "baslik": "Ekonomik Güven Endeksi Düşüşünü Sürdürdü",
+    "ozet": "TÜİK verilerine göre ekonomik güven endeksi aralık ayında yüzde 2,6 gerileyerek 95,9 seviyesine düştü.",
     "kaynak": "Ekonomim.com",
     "zaman": "28 Aralık 05:08",
     "url": "https://www.ekonomim.com/ekonomi/tuik-acikladi-ekonomik-guven-endeksi-yilin-son-ayinda-da-geriledi-haberi-940182"
    },
    {
-    "kategori": "Dünya",
-    "onemli": true,
-    "baslik": "ABD ve Küba arasında gerilim",
-    "ozet": "Havana'da patlama sesleri duyulurken, ABD'nin Küba'ya yönelik hamlesi sonrasında Küba tarafından tepki gösterildi.",
-    "kaynak": "Hürriyet",
-    "zaman": "28 Aralık 13:26",
-    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTzNoWW1TRXB0RjN5WElpRlJyU0dxcmc1aHRUUzZrYUlrb0phX1ZMdFdwSjZxWEF5NHo2dzBnWHU2LTBmSGRYNFJ2NGNwejRaQXBJNWdBZEJfaGxKelJyT2RwV1VvalEwTGVrbWUwVmFiZmpnVzJDTUxvMUJZV2VYM3BRVmRROUlvVHRqYi1Jbw?oc=5"
-   },
-   {
     "kategori": "Türkiye",
-    "baslik": "Ticaret Bakanlığı'ndan AVM'lere cuma namazı genelgesi",
-    "ozet": "Ticaret Bakanlığı, alışveriş merkezleri için cuma namazı düzenlemelerini içeren bir genelge yayımladı.",
+    "baslik": "Ticaret Bakanlığı'ndan AVM'lere Cuma Namazı Genelgesi",
+    "ozet": "Ticaret Bakanlığı tarafından alışveriş merkezlerine yönelik olarak cuma namazına ilişkin yeni bir genelge yayımlandı.",
     "kaynak": "BirGün Gazetesi",
     "zaman": "28 Aralık 09:26",
     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQU1pPTEZzbXdCMTNrVkNnTWpqbzM0Nl9pQXd6Y3NhaFk1Y08wYXNGMkZuUkVraXV6RGhOTWIyd1E0UWtLN3dNdHNkNF8zY1JrTDhWWm1qbzFzdXlsNjdUM3Ayd3lvN2xzdlpHZUFKU3k1T25TRlc5a1NaQmJKTDh6T1VVMDFFVTZjZ0tBdDgzTFM5MXc?oc=5"
    },
    {
-    "kategori": "Ekonomi",
-    "baslik": "IBAN üzerinden yapılan para transferi ücretlerinde artış",
-    "ozet": "IBAN'a para gönderme işlemlerinin ücret tarifesinde zam yapıldığı ve yeni ücretlerin belirlendiği bildirildi.",
-    "kaynak": "Sözcü Gazetesi",
-    "zaman": "28 Aralık 07:32",
-    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQY3pXR2tlS2VsN2doVV9ST2NzVWU1c2QyaEZoQS0ycjBZOVhjMHE3Vk05eVgzc3pJUnV2eTBLZHlKaGlmcHR5LWpoWEJ0S09kWjJhOWZZQXJlamdPS1g4Q3pWVGZLTmJaTVpXQ2J6aFBTVXZsamswOG11MTdHcG5kUEZBNGpJY0ctX0NvUlBwWGM2NGtD?oc=5"
-   },
-   {
-    "kategori": "Spor",
-    "baslik": "Fenerbahçe'nin EuroLeague'deki rakibi Panathinaikos oldu",
-    "ozet": "Avrupa kupası mücadeleleri kapsamında Fenerbahçe'nin EuroLeague'deki sıradaki rakibinin Panathinaikos olduğu açıklandı.",
-    "kaynak": "Milliyet",
-    "zaman": "28 Aralık 09:37",
-    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPN2J4R2VYdk5hclZ0NDVVWFY4ZWY1dXQ2T1JoNnFyZWFfNkdOeEJ1dVVrZ1pSTGVBX25ldG5jbVFaMmV5S2tGNVVLQUtwWVc4Q2RPWFR3NHJkRUVqNjlaejVGb2JLMXNuTXhKV3NkemFNdS1JTG9rSkdMeDVIRFY5T2pyWnR0SE0waVdMamJrNUJCdjBG?oc=5"
+    "kategori": "Türkiye",
+    "baslik": "'Arek Cevizi' Soruşturmasında 5 Tutuklama",
+    "ozet": "Akın Gürlek, 3 ayrı ilde yürütülen 'arek cevizi' soruşturmasında 5 şüphelinin tutuklandığını bildirdi.",
+    "kaynak": "Cumhuriyet",
+    "zaman": "28 Aralık 11:44",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOSHVPVmZJT0NnSnYwWkRHRnAzZzRuYXQ5LVhQckVlLUV6M0puQ3plM015b29WLXQ3WUpoYktYYVR4UTUwYVk4cEFKU2V3RVlyenN0Y2ROZUFDSnFLUEMxMXVLNDFSYkxLXy0wUGtXcXV3V3hSay1Gc1hXUF9RcE44R3o4dnZSUlZDdVlibW1NQXAzelZ6SEt4UHNYUDJhVDc1YUhoeW1jdF94aFZQVmt4WDA2X0t2amU2TWc?oc=5"
    },
    {
     "kategori": "Dünya",
-    "baslik": "Sırbistan'da cumhurbaşkanlığı seçimini öğrenci aday kazandı",
-    "ozet": "Sırbistan'da gerçekleştirilen seçimlerde öğrenci hareketinin adayı ülkenin yeni cumhurbaşkanı olarak seçildi.",
-    "kaynak": "Diken",
-    "zaman": "28 Aralık 01:09",
-    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbTBWbjdlV2R1OVFuLXVLM3N6Qm9YLWhFd3lIQ0ZDM2F1QnNVQ1lLT0JuRkpQZThOeXJneUhrdXFkU1lWSjNRb1kxOVhldXJQYmF5czFuak9pUVVOWTBYZEZyUHlTWHN5c0RBeWp5b29ISXF2eDBBRzJYVEFVWWxLaDRIWnUwdnZ5dVEwRXBn?oc=5"
+    "baslik": "Brezilya'da İlk Kez 5. Seviye Isı Alarmı",
+    "ozet": "Brezilya'da etkili olan aşırı sıcaklar nedeniyle 5. seviye ısı alarmı tarihinde ilk kez devreye sokuldu.",
+    "kaynak": "Habertürk",
+    "zaman": "28 Aralık 08:53",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbEFrYndGbEJUVEx1QVVhMGFycnQ5Rlp3YWd6VkJ6eWI5QnRzLW8wSThJSk5aVEI0d3hmeXB0REwzc09jcmhDX1ctT0RIdzQ4N3pyS3lxWGtlUl9BNk9SSHBEc0I1eFFzeWQ4ZllhTTU5RFh3dDM2OV9PNGZybWF3dFZlNjBVTGx6ODZyVTZfR3A2TDlLVU41UUxuRUw4R3VP?oc=5"
+   },
+   {
+    "kategori": "Ekonomi",
+    "baslik": "SPK Tasfiye Edilen Fon Ödemelerini Açıkladı",
+    "ozet": "Sermaye Piyasası Kurulu, tasfiye sürecine giren yatırım fonlarında hak sahiplerine 199,5 milyar TL ödeme yapıldığını duyurdu.",
+    "kaynak": "Bloomberght",
+    "zaman": "28 Aralık 10:46",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOOEtTYmhHbUdMeDUybGVFSjZnSjRMR1FGZTRYak5nWi12ZEhzRERrbUNBRXR4U0JpOW8wMkVINDctZEJvVWx0VlZ0NjNjT0cySzFVRnJ3bWRtdXhJbDE3aWNaY3Vpdkt4U1pQMi1ac28wOGpaS1F4ZFNRM3BNajA1NndINkJja2hYYm03bldUWXRibEd5YTVJbE1rVF9ac3JnQ0hOYzBR?oc=5"
+   },
+   {
+    "kategori": "Bilim ve teknoloji",
+    "baslik": "Trump Çip İhracatı Kısıtlamasını İmzalamıyor",
+    "ozet": "ABD Başkanı Trump'ın çip ihracatına kısıtlama getirmeyi öngören yasa tasarısını imzalamayacağı belirtildi.",
+    "kaynak": "Bloomberght",
+    "zaman": "28 Aralık 06:32",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMFRmWE9FZmgyTXVDZXV2QjhkRUtEMVhOcXo2b2JXajMzRERpMm0xTjJwOGM0SU9qeGJiTGpMa2ZtZXV1U0hkbmsxQWxvT3R3Q1h3UExsQ29LeE1jZW5WbUFWNjh1bEdmRUROVWNsai1lQjBpRFNKdUYxdFpmTVhwMWRGN3NNYXk3UmhkYl8tY0d0b1Na?oc=5"
+   },
+   {
+    "kategori": "Spor",
+    "baslik": "EuroLeague'de Fenerbahçe'nin Rakibi Panathinaikos",
+    "ozet": "THY EuroLeague organizasyonunda Fenerbahçe'nin yeni rakibi Panathinaikos oldu.",
+    "kaynak": "Milliyet",
+    "zaman": "28 Aralık 09:37",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPN2J4R2VYdk5hclZ0NDVVWFY4ZWY1dXQ2T1JoNnFyZWFfNkdOeEJ1dVVrZ1pSTGVBX25ldG5jbVFaMmV5S2tGNVVLQUtwWVc4Q2RPWFR3NHJkRUVqNjlaejVGb2JLMXNuTXhKV3NkemFNdS1JTG9rSkdMeDVIRFY5T2pyWnR0SE0waVdMamJrNUJCdjBG?oc=5"
    }
   ],
-  "ipucu": "Ekonomideki daralma sinyalleri ve uluslararası alandaki hareketlilik, hem yurtiçi piyasaları hem de dış politikayı doğrudan etkileyen ana unsurlar arasında yer alıyor.",
+  "ipucu": "Küresel ölçekte askeri hamleler ve jeopolitik gerilimler tırmanırken yurt içinde ekonomik güven endeksinin gerilemesi piyasalar ve tüketici algısı açısından kritik önem taşıyor.",
   "kaynaklar": []
  }
 }

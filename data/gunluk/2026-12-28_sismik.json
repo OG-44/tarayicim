@@ -2,19 +2,28 @@
  "tarih": "2026-12-28",
  "modul": "sismik",
  "kaynak": "zamanlanmis",
- "olusturma": "2026-12-28T11:16:32.322Z",
+ "olusturma": "2026-12-28T11:47:35.469Z",
  "veri": {
-  "baslik": "28 Aralık 2026 Sismik Bülteni: Batı Afrika'da OBN Sözleşmesi ve Ege ile Van'daki Deprem Hareketliliği",
-  "giris": "Bugün deniz sismiği sektöründe Batı Afrika açıklarında yeni bir OBN sözleşmesi imzalanırken, yurtiçinde Muğla Datça ve Van Muradiye merkezli depremler sismik hareketliliğin odak noktasını oluşturdu. AFAD ve Kandilli Rasathanesi verilerine göre bölgedeki sarsıntılar yakından takip ediliyor.",
+  "baslik": "28 Aralık 2026 Deniz Sismiği ve Deprem Gündemi",
+  "giris": "Bugün deniz sismiği sektöründe Batı Afrika'da yeni OBN sözleşmeleri imzalanırken, Bangladeş açık deniz veri fiyatlarında büyük indirime gitti. Yurt içinde ise Muğla Datça ve Van Muradiye merkezli sarsıntılar sismik hareketliliğin odak noktası oldu.",
   "haberler": [
    {
     "kategori": "Deniz sismiği",
     "onemli": true,
-    "baslik": "TGS'den Batı Afrika'da OBN Sözleşmesi",
-    "ozet": "TGS ASA, Batı Afrika açıklarında derin sularda gerçekleştirilecek bir Obon Tabanı Düğümü (OBN) veri toplama sözleşmesi kazandığını duyurdu. Sismik veri ve teknoloji şirketi, bu sörvey ile bölgedeki arama ve geliştirme faaliyetlerine katkı sağlayacak.",
+    "baslik": "TGS'ye Batı Afrika'da OBN Sözleşmesi",
+    "ozet": "TGS ASA, Batı Afrika'da derin sularda gerçekleştirilecek bir OBN (Okan Tabanı Düğümü) veri toplama sözleşmesi kazandığını duyurdu.",
     "kaynak": "RTTNews",
     "zaman": "28 Aralık 01:58",
     "url": "https://www.rttnews.com/3725570/tgs-bags-ocean-bottom-node-acquisition-contract-in-west-africa.aspx"
+   },
+   {
+    "kategori": "Deniz sismiği",
+    "onemli": true,
+    "baslik": "Bangladeş Açık Deniz Veri Fiyatlarını Düşürdü",
+    "ozet": "Petrobangla, yabancı şirketleri arama faaliyetlerine çekmek için deniz tabanı sörvey verilerinin fiyatını yüzde 98'den fazla ucuzlattı.",
+    "kaynak": "bdnews24.com",
+    "zaman": "27 Aralık 18:14",
+    "url": "https://bdnews24.com/bangladesh/xq6h38nps9"
    },
    {
     "kategori": "Depremler",
@@ -81,7 +90,7 @@
     "url": "https://deprem.afad.gov.tr/last-earthquakes"
    }
   ],
-  "ipucu": "Deniz sismiği alanındaki OBN tabanlı arama sözleşmeleri derin su rezervlerinin tespiti için kritik önem taşırken, Ege ve Van'daki deprem aktivitesi bölgesel sismik izlemenin kesintisiz yapılmasının gerekliliğini göstermektedir.",
+  "ipucu": "Batı Afrika'daki yeni OBN projeleri deniz sismiği pazarındaki hareketliliği gösterirken, bölgesel depremler sismik izleme ağlarının önemini bir kez daha ortaya koyuyor.",
   "kaynaklar": [],
   "gorsel": {
    "aciklama": "Son 3 günde dünyada M6 ve üzeri, Türkiye çevresinde M4 ve üzeri depremler (USGS, AFAD)",
