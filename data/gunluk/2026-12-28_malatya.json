@@ -2,80 +2,55 @@
  "tarih": "2026-12-28",
  "modul": "malatya",
  "kaynak": "zamanlanmis",
- "olusturma": "2026-12-28T08:11:38.374Z",
+ "olusturma": "2026-12-28T11:16:50.703Z",
  "veri": {
-  "baslik": "Malatya'da Kent Hizmetleri, Hava Uyarısı ve Ekonomi Gündemi",
-  "giris": "Malatya genelinde elektrik kesintisi planlamaları ve Meteoroloji'nin kuvvetli yağış uyarısı gündemdeki yerini koruyor. Tarım alanında kayısı ihracatı beklentileri öne çıkarken yerel spor organizasyonları da tamamlandı.",
+  "baslik": "Malatya'da Güncel Gelişmeler: Elektrik Kesintileri, Spor ve İhracat Hedefleri",
+  "giris": "28 Aralık 2026 tarihinde Malatya'da planlı altyapı çalışmalarına bağlı elektrik kesintileri yaşanırken, spor müsabakaları ve tarımsal ihracat beklentileri gündemde yer aldı.",
   "haberler": [
-   {
-    "kategori": "Yaşam",
-    "baslik": "Yeşilyurt'ta Karbonmonoksit Zehirlenmesi",
-    "ozet": "Malatya'nın Yeşilyurt ilçesinde sobadan sızan karbonmonoksit gazından zehirlenen bir kişi yaşamını yitirdi, bir kişi ise hastanede tedavi altına alındı.",
-    "kaynak": "nefes",
-    "zaman": "27 Aralık 15:42",
-    "url": "https://www.nefes.com.tr/malatyada-soba-faciasi-kocasi-oldu-esi-yogun-bakima-alindi-174078"
-   },
-   {
-    "kategori": "Yaşam",
-    "baslik": "Yılın En İyi Kadın Voleybolcusu Seçilen Sporcuya Tebrik Mesajı",
-    "ozet": "Malatya Büyükşehir Belediyesi yönetimi, uluslararası alanda yılın en iyi kadın voleybolcusu seçilen milli sporcu için tebrik mesajı yayımladı.",
-    "kaynak": "Busabah Malatya",
-    "zaman": "27 Aralık 11:33",
-    "url": "https://www.busabahmalatya.com/malatya-buyuksehir-belediye-baskani-sam-er-yolun-acik-olsun-melissa"
-   },
    {
     "kategori": "Hava ve hizmetler",
     "onemli": true,
-    "baslik": "Malatya'da 159 Mahallede 8 Saate Varan Elektrik Kesintisi Planlandı",
-    "ozet": "Fırat EDAŞ tarafından yayımlanan çalışma programına göre 29 Aralık Salı günü kentin 6 ilçesinde 8 saate varan planlı elektrik kesintileri yaşanacak.",
+    "baslik": "Salı Günü 6 İlçede Planlı Elektrik Kesintisi",
+    "ozet": "Fırat EDAŞ’ın yayımladığı programa göre Malatya’nın 6 ilçesindeki 159 mahallede salı günü elektrik kesintileri yapılacak ve kesintiler 8 saate kadar sürebilecek.",
     "kaynak": "Malatyadan",
     "zaman": "28 Aralık 03:10",
     "url": "https://www.malatyadan.com/haber/malatyada-sali-gunu-159-mahallede-elektrik-kesintisi-planlandi"
    },
    {
-    "kategori": "Yaşam",
-    "baslik": "Süper Amatör Lig'de 6. Hafta Mücadeleleri Tamamlandı",
-    "ozet": "Malatya Süper Amatör Ligi'nde 6. hafta karşılaşmaları tamamlanırken haftanın dikkat çeken maçında Ataköyspor 7 gollü galibiyet elde etti.",
-    "kaynak": "İhlas Haber Ajansı on MSN",
-    "zaman": "28 Aralık 02:21",
-    "url": "https://www.msn.com/tr-tr/spor/other/malatya-s%C3%BCper-amat%C3%B6r-lig-de-6-nc%C4%B1-hafta-tamamland%C4%B1/ar-AA2krVo3"
-   },
-   {
-    "kategori": "Yaşam",
-    "baslik": "Malatya Ampute Futbol Takımı Sahadan Galibiyetle Ayrıldı",
-    "ozet": "Malatya Büyükşehir Belediyesi Ampute Futbol Takımı, Konya temsilcisi karşısında ilk yarısını geride kapattığı maçı ikinci yarıda bulduğu gollerle 2-1 kazandı.",
-    "kaynak": "Busabah Malatya",
-    "zaman": "27 Aralık 11:44",
-    "url": "https://www.busabahmalatya.com/malatya-buyuksehir-belediyesi-konya-karsisinda-bir-dakikada-maci-cevirdi-2-1"
-   },
-   {
     "kategori": "Hava ve hizmetler",
-    "baslik": "Pazartesi Günü 6 İlçede Bakım Sebebiyle Elektrik Kesintisi",
-    "ozet": "Malatya'da yatırım, bakım ve altyapı çalışmaları gerekçesiyle 28 Aralık Pazartesi günü 6 ilçede saatlerce sürecek planlı elektrik kesintisi uygulanacağı duyuruldu.",
-    "kaynak": "Busabah Malatya",
-    "zaman": "27 Aralık 11:44",
-    "url": "https://www.busabahmalatya.com/malatyada-genis-capli-elektrik-kesintisi-6-ilcede-saatlerce-elektrik-olmayacak"
+    "baslik": "Malatya'da Hava Durumu",
+    "ozet": "Malatya'da havanın hafif yağmurlu olması ve sıcaklığın 3 ile 6 derece arasında seyretmesi bekleniyor.",
+    "kaynak": "Mynet",
+    "zaman": "28 Aralık 05:00",
+    "url": "https://www.mynet.com/hava-durumu/malatya-15-gunluk-hava-durumu"
    },
    {
     "kategori": "Ekonomi ve kent",
     "onemli": true,
-    "baslik": "Kuru Kayısı İhracatında 200 Milyon Dolarlık Beklenti",
-    "ozet": "Malatya Ticaret Borsası, iklimsel olumsuzluklar ve zirai dona rağmen pazar kayıplarının telafi edilmeye çalışıldığını ve 200 milyon dolarlık ihracat hedeflendiğini bildirdi.",
+    "baslik": "Malatya Kayısısında 200 Milyon Dolarlık İhracat Hedefi",
+    "ozet": "İklimsel olumsuzluklara rağmen kuru kayısıda pazar kayıplarının onarılmaya çalışıldığı ve 200 milyon dolarlık ihracat beklentisi olduğu açıklandı.",
     "kaynak": "İhlas Haber Ajansı on MSN",
     "zaman": "28 Aralık 02:34",
     "url": "https://www.msn.com/tr-tr/finans/ekonomi/malatya-kay%C4%B1s%C4%B1s%C4%B1nda-200-milyon-dolarl%C4%B1k-ihracat-beklentisi/ar-AA2ksaMf"
    },
    {
-    "kategori": "Hava ve hizmetler",
-    "onemli": true,
-    "baslik": "Meteoroloji'den Bölge İçin Sarı Kodlu Yağış Uyarısı",
-    "ozet": "Meteoroloji Genel Müdürlüğü tarafından yayımlanan raporda, Malatya'nın da dahil olduğu 7 il için kuvvetli sağanak ve kar yağışı beklenmesi nedeniyle sarı kodlu uyarı verildi.",
-    "kaynak": "Güven Gazetesi",
-    "zaman": "27 Aralık 19:55",
-    "url": "https://guvengazetesi.com.tr/meteorolojiden-bircok-il-icin-sari-kodlu-uyari-kuvvetli-saganak-ve-kar-alami-verildi/1003178/"
+    "kategori": "Yaşam",
+    "baslik": "Ampute Futbol Takımından Galibiyet",
+    "ozet": "Malatya Büyükşehir Belediyesi Ampute Futbol Takımı, Konya karşısında ilk yarıyı geride kapattığı maçı ikinci bulduğu gollerle çevirerek kazandı.",
+    "kaynak": "Busabah Malatya",
+    "zaman": "27 Aralık 11:44",
+    "url": "https://www.busabahmalatya.com/malatya-buyuksehir-belediyesi-konya-karsisinda-bir-dakikada-maci-cevirdi-2-1"
+   },
+   {
+    "kategori": "Yaşam",
+    "baslik": "Süper Amatör Lig'de 6'ncı Hafta Tamamlandı",
+    "ozet": "Malatya Seyfullah Özdemir Süper Amatör Ligi’nde 6. hafta karşılaşmaları farklı skorlarla sona erdi.",
+    "kaynak": "İhlas Haber Ajansı on MSN",
+    "zaman": "28 Aralık 02:21",
+    "url": "https://www.msn.com/tr-tr/spor/other/malatya-s%C3%BCper-amat%C3%B6r-lig-de-6-nc%C4%B1-hafta-tamamland%C4%B1/ar-AA2krVo3"
    }
   ],
-  "ipucu": "Kentteki altyapı ve elektrik kesintisi duyuruları ile olumsuz hava koşulları uyarısı vatandaşların günlük planlamalarını doğrudan etkilemektedir.",
+  "ipucu": "Bu gelişmeler, şehirdeki altyapı planlamaları, ekonomik hedefler ve günlük yaşamı etkileyen hizmetler hakkında vatandaşları bilgilendirmektedir.",
   "kaynaklar": []
  }
 }

@@ -25,7 +25,8 @@
   "ozet": "Tercihler ÖSYM AİS üzerinden 17-24 Aralık 2026 arasında alınıyor, süre uzatılmıyor.",
   "sartlar": "Mühendis kadrolarında yalnızca elektrik ve elektrik-elektronik mühendisliği yazıyor, enerji sistemleri açıkça geçmiyor. Kılavuzdaki nitelik kodlarını kontrol et. Kaynakta 4 Ocak 2027 tarihine de atıf var, tarihi ÖSYM'den doğrula.",
   "eklenme": "2026-12-23T23:15:00.000Z",
-  "kaynak": "ilk-kurulum"
+  "kaynak": "ilk-kurulum",
+  "sonucBeklenen": "Sonuçlar ÖSYM Sonuç Açıklama Sistemi (sonuc.osym.gov.tr) ve TEİAŞ resmî web sitesi üzerinden takip edilebilir."
  },
  {
   "id": "tob128",
@@ -234,6 +235,21 @@
   "sartlar": "İlgili alanda akademik diplomaya sahip olmak, güncel offshore sağlık/hayatta kalma/güvenlik sertifikaları, en az 2 yıl online survey tecrübesi ve Eiva Navisuite yazılımı bilgisi.",
   "sonucBeklenen": "",
   "eklenme": "2026-12-27T11:25:26.447Z",
+  "kaynak": "zamanlanmis"
+ },
+ {
+  "id": "turkseker-turkseker-259-surekli-isci-2026-12",
+  "baslik": "Türkşeker 259 Sürekli İşçi Alımı",
+  "kurum": "Türkşeker",
+  "alan": "isci",
+  "tur": "İşçi",
+  "il": "",
+  "sonBasvuru": "2027-01-04",
+  "url": "https://www.ekonomim.com/gundem/turkseker-259-surekli-isci-alimi-basladi-turkseker-iskur-basvuru-sartlari-kontenjan-dagilimi-aciklandi-s1-haberi-940219",
+  "ozet": "Türkşeker, 14 ildeki şeker ve makine fabrikalarında istihdam edilmek üzere İŞKUR vasıtasıyla 259 sürekli işçi alacaktır. Başvurular 4 Ocak 2027 tarihine kadar devam edecektir.",
+  "sartlar": "",
+  "sonucBeklenen": "",
+  "eklenme": "2026-12-28T11:15:31.001Z",
   "kaynak": "zamanlanmis"
  }
 ]

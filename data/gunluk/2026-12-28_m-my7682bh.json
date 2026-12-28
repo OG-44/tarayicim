@@ -1,0 +1,103 @@
+{
+ "tarih": "2026-12-28",
+ "modul": "m-my7682bh",
+ "kaynak": "zamanlanmis",
+ "olusturma": "2026-12-28T11:17:43.562Z",
+ "veri": {
+  "baslik": "Türkiye'nin Coğrafi Konumu: Matematiksel ve Özel Konum",
+  "giris": "KPSS coğrafya serüvenimize Türkiye'nin konumunu belirleyen temel faktörlerle başlıyoruz. Sınavda soru kaçırmamak için mutlak ve göreceli konumun ayırt edici özelliklerini kavramak hayati önem taşır.",
+  "gorsel": {
+   "aciklama": "Konum Analiz Akışı",
+   "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 444' font-family='Segoe UI, Arial, sans-serif'><rect width='800' height='444' fill='#ffffff'/><rect width='800' height='8' fill='#1d2b3a'/><text x='40' y='50' font-size='22' font-weight='700' fill='#1d2b3a'>Konum Analiz Akışı</text><rect x='100' y='78' width='640' height='46' rx='12' fill='#f3f6f8' stroke='#1d2b3a' stroke-width='2'/><circle cx='62' cy='101' r='19' fill='#1d2b3a'/><text x='62' y='107' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>1</text><text x='120' y='107' font-size='16' fill='#1d2b3a'>Paralel ve meridyen değerlerini belirle</text><line x1='420' y1='126' x2='420' y2='142' stroke='#1d2b3a' stroke-width='3'/><polygon points='412,140 428,140 420,150' fill='#1d2b3a'/><rect x='100' y='152' width='640' height='46' rx='12' fill='#ffffff' stroke='#1d2b3a' stroke-width='2'/><circle cx='62' cy='175' r='19' fill='#1d2b3a'/><text x='62' y='181' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>2</text><text x='120' y='181' font-size='16' fill='#1d2b3a'>Matematiksel sonuçları (iklim, saat) listele</text><line x1='420' y1='200' x2='420' y2='216' stroke='#1d2b3a' stroke-width='3'/><polygon points='412,214 428,214 420,224' fill='#1d2b3a'/><rect x='100' y='226' width='640' height='46' rx='12' fill='#f3f6f8' stroke='#1d2b3a' stroke-width='2'/><circle cx='62' cy='249' r='19' fill='#1d2b3a'/><text x='62' y='255' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>3</text><text x='120' y='255' font-size='16' fill='#1d2b3a'>Yer şekilleri ve jeopolitiği incele</text><line x1='420' y1='274' x2='420' y2='290' stroke='#1d2b3a' stroke-width='3'/><polygon points='412,288 428,288 420,298' fill='#1d2b3a'/><rect x='100' y='300' width='640' height='46' rx='12' fill='#ffffff' stroke='#1d2b3a' stroke-width='2'/><circle cx='62' cy='323' r='19' fill='#1d2b3a'/><text x='62' y='329' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>4</text><text x='120' y='329' font-size='16' fill='#1d2b3a'>Özel konumun etkilerini analiz et</text><line x1='420' y1='348' x2='420' y2='364' stroke='#1d2b3a' stroke-width='3'/><polygon points='412,362 428,362 420,372' fill='#1d2b3a'/><rect x='100' y='374' width='640' height='46' rx='12' fill='#f3f6f8' stroke='#1d2b3a' stroke-width='2'/><circle cx='62' cy='397' r='19' fill='#1d2b3a'/><text x='62' y='403' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>5</text><text x='120' y='403' font-size='16' fill='#1d2b3a'>İki konum türünü karşılaştır</text></svg>"
+  },
+  "bolumler": [
+   {
+    "baslik": "Matematiksel (Mutlak) Konum",
+    "maddeler": [
+     "Türkiye 36°-42° Kuzey paralelleri, 26°-45° Doğu meridyenleri arasındadır.",
+     "Kuzey Yarımküre'de ve Orta Kuşak'ta yer aldığı için dört mevsim belirgin yaşanır.",
+     "Cephe yağışları görülür ve batı rüzgarlarının etkisi altındadır.",
+     "Güneş ışınları hiçbir zaman dik açıyla gelmez, gölge boyu asla sıfır olmaz.",
+     "Güneyden kuzeye gidildikçe çizgisel hız azalır ve yerçekimi artar."
+    ]
+   },
+   {
+    "baslik": "Özel (Göreceli) Konum",
+    "maddeler": [
+     "Üç tarafı denizlerle çevrili bir yarımada ülkesidir.",
+     "Asya ve Avrupa kıtalarını birbirine bağlayan stratejik bir köprüdür.",
+     "Yer şekilleri engebeli ve yükselti batıdan doğuya doğru artmaktadır.",
+     "Zengin yeraltı kaynaklarına ve genç oluşumlu bir arazi yapısına sahiptir.",
+     "İstanbul ve Çanakkale boğazlarına sahip olması jeopolitik önemi artırır."
+    ]
+   }
+  ],
+  "tablo": {
+   "ad": "Matematiksel vs Özel Konum",
+   "basliklar": [
+    "Özellik",
+    "Matematiksel Konum",
+    "Özel Konum"
+   ],
+   "satirlar": [
+    [
+     "Belirleyici",
+     "Enlem ve Boylam",
+     "Yer şekilleri, deniz, komşular"
+    ],
+    [
+     "Etki",
+     "İklim kuşakları, saat dilimi",
+     "Ekonomik, siyasi ve kültürel yapı"
+    ]
+   ]
+  },
+  "vaka": {
+   "soru": "Türkiye'nin kuzeyine gidildikçe güneş ışınlarının geliş açısının küçülmesi hangi konumun sonucudur?",
+   "cevap": "Matematiksel (Mutlak) Konum"
+  },
+  "sorular": [
+   {
+    "soru": "Türkiye'nin Orta Kuşak'ta yer almasının temel sonucu aşağıdakilerden hangisidir?",
+    "secenekler": [
+     "Dört mevsimin belirgin yaşanması",
+     "Yer şekillerinin engebeli olması",
+     "Üç tarafının denizlerle çevrili olması",
+     "Yeraltı kaynaklarının çeşitliliği"
+    ],
+    "dogru": 0,
+    "aciklama": "Orta Kuşak, matematiksel konum gereği ılıman iklimleri ve dört mevsimi beraberinde getirir."
+   },
+   {
+    "soru": "Aşağıdakilerden hangisi Türkiye'nin özel konumu ile ilgilidir?",
+    "secenekler": [
+     "Cephe yağışlarının görülmesi",
+     "Güneş ışınlarının dik gelmemesi",
+     "Ortalama yükseltinin fazla olması",
+     "2. saat diliminde yer alması"
+    ],
+    "dogru": 2,
+    "aciklama": "Yükselti, yer şekilleriyle ilgili olup özel konumun bir sonucudur."
+   },
+   {
+    "soru": "Türkiye'nin 26-45 Doğu meridyenleri arasında yer alması neyi belirler?",
+    "secenekler": [
+     "İklimi",
+     "Yerel saat farkını",
+     "Bitki örtüsünü",
+     "Deniz turizmini"
+    ],
+    "dogru": 1,
+    "aciklama": "Meridyenler yerel saat farklarını ve zaman dilimlerini belirler."
+   }
+  ],
+  "ipucu": "Matematiksel konumda 'enlem' (iklim, sıcaklık, gölge) ve 'boylam' (zaman) kelimelerini anahtar olarak kullanın.",
+  "gorev": "Bugün kendi bölgenizin özel konum özelliklerini 3 madde halinde bir kağıda not edin.",
+  "kaynaklar": [
+   {
+    "ad": "MEB Coğrafya Ders Kitapları"
+   }
+  ],
+  "uyari": "Matematiksel konum ile özel konumu birbirine karıştırmayın; jeolojik olaylar (deprem, maden) her zaman özel konumdur."
+ }
+}
