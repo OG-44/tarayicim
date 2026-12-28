@@ -25,5 +25,14 @@
   "bicim": "ders",
   "aktif": true,
   "olusturma": "2026-12-28T11:05:26.717Z"
+ },
+ {
+  "id": "m-my76vmkz",
+  "ad": "Kpss Tarih",
+  "aciklama": "2 aylık ayrıntılı ve full çektirecek kpss lisans tarih konu anlatımı ve sınav formatında her gün soru çözümü yapalım. En iyi hocalardan referans alıp full çekelim.",
+  "web": true,
+  "bicim": "ders",
+  "aktif": true,
+  "olusturma": "2026-12-28T11:23:46.067Z"
  }
 ]
