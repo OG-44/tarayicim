@@ -1,0 +1,81 @@
+{
+ "tarih": "2026-12-28",
+ "modul": "m-my76vmkz",
+ "kaynak": "zamanlanmis",
+ "olusturma": "2026-12-28T19:31:51.867Z",
+ "veri": {
+  "baslik": "İslamiyet Öncesi Türk Tarihi ve Kültür - Medeniyet",
+  "giris": "KPSS Lisans Tarih maratonunun ilk gününde, Türk tarihinin kökenlerini ve devlet teşkilatını ele alıyoruz. ÖSYM'nin her yıl soru getirdiği bu temel konuyu eksiksiz öğrenerek full çekme hedefimize ilk adımı atıyoruz.",
+  "gorsel": {
+   "aciklama": "Türk Devlet Teşkilatı Hiyerarşisi",
+   "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 370' font-family='Segoe UI, Arial, sans-serif'><rect width='800' height='370' fill='#ffffff'/><rect width='800' height='8' fill='#1d2b3a'/><text x='40' y='50' font-size='22' font-weight='700' fill='#1d2b3a'>Türk Devlet Teşkilatı Hiyerarşisi</text><rect x='100' y='78' width='640' height='46' rx='12' fill='#f3f6f8' stroke='#1d2b3a' stroke-width='2'/><circle cx='62' cy='101' r='19' fill='#1d2b3a'/><text x='62' y='107' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>1</text><text x='120' y='107' font-size='16' fill='#1d2b3a'>Uşuş (Aile) birimlerinin birleşmesiyle Oguş oluşur</text><line x1='420' y1='126' x2='420' y2='142' stroke='#1d2b3a' stroke-width='3'/><polygon points='412,140 428,140 420,150' fill='#1d2b3a'/><rect x='100' y='152' width='640' height='46' rx='12' fill='#ffffff' stroke='#1d2b3a' stroke-width='2'/><circle cx='62' cy='175' r='19' fill='#1d2b3a'/><text x='62' y='181' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>2</text><text x='120' y='181' font-size='16' fill='#1d2b3a'>Oguşlar birleşerek Urug (Soya) meydana getirir</text><line x1='420' y1='200' x2='420' y2='216' stroke='#1d2b3a' stroke-width='3'/><polygon points='412,214 428,214 420,224' fill='#1d2b3a'/><rect x='100' y='226' width='640' height='46' rx='12' fill='#f3f6f8' stroke='#1d2b3a' stroke-width='2'/><circle cx='62' cy='249' r='19' fill='#1d2b3a'/><text x='62' y='255' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>3</text><text x='120' y='255' font-size='16' fill='#1d2b3a'>Uruglar birleşerek Boy (Bod) teşkilatını kurur</text><line x1='420' y1='274' x2='420' y2='290' stroke='#1d2b3a' stroke-width='3'/><polygon points='412,288 428,288 420,298' fill='#1d2b3a'/><rect x='100' y='300' width='640' height='46' rx='12' fill='#ffffff' stroke='#1d2b3a' stroke-width='2'/><circle cx='62' cy='323' r='19' fill='#1d2b3a'/><text x='62' y='329' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>4</text><text x='120' y='329' font-size='16' fill='#1d2b3a'>Boyların birleşmesiyle İl (Devlet) teşkilatlanır</text></svg>"
+  },
+  "bolumler": [
+   {
+    "baslik": "İslamiyet Öncesi Türk Devletlerinde Yönetim Anlayışı",
+    "maddeler": [
+     "Hakanlık yetkisinin Tanrı tarafından verildiğine inanılan kut anlayışı, hanedan üyeleri arasında taht kavgalarına yol açmıştır.",
+     "Kurultay (Kengeş), devlet meselelerinin görüşüldüğü meclis olup son söz kağanındır, bu yönüyle danışma meclisi niteliğindedir.",
+     "Boylar federasyonu şeklinde örgütlenen Türk devletleri, bu yapı nedeniyle çabuk kurulup çabuk yıkılmıştır."
+    ]
+   },
+   {
+    "baslik": "Sosyal Hayat ve Hukuk",
+    "maddeler": [
+     "Toplumsal yapı; oğu, urug, bod ve il şeklinde aşamalı bir teşkilatlanma gösterir.",
+     "Sözlü hukuk kuralları olan Töre, kağan dahil herkesin uymak zorunda olduğu kurallardı.",
+     "Göçebe yaşam tarzına rağmen ordu-millet anlayışı gelişmiş, askeri alanda disiplin ön planda tutulmuştur."
+    ]
+   }
+  ],
+  "tablo": {
+   "ad": "İslamiyet Öncesi Türklerde Din ve İnanış",
+   "basliklar": [
+    "İnanç/Kavram",
+    "Açıklama"
+   ],
+   "satirlar": [
+    [
+     "Gök Tanrı İnancı",
+     "Tek tanrılı bir din olup ölümden sonra yaşam (uçmağ-tamu) inancı vardır."
+    ],
+    [
+     "Kut",
+     "Siyasi iktidarın Gök Tanrı tarafından hanedana verildiği inancıdır."
+    ],
+    [
+     "Atalar Kültü",
+     "Ölen ataların ruhlarının aileyi koruduğuna inanılan saygı geleneğidir."
+    ]
+   ]
+  },
+  "vaka": {
+   "soru": "Kurultayda boy beyi olan Tarkan, kağanın aldığı ekonomik karara karşı çıkmış ve kararın halkı zor durumda bırakacağını savunmuştur. Kağan ise kurultay üyelerinin ortak görüşünü dikkate alarak kararı gözden geçirmiştir. Bu durum Kurultayın hangi özelliğini gösterir?",
+   "cevap": "Kurultayın danışma meclisi niteliği taşımasına rağmen kağan üzerinde etkili olabildiğini ve demokratik unsurlar barındırdığını gösterir."
+  },
+  "sorular": [
+   {
+    "soru": "İslamiyet öncesi Türk devletlerinde devletin ideolojik ve siyasi gücünü oluşturan 'Kut' anlayışı aşağıdakilerden hangisinin bir sonucudur?",
+    "secenekler": [
+     "Veraset sisteminin belirsiz olmasının",
+     "İktidarın Tanrı tarafından verildiği inancının",
+     "Ordu-millet anlayışının gelişmesinin",
+     "Yazılı hukuk kurallarının oluşturulmasının"
+    ],
+    "dogru": 1,
+    "aciklama": "Kut anlayışı, devlet yönetme yetkisinin Gök Tanrı tarafından kağan ve ailesine verildiğine inanılan dini ve siyasi bir kabullerdir."
+   }
+  ],
+  "ipucu": "ÖSYM, Kurultay üyelerinin (boy begleri, tiginler vs.) görevlerini ve Kut anlayışının taht kavgalarına etkisini sıkça sorar. Dikkat!",
+  "gorev": "Bugün işlenen devlet teşkilatı ve töre kavramları ile ilgili en az 20 soru çöz.",
+  "kaynaklar": [
+   {
+    "ad": "MEB Tarih Ders Kitabı"
+   },
+   {
+    "ad": "ÖSYM Çıkmış Sorular"
+   }
+  ],
+  "uyari": "Kurultay ile Ayukı'yı karıştırma! Kurultay genel meclistir, Ayukı ise hükümettir."
+ }
+}

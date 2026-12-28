@@ -2,64 +2,80 @@
  "tarih": "2026-12-28",
  "modul": "gundem",
  "kaynak": "zamanlanmis",
- "olusturma": "2026-12-28T15:39:27.999Z",
+ "olusturma": "2026-12-28T19:30:39.562Z",
  "veri": {
-  "baslik": "28 Aralık 2026: Ekonomi Güven Endeksi ve Küresel Gelişmeler",
-  "giris": "Türkiye'de ekonomik güven endeksindeki gerileme ve Avrupa Birliği ile ticaret politikaları gündemin merkezinde yer alıyor. Dünya genelinde ise sağlık krizleri ve bölgesel çatışmalar dikkat çekiyor.",
+  "baslik": "28 Aralık 2026 Gündem Özeti: Ekonomi ve İç Gelişmeler Öne Çıkıyor",
+  "giris": "Türkiye ve dünyadan son 24 saatin öne çıkan başlıklarında ekonomik veriler, iç gelişmeler ve spor müsabakaları dikkat çekiyor. Günün en önemli gündem maddeleri arasında güven endekslerindeki değişimler ve tamamlanan kupa finalleri yer alıyor.",
   "haberler": [
    {
     "kategori": "Ekonomi",
     "onemli": true,
     "baslik": "Ekonomik güven endeksi aralık ayında geriledi",
-    "ozet": "TÜİK verilerine göre ekonomik güven endeksi, aralık ayında bir önceki aya göre yüzde 2,6 azalarak 95,9 seviyesine düştü.",
-    "kaynak": "Bigpara",
-    "zaman": "28 Aralık 05:26",
-    "url": "https://bigpara.hurriyet.com.tr/haberler/genel-haberler/ekonomi-guven-endeksi-geriledi_ID102313192/"
-   },
-   {
-    "kategori": "Ekonomi",
-    "onemli": true,
-    "baslik": "Ekonomi Koordinasyon Kurulu toplandı",
-    "ozet": "Cumhurbaşkanı Yardımcısı Cevdet Yılmaz başkanlığında toplanan kurul, küresel ticaret görünümü ve AB'nin korumacı ticaret politikalarını değerlendirdi.",
-    "kaynak": "Ekonomim.com",
-    "zaman": "28 Aralık 04:39",
-    "url": "https://www.ekonomim.com/ekonomi/ekonomi-koordinasyon-kurulu-bugun-kritik-basliklarla-toplaniyor-haberi-940167"
+    "ozet": "TÜİK verilerine göre Kasım ayında 98,4 olan ekonomik güven endeksi, Aralık ayında yüzde 2,6 oranında azalarak 95,9 seviyesine geriledi.",
+    "kaynak": "Bloomberg HT",
+    "zaman": "28 Aralık 05:04",
+    "url": "https://www.bloomberght.com/ekonomik-guven-2-yilin-en-dusuk-seviyesinde-3799019"
    },
    {
     "kategori": "Türkiye",
+    "onemli": true,
+    "baslik": "Muradiye afet bölgesi ilan edildi",
+    "ozet": "Yaşanan depremin ardından Muradiye bölgesi resmi olarak afet bölgesi ilan edildi.",
+    "kaynak": "BirGün Gazetesi",
+    "zaman": "27 Aralık 12:38",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcHM1TXFvd0VHNHN1LWN5X2dkYmdLQ3FmajBPSmppekJXUTZyZFBxM0stSFEwVWxEcVFyYVV6YUpqeDNZMmdldUxaNktJRVNCbE13TFAwM0xhV3g0SFRCSVRlWnRWM3VNeUJMaHVvWi1TUHBCTXBjU3hUNVZwZUpWMHpxbmxSTWVWR2FOemlJWXN3UQ?oc=5"
+   },
+   {
+    "kategori": "Spor",
+    "baslik": "Halkbank Kadınlar Türkiye Kupası'nda kazanan Galatasaray Çağdaş Faktoring oldu",
+    "ozet": "Yarıda kalan Halkbank Kadınlar Türkiye Kupası finalinin bugünkü tamamlayıcı bölümünün ardından Galatasaray Çağdaş Faktoring, Fenerbahçe Tarfin'i 55-51 mağlup etti.",
+    "kaynak": "Fenerbahce.org",
+    "zaman": "28 Aralık 18:52",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZGtEU0czdW1VdTlCeE1ZZl9yMTRrUTFLQU8yeHZJcjY5YlhSczdTdm9CdmVOTGlsbFMweEJuRzhBXzVTWWdHbVB1TnB1U3FqVDFVSGtRMTduR0x3dHdVQjhRX3hWUHRqLWR1WFdWUlJlQzZVNEVkOGNCS2RPSmJHMk9Rd2Noc2ZNdEFjalZ4cUhyWUo4STM1VF9CLTNRd0QyVXdkcW9NQm5MejlZeFllZkxn?oc=5"
+   },
+   {
+    "kategori": "Ekonomi",
+    "baslik": "Ekonomi yönetiminden AB'nin korumacı önlemlerine yakın takip",
+    "ozet": "Yılın son Ekonomi Koordinasyon Kurulu toplantısında, Avrupa Birliği’nin Türkiye’nin itiraz ettiği 'Made in EU' ve benzeri korumacı önlemlerinin yakından takip edildiği bildirildi.",
+    "kaynak": "Ekonomim.com",
+    "zaman": "28 Aralık 09:33",
+    "url": "https://www.ekonomim.com/ekonomi/ekonomi-yonetiminden-made-in-eu-mesaji-yakindan-takip-ediyoruz-haberi-940266"
+   },
+   {
+    "kategori": "Türkiye",
+    "baslik": "Esenyurt'ta bina yıkım sırasında yola çöktü",
+    "ozet": "Esenyurt'ta devam eden 16 katlı bir binanın yıkım çalışmaları sırasında yapı yola doğru çöktü.",
+    "kaynak": "NTV Haber",
+    "zaman": "28 Aralık 19:30",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdE8yT2ZjREExZmhOdENhZVIyblFrZ1dYWm5iZkV6QS0yYUlzTC1XUzVxVExpS1ZFb2FDeXMwWkM1LTNab0ZjdFZfNVl2UGVITEdtUGdXamFtOXpxYkFjUHp4d2ppZExtY0gyWGt6ajR2U0ZQTU44R1RYQlo2Q3RqY3FqX2pVUTVOTWpvdjk4dERPX3NN0gGaAUFVX3lxTE1zZ2dVSE5mVFNuTkozVndmVWdhT0pRYmRtenlrWmNSWHItUGlxT1E5M3BOZDI1QWhwbENTeGt4YWhqMlNPd0RDOHpNY0UtcFFxOEdiNzlBb05FWGpMODF1Ukg5b1oyMkt2OXotOWcycENWZjRwbndkOG5VYzZhVnBGZXByWUtfWWtBSWU2Y2k5NFNMV1ZncXBSeVE?oc=5"
+   },
+   {
+    "kategori": "Türkiye",
+    "onemli": true,
     "baslik": "KPSS yerleştirme sonuçları açıklandı",
-    "ozet": "KPSS yerleştirme sonuçlarına göre 1 milyon 519 bin adaydan sadece 3 bin 778'i yerleşmeye hak kazandı.",
+    "ozet": "Açıklanan KPSS yerleştirme sonuçlarına göre 1 milyon 519 bin adaydan yalnızca 3 bin 778'i yerleşebildi.",
     "kaynak": "Cumhuriyet",
     "zaman": "28 Aralık 17:10",
     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPV09BbnFEODcxdVFqaTlUWlQxTzZUdEZqc3hXM2Jxb1ZJTUpoNjUzaTZCazJLQ3BOYi1NZWk3VmVTSlZwVUNDdVdrYlhsb2RsUU1fcXpNd3ZyMGRtNlVGRnpSRVI4Q0FBQ0hCaERZc0g5TEFGcnViTU4zTzM1OXV2Q3Jad09OYzd1T295TUhiOWxEN21MQkJDR1I0OWdhSEpLaVBPS1ExalZQaDVwS2dWMHVDMXdaa0o5SUJfdHU2XzhNaFVFdEt3MnhWeGlCSVN0NzFtakRmYjE?oc=5"
    },
    {
     "kategori": "Dünya",
-    "onemli": true,
-    "baslik": "Fransa'da hastanelerde salgın alarmı",
-    "ozet": "Fransa'da grip ve diğer salgın hastalıkların yayılmasıyla hastanelerdeki vaka sayılarının iki katına çıktığı bildirildi.",
-    "kaynak": "Milliyet",
-    "zaman": "28 Aralık 13:14",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeXAwUTZfLVJhRzdRVTkzbHRkeUdMTmhBZklrVmhUU0ZscU1jOUpfUXNxVVRiV0U3bV9WRTV6aWJZYndoYnYyTDV6c0I2R2s3Y1JGSV9FbGphYm92WnFIZVhXWHBUSlYxcWsxd0x4RW0zNTEzanFkNjlGaTM2ZEFxZk85dUxfVHNBeHZfRTRPX0VsbEN1ZVp3ekhpVlZKYW9fY0JjcVhKT1I?oc=5"
+    "baslik": "Sırbistan'da öğrenci hareketinin adayı cumhurbaşkanı seçildi",
+    "ozet": "Sırbistan'da gerçekleştirilen seçimlerde öğrenci hareketinin adayı ülkenin yeni cumhurbaşkanı seçildi.",
+    "kaynak": "Diken",
+    "zaman": "28 Aralık 01:09",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbTBWbjdlV2R1OVFuLXVLM3N6Qm9YLWhFd3lIQ0ZDM2F1QnNVQ1lLT0JuRkpQZThOeXJneUhrdXFkU1lWSjNRb1kxOVhldXJQYmF5czFuak9pUVVOWTBYZEZyUHlTWHN5c0RBeWp5b29ISXF2eDBBRzJYVEFVWWxLaDRIWnUwdnZ5dVEwRXBn?oc=5"
    },
    {
-    "kategori": "Bilim ve teknoloji",
-    "baslik": "Uluslararası Uzay İstasyonu'nda 288'inci yürüyüş",
-    "ozet": "Uzayda gerçekleştirilen 288'inci uzay yürüyüşü toplamda 6 saat 9 dakika sürdü.",
-    "kaynak": "NTV Haber",
-    "zaman": "28 Aralık 06:43",
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTFNuMUZxOEtQbDhoUkFMcE15WmdobVpEOEZ1cU5vcm5LM0lfUzBuemUwY1JHcUppem5pMXZUcFg5aXgyZG5SbU95TE1FYWZOcEZQWUtieXpmUDhJcmFoLXJReDQtSFNtcnViWjZkZGQxcWpJaEh4akMtZVBaZU1zMldtQ2dwUFhla2wxZQ?oc=5"
-   },
-   {
-    "kategori": "Spor",
-    "baslik": "Fenerbahçe ve Mert Hakan Yandaş yollarını ayırdı",
-    "ozet": "Fenerbahçe, altı yılı aşkın süredir takımda forma giyen Mert Hakan Yandaş ile yollarını ayırdığını duyurdu.",
-    "kaynak": "Transfermarkt",
-    "zaman": "28 Aralık 11:33",
-    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNNnZzNXpUVl82MVNlM1RFVk9OcUFJRDJBTFFqS2V3WkR6d2duTTM5OVpPbDE0RVN5QnY3TTJUR0FIZDF0QVBPekZ5M1N3TGdzZURVbDltWnZhYVRoUEloSENOMUdLSXdKQ2xtSnNURURuZkJtTnlMRFZvM1JnUk56TFRiT09nRHhmVWExWDQyeEZ1NXpNMGFzc21aMlMweFhPMTNNXzR5MDNiSnhuYmJKN0tLSzZLUlVYY19Wc0diMXdSSHZfcG5uRkFfSQ?oc=5"
+    "kategori": "Ekonomi",
+    "baslik": "ABD'nin ticaret açığında rekor",
+    "ozet": "Amerika Birleşik Devletleri'nin ticaret açığında yeni bir rekor kaydedildiği açıklandı.",
+    "kaynak": "Bloomberght",
+    "zaman": "28 Aralık 16:50",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9JY2l4TlhBZFNHcm1WU1dmVGhCcTh5RjFpa2Y4V0J4N1NKTGM4eXhuQVBrdkNGeVdqcE81VVphQ1VNemRPYkZPcTEyZ2E0ektISExDQnFwbUFzVkh5VFgzX0gxR0hOenVQNHJaek1PdUJwVGM?oc=5"
    }
   ],
-  "ipucu": "Ekonomik güven endeksindeki düşüş ve AB ile yaşanan ticaret politikası gerilimleri, Türkiye'nin yeni yıl öncesi ekonomik görünümünü belirleyen kritik faktörler arasında yer alıyor.",
+  "ipucu": "Ekonomik göstergelerdeki dalgalanmalar ve iç piyasadaki gelişmeler, önümüzdeki dönemin ekonomi politikalarını doğrudan şekillendirecektir. Güven endekslerindeki düşüşler ve dış ticaret verileri yakından izlenmektedir.",
   "kaynaklar": []
  }
 }

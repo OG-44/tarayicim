@@ -2,64 +2,56 @@
  "tarih": "2026-12-28",
  "modul": "malatya",
  "kaynak": "zamanlanmis",
- "olusturma": "2026-12-28T15:40:44.934Z",
+ "olusturma": "2026-12-28T19:31:19.002Z",
  "veri": {
-  "baslik": "Malatya'da Niyazi Mısri Camii İçin Yeniden İnşa Protokolü İmzalandı",
-  "giris": "Malatya'nın sembolü olan ve depremde yıkılan Niyazi Mısri Camii'nin yeniden inşası için resmi protokol imzalandı. Kent genelinde ise 6 ilçeyi kapsayan planlı elektrik kesintileri ve trafik kazaları gündemdeki yerini koruyor.",
+  "baslik": "Malatya'da Güncel Gelişmeler: Altyapı Çalışmaları ve Yeniden İnşa Protokolleri",
+  "giris": "Malatya genelinde planlı elektrik kesintileri ve eğitim buluşmaları gündemde yer alırken, kentin simge yapıları için de önemli adımlar atılıyor. Meteorolojik tahminler doğrultusunda hava koşulları ve valilik duyuruları da vatandaşlar tarafından takip ediliyor.",
   "haberler": [
    {
-    "kategori": "Gündem",
+    "kategori": "Hava ve hizmetler",
     "onemli": true,
-    "baslik": "Niyazi Mısri Camii yeniden inşa edilecek",
-    "ozet": "Depremde yıkılan tarihi caminin yeniden yapımı için valilik, belediye, müftülük ve bir hayırsever arasında protokol imzalandı.",
-    "kaynak": "pembepusula.org",
-    "zaman": "28 Aralık 09:38",
-    "url": "https://www.pembepusula.org/malatyada-niyazi-misri-camii-yeniden-ayaga-kaldiriliyor/669468"
+    "baslik": "Malatya'da Yarın Hava ve Okul Durumu Beklentisi",
+    "ozet": "Meteorolojik tahminlere göre Malatya genelinde hafif kar yağışı beklenirken, öğrenci ve veliler valiliğin olası kar tatili duyurularını takip ediyor.",
+    "kaynak": "Haberler.com",
+    "zaman": "28 Aralık 12:12",
+    "url": "https://www.haberler.com/haber/malatya-okullar-tatil-mi-29-aralik-sali-yarin-20569669-haberi/"
    },
    {
     "kategori": "Hava ve hizmetler",
     "onemli": true,
-    "baslik": "6 ilçede planlı elektrik kesintisi",
-    "ozet": "Fırat EDAŞ tarafından yapılan açıklamaya göre, 29 Aralık Salı günü 6 ilçede 8 saate varan elektrik kesintileri uygulanacak.",
+    "baslik": "Salı Günü 6 İlçede Planlı Elektrik Kesintisi",
+    "ozet": "Fırat EDAŞ'ın programına göre, Salı günü Malatya'nın 6 ilçesinde 159 mahallede şebeke çalışmaları nedeniyle 8 saate kadar varan elektrik kesintileri uygulanacak.",
     "kaynak": "Malatyadan",
     "zaman": "28 Aralık 03:10",
     "url": "https://www.malatyadan.com/haber/malatyada-sali-gunu-159-mahallede-elektrik-kesintisi-planlandi"
    },
    {
-    "kategori": "Yaşam",
-    "baslik": "Malatya'da trafik kazası",
-    "ozet": "Kentte meydana gelen kazada bir minibüsün otomobilin üzerine devrilmesi sonucu maddi hasar oluştu.",
-    "kaynak": "Bu Sabah Malatya",
-    "zaman": "28 Aralık 15:18",
-    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcFNmalJmeXQxOVZ5RVdvODlUci1Ed2trQWtrVkZvWXFHdF8wdGt3WXdaTGFjSWlnV0c3ei1nNzM2OE1Xbm1xeGI2RXM3dXludWF5SF83blNZZkRabnJnTFJ5SHVONnd4OEEyTVdPSG8xV3BYVEZ1MnJOTkFjVTFXRWNHUEh2UmhHVEI1WWlSRmNzRzho?oc=5"
+    "kategori": "Ekonomi ve kent",
+    "onemli": true,
+    "baslik": "Niyazi Mısri Camii Yeniden İnşa Ediliyor",
+    "ozet": "Depremde yıkılan Malatya'nın sembol ibadethanelerinden Niyazi Mısri Camii'nin yeniden inşası için valilik, belediye, müftülük ve protokol tarafları arasında imza atıldı.",
+    "kaynak": "Malatya Sonsöz Haber",
+    "zaman": "28 Aralık 09:26",
+    "url": "https://malatyasonsoz.com.tr/haber/29413092/malatyanin-sembol-camisi-icin-imzalar-atildi"
    },
    {
     "kategori": "Yaşam",
-    "baslik": "Polis memuru yaralandı",
-    "ozet": "Malatya'da bir kavgaya müdahale eden polis memuru, olay esnasında yaralandı.",
-    "kaynak": "Habertürk",
-    "zaman": "28 Aralık 16:09",
-    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUEdUdm9MWDJ5NXEyRlVBVlVZQnFZR3hva2N3Z1Z6d18yN2NORDFlYTlfSmJEZFhDVTV5bG92NUV3RWZLNU1PclByZGpRcHVUdjZ3aE1aSHhjdnhjWnZ3cEFBdVNKTnFXYURaRnIxckdFMXlRTGd5N2dONzhGSVVLbGZqb09TVUZlQkhWR2xValNqX3IxbEFXcDNQbDJYaGJKMEJQMDNtc0RjRkx5TjYzcVM3VlY3MnhycXdj?oc=5"
-   },
-   {
-    "kategori": "Yaşam",
-    "baslik": "Belgesel ve kamu spotu yarışması",
-    "ozet": "Üniversite ve belediye iş birliğiyle düzenlenen ödüllü yarışma için başvurular 30 Nisan 2027 tarihine kadar devam edecek.",
-    "kaynak": "Bu Sabah Malatya",
-    "zaman": "28 Aralık 16:31",
-    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcS1JTDBzOHBhcU9haVh3T3pHaGN1MnZOWndMUWNCN3hqcVd3Z09rU05GUWlXeXlzNi1RMHFyQ0RjZ2dzM3RaTl9VZEd2a2xkUUlUQjQzTGZIbEprdEdHQTJPNmR1TGZQXzBib203TlZWNjdMTm1tQTZ4bnpOeU9fUmtHN1FzemJLMzBQbmRnQjl4T01lY3dadnR1MkRUSEFrYUVfRQ?oc=5"
+    "baslik": "Dijital Eğitim Platformu Malatya'da Buluşma Düzenledi",
+    "ozet": "Dijital eğitim platformu, Malatya'da öğrenci ve ailelerle bir araya gelerek yeni nesil öğrenme metotları ve sınav süreçleri üzerine bilgilendirme yaptı.",
+    "kaynak": "DHA",
+    "zaman": "28 Aralık 07:36",
+    "url": "https://www.dha.com.tr/egitim/dijital-egitim-platformu-doping-hafiza-malatyada-ogrenci-ve-ailelerle-bir-araya-geldi-3008390"
    },
    {
     "kategori": "Gündem",
-    "onemli": true,
-    "baslik": "142 aranan şahıs yakalandı",
-    "ozet": "Malatya genelinde son 14 gün içerisinde gerçekleştirilen operasyonlarda haklarında arama kararı bulunan 142 kişi yakalandı.",
-    "kaynak": "Malatya Sonsöz Haber",
-    "zaman": "28 Aralık 17:12",
-    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPLTF2ekdpS2N2MFpueXpROUdzdkR4T3JmRkNIc0F0REUxYVN6dFoxTXZ6dmtyM1NTUW5mN09Fd1M2cGI0T0wxdzRITHhTUV92VkJTX2U2RWg4MG5yMUJHQTZZSVRfUlJNQ0QtWC1uUFQ5eFFaUlNYR1BjXzJESlJxNll1MmozWjdreEZWN0duQjhaWmfSAZgBQVVfeXFMTkpjSXdySVBnR3FRT3A0NWduc1NmVFl3VTBfMUJ0YVRwLXVETHljbnRhcERZMktmdi1OMEZBTW10bmo0dDh3NzZKOFdZNVZKS2J6V1ExdDJmOHVKUkotYWR3bmZUb3J5RXJhVkplN1pRWHR0V2NoWnVOSmhKUFlLS3FaR1ZuVGZ3RjhlZllyU2xLdk56RUpQWWs?oc=5"
+    "baslik": "Büyükşehir Belediyespor Ampute Futbol Takımı'ndan Galibiyet",
+    "ozet": "Malatya Büyükşehir Belediyespor Ampute Futbol Takımı, Konya karşısında ilk yarıyı geride kapattığı maçı ikinci yarıdaki gollerle 2-1 kazandı.",
+    "kaynak": "Alparslan Diyarı Gazetesi",
+    "zaman": "27 Aralık 10:50",
+    "url": "https://www.alparslandiyari.com/haber/malatya-buyuksehir-belediyespor-konya-yi-2-1-yendi_87407/"
    }
   ],
-  "ipucu": "Şehrin simge yapılarının inşası ve altyapı çalışmaları, deprem sonrası toparlanma sürecinin önemli göstergeleridir. Güvenlik operasyonları ise kamu düzeninin sağlanması açısından kritik öneme sahiptir.",
+  "ipucu": "Bu gelişmeler, Malatya'daki altyapı planlamaları, eğitim faaliyetleri ve kentsel yeniden yapılanma süreçlerinin kent sakinleri için önemini ortaya koymaktadır.",
   "kaynaklar": []
  }
 }

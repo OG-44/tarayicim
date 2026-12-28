@@ -2,16 +2,16 @@
  "tarih": "2026-12-28",
  "modul": "sismik",
  "kaynak": "zamanlanmis",
- "olusturma": "2026-12-28T15:40:36.550Z",
+ "olusturma": "2026-12-28T19:31:11.912Z",
  "veri": {
-  "baslik": "Sismik Sektöründe OBN Sözleşmesi ve Türkiye'de Deprem Hareketliliği",
-  "giris": "28 Aralık 2026 itibarıyla küresel deniz sismiği pazarında TGS'nin Batı Afrika'daki yeni OBN projesi öne çıkarken, Türkiye genelinde Ege ve Van merkezli sismik aktiviteler dikkat çekiyor. Sektördeki teknolojik yatırımlar devam ederken, yerel deprem verileri AFAD ve Kandilli tarafından takip ediliyor.",
+  "baslik": "Batı Afrika'da OBN Sözleşmesi ve Ege ile Van'daki Deprem Hareketliliği Gündemde",
+  "giris": "28 Aralık 2026 itibarıyla deniz sismiği sektöründe TGS'nin Batı Afrika'daki yeni derin su OBN sözleşmesi öne çıkarken, Ege Denizi ve Van'da art arda depremler kaydedildi.",
   "haberler": [
    {
     "kategori": "Deniz sismiği",
     "onemli": true,
-    "baslik": "TGS'den Batı Afrika'da OBN Sözleşmesi",
-    "ozet": "TGS ASA, Batı Afrika açıklarında derin deniz sismik veri toplama çalışmaları için yeni bir OBN (Okyanus Tabanı Düğümü) sözleşmesi imzaladığını duyurdu.",
+    "baslik": "TGS Batı Afrika'da OBN Sörvey Sözleşmesi Kazandı",
+    "ozet": "TGS ASA, Batı Afrika açıklarında bağımsız bir enerji şirketinden okyanus tabanlı düğüm (OBN) sismik veri toplama sözleşmesi aldığını duyurdu. Derin su sörvey çalışmasının planlandığı gibi yürütülmesi bekleniyor.",
     "kaynak": "RTTNews",
     "zaman": "28 Aralık 01:58",
     "url": "https://www.rttnews.com/3725570/tgs-bags-ocean-bottom-node-acquisition-contract-in-west-africa.aspx"
@@ -71,21 +71,13 @@
     "kaynak": "AFAD",
     "zaman": "28 Aralık 08:54",
     "url": "https://deprem.afad.gov.tr/last-earthquakes"
-   },
-   {
-    "kategori": "Depremler",
-    "baslik": "M4.2 deprem: Buzau (Romanya)",
-    "ozet": "8 km derinlikte, 25 Aralık 18:53 (TSİ). Veri: AFAD.",
-    "kaynak": "AFAD",
-    "zaman": "25 Aralık 18:53",
-    "url": "https://deprem.afad.gov.tr/last-earthquakes"
    }
   ],
-  "ipucu": "Deniz sismiğinde OBN teknolojisinin kullanımı, derin denizlerdeki veri hassasiyetini artırarak enerji arama faaliyetlerini optimize etmektedir. Türkiye'deki deprem verileri ise bölgenin sismik risk haritasının güncel tutulması açısından kritik önem taşımaktadır.",
+  "ipucu": "Batı Afrika'daki yeni OBN sözleşmeleri derin su sörvey teknolojilerine olan talebi gösterirken, Ege ve Van'daki sismik hareketlilik bölgesel deprem risklerinin yakından izlenmesinin önemini vurgulamaktadır.",
   "kaynaklar": [],
   "gorsel": {
    "aciklama": "Son 3 günde dünyada M6 ve üzeri, Türkiye çevresinde M4 ve üzeri depremler (USGS, AFAD)",
-   "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 458' font-family='Segoe UI, Arial, sans-serif'><rect width='800' height='458' fill='#ffffff'/><rect width='800' height='8' fill='#0e6e86'/><text x='30' y='48' font-size='22' font-weight='700' fill='#1d2b3a'>Son 3 günün önemli depremleri</text><text x='30' y='98' font-size='14' fill='#1d2b3a'>43 km NW of Fry, Greece</text><rect x='380' y='80' width='194' height='26' rx='6' fill='#0e6e86'/><text x='582' y='99' font-size='15' font-weight='700' fill='#1d2b3a'>M5.3</text><text x='30' y='115' font-size='13' fill='#5a6470'>28 Aralık 01:04 · 10 km</text><text x='30' y='144' font-size='14' fill='#1d2b3a'>37 km WNW of Fry, Greece</text><rect x='380' y='126' width='183' height='26' rx='6' fill='#0e6e86'/><text x='571' y='145' font-size='15' font-weight='700' fill='#1d2b3a'>M5.0</text><text x='30' y='161' font-size='13' fill='#5a6470'>28 Aralık 13:27 · 10 km</text><text x='30' y='190' font-size='14' fill='#1d2b3a'>31 km WNW of Fry, Greece</text><rect x='380' y='172' width='180' height='26' rx='6' fill='#0e6e86'/><text x='568' y='191' font-size='15' font-weight='700' fill='#1d2b3a'>M4.9</text><text x='30' y='207' font-size='13' fill='#5a6470'>28 Aralık 01:30 · 10 km</text><text x='30' y='236' font-size='14' fill='#1d2b3a'>36 km WNW of Fry, Greece</text><rect x='380' y='218' width='180' height='26' rx='6' fill='#0e6e86'/><text x='568' y='237' font-size='15' font-weight='700' fill='#1d2b3a'>M4.9</text><text x='30' y='253' font-size='13' fill='#5a6470'>28 Aralık 00:06 · 10 km</text><text x='30' y='282' font-size='14' fill='#1d2b3a'>Ege Denizi - [144.13 km] Datça (Muğla)</text><rect x='380' y='264' width='176' height='26' rx='6' fill='#0e6e86'/><text x='564' y='283' font-size='15' font-weight='700' fill='#1d2b3a'>M4.8</text><text x='30' y='299' font-size='13' fill='#5a6470'>28 Aralık 14:26 · 11 km</text><text x='30' y='328' font-size='14' fill='#1d2b3a'>Ege Denizi - [159.00 km] Datça (Muğla)</text><rect x='380' y='310' width='165' height='26' rx='6' fill='#0e6e86'/><text x='553' y='329' font-size='15' font-weight='700' fill='#1d2b3a'>M4.5</text><text x='30' y='345' font-size='13' fill='#5a6470'>28 Aralık 03:29 · 6 km</text><text x='30' y='374' font-size='14' fill='#1d2b3a'>Muradiye (Van)</text><rect x='380' y='356' width='161' height='26' rx='6' fill='#0e6e86'/><text x='549' y='375' font-size='15' font-weight='700' fill='#1d2b3a'>M4.4</text><text x='30' y='391' font-size='13' fill='#5a6470'>28 Aralık 08:54 · 13 km</text><text x='30' y='420' font-size='14' fill='#1d2b3a'>Buzau (Romanya)</text><rect x='380' y='402' width='154' height='26' rx='6' fill='#0e6e86'/><text x='542' y='421' font-size='15' font-weight='700' fill='#1d2b3a'>M4.2</text><text x='30' y='437' font-size='13' fill='#5a6470'>25 Aralık 18:53 · 8 km</text></svg>"
+   "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 412' font-family='Segoe UI, Arial, sans-serif'><rect width='800' height='412' fill='#ffffff'/><rect width='800' height='8' fill='#0e6e86'/><text x='30' y='48' font-size='22' font-weight='700' fill='#1d2b3a'>Son 3 günün önemli depremleri</text><text x='30' y='98' font-size='14' fill='#1d2b3a'>43 km NW of Fry, Greece</text><rect x='380' y='80' width='194' height='26' rx='6' fill='#0e6e86'/><text x='582' y='99' font-size='15' font-weight='700' fill='#1d2b3a'>M5.3</text><text x='30' y='115' font-size='13' fill='#5a6470'>28 Aralık 01:04 · 10 km</text><text x='30' y='144' font-size='14' fill='#1d2b3a'>37 km WNW of Fry, Greece</text><rect x='380' y='126' width='183' height='26' rx='6' fill='#0e6e86'/><text x='571' y='145' font-size='15' font-weight='700' fill='#1d2b3a'>M5.0</text><text x='30' y='161' font-size='13' fill='#5a6470'>28 Aralık 13:27 · 10 km</text><text x='30' y='190' font-size='14' fill='#1d2b3a'>31 km WNW of Fry, Greece</text><rect x='380' y='172' width='180' height='26' rx='6' fill='#0e6e86'/><text x='568' y='191' font-size='15' font-weight='700' fill='#1d2b3a'>M4.9</text><text x='30' y='207' font-size='13' fill='#5a6470'>28 Aralık 01:30 · 10 km</text><text x='30' y='236' font-size='14' fill='#1d2b3a'>36 km WNW of Fry, Greece</text><rect x='380' y='218' width='180' height='26' rx='6' fill='#0e6e86'/><text x='568' y='237' font-size='15' font-weight='700' fill='#1d2b3a'>M4.9</text><text x='30' y='253' font-size='13' fill='#5a6470'>28 Aralık 00:06 · 10 km</text><text x='30' y='282' font-size='14' fill='#1d2b3a'>Ege Denizi - [144.13 km] Datça (Muğla)</text><rect x='380' y='264' width='176' height='26' rx='6' fill='#0e6e86'/><text x='564' y='283' font-size='15' font-weight='700' fill='#1d2b3a'>M4.8</text><text x='30' y='299' font-size='13' fill='#5a6470'>28 Aralık 14:26 · 11 km</text><text x='30' y='328' font-size='14' fill='#1d2b3a'>Ege Denizi - [159.00 km] Datça (Muğla)</text><rect x='380' y='310' width='165' height='26' rx='6' fill='#0e6e86'/><text x='553' y='329' font-size='15' font-weight='700' fill='#1d2b3a'>M4.5</text><text x='30' y='345' font-size='13' fill='#5a6470'>28 Aralık 03:29 · 6 km</text><text x='30' y='374' font-size='14' fill='#1d2b3a'>Muradiye (Van)</text><rect x='380' y='356' width='161' height='26' rx='6' fill='#0e6e86'/><text x='549' y='375' font-size='15' font-weight='700' fill='#1d2b3a'>M4.4</text><text x='30' y='391' font-size='13' fill='#5a6470'>28 Aralık 08:54 · 13 km</text></svg>"
   }
  }
 }

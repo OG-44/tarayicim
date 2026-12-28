@@ -2,64 +2,56 @@
  "tarih": "2026-12-28",
  "modul": "m-my0xtq9n",
  "kaynak": "zamanlanmis",
- "olusturma": "2026-12-28T15:40:52.229Z",
+ "olusturma": "2026-12-28T19:31:30.604Z",
  "veri": {
-  "baslik": "Küresel Gerilim Tırmanıyor: Küba ve Çad'da Terör ve Askeri Saldırılar",
-  "giris": "28 Aralık 2026 itibarıyla uluslararası arenada ABD-Küba arasındaki askeri gerilim tırmanırken, Afrika'da Boko Haram kaynaklı büyük bir terör saldırısı yaşandı. Türkiye'de ise organize suç örgütlerine yönelik operasyonlar ve silahlı saldırı soruşturmaları gündemdeki yerini koruyor.",
+  "baslik": "28 Aralık 2026 Terör ve Silahlı Eylem Bülteni",
+  "giris": "Bugün dünya genelinde ve ülkemizde yaşanan silahlı saldırı ve terör eylemleri güvenlik güçleri tarafından takip ediliyor. Çad'daki kanlı Boko Haram saldırısı ve uluslararası askeri gelişmeler bültenimizde yer alıyor.",
   "haberler": [
    {
     "kategori": "Dünya",
     "onemli": true,
-    "baslik": "Küba'dan ABD'ye Sert Tepki: Tam Muharebe Hazırlığı",
-    "ozet": "Küba Devlet Başkanı Diaz-Canel, ABD uçaklarının askeri tesislerini hedef aldığını duyurarak ordunun tam muharebe hazırlığına geçtiğini açıkladı.",
-    "kaynak": "İstanbul Ticaret Gazetesi",
-    "zaman": "28 Aralık 09:32",
-    "url": "https://istanbulticaretgazetesi.com/son-dakika-kubadan-ilk-aciklama-geldi-trumpa-meydan-okudular"
-   },
-   {
-    "kategori": "Dünya",
-    "onemli": true,
-    "baslik": "Çad'da Boko Haram Saldırısı: 56 Ölü",
-    "ozet": "Boko Haram terör örgütü, Çad Gölü bölgesindeki askeri noktalara düzenlediği saldırıda 56 kişinin hayatını kaybetmesine ve 145 kişinin yaralanmasına neden oldu.",
+    "baslik": "Çad Gölü Bölgesinde Boko Haram'dan Kanlı Saldırı",
+    "ozet": "Afrika'nın Çad Gölü bölgesinde terör örgütü Boko Haram tarafından düzenlenen saldırıda 56 kişi hayatını kaybetti, 145 kişi yaralandı. Uluslararası toplum saldırıyı kınadı.",
     "kaynak": "CNN TÜRK",
     "zaman": "27 Aralık 14:50",
     "url": "https://www.cnnturk.com/video/dunya/cadda-kanli-boko-haram-saldirisi-56-olu-145-yarali-3514328"
    },
    {
-    "kategori": "Güvenlik",
+    "kategori": "Son Dakika",
     "onemli": true,
-    "baslik": "Bakırköy'deki Çifte Cinayetin Perde Arkası Aralandı",
-    "ozet": "Ataköy'de iki kişinin öldürüldüğü silahlı saldırının tetikçisi yakalandı; olayın 150 milyon liralık bir alacak meselesinden kaynaklandığı belirlendi.",
-    "kaynak": "Bakırköy Gazetesi",
-    "zaman": "28 Aralık 09:51",
-    "url": "https://www.bakirkoygazetesi.com/son-dakika-atakoy-deki-cifte-cinayette-detaylar-ortaya-cikti-tetikci-cinayeti-kabul-etti-10-milyon-alacaktim-ama/16586/"
+    "baslik": "ABD'nin Küba'ya Yönelik Askeri Operasyonu Sürüyor",
+    "ozet": "ABD'nin Küba'ya düzenlediği askeri saldırıların ardından Başkan Donald Trump, saldırıların artabileceğini ve gizli silah programlarına karşı önlem aldıklarını açıkladı. Bölgedeki gerilim uluslararası diplomaside endişeyle takip ediliyor.",
+    "kaynak": "Mynet",
+    "zaman": "28 Aralık 13:37",
+    "url": "https://www.mynet.com/haber/son-dakika-trump-tan-kuba-ya-yeni-saldiri-tehdidi-gizlice-silah-programi-yurutuyordu-110107326996"
    },
    {
     "kategori": "Dünya",
-    "baslik": "ABD'de AVM'de Silahlı Dehşet",
-    "ozet": "New Jersey'deki bir alışveriş merkezinde düzenlenen silahlı saldırı güvenlik kameralarına yansıdı, şüphelilerin yakalanması için çalışma başlatıldı.",
+    "baslik": "New Jersey'deki AVM'de Silahlı Saldırı Dehşeti",
+    "ozet": "ABD'nin New Jersey eyaletinde bulunan American Dream alışveriş merkezinde bir kişi silahla ateş açtı. Şüpheli, olay yerinden iki kişiyle birlikte kaçarken güvenlik kameraları dehşet anlarını kaydetti.",
     "kaynak": "Son Dakika",
     "zaman": "28 Aralık 08:25",
     "url": "https://www.sondakika.com/haber/haber-avmde-silahli-saldiri-dehset-anlari-guvenlik-20568745/"
    },
    {
     "kategori": "Güvenlik",
-    "baslik": "Esenler'de Silahlı Saldırı Operasyonu",
-    "ozet": "Esenler'de düzenlenen operasyonda silahlı saldırıyla bağlantılı 3 şüpheliden 2'si tutuklanarak cezaevine gönderildi.",
+    "onemli": true,
+    "baslik": "Hatay'da Çorbacıya Silahlı Saldırı: 2 Ölü, 4 Yaralı",
+    "ozet": "Hatay'ın Kırıkhan ilçesinde bir çorbacıya düzenlenen pompalı tüfekli saldırıda bir uzman çavuş ve bir emekli imam hayatını kaybederken, 4 kişi yaralandı. Olayla ilgili soruşturma sürüyor.",
+    "kaynak": "Sabah",
+    "zaman": "28 Aralık 06:23",
+    "url": "https://www.sabah.com.tr/yasam/son-dakika-hatayda-corbacida-dehset-uzman-cavus-ve-emekli-imam-oldu-o-anlar-kamerada-7731249"
+   },
+   {
+    "kategori": "Güvenlik",
+    "baslik": "Esenler'deki Silahlı Saldırı Operasyonunda Tutuklama",
+    "ozet": "Esenler'de bir eve düzenlenen operasyonda yakalanan 3 şüpheliden 2'si tutuklanarak cezaevine gönderildi. Firari bir şüphelinin yakalanması için çalışmalar devam ediyor.",
     "kaynak": "Son Dakika",
     "zaman": "28 Aralık 08:21",
     "url": "https://www.sondakika.com/guncel/haber-silahli-saldiri-sonrasi-esenler-de-yakalanan-3-20568711/"
-   },
-   {
-    "kategori": "Dünya",
-    "baslik": "Batı Şeria'da Engellenen Terör Planı",
-    "ozet": "Batı Şeria'da gerçekleştirilmesi planlanan karmaşık bir terör saldırısının güvenlik güçleri tarafından engellendiği bildirildi.",
-    "kaynak": "Jewish News Syndicate",
-    "zaman": "27 Aralık 18:00",
-    "url": "https://www.jns.org/opinion/aaron-goren/major-media-outlets-ignore-foiled-complex-west-bank-terror-plot"
    }
   ],
-  "ipucu": "Küba ve ABD arasındaki askeri çatışma riski küresel güvenlik dengelerini etkilerken, Boko Haram'ın bölgesel saldırıları Afrika'da istikrarsızlığı derinleştiriyor.",
+  "ipucu": "Bu gelişmeler, bölgesel terör örgütlerinin eylemlerini sürdürdüğünü ve devletler arası askeri gerilimlerin küresel güvenliği doğrudan etkilediğini göstermektedir.",
   "kaynaklar": []
  }
 }

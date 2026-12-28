@@ -1,13 +1,13 @@
 {
- "sonTarama": "2026-12-28T15:45:29.198Z",
- "sonOzet": "1 yeni iş ilanı (1 işçi/kura), 0 yeni arsa ilanı, 0 başvuru sonucu; haberler güncellendi. Sorunlar: Kpss Tarih içeriği yazılamadı",
+ "sonTarama": "2026-12-28T19:32:08.358Z",
+ "sonOzet": "Yeni iş ilanı yok, 0 yeni arsa ilanı, 0 başvuru sonucu; haberler güncellendi",
  "yapayZeka": {
-  "model": "gemini-3.1-flash-lite-preview",
+  "model": "gemini-3.5-flash-lite",
   "cagri": 12
  },
  "arama": {
-  "bing": 608,
-  "google": 138,
+  "bing": 655,
+  "google": 36,
   "ddg": 10,
   "hata": 0
  }
