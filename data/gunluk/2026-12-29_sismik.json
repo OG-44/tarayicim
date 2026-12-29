@@ -2,16 +2,16 @@
  "tarih": "2026-12-29",
  "modul": "sismik",
  "kaynak": "zamanlanmis",
- "olusturma": "2026-12-29T07:57:11.189Z",
+ "olusturma": "2026-12-29T15:48:22.996Z",
  "veri": {
-  "baslik": "Deniz Sismik Sektöründe OBN Sözleşmeleri Hız Kesmiyor",
-  "giris": "29 Aralık 2026 itibarıyla dünya deniz sismitiği pazarında yeni OBN sözleşmeleri imzalanırken, yurtiçinde çeşitli bölgelerde deprem hareketliliği yaşanıyor. Sektördeki büyük oyuncular derin deniz sörveyleri için hazırlıklarını sürdürüyor.",
+  "baslik": "Sismik Bülten: Batı Afrika'da Yeni OBN İhaleleri ve Türkiye'de Sismik Hareketlilik",
+  "giris": "Deniz sismiği sektöründe TGS ve SeaBird Exploration, OBN teknolojisi odaklı yeni uluslararası sözleşmeler kazandı. Türkiye'de ise Adıyaman, Datça, Van, Simav ve Kayseri merkezli sarsıntılar kaydedildi.",
   "haberler": [
    {
     "kategori": "Deniz sismiği",
     "onemli": true,
-    "baslik": "TGS Batı Afrika'da OBN Sözleşmesi Kazandı",
-    "ozet": "TGS, Batı Afrika'da şirketin ZXPLR nodeları kullanılarak gerçekleştirilecek ve 2027'nin ilk çeyreğinde başlayacak derin su okyanus tabanı nodu (OBN) sörvey sözleşmesini güvence altına aldı.",
+    "baslik": "TGS, Batı Afrika'da Derin Deniz OBN İhalesini Kazandı",
+    "ozet": "TGS, Batı Afrika'da ZXPLR okyanus tabanı düğümlerini kullanarak derin deniz sörveyi gerçekleştirmek üzere yeni bir veri toplama sözleşmesi imzaladı. Çalışmanın 2027'nin ilk çeyreğinde başlaması ve yaklaşık 110 gün sürmesi planlanıyor.",
     "kaynak": "oceannews",
     "zaman": "28 Aralık 10:01",
     "url": "https://oceannews.com/news/subsea-and-survey/tgs-wins-ocean-bottom-node-acquisition-contract-in-west-africa/"
@@ -19,8 +19,8 @@
    {
     "kategori": "Deniz sismiği",
     "onemli": true,
-    "baslik": "SeaBird Exploration'dan 12 Aylık OBN Kaynak Sözleşmesi",
-    "ozet": "SeaBird Exploration, Fulmar Explorer gemisinin mevcut görevinin ardından 2027'nin ikinci çeyreğinde mobilize olacağı 12 aylık bir OBN kaynak sözleşmesi kazandı.",
+    "baslik": "SeaBird Exploration, Fulmar Explorer Gemisi İçin 12 Aylık OBN Sözleşmesi Alındı",
+    "ozet": "SeaBird Exploration, Fulmar Explorer gemisi için Batı Yarımküre'de 12 aylık bir OBN kaynak sözleşmesi kazandı. Geminin 2027'nin ikinci çeyreğinde mevcut görevini tamamlamasının ardından yeni sahaya intikal edeceği açıklandı.",
     "kaynak": "oceannews",
     "zaman": "28 Aralık 09:28",
     "url": "https://oceannews.com/news/subsea-and-survey/seabird-exploration-lands-12-month-obn-contract-for-fulmar-explorer/"
@@ -82,7 +82,7 @@
     "url": "https://deprem.afad.gov.tr/last-earthquakes"
    }
   ],
-  "ipucu": "Deniz sismiği sektöründeki yeni OBN sözleşmeleri, enerji arama faaliyetlerinin derin sularda uzun vadeli projelerle devam ettiğini gösteriyor. Türkiye'deki deprem verileri ise sismik hareketliliğin yer bilimleri açısından takibini güncel tutuyor.",
+  "ipucu": "Deniz sismiği sektöründe uzun süreli OBN sözleşmelerinin artması küresel arama ve sörvey yatırımlarının gücünü gösterirken, bölgesel deprem verileri sismik takibin sürekliliğini vurguluyor.",
   "kaynaklar": [],
   "gorsel": {
    "aciklama": "Son 3 günde dünyada M6 ve üzeri, Türkiye çevresinde M4 ve üzeri depremler (USGS, AFAD)",

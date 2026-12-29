@@ -2,76 +2,84 @@
  "tarih": "2026-12-29",
  "modul": "enerji",
  "kaynak": "zamanlanmis",
- "olusturma": "2026-12-29T07:57:00.716Z",
+ "olusturma": "2026-12-29T15:47:18.929Z",
  "veri": {
-  "baslik": "Enerji Piyasalarında Yılın Son Gününde Kritik Kararlar ve Jeopolitik Gerilimler",
-  "giris": "29 Aralık 2026 itibarıyla küresel enerji piyasalarında Hürmüz Boğazı'ndaki saldırılar ve jeopolitik riskler petrol ile LNG fiyatlarını etkilerken, Türkiye'de yeni yıl öncesi elektrik tavan fiyatı ve akaryakıt beklentileri gündemin ilk sırasına yerleşti. Enerji yönetiminin alacağı yeni kararlar milyonlarca aboneyi doğrudan ilgilendiriyor.",
+  "baslik": "Hürmüz Gerilimi Petrolü Tırmandırırken YEKA Sözleşmeleri İmzalandı ve Yeni Yılda Enerji Tarifeleri Masaya Yatırıldı",
+  "giris": "Hürmüz Boğazı'ndaki jeopolitik gerilimlerin küresel petrol fiyatlarını tırmandırdığı 29 Aralık 2026'da, Türkiye'de 2.285 megavatlık dev YEKA projelerinin sözleşmeleri imzalandı. Yılın son günlerinde enerji piyasasında elektrik ve doğal gaz tarifelerindeki yeni düzenleme beklentileri ile akaryakıt ÖTV planları gündemin odağında yer alıyor.",
   "haberler": [
    {
     "kategori": "Petrol",
     "onemli": true,
-    "baslik": "Hürmüz Boğazı'ndaki saldırılar petrol fiyatlarını yukarı taşıyor",
-    "ozet": "Hürmüz Boğazı çevresindeki gemi saldırıları ve ABD-İran müzakerelerindeki tıkanıklık, petrol fiyatlarının 2021'den bu yana en güçlü yıllık yükselişine hazırlanmasına neden oluyor.",
+    "baslik": "Hürmüz Boğazı'ndaki Saldırılar Petrol Fiyatlarını Yükseltiyor",
+    "ozet": "Hürmüz Boğazı çevresinde gemilere yönelik saldırıların sürmesi ve ABD-İran müzakerelerinde ilerleme sağlanamaması nedeniyle petrol fiyatları yeniden yükselişe geçti. Piyasa, 2021 yılından bu yana en güçlü yıllık yükselişine hazırlanıyor.",
     "kaynak": "Ekonomim.com",
-    "zaman": "28 Aralık 13:21",
+    "zaman": "29 Aralık 03:21",
     "url": "https://www.ekonomim.com/sektorler/enerji/petrol-fiyatlarinda-hurmuz-etkisi-2021den-bu-yana-en-guclu-yillik-yukselisine-hazirlaniyor-haberi-940361"
    },
    {
-    "kategori": "Petrol",
-    "baslik": "Brent petrolün varili 90,88 dolara ulaştı",
-    "ozet": "Brent petrolün varil fiyatı, piyasalardaki gelişmelerle birlikte yüzde 0,08 artarak 90,88 dolar seviyesine yükseldi.",
-    "kaynak": "Sözcü Gazetesi",
-    "zaman": "28 Aralık 04:52",
-    "url": "https://www.sozcu.com.tr/brent-petrolun-varili-90-88-dolara-yukseldi-p394261"
-   },
-   {
-    "kategori": "Doğal gaz ve LNG",
+    "kategori": "Yenilenebilir",
     "onemli": true,
-    "baslik": "Rusya'dan AB'nin LNG yasağına karşı 30 milyar metreküplük hamle",
-    "ozet": "Avrupa Birliği'nin 1 Ocak 2027'de yürürlüğe girecek Rus LNG ithalatı yasağı öncesinde Moskova, 30 milyar metreküp gazın başka ülkelere yönlendirileceğini açıkladı.",
-    "kaynak": "İstanbul Ticaret Gazetesi",
-    "zaman": "28 Aralık 09:09",
-    "url": "https://istanbulticaretgazetesi.com/rusyadan-abnin-lng-yasagina-karsi-hamle-30-milyar-metrekup-gaz-baska-ulkelere-yonlendirilecek"
+    "baslik": "2.285 MW Kapasiteli YEKA GES ve RES Sözleşmeleri İmzalandı",
+    "ozet": "Enerji ve Tabii Kaynaklar Bakanlığı, YEKA GES-2026 ve YEKA RES-2026 kapsamında 18 sahada 2.285 megavatlık kapasite tahsisi sağlayan sözleşmelerin imzalandığını açıkladı. Projeler ile 113,4 milyon avro katkı bedeli elde edildi.",
+    "kaynak": "habergo.com.tr",
+    "zaman": "29 Aralık 08:10",
+    "url": "https://www.habergo.com.tr/haber/enerji-bakanligi-ndan-dev-adim-2-285-mw-lik-yeka-sozlesmeleri-imzalandi"
+   },
+   {
+    "kategori": "Elektrik",
+    "onemli": true,
+    "baslik": "Elektrikte Tavan Fiyat Artışı ve 2027 Yılı Zam Beklentisi Masada",
+    "ozet": "EPDK'nin elektrik piyasasında tavan fiyatı 4 bin 500 TL'den 7 bin TL'ye yükseltmesi gündemdeyken, sektör kaynakları 2027 yılında elektrik ve doğal gaz tarifelerine en az yüzde 21 zam yapılabileceğini belirtiyor.",
+    "kaynak": "Artı Gerçek",
+    "zaman": "29 Aralık 06:02",
+    "url": "https://artigercek.com/ekonomi/yeni-yilda-elektrik-ve-dogal-gaza-zam-beklentisi-354389h"
    },
    {
     "kategori": "Doğal gaz ve LNG",
-    "baslik": "Hürmüz Boğazı'nda LNG tankerine saldırı gerçekleşti",
-    "ozet": "'Bu Samra' adlı LNG tankerine Hürmüz Boğazı'ndan geçişi sırasında kimliği belirlenemeyen cisimler isabet etti ve gemide hasar meydana geldi.",
-    "kaynak": "AKŞAM",
-    "zaman": "28 Aralık 14:00",
-    "url": "https://www.aksam.com.tr/dunya/hurmuz-bogazinda-lng-tankerine-saldiri-gemide-hasar-meydana-geldi/haber-1726114"
+    "baslik": "Rusya LNG Tanker Ekipmanlarında Seri Üretime Hazırlanıyor",
+    "ozet": "Rusya Başbakan Birinci Yardımcısı Denis Manturov, membranlı depolama sistemleri dahil 24 prototipin LNG tankerleri için seri üretime hazır hale getirildiğini açıkladı.",
+    "kaynak": "AA on MSN",
+    "zaman": "29 Aralık 08:50",
+    "url": "https://www.msn.com/tr-tr/teknoloji/genel/rusya-lng-tankerlerinde-kritik-depolama-sistemini-seri-%C3%BCretmeye-haz%C4%B1rlan%C4%B1yor/ar-AA2kx2I0"
+   },
+   {
+    "kategori": "Doğal gaz ve LNG",
+    "baslik": "Avrupa Doğal Gaz Fiyatları Soğuk Hava Beklentisiyle Yükseldi",
+    "ozet": "Avrupa'nın gösterge doğal gaz kontratı Hollanda TTF vadeli işlemleri, bölgede etkili olması beklenen soğuk havaların etkisiyle megavatsaat başına yüzde 3,2 artışla 65,91 avroya ulaştı.",
+    "kaynak": "Ekonomim.com",
+    "zaman": "29 Aralık 08:40",
+    "url": "https://www.ekonomim.com/kuresel-ekonomi/avrupa-dogal-gazinda-soguk-hava-beklentisi-fiyatlari-yukseltti-haberi-940479"
    },
    {
     "kategori": "Türkiye",
-    "onemli": true,
-    "baslik": "Elektrik tavan fiyatı ve doğal gaz limitleri yenileniyor",
-    "ozet": "EPDK'nın çarşamba günkü toplantısında elektrik tavan fiyatının megavat başına 7 bin TL'ye çıkarılması beklenirken, BOTAŞ da yeni yılda il bazında tüketim limitlerini açıklayacak.",
+    "baslik": "Akaryakıtta Yİ-ÜFE Kaynaklı ÖTV Zammının Yapılmaması Planlanıyor",
+    "ozet": "Hazine ve Maliye Bakanlığı'nın, ocak ayı başında son 6 aylık Yİ-ÜFE artışı oranında otomatik olarak güncellenmesi öngörülen akaryakıt ÖTV'sini artırmamayı planladığı bildirildi.",
+    "kaynak": "Sözcü Gazetesi",
+    "zaman": "29 Aralık 08:25",
+    "url": "https://www.sozcu.com.tr/benzin-ve-motorinde-yeni-otv-plani-p394642"
+   },
+   {
+    "kategori": "Türkiye",
+    "baslik": "Türkiye'de Elektrikli Araç Sayısı Yüzde 48 Arttı",
+    "ozet": "EPDK Başkanı Mustafa Yılmaz, Kasım 2025-2026 döneminde elektrikli araç sayısının yüzde 48, şarj noktası sayısının ise yüzde 35 artış gösterdiğini duyurdu.",
     "kaynak": "Haberler.com",
-    "zaman": "28 Aralık 15:32",
-    "url": "https://www.haberler.com/ekonomi/epdk-elektrikte-tavan-fiyati-7-bin-tl-ye-cikarmayi-20571043-haberi/"
+    "zaman": "29 Aralık 07:09",
+    "url": "https://www.haberler.com/guncel/epdk-baskani-yilmaz-elektrikli-arac-sayisinin-20571772-haberi/"
    },
    {
     "kategori": "Yenilenebilir",
-    "baslik": "Türkiye'de enerji depolamada 2027 hedefi 3,5 milyar dolar",
-    "ozet": "Türkiye'de enerji depolama yatırımlarının 2027 yılında 3,5 milyar dolara ulaşması ve toplam batarya depolama kapasitesinin 5 GWh seviyesine çıkması öngörülüyor.",
-    "kaynak": "DonanımHaber",
-    "zaman": "28 Aralık 14:57",
-    "url": "https://www.donanimhaber.com/turkiye-de-enerji-depolamada-2027-hedefi-3-5-milyar-dolar--214766"
-   },
-   {
-    "kategori": "Türkiye",
-    "baslik": "Akaryakıtta indirim ve ÖTV zammı beklentisi",
-    "ozet": "Uluslararası piyasalardaki gerilemeyle motorinde 1 Ocak'ta litre başına 2 liraya varan indirim beklenirken, 4 Ocak'taki enflasyon verilerinin ardından ÖTV artışı öngörülüyor.",
-    "kaynak": "Aydınlık",
-    "zaman": "28 Aralık 14:30",
-    "url": "https://www.aydinlik.com.tr/haber/29-aralik-akaryakit-fiyatlari-benzin-ve-motorine-zam-beklentisi-605818"
+    "baslik": "Umman'dan 7,24 Milyar Dolarlık Yenilenebilir Enerji Yatırımı",
+    "ozet": "Umman, toplamda 7.893 megavat kurulu güce sahip beş hibrit yenilenebilir enerji projesini hayata geçirmek amacıyla 7,24 milyar dolarlık yatırım yapmayı planlıyor.",
+    "kaynak": "yatirimlar",
+    "zaman": "28 Aralık 18:59",
+    "url": "https://www.yatirimlar.com/haber/umman-da-7-24-milyar-dolarlik-yenilenebilir-enerji-yatirimi-yapilacak_261652"
    }
   ],
-  "ipucu": "Hürmüz Boğazı'ndaki güvenlik riskleri küresel petrol ve LNG arzını tehdit ederken, Türkiye'de yıl başında devreye girecek yeni fatura limitleri, tavan fiyatlar ve olası vergi değişiklikleri tüketici maliyetlerini doğrudan şekillendirecektir.",
+  "ipucu": "Hürmüz Boğazı'ndaki jeopolitik riskler küresel arz güvenliği endişelerini canlı tutarken, yurt içinde hem yeni yenilenebilir kapasite yatırımları hem de elektrik ve gaz faturalarındaki yeni tarifeler ile ÖTV adımları tüketici maliyetleri üzerinde kritik rol oynuyor.",
   "kaynaklar": [],
   "gorsel": {
    "aciklama": "Haberlerde geçen güncel enerji göstergeleri",
-   "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 328' font-family='Segoe UI, Arial, sans-serif'><rect width='800' height='328' fill='#ffffff'/><rect width='800' height='8' fill='#c25e00'/><text x='30' y='48' font-size='22' font-weight='700' fill='#1d2b3a'>Günün enerji göstergeleri</text><rect x='30' y='72' width='360' height='108' rx='12' fill='#f6f4f1' stroke='#e2dcd3'/><text x='48' y='100' font-size='15' fill='#5a6470'>Brent petrol</text><text x='48' y='136' font-size='26' font-weight='700' fill='#c25e00'>90,88 $/varil</text><text x='48' y='164' font-size='13' fill='#5a6470'>Günlük kapanış seviyesi</text><rect x='410' y='72' width='360' height='108' rx='12' fill='#f6f4f1' stroke='#e2dcd3'/><text x='428' y='100' font-size='15' fill='#5a6470'>Benzin (İstanbul/Ankara)</text><text x='428' y='136' font-size='26' font-weight='700' fill='#c25e00'>77,35 TL/litre</text><text x='428' y='164' font-size='13' fill='#5a6470'>29 Aralık 2026 tarihi itibarıyla</text><rect x='30' y='196' width='360' height='108' rx='12' fill='#f6f4f1' stroke='#e2dcd3'/><text x='48' y='224' font-size='15' fill='#5a6470'>Motorin (İstanbul/Ankara)</text><text x='48' y='260' font-size='26' font-weight='700' fill='#c25e00'>89,21 TL/litre</text><text x='48' y='288' font-size='13' fill='#5a6470'>29 Aralık 2026 tarihi itibarıyla</text></svg>"
+   "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 328' font-family='Segoe UI, Arial, sans-serif'><rect width='800' height='328' fill='#ffffff'/><rect width='800' height='8' fill='#c25e00'/><text x='30' y='48' font-size='22' font-weight='700' fill='#1d2b3a'>Günün enerji göstergeleri</text><rect x='30' y='72' width='360' height='108' rx='12' fill='#f6f4f1' stroke='#e2dcd3'/><text x='48' y='100' font-size='15' fill='#5a6470'>Brent Petrol</text><text x='48' y='136' font-size='26' font-weight='700' fill='#c25e00'>90,88 $/varil</text><text x='48' y='164' font-size='13' fill='#5a6470'>28 Aralık varil fiyatı</text><rect x='410' y='72' width='360' height='108' rx='12' fill='#f6f4f1' stroke='#e2dcd3'/><text x='428' y='100' font-size='15' fill='#5a6470'>Avrupa Doğal Gazı (TTF)</text><text x='428' y='136' font-size='26' font-weight='700' fill='#c25e00'>65,91 Euro/MWh</text><text x='428' y='164' font-size='13' fill='#5a6470'>29 Aralık vadeli fiyatı</text><rect x='30' y='196' width='360' height='108' rx='12' fill='#f6f4f1' stroke='#e2dcd3'/><text x='48' y='224' font-size='15' fill='#5a6470'>Benzin Litre Fiyatı</text><text x='48' y='260' font-size='26' font-weight='700' fill='#c25e00'>77,35 TL</text><text x='48' y='288' font-size='13' fill='#5a6470'>29 Aralık Türkiye ortalaması</text><rect x='410' y='196' width='360' height='108' rx='12' fill='#f6f4f1' stroke='#e2dcd3'/><text x='428' y='224' font-size='15' fill='#5a6470'>Motorin Litre Fiyatı</text><text x='428' y='260' font-size='26' font-weight='700' fill='#c25e00'>89,21 TL</text><text x='428' y='288' font-size='13' fill='#5a6470'>29 Aralık Türkiye ortalaması</text></svg>"
   }
  }
 }

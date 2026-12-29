@@ -2,72 +2,80 @@
  "tarih": "2026-12-29",
  "modul": "gundem",
  "kaynak": "zamanlanmis",
- "olusturma": "2026-12-29T11:41:47.665Z",
+ "olusturma": "2026-12-29T15:44:45.335Z",
  "veri": {
-  "baslik": "Küba Gerilimi, Rus Füzesi İtirafı ve Yargı Süreçleri Gündemde",
-  "giris": "29 Aralık 2026 itibarıyla uluslararası arenada ABD ile Küba hattındaki hareketlilik ve Rusya'nın hava sahası ihlali açıklaması öne çıkıyor. Yurt içinde ise ekonomik veriler ve adli gelişmeler yakından izleniyor.",
+  "baslik": "29 Aralık 2026 Gündemi: Uluslararası Gerilimler ve İç Politika Öne Çıkıyor",
+  "giris": "29 Aralık 2026 itibarıyla küresel piyasalar ve dış politika gündemi ABD'nin Küba hamlesi ve Finlandiya-Rusya hattındaki füze kriziyle sarsılıyor. İç politikada ise yeni kurulan koordinasyon adımları ve Danıştay'ın yargı kararları öne çıkıyor.",
   "haberler": [
-   {
-    "kategori": "Dünya",
-    "onemli": true,
-    "baslik": "ABD'den Küba Alarmı",
-    "ozet": "ABD yönetiminin Küba için alarm vermesinin ardından Havana'da hareketli dakikalar yaşandığı aktarıldı.",
-    "kaynak": "Hürriyet",
-    "zaman": "29 Aralık 11:11",
-    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQjZtSFZ6U2J1aUhtSy1LMVZ5UHUwczVIaVA2QVFxYWt1TlMxTmpDckF4Q29ucjZhLVdPMS1INWlDSWt1MUJFM1V0SEFHY0dtMmp6Nkw2dmloMjlTOGczWGZ2eUNhbEhZeVFJZXB2MC1RZlFtcEhIWmc0a3hfZlJ6dk90Z20wNUdkRk5jVGZXMXRBaXJ1elpBb3k4VlNpVkpmVnZDRDBFZVFFU01QUzN5WU13NVZpdw?oc=5"
-   },
-   {
-    "kategori": "Dünya",
-    "onemli": true,
-    "baslik": "Putin'den Finlandiya Hava Sahası Açıklaması",
-    "ozet": "Rusya Devlet Başkanı Vladimir Putin, Rus füzesinin Finlandiya hava sahasına girdiğini kabul etti.",
-    "kaynak": "BBC",
-    "zaman": "28 Aralık 23:59",
-    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5NV0QyQ1ZPVWR0YnNZaDFNV3E3d3RSRFJ4TnNuWld4LWo4a3JGQjdXWjhFOU5UT1VHa0M1dGJzODVuTm9vaXZtTHBKWEdRNGVHamR0VVFSQ25jUnNFV0HSAWNBVV95cUxQd2o1blQxRWVzeEVWUVBkT0JwZ1pYMjREVVAxcTFwajFiMmR2VE04SlRvZmZxTGtzemhSN0FybXNOUlZFNmh1M2c1WkVDSmRSdnZqd0pyYXBEUDQwQUYxYTI3Wkk?oc=5"
-   },
    {
     "kategori": "Türkiye",
     "onemli": true,
-    "baslik": "Nilüfer Apartmanı Davasının Firari Şüphelisi Yakalandı",
-    "ozet": "Kırmızı bültenle aranan Nilüfer Apartmanı davasının firari şüphelisi Türkiye'ye getirildi.",
+    "baslik": "Barış ve Demokratik Toplum Koordinasyonu Kuruldu",
+    "ozet": "Süreçte atılan yeni adım doğrultusunda Barış ve Demokratik Toplum Koordinasyonu kurulurken, koordinatörlüğe Abdullah Öcalan getirildi.",
     "kaynak": "BirGün Gazetesi",
-    "zaman": "29 Aralık 09:47",
-    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNUF9EZmVKa3dnN1ZmdGRKWUU4THlaZGRxQnI5T0JlU2VaOGFYNUpUdVREV3NORnBMaXN6UjNEdWdPZXZXdklBWDBSeTh6NmRYbzZuTncxX1pzTEEtNHNNc19QSktGMXZnYXBNUUNFNXVZdmZXZHFuWXdMVG1XZF9RSjVIZEwxdjZxTlhtbEU3TmI3OTlfYzJnNThFSEpvYXUwU3VCTEVxLVBseGozeG1SdEpyMDVBN0tTWndrSlJ6emI3MWJ5QXI4?oc=5"
+    "zaman": "29 Aralık 14:32",
+    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPTjBnOS1CS2c5OFRpTW84WU5NS1dINnhsSWtXaE1oTTVrbGZ2RExrOWkyN0xoNFU1WlB1cmd3TWlmWUVienFyWkVxcU9zYXdMT0MwOC0wamVvT0NGMXU4R1F5ZUVjS0ItSkIzTHFrTE5feUVJS2Eya1pWVE1QRXdvaklsNDBRVHc1aU14T0JjZVEtRmZycktVMEVvTmZ0Y1JkSXNjZlpab3ZqNzlvdGpZSEJfZGFSSGZxYW5HM3FxOWIzbUtEdDlkQlhzMUM0NFlaLXZLRw?oc=5"
    },
    {
     "kategori": "Ekonomi",
-    "baslik": "Ekonomik Güven Endeksi İki Yılın En Düşük Seviyesinde",
-    "ozet": "TÜİK verilerine göre ekonomik güven endeksi Aralık ayında yüzde 2,6 düşüşle 95,9 seviyesine geriledi.",
-    "kaynak": "Bloomberg HT",
-    "zaman": "28 Aralık 05:04",
-    "url": "https://www.bloomberght.com/ekonomik-guven-2-yilin-en-dusuk-seviyesinde-3799019"
-   },
-   {
-    "kategori": "Ekonomi",
-    "baslik": "Akaryakıtta Otomatik ÖTV Artışı Gündemi",
-    "ozet": "Akaryakıt ürünlerinde yapılması öngörülen otomatik ÖTV artışının uygulanmamasının planlandığı bildirildi.",
+    "onemli": true,
+    "baslik": "ABD'nin Küba Saldırısı Küresel Piyasaları Olumsuz Etkiledi",
+    "ozet": "ABD'nin Küba'ya yönelik gerçekleştirdiği saldırının ardından küresel piyasalarda yatırımcıların risk iştahında belirgin bir düşüş yaşandı.",
     "kaynak": "Bloomberght",
-    "zaman": "29 Aralık 12:18",
-    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZmFtRzI0R2tfRXBPbVI3dU1GcnY0SFVJb0c5UTVaY3pCcVU4b0lRRFBmVXZPU205RTZOYWdfeXhnRmdrVkp5MGFzV3d3MzA5OFlJbGtpTXBvTm5EXzd0VnVtb3ladzJFQWxhalhSQjZncDdCSGNpUTE1Yi05bnNSaWthTHN3VXNodjVyNW5hR0tzU1hY?oc=5"
+    "zaman": "29 Aralık 08:38",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSkVtcUxEUmpmZXZuNjdMZ2oyeDJqMXhRcnJoa05UOTFONi1oVW1FX013dWJDaTdlMU9Ob3lYZ0hsZnJkU0FEWTJHc21xNTZodFZsakNlTWswY0I5MVRKLTgwRUhheC1YR3BLNzhKcU1CTUJjV3BpWno0N0c4MEYyWE9SajVUZTB0a0tldmVCd3FEbzZuamF5Yg?oc=5"
+   },
+   {
+    "kategori": "Dünya",
+    "onemli": true,
+    "baslik": "Finlandiya-Rusya Hattında Füze Krizi Patlak Verdi",
+    "ozet": "Finlandiya ile Rusya sınırındaki gerilimin tırmanmasıyla birlikte iki ülke arasında yeni bir füze krizi ortaya çıktı.",
+    "kaynak": "Habertürk",
+    "zaman": "29 Aralık 14:19",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZnA0NVdQQmN5ZDY1Nk91ZmVPNDZXd0hTWVFhWWJ6aU1oRjlQdzlwWGxJekRUU2JOMUhRbGhPSDZJWVhJa1dGOTgxYkdZU1UxX2ZUdk82UWc0allVdmVMYTlMbi1WZFlYd0dYaG9BUGNDNERMSUpHUy1ERzZpSDk2ZEpR?oc=5"
    },
    {
     "kategori": "Bilim ve teknoloji",
-    "baslik": "Samsung'dan Yeni Mobil Kamera Sensörü",
-    "ozet": "Samsung, bugüne kadar ürettiği en büyük mobil kamera sensörü olan ISOCELL HPU modelini tanıttı.",
-    "kaynak": "LOG",
-    "zaman": "28 Aralık 11:26",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZkFBTktsZlZhR19ULWdNcHR0UEZ6VHh2Vk9mcW5hOWdNVUY2OWZJZWw4R09LYVpPTkZJNldhX2tuR2dJMWExZTE4WW9nbkh5aFZYVXhuLWV4WEg1WS1kNnhzektZSmg4TURKUDluOEVrOURmOEVWd0tFTFN1blZibTNLV0gtLVhrd1Rvd080OGdtVjhzeVBfV3JEOVJFSFc4?oc=5"
+    "baslik": "Cumhurbaşkanı Erdoğan'dan Yapay Zeka Uyarısı",
+    "ozet": "Cumhurbaşkanı Erdoğan yaptığı açıklamada, yapay zeka teknolojilerinin kontrolsüz bir şekilde büyüdüğünü ifade etti.",
+    "kaynak": "Haberler",
+    "zaman": "29 Aralık 15:25",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQX1d0bzI3SGpZLXZBLWlyQnQwMWZLS2JYS01ad2Q4WTVPZkdkSUp0WjhzajZKR1QxMmxGeE0zdElMeE1kTmhkNWIzSzkwVWpHMDFlbDVJN0FzME9KX1QyVk9PejZRcE9sd1J4TVJvM3NnZkQyOVdzZDZ1RjJyYVlUcXVoWFM1cFpGNktmUjJyOG1mR3dYTWtEMXln0gGTAUFVX3lxTFBwRXpyUmlubHBvNWcwMmVnSzNXSEhtWkZMRm5hN0RsUWtKdENwYkxpdlo5ejUybUFrVTRxOVV2NXRaUmtTNElpZE5rUU1BT0hxT2xRTm5qdW9zenhzY2NPMDhiT0tyTHg1U1piU2xKdG5kSWVRdnVva19fdUxRRDBCOFpLZ3l2cG1mdG4wSkJUXzMzMA?oc=5"
    },
    {
-    "kategori": "Spor",
-    "baslik": "Arda Güler Maradona Ödülü'nün Sahibi Oldu",
-    "ozet": "Maradona ödülüne layık görülen milli futbolcu Arda Güler, sergilediği başarıyla dünya basınında yer aldı.",
-    "kaynak": "Hürriyet",
-    "zaman": "29 Aralık 12:06",
-    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMEI1bnBPRUs1TEJ6a1VKWTIxZDN1OENidDRlSHN0aVZsZFhxd2FQNVUyT2Vha0tDWkF6MEVBM3pjOVZLOUpnQ2RTdzBiRDNOakh0RWVQVG45dWpuNkx3QmtfQ1ZyRUVNZmtZRWlQZU8xcFNLeGdKQXgxMC15a0JWMUlYUVhOVktSWlpVWlFaemRJa1NzQi1nQ21uMTVvZXNEUHlrY19XRGhMSWkxV2VlTlFBMzMzcGRXcXU4LTgtMjV3ZzF4Wm1GOHNB?oc=5"
+    "kategori": "Ekonomi",
+    "baslik": "Danıştay'dan BDDK Yöneticilerinin İtirazına Ret",
+    "ozet": "Danıştay, Şahap Kavcıoğlu ve BDDK yöneticilerinin haklarındaki soruşturma iznine karşı yaptıkları itiraz başvurusunu reddetti.",
+    "kaynak": "Diken",
+    "zaman": "29 Aralık 16:17",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTmpDWEJRM2h1aHlHSmZOUVU3bVYxYTRIS0NxTG55RFFlaTdoRzlXdGgtbTRJc0dZaHJuamlSVnd3RGNjVmVYYW9RSjF3Tnpnb0JuTFhnZ2xlOTk5RzY3cDV5eGhSWUk1ODVfSXVXODJhSkdGY1JyeGI3T3Nqc0g1ekxiM1UxWVR2Y3RvVDNUeEprc0gyRHc2aHdMeEtkWkpIRFN6WnN5QjBZTngzUFUwcw?oc=5"
+   },
+   {
+    "kategori": "Dünya",
+    "baslik": "Sudan'daki Gelişmelere İlişkin 6 Ülkeden Ortak Açıklama",
+    "ozet": "Türkiye'nin de aralarında bulunduğu altı ülke, Sudan'da yaşanan son gelişmelere ilişkin ortak bir bildiri yayımladı.",
+    "kaynak": "BBC",
+    "zaman": "29 Aralık 11:51",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9KUzhKWVNERTh1azNQUG9CbGM3bGNOZUgzNDBJN3BrOHJodnZBODg3VUtaNVVCWHNIYVYzZlhiNFAzZDB6dThXb1ZRZS1zRTMwRmdodlliRnltRjk4bmfSAWNBVV95cUxNV1BMMV93RUt0WVd4QnNPcGoyUFdzcWRBNmpaVjZIVUo3Ty1VTW9XNXJYT3lnZGI5UVR4MS1KdUJrenJxQzAtXzc4ZlQ5V3BIeC10dEdkSEc4NWdIdGdsempWNUU?oc=5"
+   },
+   {
+    "kategori": "Dünya",
+    "baslik": "Yunanistan'da Maske Zorunluluğu Geri Getirildi",
+    "ozet": "Grip ve Covid-19 vakalarındaki artış nedeniyle Yunanistan'da yeniden maske takma zorunluluğu uygulaması başlatıldı.",
+    "kaynak": "Cumhuriyet",
+    "zaman": "29 Aralık 09:01",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOV0l3aS13alNaRV9zekptZFd5SkNQbkswcV81NEpybjU3U1FRbDZ2dGRMZlJqUlVZQ3htcnJGVG15WGV2STktRHd0X2pxZmswckoyaGVpNmg0RGxkRE8xNklXc2Q3SF8yT3ZGaEM0Um9XT3pScHdnUGVVY1VsUkJMX1FKQnlqWEtUTDBSMWNPOE14N0czQTNNX2VDWnFaNDUtZVJja0dzbWRGRlpBRUgw?oc=5"
+   },
+   {
+    "kategori": "Türkiye",
+    "baslik": "Antalya'da NATO Boru Hattından Yakıt Sızdı",
+    "ozet": "Antalya'da NATO boru hattının delinmesi sonucu sızan jet yakıtı bir mahalleye aktı.",
+    "kaynak": "Cumhuriyet",
+    "zaman": "29 Aralık 17:06",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNR0xQcjFjenJGZXp5RzJZS0NmOTdHWkgxTnhnZTJnNFlDNDUxMGJ6aUF1MW9fWFQzLWpPaHdIZ2dkc1N6QTM3NzRFeW1DLThWaVdGSHFhOG5qd1RBZkVaUGZROVhSRnk0Q2o4a1RTTmlrc1pFeEZabXVELTlRUkVSVTE3cXd4XzcteXZtaUlkcEV1Y1dlUUUzZXNCM2NrNnM5aF9Mb1haMXRIdw?oc=5"
    }
   ],
-  "ipucu": "Bölgesel çatışma riskleri ve hava sahası gerilimleri küresel güvenliği doğrudan etkilerken, güven endeksleri ve vergi kararları hanehalkı ekonomisine yön veriyor.",
+  "ipucu": "Dünya genelinde artan jeopolitik krizler ve bölgesel askeri gerilimler küresel ekonomiyi doğrudan etkilerken, yurt içinde yargı kararları ve siyasi gelişmeler gündemi şekillendiriyor.",
   "kaynaklar": []
  }
 }

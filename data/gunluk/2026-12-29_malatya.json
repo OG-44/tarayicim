@@ -2,64 +2,64 @@
  "tarih": "2026-12-29",
  "modul": "malatya",
  "kaynak": "zamanlanmis",
- "olusturma": "2026-12-29T11:48:28.429Z",
+ "olusturma": "2026-12-29T15:50:09.652Z",
  "veri": {
-  "baslik": "Malatya'da Altyapı ve Yeniden İnşa Çalışmaları Gündemde",
-  "giris": "Malatya'da 29 Aralık 2026 itibarıyla elektrik kesintileri ve kış koşulları etkili olurken, şehrin sembol yapılarının inşası için önemli adımlar atıldı. Kayısı ihracatındaki toparlanma süreci ise kent ekonomisi için umut verici bir gelişme olarak öne çıkıyor.",
+  "baslik": "Malatya'da Kuru Kayısı İhracatı Toparlanırken Kentte İmar ve Altyapı Çalışmaları Sürüyor",
+  "giris": "Malatya'da iklim koşullarının ardından kuru kayısı ihracatında yeniden artış başlarken ulaşım esnafına ve altyapı çalışmalarına yönelik adımlar atılıyor. Depremde hasar gören simge yapıların yeniden inşası için de protokoller tamamlanıyor.",
   "haberler": [
-   {
-    "kategori": "Hava ve hizmetler",
-    "onemli": true,
-    "baslik": "Malatya'da 6 ilçede planlı elektrik kesintisi",
-    "ozet": "Fırat EDAŞ tarafından yayımlanan programa göre, 29 Aralık Salı günü Malatya'nın 6 ilçesinde 8 saate varan elektrik kesintileri yaşanacak.",
-    "kaynak": "Malatyadan",
-    "zaman": "28 Aralık 03:10",
-    "url": "https://www.malatyadan.com/haber/malatyada-sali-gunu-159-mahallede-elektrik-kesintisi-planlandi"
-   },
-   {
-    "kategori": "Gündem",
-    "onemli": true,
-    "baslik": "Niyazi Mısri Camii yeniden inşa ediliyor",
-    "ozet": "Depremde yıkılan Malatya'nın sembol ibadethanelerinden Niyazi Mısri Camii'nin yeniden inşası için valilik, belediye ve müftülük arasında protokol imzalandı.",
-    "kaynak": "Malatya Sonsöz Haber",
-    "zaman": "28 Aralık 09:26",
-    "url": "https://malatyasonsoz.com.tr/haber/29413092/malatyanin-sembol-camisi-icin-imzalar-atildi"
-   },
    {
     "kategori": "Ekonomi ve kent",
     "onemli": true,
-    "baslik": "Malatya kayısısında pazar toparlanıyor",
-    "ozet": "Zirai don ve sağanak yağışların ardından Malatya kuru kayısısında pazar kayıpları onarılmaya başlandı; son 4 ayda 1.500 tonluk sevkiyat gerçekleşti.",
+    "baslik": "Malatya Kuru Kayısısında İhracat Pazarları Yeniden Canlandı",
+    "ozet": "Zirai don ve sağanak yağışların ardından Avrupa Birliği tescilli Malatya kuru kayısısında son 4 ayda 1.500 tonluk sevkiyat gerçekleştirildi. Üretimdeki olumsuz şartlara rağmen dış pazardaki kayıpların telafi edilmesine başlandı.",
     "kaynak": "KARAR",
     "zaman": "29 Aralık 06:08",
     "url": "https://www.karar.com/guncel-haberler/malatya-kayisisi-ara-verilen-pazara-geri-dondu-don-ve-saganak-sonrasi-4-2093337"
    },
    {
     "kategori": "Ekonomi ve kent",
-    "baslik": "Minibüsçü esnafına araç yenileme kolaylığı",
-    "ozet": "Malatya Büyükşehir Belediyesi, J ve M plakalı minibüs işletmecileri için araç yaş sınırında bir defaya mahsus düzenleme yapmaya hazırlanıyor.",
-    "kaynak": "Malatyadan",
-    "zaman": "28 Aralık 18:44",
-    "url": "https://www.malatyadan.com/haber/malatyada-minibuscu-esnafina-arac-yenileme-kolayligi"
-   },
-   {
-    "kategori": "Gündem",
-    "baslik": "Malatya Barosu'ndan CMK ücret tarifesi çağrısı",
-    "ozet": "Malatya Barosu Genç Avukatlar Meclisi, mevcut CMK ücret tarifesinin ekonomik koşulların gerisinde kaldığını belirterek güncellenmesini talep etti.",
-    "kaynak": "Haberler.com on MSN",
-    "zaman": "29 Aralık 04:46",
-    "url": "https://www.msn.com/tr-tr/haber/other/malatya-barosu-gen%C3%A7-avukatlar-meclisi-cmk-%C3%BCcret-tarifesinin-g%C3%BCncellenmesini-istedi/vi-AA2kx6ES"
+    "onemli": true,
+    "baslik": "Minibüsçü Esnafı İçin Araç Yaş Sınırı Düzenlemesi Geliyor",
+    "ozet": "Malatya Büyükşehir Belediyesi, J ve M plakalı ticari minibüslerde araç yaş sınırına ilişkin bir defaya mahsus düzenleme hazırlıyor. Meclis onayı halinde esnafa 28 Şubat 2027 tarihine kadar kolaylık tanınacak.",
+    "kaynak": "malatyatime",
+    "zaman": "29 Aralık 09:11",
+    "url": "https://www.malatyatime.com/haber/malatyada-107-ticari-plaka-icin-yeni-duzenleme-son-tarih-belli-oldu-120708"
    },
    {
     "kategori": "Yaşam",
-    "baslik": "Malatya amatör futbolunda gol yağmuru",
-    "ozet": "Malatya'daki çeşitli amatör lig gruplarında geride kalan haftalarda toplam 1.688 gol kaydedildi.",
+    "onemli": true,
+    "baslik": "Depremde Yıkılan Niyazi Mısri Camii Yeniden İnşa Ediliyor",
+    "ozet": "6 Şubat depremlerinde yıkılan kentin simge ibadethanelerinden Niyazi Mısri Camii'nin yeniden yapımı için protokol imzalandı. 2 bin 500 kişilik kapasiteye sahip olacak yapının ruhsat sonrasında bir yıl içinde tamamlanması hedefleniyor.",
+    "kaynak": "bha.net.tr",
+    "zaman": "28 Aralık 22:12",
+    "url": "https://www.bha.net.tr/malatya/malatyada-niyazi-misri-camii-yeniden-yukselecek/472915"
+   },
+   {
+    "kategori": "Hava ve hizmetler",
+    "baslik": "Malatya'da 4 İlçede Planlı Elektrik Kesintisi Uygulanacak",
+    "ozet": "30 Aralık Çarşamba günü işletme ve bakım çalışmaları nedeniyle 4 ilçeye bağlı 15 mahallede elektrik kesintisi yapılacak. Kesintilerin bazı bölgelerde 8 saate kadar süreceği açıklandı.",
+    "kaynak": "Malatya Sonsöz Haber",
+    "zaman": "29 Aralık 10:30",
+    "url": "https://malatyasonsoz.com.tr/haber/29419433/malatyada-4-ilcede-elektrik-kesintisi-yasanacak"
+   },
+   {
+    "kategori": "Ekonomi ve kent",
+    "baslik": "Deprem Sonrası Ticari Alan Yetersizliği Kiraları Yükseltti",
+    "ozet": "Malatya'da deprem felaketinin ardından ağır hasar alan dükkanların yokluğu piyasadaki kiralık alan fiyatlarını artırdı. Bazı bölgelerde yıllık kira taleplerinin yüksek seviyelere ulaştığı belirtiliyor.",
+    "kaynak": "Busabah Malatya",
+    "zaman": "28 Aralık 22:00",
+    "url": "https://www.busabahmalatya.com/malatyada-dukkan-kiralari-uctu-yillik-5-milyon-tl-isteyen-var-iste-mahalle-mahalle-kira-ucretleri"
+   },
+   {
+    "kategori": "Yaşam",
+    "baslik": "Malatya Amatör Futbol Liglerinde Gol Rekoru Kırıldı",
+    "ozet": "Malatya'da Süper Amatör ve alt yaş gruplarındaki 10 farklı grupta geride kalan haftalarda toplam bin 688 gol atıldı. Orduzuspor U14 takımı 14 maçta hiç gol yemeden 63 gol kaydederek öne çıktı.",
     "kaynak": "İhlas Haber Ajansı on MSN",
     "zaman": "29 Aralık 05:04",
     "url": "https://www.msn.com/tr-tr/spor/futbol/malatya-amat%C3%B6r-futbolunda-10-grupta-bin-688-gol-at%C4%B1ld%C4%B1/ar-AA2kwy5M"
    }
   ],
-  "ipucu": "Bu gelişmeler, şehrin altyapı ihtiyaçlarının karşılanması, tarihi dokunun korunması ve ekonomik iyileşme süreçlerinin Malatya'nın normalleşme dönemi için kritik öneme sahip olduğunu göstermektedir.",
+  "ipucu": "Tarımsal ihracatın yeniden hareketlenmesi kent ekonomisine katkı sağlarken, altyapı ve imar projeleri deprem sonrası toparlanma sürecini destekliyor.",
   "kaynaklar": []
  }
 }
