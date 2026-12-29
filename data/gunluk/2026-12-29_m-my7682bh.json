@@ -1,0 +1,66 @@
+{
+ "tarih": "2026-12-29",
+ "modul": "m-my7682bh",
+ "kaynak": "zamanlanmis",
+ "olusturma": "2026-12-29T07:57:45.855Z",
+ "veri": {
+  "baslik": "Türkiye'nin Yer Şekilleri: Dağlar ve Oluşum Kökenleri",
+  "giris": "KPSS Lisans coğrafya netlerini fulletmek için Türkiye'nin dağlarını kıvrılma, kırılma ve volkanizma ekseninde inceliyoruz. Sınavda sıkça sorulan dağ-havza ilişkileri ve orojenez tipleri bu dersin temelini oluşturur.",
+  "gorsel": {
+   "aciklama": "Dağ Oluşum Çeşitleri ve Sınav Analizi",
+   "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 444' font-family='Segoe UI, Arial, sans-serif'><rect width='800' height='444' fill='#ffffff'/><rect width='800' height='8' fill='#1d2b3a'/><text x='40' y='50' font-size='22' font-weight='700' fill='#1d2b3a'>Dağ Oluşum Çeşitleri ve Sınav Analizi</text><rect x='100' y='78' width='640' height='46' rx='12' fill='#f3f6f8' stroke='#1d2b3a' stroke-width='2'/><circle cx='62' cy='101' r='19' fill='#1d2b3a'/><text x='62' y='107' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>1</text><text x='120' y='107' font-size='16' fill='#1d2b3a'>Orojenez (Dağ Oluşumu): Kıvrılma ve Kırılma</text><line x1='420' y1='126' x2='420' y2='142' stroke='#1d2b3a' stroke-width='3'/><polygon points='412,140 428,140 420,150' fill='#1d2b3a'/><rect x='100' y='152' width='640' height='46' rx='12' fill='#ffffff' stroke='#1d2b3a' stroke-width='2'/><circle cx='62' cy='175' r='19' fill='#1d2b3a'/><text x='62' y='181' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>2</text><text x='120' y='181' font-size='16' fill='#1d2b3a'>Epirojenez: Kıta Oluşumu ve Toptan Yükselme</text><line x1='420' y1='200' x2='420' y2='216' stroke='#1d2b3a' stroke-width='3'/><polygon points='412,214 428,214 420,224' fill='#1d2b3a'/><rect x='100' y='226' width='640' height='46' rx='12' fill='#f3f6f8' stroke='#1d2b3a' stroke-width='2'/><circle cx='62' cy='249' r='19' fill='#1d2b3a'/><text x='62' y='255' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>3</text><text x='120' y='255' font-size='16' fill='#1d2b3a'>Volkanizma: İç Kuvvetlerle Magma Çıkışı</text><line x1='420' y1='274' x2='420' y2='290' stroke='#1d2b3a' stroke-width='3'/><polygon points='412,288 428,288 420,298' fill='#1d2b3a'/><rect x='100' y='300' width='640' height='46' rx='12' fill='#ffffff' stroke='#1d2b3a' stroke-width='2'/><circle cx='62' cy='323' r='19' fill='#1d2b3a'/><text x='62' y='329' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>4</text><text x='120' y='329' font-size='16' fill='#1d2b3a'>Akdeniz ve Karadeniz: Kıvrım Dağları (Antiklinal)</text><line x1='420' y1='348' x2='420' y2='364' stroke='#1d2b3a' stroke-width='3'/><polygon points='412,362 428,362 420,372' fill='#1d2b3a'/><rect x='100' y='374' width='640' height='46' rx='12' fill='#f3f6f8' stroke='#1d2b3a' stroke-width='2'/><circle cx='62' cy='397' r='19' fill='#1d2b3a'/><text x='62' y='403' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>5</text><text x='120' y='403' font-size='16' fill='#1d2b3a'>Ege Bölgesi: Horst-Graben Sistemleri (Kırıklı Dağlar)</text></svg>"
+  },
+  "bolumler": [],
+  "tablo": {
+   "ad": "Türkiye'nin Dağları ve Oluşum Türleri",
+   "basliklar": [
+    "Dağ Adı",
+    "Bulunduğu Bölge",
+    "Oluşum Kökeni"
+   ],
+   "satirlar": [
+    [
+     "Kaz Dağı",
+     "Ege",
+     "Kırık (Horst)"
+    ],
+    [
+     "Aydın Dağları",
+     "Ege",
+     "Kırık (Horst)"
+    ],
+    [
+     "Kaçkar Dağı",
+     "Karadeniz",
+     "Kıvrım"
+    ],
+    [
+     "Aladağlar",
+     "Akdeniz",
+     "Kıvrım"
+    ],
+    [
+     "Karacadağ",
+     "Güneydoğu Anadolu",
+     "Volkanik (Kalkan)"
+    ]
+   ]
+  },
+  "vaka": {
+   "soru": "Ege Bölgesi'nde graben ovaları tarım ve yerleşme açısından neden horst dağlarına göre çok daha yoğundur?",
+   "cevap": "Graben alanları alüvyal dolgulu verimli ovalar olup su kaynaklarına yakındır; horst dağları ise daha engebeli, kurak ve taşlı yapıdadır."
+  },
+  "sorular": [],
+  "ipucu": "KPSS'de 'hangi dağ hangi oluşumdur?' sorusu gelirse önce Ege'deki kırıkları (Kaz, Madra, Yunt, Boz, Aydın, Menteşe) ve İç/Doğu'daki volkanikleri ezberle; geri kalan büyük dağların çoğu (Karadeniz ve Toroslar) kıvrım dağlarıdır.",
+  "gorev": "Bugün atlas üzerinden Türkiye'nin dağlarını harita üzerinde bularak kıvrım, kırık ve volkanik olarak renkli kalemlerle gruplandır.",
+  "kaynaklar": [
+   {
+    "ad": "ÖSYM KPSS Coğrafi Soru Bankası"
+   },
+   {
+    "ad": "Türkiye Fiziki Coğrafyası Ders Notları"
+   }
+  ],
+  "uyari": "Karacadağ ismi hem İç Anadolu'da (Konya-Ankara arası) hem de Güneydoğu Anadolu'da (Şanlıurfa-Diyarbakır arası) vardır; ikisi de volkaniktir ancak şekilleri farklıdır (Güneydoğu'daki kalkan volkandır)."
+ }
+}

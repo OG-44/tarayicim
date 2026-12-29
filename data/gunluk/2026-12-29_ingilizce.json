@@ -1,0 +1,125 @@
+{
+ "tarih": "2026-12-29",
+ "modul": "ingilizce",
+ "kaynak": "zamanlanmis",
+ "olusturma": "2026-12-29T07:56:44.390Z",
+ "veri": {
+  "baslik": "Belediye İşlemleri ve Vatandaşlık Hizmetleri",
+  "giris": "Bugünkü dersimizde kamu kurumlarında işlerinizi hızla halletmek için gerekli kalıpları öğreneceksiniz.",
+  "gorsel": {
+   "aciklama": "İşlem Adımları",
+   "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 370' font-family='Segoe UI, Arial, sans-serif'><rect width='800' height='370' fill='#ffffff'/><rect width='800' height='8' fill='#2a55cc'/><text x='40' y='50' font-size='22' font-weight='700' fill='#2a55cc'>İşlem Adımları</text><rect x='100' y='78' width='640' height='46' rx='12' fill='#f3f6f8' stroke='#2a55cc' stroke-width='2'/><circle cx='62' cy='101' r='19' fill='#2a55cc'/><text x='62' y='107' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>1</text><text x='120' y='107' font-size='16' fill='#1d2b3a'>Numara almak ve sırayı beklemek</text><line x1='420' y1='126' x2='420' y2='142' stroke='#2a55cc' stroke-width='3'/><polygon points='412,140 428,140 420,150' fill='#2a55cc'/><rect x='100' y='152' width='640' height='46' rx='12' fill='#ffffff' stroke='#2a55cc' stroke-width='2'/><circle cx='62' cy='175' r='19' fill='#2a55cc'/><text x='62' y='181' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>2</text><text x='120' y='181' font-size='16' fill='#1d2b3a'>Gerekli evrakları memura vermek</text><line x1='420' y1='200' x2='420' y2='216' stroke='#2a55cc' stroke-width='3'/><polygon points='412,214 428,214 420,224' fill='#2a55cc'/><rect x='100' y='226' width='640' height='46' rx='12' fill='#f3f6f8' stroke='#2a55cc' stroke-width='2'/><circle cx='62' cy='249' r='19' fill='#2a55cc'/><text x='62' y='255' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>3</text><text x='120' y='255' font-size='16' fill='#1d2b3a'>Formu dikkatlice doldurmak</text><line x1='420' y1='274' x2='420' y2='290' stroke='#2a55cc' stroke-width='3'/><polygon points='412,288 428,288 420,298' fill='#2a55cc'/><rect x='100' y='300' width='640' height='46' rx='12' fill='#ffffff' stroke='#2a55cc' stroke-width='2'/><circle cx='62' cy='323' r='19' fill='#2a55cc'/><text x='62' y='329' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>4</text><text x='120' y='329' font-size='16' fill='#1d2b3a'>Ücreti vezneye ödemek</text></svg>"
+  },
+  "kelimeler": [
+   {
+    "kelime": "citizen",
+    "okunus": "/ˈsɪtɪzn/",
+    "tur": "isim",
+    "anlam": "vatandaş",
+    "ornek": "Every citizen has the right to use public services.",
+    "ornek_tr": "Her vatandaş kamu hizmetlerinden yararlanma hakkına sahiptir."
+   },
+   {
+    "kelime": "form",
+    "okunus": "/fɔːm/",
+    "tur": "isim",
+    "anlam": "form, başvuru kağıdı",
+    "ornek": "Please fill out this application form.",
+    "ornek_tr": "Lütfen bu başvuru formunu doldurun."
+   },
+   {
+    "kelime": "queue",
+    "okunus": "/kjuː/",
+    "tur": "isim",
+    "anlam": "sıra, kuyruk",
+    "ornek": "You need to take a ticket and wait in the queue.",
+    "ornek_tr": "Bir numara alıp kuyrukta beklemeniz gerekiyor."
+   },
+   {
+    "kelime": "fee",
+    "okunus": "/fiː/",
+    "tur": "isim",
+    "anlam": "ücret, harç",
+    "ornek": "Is there a fee for this official document?",
+    "ornek_tr": "Bu resmi belge için bir ücret var mı?"
+   },
+   {
+    "kelime": "counter",
+    "okunus": "/ˈkaʊntər/",
+    "tur": "isim",
+    "anlam": "gİŞe",
+    "ornek": "Go to counter number five to pay.",
+    "ornek_tr": "Ödeme yapmak için beş numaralı gişeye gidin."
+   }
+  ],
+  "cumleler": [
+   {
+    "en": "Where should I submit these documents?",
+    "tr": "Bu belgeleri nereye vermeliyim?",
+    "not": "Resmi kurumlarda evrak teslim yerini sormak için kullanılır."
+   },
+   {
+    "en": "How long is the waiting time for my turn?",
+    "tr": "Sıramın gelmesi için bekleme süresi ne kadar?",
+    "not": "Kamu hizmetlerinde sıra durumunu öğrenmek için idealdir."
+   },
+   {
+    "en": "Could you help me fill out this official paper?",
+    "tr": "Bu resmi kağıdı doldurmama yardım edebilir misiniz?",
+    "not": "Form doldururken memurdan kibarca yardım isteme kalıbıdır."
+   },
+   {
+    "en": "I need to pay the service fee.",
+    "tr": "Hizmet ücretini ödemem gerekiyor.",
+    "not": "Veznede işlem yaparken söylenebilecek temel bir cümledir."
+   },
+   {
+    "en": "Which counter deals with passport renewals?",
+    "tr": "Pasaport yenileme işlemleri hangi gişede yapılıyor?",
+    "not": "Büyük kurumlarda doğru departmanı bulmak için sorulur."
+   }
+  ],
+  "alistirma": [
+   {
+    "tip": "bosluk",
+    "soru": "Please take a ticket and wait for your number in the ___.",
+    "cevap": "queue"
+   },
+   {
+    "tip": "bosluk",
+    "soru": "You must pay the application ___ at the cash desk.",
+    "cevap": "fee"
+   },
+   {
+    "tip": "bosluk",
+    "soru": "Every ___ has a right to request information from the office.",
+    "cevap": "citizen"
+   },
+   {
+    "tip": "ceviri",
+    "soru": "Çevir: Bu formu mavi tükenmez kalemle doldurmalısınız.",
+    "cevap": "You must fill out this form with a blue pen."
+   },
+   {
+    "tip": "ceviri",
+    "soru": "Çevir: Pasaportumu yenilemek için hangi gişeye gitmeliyim?",
+    "cevap": "Which counter should I go to renew my passport?"
+   },
+   {
+    "tip": "ceviri",
+    "soru": "Çevir: Vatandaşlık işlemleri için sırada çok insan var.",
+    "cevap": "There are many people in the queue for citizenship procedures."
+   }
+  ],
+  "kaynaklar": [
+   {
+    "ad": "Cambridge Dictionary",
+    "url": "https://dictionary.cambridge.org/"
+   },
+   {
+    "ad": "Oxford Learner's Dictionaries",
+    "url": "https://www.oxfordlearnersdictionaries.com/"
+   }
+  ]
+ }
+}

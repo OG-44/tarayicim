@@ -1,0 +1,88 @@
+{
+ "tarih": "2026-12-29",
+ "modul": "kisisel",
+ "kaynak": "zamanlanmis",
+ "olusturma": "2026-12-29T07:56:51.160Z",
+ "veri": {
+  "baslik": "Kişisel gelişim: zaman yönetiminde önceliklendirme",
+  "giris": "Sismik araştırma gemisinde 12 saatlik vardiyalar ve sürekli veri akışı arasında kaybolmak işten bile değildir. Zaman yönetiminde önceliklendirme, her şeyi yapmaya çalışmak değil, doğru zamanda doğru işe odaklanmaktır.",
+  "gorsel": {
+   "aciklama": "Önceliklendirme Adım Adım",
+   "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 444' font-family='Segoe UI, Arial, sans-serif'><rect width='800' height='444' fill='#ffffff'/><rect width='800' height='8' fill='#2f8a4a'/><text x='40' y='50' font-size='22' font-weight='700' fill='#2f8a4a'>Önceliklendirme Adım Adım</text><rect x='100' y='78' width='640' height='46' rx='12' fill='#f3f6f8' stroke='#2f8a4a' stroke-width='2'/><circle cx='62' cy='101' r='19' fill='#2f8a4a'/><text x='62' y='107' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>1</text><text x='120' y='107' font-size='16' fill='#1d2b3a'>Günün tüm görevlerini listele</text><line x1='420' y1='126' x2='420' y2='142' stroke='#2f8a4a' stroke-width='3'/><polygon points='412,140 428,140 420,150' fill='#2f8a4a'/><rect x='100' y='152' width='640' height='46' rx='12' fill='#ffffff' stroke='#2f8a4a' stroke-width='2'/><circle cx='62' cy='175' r='19' fill='#2f8a4a'/><text x='62' y='181' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>2</text><text x='120' y='181' font-size='16' fill='#1d2b3a'>Acil ve önemli kriterine göre ayırt et</text><line x1='420' y1='200' x2='420' y2='216' stroke='#2f8a4a' stroke-width='3'/><polygon points='412,214 428,214 420,224' fill='#2f8a4a'/><rect x='100' y='226' width='640' height='46' rx='12' fill='#f3f6f8' stroke='#2f8a4a' stroke-width='2'/><circle cx='62' cy='249' r='19' fill='#2f8a4a'/><text x='62' y='255' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>3</text><text x='120' y='255' font-size='16' fill='#1d2b3a'>Kritik navigasyon işlerine öncelik ver</text><line x1='420' y1='274' x2='420' y2='290' stroke='#2f8a4a' stroke-width='3'/><polygon points='412,288 428,288 420,298' fill='#2f8a4a'/><rect x='100' y='300' width='640' height='46' rx='12' fill='#ffffff' stroke='#2f8a4a' stroke-width='2'/><circle cx='62' cy='323' r='19' fill='#2f8a4a'/><text x='62' y='329' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>4</text><text x='120' y='329' font-size='16' fill='#1d2b3a'>Önemli ama acil olmayanları planla</text><line x1='420' y1='348' x2='420' y2='364' stroke='#2f8a4a' stroke-width='3'/><polygon points='412,362 428,362 420,372' fill='#2f8a4a'/><rect x='100' y='374' width='640' height='46' rx='12' fill='#f3f6f8' stroke='#2f8a4a' stroke-width='2'/><circle cx='62' cy='397' r='19' fill='#2f8a4a'/><text x='62' y='403' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>5</text><text x='120' y='403' font-size='16' fill='#1d2b3a'>Önemsizleri ele veya başkasına devreder</text></svg>"
+  },
+  "bolumler": [
+   {
+    "baslik": "Zaman Yönetimi Miti ve Bilimsel Gerçek",
+    "maddeler": [
+     "Mit: 'Çok meşgulüm, demek ki çok verimliyim.' Gerçek: Meşguliyet ile üretkenlik aynı şey değildir.",
+     "Stephen Covey'in 'Etkili İnsanların 7 Alışkanlığı' kitabındaki matris, acil ile önemliyi ayırt etmeyi sağlar.",
+     "Online navigatör olarak anlık alarmlar (acil) ile uzun vadeli sistem kalibrasyonu (önemli) çatışabilir.",
+     "Neuroscience araştırmaları, aynı anda birden fazla iş yapmanın (multitasking) hata oranını artırdığını kanıtlar."
+    ]
+   },
+   {
+    "baslik": "Gemi ve Vardiya Hayatında Uygulama",
+    "maddeler": [
+     "Köprüüstü veya 2B/3B sismik kayıt odasında, önce seyir emniyetini etkileyen kritik verileri kontrol edin.",
+     "Dinlenme saatlerinden ödün vermemek için rutin işleri vardiya değişim saatine sıkıştırmayın.",
+     "Gelecek sismik hat için planlama yapmak, kriz anında stresinizi minimuma indirir."
+    ]
+   }
+  ],
+  "tablo": {
+   "ad": "Eisenhower Matrisi ve Gemi Örnekleri",
+   "basliklar": [
+    "Kategori",
+    "Tanım",
+    "Gemi Örneği"
+   ],
+   "satirlar": [
+    [
+     "Acil ve Önemli",
+     "Hemen yapılması gerekenler",
+     "Ani rota değişimi ve alarm takibi"
+    ],
+    [
+     "Önemli ama Acil Değil",
+     "Planlanarak yapılanlar",
+     "Navigasyon yazılımı güncellemeleri"
+    ],
+    [
+     "Acil ama Önemli Değil",
+     "Delegasyon gerekenler",
+     "Gereksiz e-posta trafiği ve yazışmalar"
+    ],
+    [
+     "Acil ve Önemli Değil",
+     "Ortadan kaldırılacaklar",
+     "Vardiya dışı vakit harcayan sohbetler"
+    ]
+   ]
+  },
+  "vaka": {
+   "soru": "Online navigatör olarak tam yeni sismik hatta gireceğiniz an, bakım ekibi rutin olmayan bir ekran kalibrasyonu talep ediyor ve aynı anda kahve molası bitmek üzere. Ne yaparsınız?",
+   "cevap": "Önce sismik hattın başlangıcı (Acil ve Önemli) güvenle yönetilir. Kalibrasyon önemli ancak acil değildir, hat oturunca planlanır."
+  },
+  "sorular": [
+   {
+    "soru": "Eisenhower matrisine göre 'önemli ama acil olmayan' işler için ne yapılmalıdır?",
+    "secenekler": [
+     "Hemen yapılmalıdır",
+     "Görmezden gelinmelidir",
+     "Zaman planlanarak yapılmalıdır",
+     "Başkasına devredilmelidir"
+    ],
+    "dogru": 2,
+    "aciklama": "Bu alan uzun vadeli gelişim ve kriz önleme faaliyetlerini kapsar, bu yüzden takvime bağlanarak yapılmalıdır."
+   }
+  ],
+  "ipucu": "Güne başlarken yapacağın en kritik 3 görevi belirle ve diğer her şeyi bu hedef doğrultusunda filtrele.",
+  "gorev": "Bugünkü vardiyanda yapacağın işleri Eisenhower Matrisi'ne göre 4 gruba ayır ve en önemli iki işi ilk saatlerde tamamla.",
+  "kaynaklar": [
+   {
+    "ad": "Etkili İnsanların 7 Alışkanlığı"
+   }
+  ],
+  "uyari": null
+ }
+}

@@ -1,0 +1,87 @@
+{
+ "tarih": "2026-12-29",
+ "modul": "m-my2c7dga",
+ "kaynak": "zamanlanmis",
+ "olusturma": "2026-12-29T07:57:35.139Z",
+ "veri": {
+  "baslik": "Jeofiziksel Veri Entegrasyonu ve Deniz Tabanı Karakterizasyonu",
+  "giris": "Bugünkü modülde, sismik navigasyon operasyonlarını jeofiziksel verilerle zenginleştirme yöntemlerini inceliyoruz. Deniz tabanı ve altı yapıların yüksek çözünürlüklü haritalanması için akustik verilerin jeoteknik parametrelerle birleştirilmesini ele alacağız.",
+  "gorsel": {
+   "aciklama": "Jeofizik Veri Entegrasyon Süreci",
+   "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 370' font-family='Segoe UI, Arial, sans-serif'><rect width='800' height='370' fill='#ffffff'/><rect width='800' height='8' fill='#1d2b3a'/><text x='40' y='50' font-size='22' font-weight='700' fill='#1d2b3a'>Jeofizik Veri Entegrasyon Süreci</text><rect x='100' y='78' width='640' height='46' rx='12' fill='#f3f6f8' stroke='#1d2b3a' stroke-width='2'/><circle cx='62' cy='101' r='19' fill='#1d2b3a'/><text x='62' y='107' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>1</text><text x='120' y='107' font-size='16' fill='#1d2b3a'>1. Akustik ve sismik ham verilerin toplanması</text><line x1='420' y1='126' x2='420' y2='142' stroke='#1d2b3a' stroke-width='3'/><polygon points='412,140 428,140 420,150' fill='#1d2b3a'/><rect x='100' y='152' width='640' height='46' rx='12' fill='#ffffff' stroke='#1d2b3a' stroke-width='2'/><circle cx='62' cy='175' r='19' fill='#1d2b3a'/><text x='62' y='181' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>2</text><text x='120' y='181' font-size='16' fill='#1d2b3a'>2. Veri kalitesi kontrolü ve gürültü filtreleme</text><line x1='420' y1='200' x2='420' y2='216' stroke='#1d2b3a' stroke-width='3'/><polygon points='412,214 428,214 420,224' fill='#1d2b3a'/><rect x='100' y='226' width='640' height='46' rx='12' fill='#f3f6f8' stroke='#1d2b3a' stroke-width='2'/><circle cx='62' cy='249' r='19' fill='#1d2b3a'/><text x='62' y='255' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>3</text><text x='120' y='255' font-size='16' fill='#1d2b3a'>3. Batimetrik ve alt tabaka verilerinin çakıştırılması</text><line x1='420' y1='274' x2='420' y2='290' stroke='#1d2b3a' stroke-width='3'/><polygon points='412,288 428,288 420,298' fill='#1d2b3a'/><rect x='100' y='300' width='640' height='46' rx='12' fill='#ffffff' stroke='#1d2b3a' stroke-width='2'/><circle cx='62' cy='323' r='19' fill='#1d2b3a'/><text x='62' y='329' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>4</text><text x='120' y='329' font-size='16' fill='#1d2b3a'>4. Jeoteknik modellerin oluşturulması ve raporlama</text></svg>"
+  },
+  "bolumler": [
+   {
+    "baslik": "Deniz Tabanı Akustik Karakterizasyonu",
+    "maddeler": [
+     "Yan taramalı sonar (SSS) verileri ile deniz tabanı pürüzlülüğünün ve sertliğinin analizi yapılır.",
+     "Çok ışınlı batimetri (Multibeam) geri saçılım (backscatter) değerleri sediman sınıflandırmasında kritik rol oynar.",
+     "Akustik empedans kontrastları, deniz tabanındaki litolojik değişimlerin haritalanmasını sağlar.",
+     "Uğraşılan operasyonlarda hedef tespiti için akustik anomalilerin doğru yorumlanması esastır."
+    ]
+   },
+   {
+    "baslik": "Sismik Navigasyon ve Jeofizik Veri Sentezi",
+    "maddeler": [
+     "Navigasyon yazılımlarında (Qinsy, Orca vb.) jeofizik katmanların coğrafi bilgi sistemleri ile entegrasyonu.",
+     "Sığ sismik (Sub-bottom profiler) verilerinin seyrüsefer rotaları üzerindeki potansiyel tehlikeleri önceden belirlemesi.",
+     "Koordinat sistemleri ve jeodezik verilerin jeofizik kesitlerle tam uyumlu hale getirilmesi.",
+     "Gerçek zamanlı QC süreçlerinde jeofizik anomalilerin navigasyon rotasına etkisinin değerlendirilmesi."
+    ]
+   }
+  ],
+  "tablo": {
+   "ad": "Jeofizik Sensörler ve Kullanım Amaçları",
+   "basliklar": [
+    "Sensör Tipi",
+    "Ölçüm Parametresi",
+    "Temel Kullanım Amacı"
+   ],
+   "satirlar": [
+    [
+     "Çok Işınlı Sonar (MBES)",
+     "Su derinliği ve geri saçılım",
+     "Detaylı batimetrik haritalama"
+    ],
+    [
+     "Sığ Sismik (SBP)",
+     "Akustik alt tabaka profili",
+     "Sediman katmanlarını inceleme"
+    ],
+    [
+     "Manyetometre",
+     "Manyetik alan anomalileri",
+     "Batık ve boru hattı tespiti"
+    ]
+   ]
+  },
+  "vaka": {
+   "soru": "Derin deniz sismik arama operasyonunda, sığ sismik profillerde beklenmeyen bir akustik bulgu (gaz cephesi) tespit edildiğinde navigasyon ekibi nasıl bir tutum izlemelidir?",
+   "cevap": "Ekip, anomali koordinatlarını acilen Qinsy/Orca sisteminde riskli bölge olarak işaretlemeli, operasyon merkezini bilgilendirmeli ve olası tehlikeli gaz sızıntısı/sığ tehlike zonuna karşı streamer ile kaynak rotasını güvenli mesafede tutacak şekilde yeniden planlamalıdır."
+  },
+  "sorular": [
+   {
+    "soru": "Hangisi deniz tabanı sertliğini ve pürüzlülüğünü belirlemede kullanılan akustik bir veridir?",
+    "secenekler": [
+     "Geri saçılım (Backscatter)",
+     "Barometrik basınç",
+     "Rüzgar hızı vektörü",
+     "Su sıcaklığı"
+    ],
+    "dogru": 0,
+    "aciklama": "Çok ışınlı sonar sistemlerinden elde edilen geri saçılım verileri, deniz tabanının sediman yapısı ve sertliği hakkında bilgi verir."
+   }
+  ],
+  "ipucu": "Jeofizik verileri entegre ederken, koordinat referans sistemlerinin (CRS) ve datum dönüşümlerinin her sensör için aynı olduğundan emin olun; aksi takdirde milimetrik sapmalar büyük yorum hatalarına yol açabilir.",
+  "gorev": "Bugün kullanılan yazılımlarda (Qinsy veya benzeri) bir jeofizik katmanın (örneğin sığ sismik hat veya manyetometre izi) navigasyon ekranına altlık olarak nasıl eklendiğini ve katman saydamlığının nasıl ayarlandığını incele.",
+  "kaynaklar": [
+   {
+    "ad": "Manual of Offshore Surveying and Hydrography"
+   },
+   {
+    "ad": "Introduction to Marine Geophysics"
+   }
+  ],
+  "uyari": "Jeofizik yorumlamalar sadece akustik verilere dayandırılmamalı; jeoteknik zemin etütleri (sondaj vb.) ile mutlaka kalibre edilmelidir."
+ }
+}

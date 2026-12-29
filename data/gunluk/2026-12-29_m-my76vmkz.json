@@ -1,0 +1,99 @@
+{
+ "tarih": "2026-12-29",
+ "modul": "m-my76vmkz",
+ "kaynak": "zamanlanmis",
+ "olusturma": "2026-12-29T07:57:50.711Z",
+ "veri": {
+  "baslik": "Türk-İslam Tarihi: İlk Türk-İslam Devletleri ve Siyasi Gelişmeler",
+  "giris": "Bugünkü dersimizde İslamiyet Öncesi Türk tarihi temelinden hareketle ilk Türk-İslam devletlerinin kuruluuş sürecini, Karahanlılar, Gazneliler ve Büyük Selçuklu Devleti'ni ele alıyoruz. ÖSYM'nin lisans formatında sıkça sorguladığı teşkilatlanma ve siyasi olayları netleştirerek full hedefine bir adım daha yaklaşacağız.",
+  "gorsel": {
+   "aciklama": "Türk-İslam Geçiş Süreci ve İlk Devletler",
+   "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 466' font-family='Segoe UI, Arial, sans-serif'><rect width='800' height='466' fill='#ffffff'/><rect width='800' height='8' fill='#1d2b3a'/><text x='40' y='50' font-size='22' font-weight='700' fill='#1d2b3a'>Türk-İslam Geçiş Süreci ve İlk Devletler</text><rect x='100' y='78' width='640' height='46' rx='12' fill='#f3f6f8' stroke='#1d2b3a' stroke-width='2'/><circle cx='62' cy='101' r='19' fill='#1d2b3a'/><text x='62' y='107' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>1</text><text x='120' y='107' font-size='16' fill='#1d2b3a'>Talas Savaşı ile Türkler ve Müslümanların yakınlaşması</text><line x1='420' y1='126' x2='420' y2='142' stroke='#1d2b3a' stroke-width='3'/><polygon points='412,140 428,140 420,150' fill='#1d2b3a'/><rect x='100' y='152' width='640' height='46' rx='12' fill='#ffffff' stroke='#1d2b3a' stroke-width='2'/><circle cx='62' cy='175' r='19' fill='#1d2b3a'/><text x='62' y='181' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>2</text><text x='120' y='181' font-size='16' fill='#1d2b3a'>Karluk, Çiğil ve Yağma boylarının İslamiyeti seçmesi</text><line x1='420' y1='200' x2='420' y2='216' stroke='#1d2b3a' stroke-width='3'/><polygon points='412,214 428,214 420,224' fill='#1d2b3a'/><rect x='100' y='226' width='640' height='68' rx='12' fill='#f3f6f8' stroke='#1d2b3a' stroke-width='2'/><circle cx='62' cy='260' r='19' fill='#1d2b3a'/><text x='62' y='266' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>3</text><text x='120' y='255' font-size='16' fill='#1d2b3a'>İlk Türk-İslam devletlerinin Karahanlılar ile</text><text x='120' y='277' font-size='16' fill='#1d2b3a'>başlaması</text><line x1='420' y1='296' x2='420' y2='312' stroke='#1d2b3a' stroke-width='3'/><polygon points='412,310 428,310 420,320' fill='#1d2b3a'/><rect x='100' y='322' width='640' height='46' rx='12' fill='#ffffff' stroke='#1d2b3a' stroke-width='2'/><circle cx='62' cy='345' r='19' fill='#1d2b3a'/><text x='62' y='351' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>4</text><text x='120' y='351' font-size='16' fill='#1d2b3a'>Gaznelilerin merkezi Hindistan seferleri yapması</text><line x1='420' y1='370' x2='420' y2='386' stroke='#1d2b3a' stroke-width='3'/><polygon points='412,384 428,384 420,394' fill='#1d2b3a'/><rect x='100' y='396' width='640' height='46' rx='12' fill='#f3f6f8' stroke='#1d2b3a' stroke-width='2'/><circle cx='62' cy='419' r='19' fill='#1d2b3a'/><text x='62' y='425' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>5</text><text x='120' y='425' font-size='16' fill='#1d2b3a'>Büyük Selçuklu Devleti ile İslam dünyasının liderliği</text></svg>"
+  },
+  "bolumler": [
+   {
+    "baslik": "Karahanlılar (İtil-Bulgar ve Karluk Etkisi)",
+    "maddeler": [
+     "Orta Asya'da kurulan ilk Müslüman Türk devletidir ve kurucusu Bilge Kül Kadır Han'dır.",
+     "Resmi dilleri Türkçe olup milliyetçi özellikleri çok güçlüdür, sarayda ve orduda Türklük bilinci korunmuştur.",
+     "Bimarhane adı verilen hastaneler, ribat adı verilen kervansaraylar inşa ederek sosyal devlet anlayışını sürdürmüşlerdir.",
+     "İslamiyet'i resmi devlet dini olarak Satuk Buğra Han döneminde kabul etmişlerdir."
+    ]
+   },
+   {
+    "baslik": "Gazneliler ve Büyük Selçuklu Devleti",
+    "maddeler": [
+     "Gazneliler, Gazne merkezli kurulmuş olup Sultan Mahmud döneminde Hindistan'a İslamiyet'i yaymak için 17 sefer düzenlemiştir.",
+     "Gazne ordusunda farklı milletlerden askerler bulunması merkezi otoriteyi zayıflatmış ve Dandanakan Savaşı ile yıkılış hızlanmıştır.",
+     "Büyük Selçuklu Devleti, Tuğrul ve Çağrım Beyler liderliğinde Dandanakan Savaşı sonrası resmen kurulmuştur.",
+     "Anadolu'nun kapılarını Türklere açan en önemli zafer 1071 Malazgirt Savaşı'dır."
+    ]
+   }
+  ],
+  "tablo": {
+   "ad": "İlk Türk-İslam Devletleri Genel Özellikleri",
+   "basliklar": [
+    "Devlet",
+    "Kurulduğu Yer",
+    "Önemli Özellik",
+    "Yıkılışında Etkili Olan Devlet"
+   ],
+   "satirlar": [
+    [
+     "Karahanlılar",
+     "Orta Asya (Türkistan)",
+     "İlk Müslüman Türk devleti, Türkçe resmi dil",
+     "Karakitaylar ve Yıvalar"
+    ],
+    [
+     "Gazneliler",
+     "Afganistan / Gazne",
+     "Sultan unvanını ilk kullanan Gazneli Mahmud",
+     "Büyük Selçuklu Devleti"
+    ],
+    [
+     "Büyük Selçuklu",
+     "İran / Horasan",
+     "Melikşah devleti en parlak dönemi",
+     "Katvan Savaşı ve Haçlı Seferleri"
+    ]
+   ]
+  },
+  "vaka": {
+   "soru": "Bir tarih araştırmacısı incelediği ilk Türk-İslam devletinde resmi dilin Türkçe olduğunu, bimarhaneler açıldığını ve ilk kez burslu öğrenci sisteminin uygulandığını tespit etmiştir. Bu araştırmacı hangi devleti incelemektedir?",
+   "cevap": "Karahanlılar"
+  },
+  "sorular": [
+   {
+    "soru": "Aşağıdaki Türk-İslam devletlerinden hangisi resmi dil olarak Türkçe'yi benimsemiş ve milli kimliğini korumaya büyük özen göstermiştir?",
+    "secenekler": [
+     "A) Gazneliler",
+     "B) Büyük Selçuklu",
+     "C) Karahanlılar",
+     "D) Harzemşahlar"
+    ],
+    "dogru": 2,
+    "aciklama": "Karahanlılar, kuruldukları coğrafya itibarıyla yoğun Türk nüfusa sahip olduklarından resmi dillerini Türkçe ilan etmiş ve milli kimliklerini korumuşlardır."
+   },
+   {
+    "soru": "Gazneliler devletinin yıkılış sürecinde etkili olan ve Büyük Selçukluların zaferiyle sonuçlanan savaş aşağıdakilerden hangisidir?",
+    "secenekler": [
+     "A) Pasinler Savaşı",
+     "B) Dandanakan Savaşı",
+     "C) Katvan Savaşı",
+     "D) Malazgirt Savaşı"
+    ],
+    "dogru": 1,
+    "aciklama": "1040 yılında yapılan Dandanakan Savaşı'nı Büyük Selçuklular kazanmış, Gazneliler ise yıkılış sürecine girmiştir."
+   }
+  ],
+  "ipucu": "Karahanlılar denince akla 'Milli kimlik, ribat, Türkçe', Gazneliler denince ise 'Sultan unvanı, Hint seferleri, çok uluslu yapı' gelsin.",
+  "gorev": "Bugün işlenen ilk Türk-Islam devletleri tablosunu boş bir kağıda kendi cümlelerinle baştan sona yeniden çiz ve tekrar et.",
+  "kaynaklar": [
+   {
+    "ad": "ÖSYM Çıkmış Sorular ve MEB Tarih Ders Kitabı"
+   }
+  ],
+  "uyari": "Türk-İslam devletlerinde çok uluslu yapıların merkezi otoriteyi zayıflattığı bilgisini unutma; bu nokta ÖSYM sorularında anahtar rol oynar."
+ }
+}

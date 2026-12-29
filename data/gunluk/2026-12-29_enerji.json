@@ -1,0 +1,77 @@
+{
+ "tarih": "2026-12-29",
+ "modul": "enerji",
+ "kaynak": "zamanlanmis",
+ "olusturma": "2026-12-29T07:57:00.716Z",
+ "veri": {
+  "baslik": "Enerji Piyasalarında Yılın Son Gününde Kritik Kararlar ve Jeopolitik Gerilimler",
+  "giris": "29 Aralık 2026 itibarıyla küresel enerji piyasalarında Hürmüz Boğazı'ndaki saldırılar ve jeopolitik riskler petrol ile LNG fiyatlarını etkilerken, Türkiye'de yeni yıl öncesi elektrik tavan fiyatı ve akaryakıt beklentileri gündemin ilk sırasına yerleşti. Enerji yönetiminin alacağı yeni kararlar milyonlarca aboneyi doğrudan ilgilendiriyor.",
+  "haberler": [
+   {
+    "kategori": "Petrol",
+    "onemli": true,
+    "baslik": "Hürmüz Boğazı'ndaki saldırılar petrol fiyatlarını yukarı taşıyor",
+    "ozet": "Hürmüz Boğazı çevresindeki gemi saldırıları ve ABD-İran müzakerelerindeki tıkanıklık, petrol fiyatlarının 2021'den bu yana en güçlü yıllık yükselişine hazırlanmasına neden oluyor.",
+    "kaynak": "Ekonomim.com",
+    "zaman": "28 Aralık 13:21",
+    "url": "https://www.ekonomim.com/sektorler/enerji/petrol-fiyatlarinda-hurmuz-etkisi-2021den-bu-yana-en-guclu-yillik-yukselisine-hazirlaniyor-haberi-940361"
+   },
+   {
+    "kategori": "Petrol",
+    "baslik": "Brent petrolün varili 90,88 dolara ulaştı",
+    "ozet": "Brent petrolün varil fiyatı, piyasalardaki gelişmelerle birlikte yüzde 0,08 artarak 90,88 dolar seviyesine yükseldi.",
+    "kaynak": "Sözcü Gazetesi",
+    "zaman": "28 Aralık 04:52",
+    "url": "https://www.sozcu.com.tr/brent-petrolun-varili-90-88-dolara-yukseldi-p394261"
+   },
+   {
+    "kategori": "Doğal gaz ve LNG",
+    "onemli": true,
+    "baslik": "Rusya'dan AB'nin LNG yasağına karşı 30 milyar metreküplük hamle",
+    "ozet": "Avrupa Birliği'nin 1 Ocak 2027'de yürürlüğe girecek Rus LNG ithalatı yasağı öncesinde Moskova, 30 milyar metreküp gazın başka ülkelere yönlendirileceğini açıkladı.",
+    "kaynak": "İstanbul Ticaret Gazetesi",
+    "zaman": "28 Aralık 09:09",
+    "url": "https://istanbulticaretgazetesi.com/rusyadan-abnin-lng-yasagina-karsi-hamle-30-milyar-metrekup-gaz-baska-ulkelere-yonlendirilecek"
+   },
+   {
+    "kategori": "Doğal gaz ve LNG",
+    "baslik": "Hürmüz Boğazı'nda LNG tankerine saldırı gerçekleşti",
+    "ozet": "'Bu Samra' adlı LNG tankerine Hürmüz Boğazı'ndan geçişi sırasında kimliği belirlenemeyen cisimler isabet etti ve gemide hasar meydana geldi.",
+    "kaynak": "AKŞAM",
+    "zaman": "28 Aralık 14:00",
+    "url": "https://www.aksam.com.tr/dunya/hurmuz-bogazinda-lng-tankerine-saldiri-gemide-hasar-meydana-geldi/haber-1726114"
+   },
+   {
+    "kategori": "Türkiye",
+    "onemli": true,
+    "baslik": "Elektrik tavan fiyatı ve doğal gaz limitleri yenileniyor",
+    "ozet": "EPDK'nın çarşamba günkü toplantısında elektrik tavan fiyatının megavat başına 7 bin TL'ye çıkarılması beklenirken, BOTAŞ da yeni yılda il bazında tüketim limitlerini açıklayacak.",
+    "kaynak": "Haberler.com",
+    "zaman": "28 Aralık 15:32",
+    "url": "https://www.haberler.com/ekonomi/epdk-elektrikte-tavan-fiyati-7-bin-tl-ye-cikarmayi-20571043-haberi/"
+   },
+   {
+    "kategori": "Yenilenebilir",
+    "baslik": "Türkiye'de enerji depolamada 2027 hedefi 3,5 milyar dolar",
+    "ozet": "Türkiye'de enerji depolama yatırımlarının 2027 yılında 3,5 milyar dolara ulaşması ve toplam batarya depolama kapasitesinin 5 GWh seviyesine çıkması öngörülüyor.",
+    "kaynak": "DonanımHaber",
+    "zaman": "28 Aralık 14:57",
+    "url": "https://www.donanimhaber.com/turkiye-de-enerji-depolamada-2027-hedefi-3-5-milyar-dolar--214766"
+   },
+   {
+    "kategori": "Türkiye",
+    "baslik": "Akaryakıtta indirim ve ÖTV zammı beklentisi",
+    "ozet": "Uluslararası piyasalardaki gerilemeyle motorinde 1 Ocak'ta litre başına 2 liraya varan indirim beklenirken, 4 Ocak'taki enflasyon verilerinin ardından ÖTV artışı öngörülüyor.",
+    "kaynak": "Aydınlık",
+    "zaman": "28 Aralık 14:30",
+    "url": "https://www.aydinlik.com.tr/haber/29-aralik-akaryakit-fiyatlari-benzin-ve-motorine-zam-beklentisi-605818"
+   }
+  ],
+  "ipucu": "Hürmüz Boğazı'ndaki güvenlik riskleri küresel petrol ve LNG arzını tehdit ederken, Türkiye'de yıl başında devreye girecek yeni fatura limitleri, tavan fiyatlar ve olası vergi değişiklikleri tüketici maliyetlerini doğrudan şekillendirecektir.",
+  "kaynaklar": [],
+  "gorsel": {
+   "aciklama": "Haberlerde geçen güncel enerji göstergeleri",
+   "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 328' font-family='Segoe UI, Arial, sans-serif'><rect width='800' height='328' fill='#ffffff'/><rect width='800' height='8' fill='#c25e00'/><text x='30' y='48' font-size='22' font-weight='700' fill='#1d2b3a'>Günün enerji göstergeleri</text><rect x='30' y='72' width='360' height='108' rx='12' fill='#f6f4f1' stroke='#e2dcd3'/><text x='48' y='100' font-size='15' fill='#5a6470'>Brent petrol</text><text x='48' y='136' font-size='26' font-weight='700' fill='#c25e00'>90,88 $/varil</text><text x='48' y='164' font-size='13' fill='#5a6470'>Günlük kapanış seviyesi</text><rect x='410' y='72' width='360' height='108' rx='12' fill='#f6f4f1' stroke='#e2dcd3'/><text x='428' y='100' font-size='15' fill='#5a6470'>Benzin (İstanbul/Ankara)</text><text x='428' y='136' font-size='26' font-weight='700' fill='#c25e00'>77,35 TL/litre</text><text x='428' y='164' font-size='13' fill='#5a6470'>29 Aralık 2026 tarihi itibarıyla</text><rect x='30' y='196' width='360' height='108' rx='12' fill='#f6f4f1' stroke='#e2dcd3'/><text x='48' y='224' font-size='15' fill='#5a6470'>Motorin (İstanbul/Ankara)</text><text x='48' y='260' font-size='26' font-weight='700' fill='#c25e00'>89,21 TL/litre</text><text x='48' y='288' font-size='13' fill='#5a6470'>29 Aralık 2026 tarihi itibarıyla</text></svg>"
+  }
+ }
+}

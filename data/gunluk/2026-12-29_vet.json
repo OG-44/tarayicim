@@ -1,0 +1,121 @@
+{
+ "tarih": "2026-12-29",
+ "modul": "vet",
+ "kaynak": "zamanlanmis",
+ "olusturma": "2026-12-29T07:56:37.758Z",
+ "veri": {
+  "baslik": "Böbrek parametreleri: üre, kreatinin, SDMA, idrar dansitesi",
+  "giris": "Yeni mezun bir veteriner hekim için nefrolojide erken tanı ve doğru değerlendirme hayat kurtarıcıdır. Bu mini ders, kedi ve köpeklerde temel renal biyobelirteçlerin klinik yorumunu standart kılavuzlar ışığında özetler.",
+  "gorsel": {
+   "aciklama": "Böbrek Hastalığı Yaklaşım Algoritması",
+   "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 444' font-family='Segoe UI, Arial, sans-serif'><rect width='800' height='444' fill='#ffffff'/><rect width='800' height='8' fill='#0b7f82'/><text x='40' y='50' font-size='22' font-weight='700' fill='#0b7f82'>Böbrek Hastalığı Yaklaşım Algoritması</text><rect x='100' y='78' width='640' height='46' rx='12' fill='#f3f6f8' stroke='#0b7f82' stroke-width='2'/><circle cx='62' cy='101' r='19' fill='#0b7f82'/><text x='62' y='107' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>1</text><text x='120' y='107' font-size='16' fill='#1d2b3a'>Anamnez ve fizik muayene bulgularını al</text><line x1='420' y1='126' x2='420' y2='142' stroke='#0b7f82' stroke-width='3'/><polygon points='412,140 428,140 420,150' fill='#0b7f82'/><rect x='100' y='152' width='640' height='46' rx='12' fill='#ffffff' stroke='#0b7f82' stroke-width='2'/><circle cx='62' cy='175' r='19' fill='#0b7f82'/><text x='62' y='181' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>2</text><text x='120' y='181' font-size='16' fill='#1d2b3a'>USG eşliğinde idrar örneği (sistosentez) al</text><line x1='420' y1='200' x2='420' y2='216' stroke='#0b7f82' stroke-width='3'/><polygon points='412,214 428,214 420,224' fill='#0b7f82'/><rect x='100' y='226' width='640' height='46' rx='12' fill='#f3f6f8' stroke='#0b7f82' stroke-width='2'/><circle cx='62' cy='249' r='19' fill='#0b7f82'/><text x='62' y='255' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>3</text><text x='120' y='255' font-size='16' fill='#1d2b3a'>USG ile idrar dansitesini (USG/USG-USG) ölç</text><line x1='420' y1='274' x2='420' y2='290' stroke='#0b7f82' stroke-width='3'/><polygon points='412,288 428,288 420,298' fill='#0b7f82'/><rect x='100' y='300' width='640' height='46' rx='12' fill='#ffffff' stroke='#0b7f82' stroke-width='2'/><circle cx='62' cy='323' r='19' fill='#0b7f82'/><text x='62' y='329' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>4</text><text x='120' y='329' font-size='16' fill='#1d2b3a'>Biyokimya ile Üre, Kreatinin ve SDMA bak</text><line x1='420' y1='348' x2='420' y2='364' stroke='#0b7f82' stroke-width='3'/><polygon points='412,362 428,362 420,372' fill='#0b7f82'/><rect x='100' y='374' width='640' height='46' rx='12' fill='#f3f6f8' stroke='#0b7f82' stroke-width='2'/><circle cx='62' cy='397' r='19' fill='#0b7f82'/><text x='62' y='403' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>5</text><text x='120' y='403' font-size='16' fill='#1d2b3a'>IRIS evrelemesine göre hastayı sınıflandır</text></svg>"
+  },
+  "bolumler": [
+   {
+    "baslik": "Klinik Biyobelirteçlerin Fizyolojisi",
+    "maddeler": [
+     "Kreatinin kas metabolizmasının yıküm ürünüdür ve glomerüler filtrasyon hızı (GFH) ile doğrudan ters orantılıdır.",
+     "Üre karaciğerde üretilir, böbrekler ile atılır; prerenal ve postrenal faktörlerden kreatinine göre daha kolay etkilenir.",
+     "SDMA (Simetrik Dimetilarginin), nefron fonksiyon kaybı %25-40 civarındayken yükselen erken bir GFH belirtecidir.",
+     "İdrar dansitesi (USG), böbreğin konsantrasyon yeteneğini gösterir; azotemi varlığında en kritik ayırıcı tanıyı sağlar."
+    ]
+   },
+   {
+    "baslik": "Yorum ve Ayırıcı Tanı",
+    "maddeler": [
+     "Prerenal azotemi: Dehidrasyon, şok veya kalp yetmezliğinde şekillenir; idrar dansitesi köpekte >1.030, kedide >1.035 beklenir.",
+     "Renal azotemi: Aktif nefron kaybı >%75; isostenüri (1.008-1.012) ile karakterizedir.",
+     "Postrenal azotemi: Üriner sistem tıkanıklığı veya rüptürü; ultrasonografi ve elektrolit dengesizlikleri ile ayırt edilir.",
+     "SDMA artışı, yaşlı kedilerde kronik böbrek hastalığının (KBH) erken yakalanmasında kreatininden daha güvenilirdir."
+    ]
+   }
+  ],
+  "tablo": {
+   "ad": "Kedi ve Köpek Referans Aralıkları",
+   "basliklar": [
+    "Parametre",
+    "Köpek Referans",
+    "Kedi Referans",
+    "Klinik Anlam"
+   ],
+   "satirlar": [
+    [
+     "Kreatinin",
+     "0.5 - 1.5 mg/dL",
+     "0.8 - 2.4 mg/dL",
+     "GFR göstergesi"
+    ],
+    [
+     "Üre (BUN)",
+     "7 - 27 mg/dL",
+     "16 - 36 mg/dL",
+     "Protein katabolizması/GFR"
+    ],
+    [
+     "SDMA",
+     "< 14 ug/dL",
+     "< 14 ug/dL",
+     "Erken GFR kaybı"
+    ],
+    [
+     "İdrar Dansitesi (USG)",
+     "> 1.030 (Konsantre)",
+     "> 1.035 (Konsantre)",
+     "Tübüler konsantrasyon"
+    ]
+   ]
+  },
+  "vaka": {
+   "soru": "12 yaşındaki KISIR Kedi, halsizlik şikayetiyle getirildi. Biyokimyada Kreatinin: 2.8 mg/dL, Üre: 65 mg/dL, SDMA: 18 ug/dL, İdrar Dansitesi: 1.018 olarak saptandı. Bu bulgularla yaklaşımınız ne olur?",
+   "cevap": "Kedide azotemi mevcuttur (Kreatinin ve Üre yüksek). İdrar dansitesi 1.018 (isostenüriye yakın hipostenüri/yetmezlik bölgesi) olup böbreğin idrarı konsantre edemediğini gösterir. SDMA'nın yüksekliği ve USG bulgularının da desteğiyle hasta IRIS Kronik Böbrek Hastalığı (KBH) olarak evrelendirilmeli, kan basıncı ve idrar protein/kreatinin oranı (UPC) değerlendirilmelidir."
+  },
+  "sorular": [
+   {
+    "soru": "Aşağıdakilerden hangisi SDMA'nın kreatinine göre en önemli avantajıdır?",
+    "secenekler": [
+     "Kas kütlesinden etkilenmez ve böbrek fonksiyon kaybını daha erken (yüzde 25-40) gösterir",
+     "Sadece karaciğer yetmezliğinde yükselir",
+     "İdrar dansitesinin yerine geçen tek testtir",
+     "Akut batında anında düşer"
+    ],
+    "dogru": 0,
+    "aciklama": "SDMA, kas kütlesinden kreatinine kıyasla çok daha az etkilenir ve nefronların %25-40'ı kaybettiğinde yükseldiği için erken tanı sağlar."
+   },
+   {
+    "soru": "Prerenal azotemili bir köpekte idrar dansitesi (USG) tipik olarak nasıl beklenir?",
+    "secenekler": [
+     "1.000 - 1.006 arası (Hipostenüri)",
+     "1.008 - 1.012 arası (İsostenüri)",
+     "Köpekte > 1.030 (Konsantre)",
+     "Ölçülemez derecede düşük"
+    ],
+    "dogru": 2,
+    "aciklama": "Prerenal azotemide böbrek fonksiyonları sağlamdır ve dehidrasyona yanıt olarak idrarı maksimum düzeyde konsantre ederler (Köpekte >1.030)."
+   },
+   {
+    "soru": "IRIS kılavuzlarına göre kedilerde Kronik Böbrek Hastalığı tanısında SDMA eşik değeri üst sınırı nedir?",
+    "secenekler": [
+     "7 ug/dL",
+     "14 ug/dL",
+     "25 ug/dL",
+     "50 ug/dL"
+    ],
+    "dogru": 1,
+    "aciklama": "Standard laboratuvar aralıklarında SDMA üst sınır referansı 14 ug/dL'dir; bu değerin üzerindeki kalıcı yükseklikler KBH şüphesidir."
+   }
+  ],
+  "ipucu": "Azotemi saptadığınızda ilk yapacağınız iş idrar dansitesini (USG) okumaktır; idrar konsantre ise sorun böbrek dışı (prerenal) olabilir.",
+  "gorev": null,
+  "kaynaklar": [
+   {
+    "ad": "IRIS (International Renal Interest Society) Guidelines",
+    "url": "http://www.iris-kidney.com/"
+   },
+   {
+    "ad": "Merck Veterinary Manual",
+    "url": "https://www.merckvetmanual.com/"
+   }
+  ],
+  "uyari": "Referans aralıkları ve dozlar kullanılan laboratuvar cihazına ve kitine göre değişiklik gösterebilir; her zaman ilgili laboratuvarın spesifik tablosunu baz alınız."
+ }
+}
