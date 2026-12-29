@@ -2,64 +2,64 @@
  "tarih": "2026-12-29",
  "modul": "malatya",
  "kaynak": "zamanlanmis",
- "olusturma": "2026-12-29T15:50:09.652Z",
+ "olusturma": "2026-12-29T19:47:03.048Z",
  "veri": {
-  "baslik": "Malatya'da Kuru Kayısı İhracatı Toparlanırken Kentte İmar ve Altyapı Çalışmaları Sürüyor",
-  "giris": "Malatya'da iklim koşullarının ardından kuru kayısı ihracatında yeniden artış başlarken ulaşım esnafına ve altyapı çalışmalarına yönelik adımlar atılıyor. Depremde hasar gören simge yapıların yeniden inşası için de protokoller tamamlanıyor.",
+  "baslik": "Malatya'da Günün Öne Çıkan Gelişmeleri",
+  "giris": "Malatya'da 29 Aralık 2026 tarihinde öne çıkan gelişmeler arasında sembol caminin yeniden inşası protokolü, kayısı sevkiyatındaki hareketlilik ve elektrik kesintileri yer alıyor. Şehir genelinde hava koşulları ve altyapı çalışmaları gündemi oluşturuyor.",
   "haberler": [
+   {
+    "kategori": "Gündem",
+    "onemli": true,
+    "baslik": "Niyazi Mısri Camii Yeniden İnşa Ediliyor",
+    "ozet": "6 Şubat depremlerinde yıkılan Malatya'nın sembol ibadethanelerinden Niyazi Mısri Camii'nin yeniden inşası için protokol imzalandı. Caminin yapımını bir hayırsever üstlendi.",
+    "kaynak": "Malatya Sonsöz Haber",
+    "zaman": "28 Aralık 09:26",
+    "url": "https://malatyasonsoz.com.tr/haber/29413092/malatyanin-sembol-camisi-icin-imzalar-atildi"
+   },
    {
     "kategori": "Ekonomi ve kent",
     "onemli": true,
-    "baslik": "Malatya Kuru Kayısısında İhracat Pazarları Yeniden Canlandı",
-    "ozet": "Zirai don ve sağanak yağışların ardından Avrupa Birliği tescilli Malatya kuru kayısısında son 4 ayda 1.500 tonluk sevkiyat gerçekleştirildi. Üretimdeki olumsuz şartlara rağmen dış pazardaki kayıpların telafi edilmesine başlandı.",
+    "baslik": "Malatya Kayısısında Sevkiyat Başladı",
+    "ozet": "Zirai don ve sağanak yağış geçişlerinin üretimini baskılamasına rağmen Malatya kuru kayısısında pazar kayıpları onarılıyor ve 4 ayda 1.500 tonluk sevkiyat başladı.",
     "kaynak": "KARAR",
     "zaman": "29 Aralık 06:08",
     "url": "https://www.karar.com/guncel-haberler/malatya-kayisisi-ara-verilen-pazara-geri-dondu-don-ve-saganak-sonrasi-4-2093337"
    },
    {
-    "kategori": "Ekonomi ve kent",
-    "onemli": true,
-    "baslik": "Minibüsçü Esnafı İçin Araç Yaş Sınırı Düzenlemesi Geliyor",
-    "ozet": "Malatya Büyükşehir Belediyesi, J ve M plakalı ticari minibüslerde araç yaş sınırına ilişkin bir defaya mahsus düzenleme hazırlıyor. Meclis onayı halinde esnafa 28 Şubat 2027 tarihine kadar kolaylık tanınacak.",
-    "kaynak": "malatyatime",
-    "zaman": "29 Aralık 09:11",
-    "url": "https://www.malatyatime.com/haber/malatyada-107-ticari-plaka-icin-yeni-duzenleme-son-tarih-belli-oldu-120708"
-   },
-   {
-    "kategori": "Yaşam",
-    "onemli": true,
-    "baslik": "Depremde Yıkılan Niyazi Mısri Camii Yeniden İnşa Ediliyor",
-    "ozet": "6 Şubat depremlerinde yıkılan kentin simge ibadethanelerinden Niyazi Mısri Camii'nin yeniden yapımı için protokol imzalandı. 2 bin 500 kişilik kapasiteye sahip olacak yapının ruhsat sonrasında bir yıl içinde tamamlanması hedefleniyor.",
-    "kaynak": "bha.net.tr",
-    "zaman": "28 Aralık 22:12",
-    "url": "https://www.bha.net.tr/malatya/malatyada-niyazi-misri-camii-yeniden-yukselecek/472915"
-   },
-   {
     "kategori": "Hava ve hizmetler",
-    "baslik": "Malatya'da 4 İlçede Planlı Elektrik Kesintisi Uygulanacak",
-    "ozet": "30 Aralık Çarşamba günü işletme ve bakım çalışmaları nedeniyle 4 ilçeye bağlı 15 mahallede elektrik kesintisi yapılacak. Kesintilerin bazı bölgelerde 8 saate kadar süreceği açıklandı.",
+    "onemli": true,
+    "baslik": "Malatya'da Planlı Elektrik Kesintisi",
+    "ozet": "Malatya’da 30 Aralık Çarşamba günü işletme ve bakım çalışmaları nedeniyle 4 ilçeye bağlı 15 mahallede planlı elektrik kesintisi uygulanacak. Bazı kesintiler 8 saat sürecek.",
     "kaynak": "Malatya Sonsöz Haber",
     "zaman": "29 Aralık 10:30",
     "url": "https://malatyasonsoz.com.tr/haber/29419433/malatyada-4-ilcede-elektrik-kesintisi-yasanacak"
    },
    {
     "kategori": "Ekonomi ve kent",
-    "baslik": "Deprem Sonrası Ticari Alan Yetersizliği Kiraları Yükseltti",
-    "ozet": "Malatya'da deprem felaketinin ardından ağır hasar alan dükkanların yokluğu piyasadaki kiralık alan fiyatlarını artırdı. Bazı bölgelerde yıllık kira taleplerinin yüksek seviyelere ulaştığı belirtiliyor.",
+    "baslik": "Malatya'da Dükkan Kiralarında Artış",
+    "ozet": "Depremlerin ardından kent genelinde ticari gayrimenkul ve dükkan kiralarında ciddi artışlar yaşanırken, bazı mahallelerde yıllık kira talepleri milyonlu rakamlara ulaştı.",
     "kaynak": "Busabah Malatya",
-    "zaman": "28 Aralık 22:00",
+    "zaman": "29 Aralık 12:00",
     "url": "https://www.busabahmalatya.com/malatyada-dukkan-kiralari-uctu-yillik-5-milyon-tl-isteyen-var-iste-mahalle-mahalle-kira-ucretleri"
    },
    {
     "kategori": "Yaşam",
-    "baslik": "Malatya Amatör Futbol Liglerinde Gol Rekoru Kırıldı",
-    "ozet": "Malatya'da Süper Amatör ve alt yaş gruplarındaki 10 farklı grupta geride kalan haftalarda toplam bin 688 gol atıldı. Orduzuspor U14 takımı 14 maçta hiç gol yemeden 63 gol kaydederek öne çıktı.",
-    "kaynak": "İhlas Haber Ajansı on MSN",
-    "zaman": "29 Aralık 05:04",
-    "url": "https://www.msn.com/tr-tr/spor/futbol/malatya-amat%C3%B6r-futbolunda-10-grupta-bin-688-gol-at%C4%B1ld%C4%B1/ar-AA2kwy5M"
+    "baslik": "Malatya Amatör Liglerinde Gol Yağmuru",
+    "ozet": "Malatya'da Süper Amatör Lig ile alt yaş gruplarında toplam bin 688 gol atıldı. Orduzuspor U14 takımı 14 maçta kalesini gole kapatarak dikkat çekti.",
+    "kaynak": "nefes",
+    "zaman": "29 Aralık 10:21",
+    "url": "https://www.nefes.com.tr/malatyada-gol-yagmuru-bin-688-kez-fileler-havalandi-174344"
+   },
+   {
+    "kategori": "Hava ve hizmetler",
+    "baslik": "Malatya'da Okullar İçin Tatil Kararı Yok",
+    "ozet": "Malatya Valiliği tarafından 30 Aralık Çarşamba günü okulların tatil edildiğine dair resmi bir açıklama yapılmadı. Eğitim faaliyetleri planlandığı şekilde devam ediyor.",
+    "kaynak": "Haberler.com",
+    "zaman": "29 Aralık 12:30",
+    "url": "https://www.haberler.com/haber/malatya-okullar-tatil-mi-30-aralik-carsamba-yarin-20573063-haberi/"
    }
   ],
-  "ipucu": "Tarımsal ihracatın yeniden hareketlenmesi kent ekonomisine katkı sağlarken, altyapı ve imar projeleri deprem sonrası toparlanma sürecini destekliyor.",
+  "ipucu": "Bu gelişmeler, Malatya'nın deprem sonrası yeniden yapılanma sürecini, tarım ekonomisindeki hareketliliği ve günlük şehir yaşamını doğrudan etkileyen altyapı çalışmalarını yansıtmaktadır.",
   "kaynaklar": []
  }
 }

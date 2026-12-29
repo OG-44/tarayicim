@@ -2,80 +2,72 @@
  "tarih": "2026-12-29",
  "modul": "gundem",
  "kaynak": "zamanlanmis",
- "olusturma": "2026-12-29T15:44:45.335Z",
+ "olusturma": "2026-12-29T19:43:06.798Z",
  "veri": {
-  "baslik": "29 Aralık 2026 Gündemi: Uluslararası Gerilimler ve İç Politika Öne Çıkıyor",
-  "giris": "29 Aralık 2026 itibarıyla küresel piyasalar ve dış politika gündemi ABD'nin Küba hamlesi ve Finlandiya-Rusya hattındaki füze kriziyle sarsılıyor. İç politikada ise yeni kurulan koordinasyon adımları ve Danıştay'ın yargı kararları öne çıkıyor.",
+  "baslik": "29 Aralık 2026 Gündem: Savunma Sanayisinde Kritik Adım ve Siber Saldırı Şoku",
+  "giris": "Türkiye'de TAYFUN Blok-3 füzesinin envantere girmesi ve Meclis'e sunulan zam teklifleri öne çıkarken, küresel ölçekte Google'a yapılan siber saldırı ve DSÖ'nün pandemi uyarıları gündemi belirledi. Ekonomi cephesinde ise yılın son ekonomik güven endeksi verileri açıklandı.",
   "haberler": [
    {
-    "kategori": "Türkiye",
+    "kategori": "Bilim ve teknoloji",
     "onemli": true,
-    "baslik": "Barış ve Demokratik Toplum Koordinasyonu Kuruldu",
-    "ozet": "Süreçte atılan yeni adım doğrultusunda Barış ve Demokratik Toplum Koordinasyonu kurulurken, koordinatörlüğe Abdullah Öcalan getirildi.",
-    "kaynak": "BirGün Gazetesi",
-    "zaman": "29 Aralık 14:32",
-    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPTjBnOS1CS2c5OFRpTW84WU5NS1dINnhsSWtXaE1oTTVrbGZ2RExrOWkyN0xoNFU1WlB1cmd3TWlmWUVienFyWkVxcU9zYXdMT0MwOC0wamVvT0NGMXU4R1F5ZUVjS0ItSkIzTHFrTE5feUVJS2Eya1pWVE1QRXdvaklsNDBRVHc1aU14T0JjZVEtRmZycktVMEVvTmZ0Y1JkSXNjZlpab3ZqNzlvdGpZSEJfZGFSSGZxYW5HM3FxOWIzbUtEdDlkQlhzMUM0NFlaLXZLRw?oc=5"
-   },
-   {
-    "kategori": "Ekonomi",
-    "onemli": true,
-    "baslik": "ABD'nin Küba Saldırısı Küresel Piyasaları Olumsuz Etkiledi",
-    "ozet": "ABD'nin Küba'ya yönelik gerçekleştirdiği saldırının ardından küresel piyasalarda yatırımcıların risk iştahında belirgin bir düşüş yaşandı.",
-    "kaynak": "Bloomberght",
-    "zaman": "29 Aralık 08:38",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSkVtcUxEUmpmZXZuNjdMZ2oyeDJqMXhRcnJoa05UOTFONi1oVW1FX013dWJDaTdlMU9Ob3lYZ0hsZnJkU0FEWTJHc21xNTZodFZsakNlTWswY0I5MVRKLTgwRUhheC1YR3BLNzhKcU1CTUJjV3BpWno0N0c4MEYyWE9SajVUZTB0a0tldmVCd3FEbzZuamF5Yg?oc=5"
-   },
-   {
-    "kategori": "Dünya",
-    "onemli": true,
-    "baslik": "Finlandiya-Rusya Hattında Füze Krizi Patlak Verdi",
-    "ozet": "Finlandiya ile Rusya sınırındaki gerilimin tırmanmasıyla birlikte iki ülke arasında yeni bir füze krizi ortaya çıktı.",
-    "kaynak": "Habertürk",
-    "zaman": "29 Aralık 14:19",
-    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZnA0NVdQQmN5ZDY1Nk91ZmVPNDZXd0hTWVFhWWJ6aU1oRjlQdzlwWGxJekRUU2JOMUhRbGhPSDZJWVhJa1dGOTgxYkdZU1UxX2ZUdk82UWc0allVdmVMYTlMbi1WZFlYd0dYaG9BUGNDNERMSUpHUy1ERzZpSDk2ZEpR?oc=5"
+    "baslik": "Milli füze TAYFUN Blok-3 envantere girdi",
+    "ozet": "Türkiye'nin yerli balistik füzesi TAYFUN Blok-3 yapılan testlerin ardından envantere dahil edildi. Gelişme bölge basınında geniş yankı buldu.",
+    "kaynak": "Hürriyet",
+    "zaman": "29 Aralık 17:57",
+    "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOTnpraTNSMm1ycGZpQV9SNnhJWjJMcGFneWpDZGRfTVBpb3Q5eldkZGp6dG9wWWt3UXNhanBtNUZqVFllblpFTkpoN3IyUkhWWDJNNElLODl3LVFYbmJnLTFCZC1nazY3VURqVS15cXZoc0JhNGhLZEpUZ21GZ1RrdTMzbkh3dmdIdlhfN0llbF9ucUxfUDN4cVRsTjhRZzc0cHJFWk1WNmYyNUgzeFNZU0gyRWRBU0xVbWtqR2ZPUmNGN3hKUkZVZW9wdlN2NUNfbnVyaFNjUXZRemNwbEtRUXBjNVA1NzZuVl8xSU9Uc1BoSi1LRmFrV1Q3RjJIT0h4M1A3N18ybVNEUQ?oc=5"
    },
    {
     "kategori": "Bilim ve teknoloji",
-    "baslik": "Cumhurbaşkanı Erdoğan'dan Yapay Zeka Uyarısı",
-    "ozet": "Cumhurbaşkanı Erdoğan yaptığı açıklamada, yapay zeka teknolojilerinin kontrolsüz bir şekilde büyüdüğünü ifade etti.",
-    "kaynak": "Haberler",
-    "zaman": "29 Aralık 15:25",
-    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQX1d0bzI3SGpZLXZBLWlyQnQwMWZLS2JYS01ad2Q4WTVPZkdkSUp0WjhzajZKR1QxMmxGeE0zdElMeE1kTmhkNWIzSzkwVWpHMDFlbDVJN0FzME9KX1QyVk9PejZRcE9sd1J4TVJvM3NnZkQyOVdzZDZ1RjJyYVlUcXVoWFM1cFpGNktmUjJyOG1mR3dYTWtEMXln0gGTAUFVX3lxTFBwRXpyUmlubHBvNWcwMmVnSzNXSEhtWkZMRm5hN0RsUWtKdENwYkxpdlo5ejUybUFrVTRxOVV2NXRaUmtTNElpZE5rUU1BT0hxT2xRTm5qdW9zenhzY2NPMDhiT0tyTHg1U1piU2xKdG5kSWVRdnVva19fdUxRRDBCOFpLZ3l2cG1mdG4wSkJUXzMzMA?oc=5"
+    "onemli": true,
+    "baslik": "Google'a siber saldırı: Yapay zeka kodları çalındı",
+    "ozet": "Google'a düzenlenen siber saldırı sonucunda şirkete ait iki yapay zeka modelinin kaynak kodlarının çalındığı açıklandı.",
+    "kaynak": "Hürriyet",
+    "zaman": "29 Aralık 19:29",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVlhZODU2NUVCV2o5NWpFdFVvMmJYbHJISGVwNDdsaEwwSllRdGhuTTl3ZWRwZlVNU3FOR2QxNzBSdTNjaWd2OF9Rbngwb21NTVJXMXMtZzBGX0F1dm9rdS1BM3loR2NIbHBudHRmNGtvR2wwYUkzTFc4ZF9qTTUyYzhJa21RNWZXbUQ1UzRjMmJNdGlMcEEwNzlWNHRXNEVyeVFITjBqemo?oc=5"
    },
    {
     "kategori": "Ekonomi",
-    "baslik": "Danıştay'dan BDDK Yöneticilerinin İtirazına Ret",
-    "ozet": "Danıştay, Şahap Kavcıoğlu ve BDDK yöneticilerinin haklarındaki soruşturma iznine karşı yaptıkları itiraz başvurusunu reddetti.",
-    "kaynak": "Diken",
-    "zaman": "29 Aralık 16:17",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTmpDWEJRM2h1aHlHSmZOUVU3bVYxYTRIS0NxTG55RFFlaTdoRzlXdGgtbTRJc0dZaHJuamlSVnd3RGNjVmVYYW9RSjF3Tnpnb0JuTFhnZ2xlOTk5RzY3cDV5eGhSWUk1ODVfSXVXODJhSkdGY1JyeGI3T3Nqc0g1ekxiM1UxWVR2Y3RvVDNUeEprc0gyRHc2aHdMeEtkWkpIRFN6WnN5QjBZTngzUFUwcw?oc=5"
+    "onemli": true,
+    "baslik": "Memur ve emekliler için zam teklifi Meclis'e sunuldu",
+    "ozet": "Milyonlarca memur ve emekliyi kapsayan refah payı ile seyyanen zam düzenlemelerini içeren kanun teklifi TBMM'ye sunuldu.",
+    "kaynak": "BirGün Gazetesi",
+    "zaman": "28 Aralık 12:34",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPNUtYeWk0QjBOVTVZOUhRSUJGTklERGphLV9EeVdScVM3cC1MQWVJN19DRFVfdXdQMHlTVFJiU2JlRnpSVUd4QlhNaU8yWS1oMldQS0ZOWGJ3Q0tyM29hbDZPMkVydHI4cVBTSF9EeklNT2xHU0hyejhGcFllSzJ5cVJhOUtNbm5jdVBPeXM0QVd1RExSNXVlanFhMndHTGx5QjRxN2E3Z1VBZ2Q1ckdNTGZTRnJXeFhhSmhSSDdSQmhVcl9zSmx6bVo5YVExRHJU?oc=5"
+   },
+   {
+    "kategori": "Ekonomi",
+    "baslik": "Ekonomik güven endeksi aralık ayında geriledi",
+    "ozet": "TÜİK verilerine göre Kasım ayında 98,4 seviyesinde olan ekonomik güven endeksi, Aralık ayında yüzde 2,6 düşerek 95,9 oldu.",
+    "kaynak": "Bloomberg HT",
+    "zaman": "28 Aralık 05:04",
+    "url": "https://www.bloomberght.com/ekonomik-guven-2-yilin-en-dusuk-seviyesinde-3799019"
    },
    {
     "kategori": "Dünya",
-    "baslik": "Sudan'daki Gelişmelere İlişkin 6 Ülkeden Ortak Açıklama",
-    "ozet": "Türkiye'nin de aralarında bulunduğu altı ülke, Sudan'da yaşanan son gelişmelere ilişkin ortak bir bildiri yayımladı.",
-    "kaynak": "BBC",
-    "zaman": "29 Aralık 11:51",
-    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9KUzhKWVNERTh1azNQUG9CbGM3bGNOZUgzNDBJN3BrOHJodnZBODg3VUtaNVVCWHNIYVYzZlhiNFAzZDB6dThXb1ZRZS1zRTMwRmdodlliRnltRjk4bmfSAWNBVV95cUxNV1BMMV93RUt0WVd4QnNPcGoyUFdzcWRBNmpaVjZIVUo3Ty1VTW9XNXJYT3lnZGI5UVR4MS1KdUJrenJxQzAtXzc4ZlQ5V3BIeC10dEdkSEc4NWdIdGdsempWNUU?oc=5"
+    "baslik": "DSÖ Başkanı'ndan yeni küresel pandemi uyarısı",
+    "ozet": "Dünya Sağlık Örgütü Başkanı, küresel salgın risklerine vurgu yaparak bir sonraki pandeminin her an başlayabileceğini bildirdi.",
+    "kaynak": "Haberler",
+    "zaman": "29 Aralık 19:50",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOd1hLWnZCS2hkZGtBSmJXTEFTZDYyMkM3NWNMNFoya3ktckNOOU4wRTF2S2lZMXhjTWNENF9kS200TlZFRTgtWF81Mkxza0EtOXRHeHpiUHFOSEpyUzd4MVhjNEVRbnczMHB6amVVOXFZaWpzbVBBQTVxVUFPZU5SeXZ3SEpTWEhsYU9ka3BrdlQwb0Rw0gGSAUFVX3lxTE93SG5RU2N4UXpveW5CYWlheXJ2NHJLamdLYXg4c2ppZ3dxMjQ5a2tMYkZrNndJdElLUmRDSFJKd0xQejRKS29xRUhHU3F0aG9IRzdsVWFFdFdDQWstZ0dJRkUyV2drMWtFREhkZnB3dTMtWVlocDBTVGtoMWNOMzdZdllyNVVNSVJENGNCRS1mdUp3?oc=5"
    },
    {
     "kategori": "Dünya",
-    "baslik": "Yunanistan'da Maske Zorunluluğu Geri Getirildi",
-    "ozet": "Grip ve Covid-19 vakalarındaki artış nedeniyle Yunanistan'da yeniden maske takma zorunluluğu uygulaması başlatıldı.",
+    "baslik": "Yunanistan'da maske zorunluluğu yeniden başlatıldı",
+    "ozet": "Grip ve Kovid-19 vakalarında gözlenen artış üzerine Yunanistan'da yeniden maske takma zorunluluğu getirildi.",
     "kaynak": "Cumhuriyet",
     "zaman": "29 Aralık 09:01",
     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOV0l3aS13alNaRV9zekptZFd5SkNQbkswcV81NEpybjU3U1FRbDZ2dGRMZlJqUlVZQ3htcnJGVG15WGV2STktRHd0X2pxZmswckoyaGVpNmg0RGxkRE8xNklXc2Q3SF8yT3ZGaEM0Um9XT3pScHdnUGVVY1VsUkJMX1FKQnlqWEtUTDBSMWNPOE14N0czQTNNX2VDWnFaNDUtZVJja0dzbWRGRlpBRUgw?oc=5"
    },
    {
-    "kategori": "Türkiye",
-    "baslik": "Antalya'da NATO Boru Hattından Yakıt Sızdı",
-    "ozet": "Antalya'da NATO boru hattının delinmesi sonucu sızan jet yakıtı bir mahalleye aktı.",
-    "kaynak": "Cumhuriyet",
-    "zaman": "29 Aralık 17:06",
-    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNR0xQcjFjenJGZXp5RzJZS0NmOTdHWkgxTnhnZTJnNFlDNDUxMGJ6aUF1MW9fWFQzLWpPaHdIZ2dkc1N6QTM3NzRFeW1DLThWaVdGSHFhOG5qd1RBZkVaUGZROVhSRnk0Q2o4a1RTTmlrc1pFeEZabXVELTlRUkVSVTE3cXd4XzcteXZtaUlkcEV1Y1dlUUUzZXNCM2NrNnM5aF9Mb1haMXRIdw?oc=5"
+    "kategori": "Spor",
+    "baslik": "Kadınlar Türkiye Kupası finali bugün tamamlanıyor",
+    "ozet": "Halkbank Kadınlar Türkiye Kupası finalinde yarıda kalan Galatasaray Çağdaş Faktoring - Fenerbahçe Tarfin maçı bugün tamamlanacak.",
+    "kaynak": "Haberler.com",
+    "zaman": "28 Aralık 12:00",
+    "url": "https://www.haberler.com/haber/ht-spor-canli-izle-galatasaray-fenerbahce-tarfin-20569612-haberi/"
    }
   ],
-  "ipucu": "Dünya genelinde artan jeopolitik krizler ve bölgesel askeri gerilimler küresel ekonomiyi doğrudan etkilerken, yurt içinde yargı kararları ve siyasi gelişmeler gündemi şekillendiriyor.",
+  "ipucu": "Yerli savunma teknolojilerinin gelişimi bölgesel dengeleri etkilerken, teknoloji devlerine yönelik siber güvenlik tehditleri ve küresel sağlık uyarıları uluslararası gündemi şekillendiriyor.",
   "kaynaklar": []
  }
 }

@@ -2,64 +2,72 @@
  "tarih": "2026-12-29",
  "modul": "m-my0xtq9n",
  "kaynak": "zamanlanmis",
- "olusturma": "2026-12-29T11:48:35.480Z",
+ "olusturma": "2026-12-29T19:47:09.881Z",
  "veri": {
-  "baslik": "29 Aralık 2026: Küresel Güvenlik Gündemi ve Silahlı Saldırılar",
-  "giris": "Dünya genelinde güvenlik endişeleri artarken, ABD-Küba gerilimi ve çeşitli bölgelerdeki silahlı saldırılar öne çıkıyor. Güney Sudan'dan Kaliforniya'ya kadar uzanan olaylar, küresel istikrarsızlığın farklı boyutlarını gözler önüne seriyor.",
+  "baslik": "29 Aralık 2026 Küresel ve Ulusal Terör ile Silahlı Eylem Bülteni",
+  "giris": "Bugün dünya genelinde ve yurtiçinde meydana gelen silahlı saldırı ve terör eylemleri güvenlik güçlerinin operasyonlarıyla takip ediliyor. Son 24 saat içinde Chad, ABD ve Türkiye gibi farklı bölgelerde yaşanan olaylar bültenimizde yer almaktadır.",
   "haberler": [
    {
     "kategori": "Güvenlik",
     "onemli": true,
-    "baslik": "Kaliforniya'daki Sih Tapınağına Silahlı Saldırı",
-    "ozet": "ABD'nin Kaliforniya eyaletindeki bir Sih tapınağına düzenlenen silahlı saldırıda 1 kişi hayatını kaybetti, 5 kişi yaralandı. Yetkililer olayın izole bir saldırı olduğunu belirtti.",
-    "kaynak": "NBC News",
-    "zaman": "29 Aralık 03:44",
-    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOc0ZTOGRvcVpYNXlna1VJQlRIYlNwQkUzd2thVUwtejcxdF9MNDVZSTFqZzhqcjB0YU15Y05RSVh6Q010WjBhQkgxQzd3OHFvWXdWUWRraFdzb1JibXVWR0NIYlJySnMxTWR5eUFGWUFqSmFmc2docENWc2pGcGJTX1VvYzhOakJXbllVdHg0NERpamJiM013a2l3?oc=5"
+    "baslik": "Batman'da silahlı saldırı: 21 yaşındaki genç hayatını kaybetti",
+    "ozet": "Batman'da akşam saatlerinde iki ayrı mahallede meydana gelen olaylarda, silahlı saldırıya uğrayan 21 yaşındaki Bedirhan Özkoç yaşamını yitirdi.",
+    "kaynak": "Cumhuriyet",
+    "zaman": "29 Aralık 03:35",
+    "url": "https://www.cumhuriyet.com.tr/turkiye/batman-da-silahli-saldiri-21-yasindaki-genc-hayatini-kaybetti-2569125"
    },
    {
     "kategori": "Dünya",
     "onemli": true,
-    "baslik": "ABD ve Küba Arasında Askeri Gerilim",
-    "ozet": "ABD Başkanı Trump, Amerikan ordusunun Havana'daki askeri tesisleri hedef aldığını açıkladı. Küba yönetimi saldırıyı hainlik olarak nitelendirerek tam savaş hazırlığına geçildiğini duyurdu.",
-    "kaynak": "Haberler.com",
-    "zaman": "28 Aralık 05:55",
-    "url": "https://www.haberler.com/haber/abd-kuba-savasi-son-dakika-amerika-kuba-arasinda-20567919-haberi/"
+    "baslik": "Noel ayininde terör saldırısı: En az 34 kişi hayatını kaybetti",
+    "ozet": "Bir kilisede gerçekleştirilen terör saldırısında silahlı kişiler yaklaşık 40 ev ile birlikte kiliseyi ateşe verirken en az 34 Hristiyan ibadet eden kişi yaşamını yitirdi.",
+    "kaynak": "Daily Star",
+    "zaman": "29 Aralık 07:30",
+    "url": "https://www.dailystar.co.uk/news/latest-news/34-beheaded-during-christmas-prayer-38020094"
+   },
+   {
+    "kategori": "Son Dakika",
+    "baslik": "Sagopa Kajmer'in eski menajerinin evine saldırı: 5 şüpheli adliyede",
+    "ozet": "Ünlü rapçinin eski menajeri Alican Parlak'ın evine düzenlenen silahlı saldırıyla ilgili yakalanan 5 şüpheli adliyeye sevk edildi.",
+    "kaynak": "Yeni Alanya Gazetesi",
+    "zaman": "29 Aralık 06:22",
+    "url": "https://www.yenialanya.com/sagopa-kajmerin-eski-menajerine-silahli-saldiri-unlu-rapciden-aciklama"
+   },
+   {
+    "kategori": "Dünya",
+    "baslik": "Hindistan'dan Çat'taki terör saldırısına kınama",
+    "ozet": "Hindistan, Çat'ta gerçekleşen terör saldırısını kınayarak terörizme karşı küresel çapta ortak hareket edilmesi çağrısında bulundu.",
+    "kaynak": "Press Trust of India on MSN",
+    "zaman": "28 Aralık 15:02",
+    "url": "https://www.msn.com/en-in/news/other/india-condemns-terror-attack-in-chad/ar-AA2ktL6M"
    },
    {
     "kategori": "Güvenlik",
-    "onemli": true,
-    "baslik": "Kırıkhan'da Çorbacıya Silahlı Saldırı",
-    "ozet": "Hatay'ın Kırıkhan ilçesinde bir restorana düzenlenen saldırıda bir uzman çavuş ve emekli bir imam hayatını kaybetti. Olayda toplam 4 kişi yaralandı.",
+    "baslik": "Esenler'deki silahlı saldırı operasyonunda 2 tutuklama",
+    "ozet": "Esenler'de bir eve düzenlenen operasyonda yakalanan 3 şüpheliden 2'si tutuklanarak cezaevine gönderildi.",
     "kaynak": "Son Dakika",
-    "zaman": "29 Aralık 04:05",
-    "url": "https://www.sondakika.com/3-sayfa/haber-kirikhan-da-corbaci-saldirisinda-uzman-cavus-ile-20570681/"
+    "zaman": "28 Aralık 08:21",
+    "url": "https://www.sondakika.com/guncel/haber-silahli-saldiri-sonrasi-esenler-de-yakalanan-3-20568711/"
    },
    {
     "kategori": "Dünya",
-    "baslik": "Güney Sudan'da Silahlı Saldırılar Nedeniyle Klinikler Kapandı",
-    "ozet": "Sınır Tanımayan Doktorlar (MSF), Güney Sudan'da artan silahlı saldırılar nedeniyle bölgedeki kliniklerini geçici olarak kapatma kararı aldı.",
-    "kaynak": "The Straits Times",
-    "zaman": "29 Aralık 14:06",
-    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUVU3OThDazAxUVVKVEpaM2tUakNIMGptU2oybHIzdWZ3SXBKSElOSjNUb04zZWZ0OG1FTHdrQU9JY1I5SzRMN1dfcGV4MTMxTlE5MDh2MjhSU2tMZTlDMU1mSjFMQm5sUnUycFlpdU9qYWltQ184UVJzQXk4cnctR1F4alpVYjdnVHVHU1ZQX3ZyVEVVYTFFNzZUOFF6bmpkYjdPTkQ2Y29tSm8?oc=5"
+    "baslik": "ABD'de AVM'de silahlı saldırı paniği",
+    "ozet": "ABD'nin New Jersey eyaletindeki bir alışveriş merkezinde silahlı bir kişinin ateş açtığı anlar güvenlik kamerasına yansıdı.",
+    "kaynak": "Son Dakika",
+    "zaman": "28 Aralık 08:25",
+    "url": "https://www.sondakika.com/haber/haber-avmde-silahli-saldiri-dehset-anlari-guvenlik-20568745/"
    },
    {
-    "kategori": "Güvenlik",
-    "baslik": "Rus Füzesinin Finlandiya Hava Sahasına Girmesi",
-    "ozet": "Rusya Devlet Başkanı Putin, Finlandiya hava sahasına giren füzenin teknik bir arıza kaynaklı olduğunu açıkladı.",
-    "kaynak": "Yahoo News Singapore",
-    "zaman": "29 Aralık 06:50",
-    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1HVWIyZDk0bmFRdzhkd0NuajAwS25TS0g3LVoyWWV2M19xYzZ4MUZLaTVxZ2liVDBpZlc0TUdiWVNpV1YtdnRkWjRZM0l2bnRoUjdJZW9IQjBjaHQ0eGFzM3Rzb3d1bHQ2dDAyb3F1MFR2ZmRFVmtUVFRqZw?oc=5"
-   },
-   {
-    "kategori": "Dünya",
-    "baslik": "Mozambik'te Pazar Yeri Saldırısı",
-    "ozet": "Mozambik'in Cabo Delgado bölgesinde bir pazar yerine düzenlenen silahlı saldırıda 4'ü güvenlik görevlisi olmak üzere toplam 8 kişi yaşamını yitirdi.",
-    "kaynak": "Arise News",
-    "zaman": "29 Aralık 11:39",
-    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQanN1UnNpcTZEYy16MmhpNjd2cmdMM2trZ1FFd0hWc0EwQkEzLVQxenVWSnJvRE9BRm1MM2dsZkJRTHR0NGpOaHA5UVQzWTY1cFFsc1JDWENZelJzcmxIN2hDQ1JUcklVN2REZDNXMFExMHNIM2JITFBZdW1nNnpaYTU3MWZidzhLVTZHSTZZbzZsVnA1TzliVXNaT2hnLWhXaDVpZUJFaFRKRzROd0xIWlo2bGxlR1FqQzEtVnNzRUtIZTQ?oc=5"
+    "kategori": "Son Dakika",
+    "onemli": true,
+    "baslik": "Trump'tan Küba'ya yeni saldırı tehdidi",
+    "ozet": "ABD Başkanı Donald Trump, Küba'ya yönelik askeri saldırının ardından saldırıların artabileceğini belirterek yeni tehditlerde bulundu.",
+    "kaynak": "Mynet",
+    "zaman": "28 Aralık 13:37",
+    "url": "https://www.mynet.com/haber/son-dakika-trump-tan-kuba-ya-yeni-saldiri-tehdidi-gizlice-silah-programi-yurutuyordu-110107326996"
    }
   ],
-  "ipucu": "Bu gelişmeler, devletler arası askeri gerilimlerin tırmanması ve sivil alanlara yönelik silahlı saldırıların artması nedeniyle küresel güvenlik açısından kritik bir döneme işaret ediyor.",
+  "ipucu": "Bu gelişmeler, uluslararası alanda devletler arası gerilimlerin ve terör olaylarının küresel güvenliği doğrudan tehdit ettiğini gösteriyor. Yurtiçindeki silahlı saldırı olayları ise güvenlik ve kamu düzeni açısından yakından takip edilmektedir.",
   "kaynaklar": []
  }
 }
