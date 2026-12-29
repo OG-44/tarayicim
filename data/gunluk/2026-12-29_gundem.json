@@ -2,93 +2,72 @@
  "tarih": "2026-12-29",
  "modul": "gundem",
  "kaynak": "zamanlanmis",
- "olusturma": "2026-12-29T07:56:17.167Z",
+ "olusturma": "2026-12-29T11:41:47.665Z",
  "veri": {
-  "baslik": "Trump emri verdi ABD Küba’yı vurdu",
-  "giris": "Gündem için bugün bulunan başlıklar. Özetler kaynak sitelerden alındı.",
+  "baslik": "Küba Gerilimi, Rus Füzesi İtirafı ve Yargı Süreçleri Gündemde",
+  "giris": "29 Aralık 2026 itibarıyla uluslararası arenada ABD ile Küba hattındaki hareketlilik ve Rusya'nın hava sahası ihlali açıklaması öne çıkıyor. Yurt içinde ise ekonomik veriler ve adli gelişmeler yakından izleniyor.",
   "haberler": [
    {
-    "kategori": "Türkiye",
-    "baslik": "Trump emri verdi ABD Küba’yı vurdu",
-    "ozet": "<ol><li><a…",
+    "kategori": "Dünya",
+    "onemli": true,
+    "baslik": "ABD'den Küba Alarmı",
+    "ozet": "ABD yönetiminin Küba için alarm vermesinin ardından Havana'da hareketli dakikalar yaşandığı aktarıldı.",
     "kaynak": "Hürriyet",
-    "zaman": "29 Aralık 07:32",
-    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNVEtjbGl4UmJIVVY1THQ5czY0c05wbFlDSk85OEZXYjBGLVUtNjUwb3lDRDk3S1A4UDZ0NWtiTGFpell4NkZ4Wm5RdWhBQTRvckpmbm9DTHFhUmdrcWxubjEzajl1V29mY21qMDgyYm1PY085LUw1VUQ2MjIzbW9jSlBB?oc=5"
+    "zaman": "29 Aralık 11:11",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQjZtSFZ6U2J1aUhtSy1LMVZ5UHUwczVIaVA2QVFxYWt1TlMxTmpDckF4Q29ucjZhLVdPMS1INWlDSWt1MUJFM1V0SEFHY0dtMmp6Nkw2dmloMjlTOGczWGZ2eUNhbEhZeVFJZXB2MC1RZlFtcEhIWmc0a3hfZlJ6dk90Z20wNUdkRk5jVGZXMXRBaXJ1elpBb3k4VlNpVkpmVnZDRDBFZVFFU01QUzN5WU13NVZpdw?oc=5"
+   },
+   {
+    "kategori": "Dünya",
+    "onemli": true,
+    "baslik": "Putin'den Finlandiya Hava Sahası Açıklaması",
+    "ozet": "Rusya Devlet Başkanı Vladimir Putin, Rus füzesinin Finlandiya hava sahasına girdiğini kabul etti.",
+    "kaynak": "BBC",
+    "zaman": "28 Aralık 23:59",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5NV0QyQ1ZPVWR0YnNZaDFNV3E3d3RSRFJ4TnNuWld4LWo4a3JGQjdXWjhFOU5UT1VHa0M1dGJzODVuTm9vaXZtTHBKWEdRNGVHamR0VVFSQ25jUnNFV0HSAWNBVV95cUxQd2o1blQxRWVzeEVWUVBkT0JwZ1pYMjREVVAxcTFwajFiMmR2VE04SlRvZmZxTGtzemhSN0FybXNOUlZFNmh1M2c1WkVDSmRSdnZqd0pyYXBEUDQwQUYxYTI3Wkk?oc=5"
    },
    {
     "kategori": "Türkiye",
-    "baslik": "Prof. Dr. Hayri Kozanoğlu foreks.com'a değerlendirdi:…",
-    "ozet": "<a…",
-    "kaynak": "Foreks.com",
-    "zaman": "29 Aralık 10:44",
-    "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxNeUYxTXM0SDg5dXhIU2lMOWJRLW5aQ3gwTTcteE1TQkZyM2hKZmdhWG9DNHRnclN5R202RTRzM3BRa0c0VHlSOWZUdmxPcmhXV3VGOVpHbTVqVE9CZENNdHpfdzZZQVlZcFMtU05ISW9DVDk3NzFhaUZPbmFhZktSM3hkZTRtRzNhdHc4VGY3ZXRsLUtXTVZlb2FJVW8za3dCVEM5QWZVdzM0QkcyYlFVc2NkUlRuNnlwME5YQ2hKS2VPM3AtdFFfcXRDTE5rZDhRUlBmMEtQMDRQV0lOb1UwWEZURmpIWjdmOXRwNWhWVThQRE9XNDdkTGhKRUFYQVl0bnl5WHRJRzVLRllYbjZrSjJnSnhCSGMyOHVkeHg1OHpmM0d4NW43ZTZnU1RPVEk?oc=5"
+    "onemli": true,
+    "baslik": "Nilüfer Apartmanı Davasının Firari Şüphelisi Yakalandı",
+    "ozet": "Kırmızı bültenle aranan Nilüfer Apartmanı davasının firari şüphelisi Türkiye'ye getirildi.",
+    "kaynak": "BirGün Gazetesi",
+    "zaman": "29 Aralık 09:47",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNUF9EZmVKa3dnN1ZmdGRKWUU4THlaZGRxQnI5T0JlU2VaOGFYNUpUdVREV3NORnBMaXN6UjNEdWdPZXZXdklBWDBSeTh6NmRYbzZuTncxX1pzTEEtNHNNc19QSktGMXZnYXBNUUNFNXVZdmZXZHFuWXdMVG1XZF9RSjVIZEwxdjZxTlhtbEU3TmI3OTlfYzJnNThFSEpvYXUwU3VCTEVxLVBseGozeG1SdEpyMDVBN0tTWndrSlJ6emI3MWJ5QXI4?oc=5"
    },
    {
-    "kategori": "Türkiye",
-    "baslik": "SON DAKİKA HABERLERİ",
-    "ozet": "Son dakika haberleri, güncel haberler, en son haberleri ilk siz öğrenmek istiyorsanız ahaber.com.tr’yi takip edin. Son dakika haberleri kategorimizden Türkiye ve dünyadaki son dakika flaş haberleri an ...",
-    "kaynak": "A Haber",
-    "zaman": "27 Aralık 19:00",
-    "url": "https://www.ahaber.com.tr/son-dakika-haberleri"
+    "kategori": "Ekonomi",
+    "baslik": "Ekonomik Güven Endeksi İki Yılın En Düşük Seviyesinde",
+    "ozet": "TÜİK verilerine göre ekonomik güven endeksi Aralık ayında yüzde 2,6 düşüşle 95,9 seviyesine geriledi.",
+    "kaynak": "Bloomberg HT",
+    "zaman": "28 Aralık 05:04",
+    "url": "https://www.bloomberght.com/ekonomik-guven-2-yilin-en-dusuk-seviyesinde-3799019"
    },
    {
-    "kategori": "Türkiye",
-    "baslik": "HT Spor CANLI izle! Galatasaray Fenerbahçe Tarfin basketbol maçı HT Spor CANLI izleme linki var mı?",
-    "ozet": "Halkbank Kadınlar Türkiye Kupası finalinde yarıda kalan Galatasaray Çağdaş Faktoring - Fenerbahçe Tarfin maçı bugün tamamlanacak. Karşılaşmanın kalan bölümü HT Spor'dan şifresiz olarak canlı yayınlana ...",
-    "kaynak": "Haberler.com",
-    "zaman": "28 Aralık 12:54",
-    "url": "https://www.haberler.com/haber/ht-spor-canli-izle-galatasaray-fenerbahce-tarfin-20569612-haberi/"
-   },
-   {
-    "kategori": "Türkiye",
-    "baslik": "Son dakika... İstanbul'da yılbaşı önlemleri açıklandı: 8 ilçeye araç yasağı getirildi",
-    "ozet": "<ol><li><a…",
-    "kaynak": "Sözcü Gazetesi",
-    "zaman": "29 Aralık 08:27",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSWpCVXhWeDZubnZNdFl4dm1BNW1IU0x1ZFBPbURaeGhnRjFyblNoSmliTklBZHRmTmkzYl9BWG50RFNMQVE4NHlpbE04REtZQ3gzdFloRVdhQnlKZ2l1RDh1RF9OZTNsWXZKbTJmVnhLdFhFSHhjUnM0ckpBYTZOaTBuYUVsSjI3UmdiMnBteGphYXVTZy1UTlR5THI0TTF0SFhFLVlZRFpqMlJlaTdNM0ln?oc=5"
-   },
-   {
-    "kategori": "Türkiye",
-    "baslik": "81 ilde denetimler aralıksız sürüyor",
-    "ozet": "<a…",
-    "kaynak": "Bigpara",
-    "zaman": "29 Aralık 08:53",
-    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPR3Rla2lmbU1PbzhVaHZxWEJqMUxHWjlIT0pxV281dm9fY2lfeUYzRUxOSVFra3FqV0xudHhVUHB2NUZ4WEhFUER0WDVUX1lRZEZiVVZrZmJxbVM2MmR2SnotZ3hzZUJhOXlPbEk3UlJ4S1VQdWo5aFYyZm11NGRETDlONm9NbFNqWncxZnZfaWNQdEZZZkVJZ0k2VmVDLW43LWFoMFlrQTVWenBp?oc=5"
-   },
-   {
-    "kategori": "Türkiye",
-    "baslik": "HT Spor D-Smart'ta kaçıncı kanal, Tivibu'da var mı? Kablo TV kanal numarası kaç, TV+ üzerinden izlenir mi?",
-    "ozet": "Halkbank Kadınlar Türkiye Kupası finalinin kalan bölümünün HT Spor'dan yayınlanacak olması, spor kanalının farklı platformlardaki yayın ...",
-    "kaynak": "Milli Gazete",
-    "zaman": "28 Aralık 13:43",
-    "url": "https://www.milligazete.com.tr/ht-spor-d-smartta-kacinci-kanal-tivibuda-var-mi-kablo-tv-kanal-numarasi-kac-tv-uzerinden-izlenir-mi"
-   },
-   {
-    "kategori": "Türkiye",
-    "baslik": "Yapay zekayla şantaj: Lise müdürü intihar etti",
-    "ozet": "<ol><li><a…",
-    "kaynak": "Diken",
-    "zaman": "28 Aralık 14:56",
-    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5OdFY5aWJoRjN3N3Zwa28tTzYxS0FjRjl0anZjazVCbktlYVRUWmZROEk2bGpQSUY3eFh2eEd6NEV4OEpaa2V1UzUxSWZFOWRvVmZTM2NFcmRqenNLaGJ6UEt4NktDM2RvWjdGQU5NZjJrMGVxTnl3Yk96RQ?oc=5"
-   },
-   {
-    "kategori": "Türkiye",
-    "baslik": "Petrol, diplomasinin çıkmaza girmesiyle yükseldi",
-    "ozet": "<a…",
+    "kategori": "Ekonomi",
+    "baslik": "Akaryakıtta Otomatik ÖTV Artışı Gündemi",
+    "ozet": "Akaryakıt ürünlerinde yapılması öngörülen otomatik ÖTV artışının uygulanmamasının planlandığı bildirildi.",
     "kaynak": "Bloomberght",
-    "zaman": "29 Aralık 09:26",
-    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbml1M1RWVjVkM3Q4SHRGNzlzS2RfWE5jUDRhRjIyTkxDTFJsZFB2V2RDTUNlYUZkNUpRbFZ4UnVyTGRGdl9sSDFSN0JURmpuTDdlejNYYlNnMnBHRkFacTBucVVZTlIyV1BiY05ickpibEI0bXdJaFJMRlNtTF9KY0NtRDFZbmlMdVpV?oc=5"
+    "zaman": "29 Aralık 12:18",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZmFtRzI0R2tfRXBPbVI3dU1GcnY0SFVJb0c5UTVaY3pCcVU4b0lRRFBmVXZPU205RTZOYWdfeXhnRmdrVkp5MGFzV3d3MzA5OFlJbGtpTXBvTm5EXzd0VnVtb3ladzJFQWxhalhSQjZncDdCSGNpUTE1Yi05bnNSaWthTHN3VXNodjVyNW5hR0tzU1hY?oc=5"
    },
    {
-    "kategori": "Türkiye",
-    "baslik": "Kamu konutlarında 2027 kira bedelleri açıklandı",
-    "ozet": "<ol><li><a…",
-    "kaynak": "Bloomberght",
-    "zaman": "29 Aralık 00:16",
-    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOeUs5bHRkSDF3Y29FMVgxZ1MwZVVrQlRKdjNvTlZTWmNpb1M0V2U2SkVoYjNPLWFUY1JhNERwcEM1RnBfQzRRdEpsSWg5d1pxazEyc29kNVZoNnJHakFjVUZsMmpDT3BaSmFkeEFUM3VtY2x0X3pmNTg2OEF6T0MtUkJuZjl2V21xNnhB?oc=5"
+    "kategori": "Bilim ve teknoloji",
+    "baslik": "Samsung'dan Yeni Mobil Kamera Sensörü",
+    "ozet": "Samsung, bugüne kadar ürettiği en büyük mobil kamera sensörü olan ISOCELL HPU modelini tanıttı.",
+    "kaynak": "LOG",
+    "zaman": "28 Aralık 11:26",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZkFBTktsZlZhR19ULWdNcHR0UEZ6VHh2Vk9mcW5hOWdNVUY2OWZJZWw4R09LYVpPTkZJNldhX2tuR2dJMWExZTE4WW9nbkh5aFZYVXhuLWV4WEg1WS1kNnhzektZSmg4TURKUDluOEVrOURmOEVWd0tFTFN1blZibTNLV0gtLVhrd1Rvd080OGdtVjhzeVBfV3JEOVJFSFc4?oc=5"
+   },
+   {
+    "kategori": "Spor",
+    "baslik": "Arda Güler Maradona Ödülü'nün Sahibi Oldu",
+    "ozet": "Maradona ödülüne layık görülen milli futbolcu Arda Güler, sergilediği başarıyla dünya basınında yer aldı.",
+    "kaynak": "Hürriyet",
+    "zaman": "29 Aralık 12:06",
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMEI1bnBPRUs1TEJ6a1VKWTIxZDN1OENidDRlSHN0aVZsZFhxd2FQNVUyT2Vha0tDWkF6MEVBM3pjOVZLOUpnQ2RTdzBiRDNOakh0RWVQVG45dWpuNkx3QmtfQ1ZyRUVNZmtZRWlQZU8xcFNLeGdKQXgxMC15a0JWMUlYUVhOVktSWlpVWlFaemRJa1NzQi1nQ21uMTVvZXNEUHlrY19XRGhMSWkxV2VlTlFBMzMzcGRXcXU4LTgtMjV3ZzF4Wm1GOHNB?oc=5"
    }
   ],
-  "ipucu": "",
+  "ipucu": "Bölgesel çatışma riskleri ve hava sahası gerilimleri küresel güvenliği doğrudan etkilerken, güven endeksleri ve vergi kararları hanehalkı ekonomisine yön veriyor.",
   "kaynaklar": []
  }
 }

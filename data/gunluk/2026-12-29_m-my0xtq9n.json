@@ -2,56 +2,64 @@
  "tarih": "2026-12-29",
  "modul": "m-my0xtq9n",
  "kaynak": "zamanlanmis",
- "olusturma": "2026-12-29T07:57:25.538Z",
+ "olusturma": "2026-12-29T11:48:35.480Z",
  "veri": {
-  "baslik": "Çad'dan Kaliforniya'ya ve Türkiye'ye Kanlı Saldırı Dalgası",
-  "giris": "Son 24 saat içinde Çad, ABD ve Türkiye'de peş peşe gerçekleştirilen terör ve silahlı saldırılarda çok sayıda kişi hayatını kaybetti veya yaralandı. Güvenlik güçleri olaylarla ilgili geniş çaplı soruşturma ve operasyonlar başlattı.",
+  "baslik": "29 Aralık 2026: Küresel Güvenlik Gündemi ve Silahlı Saldırılar",
+  "giris": "Dünya genelinde güvenlik endişeleri artarken, ABD-Küba gerilimi ve çeşitli bölgelerdeki silahlı saldırılar öne çıkıyor. Güney Sudan'dan Kaliforniya'ya kadar uzanan olaylar, küresel istikrarsızlığın farklı boyutlarını gözler önüne seriyor.",
   "haberler": [
    {
-    "kategori": "Dünya",
+    "kategori": "Güvenlik",
     "onemli": true,
-    "baslik": "Çad'da Boko Haram Saldırısı: 56 Ölü",
-    "ozet": "Çad Gölü bölgesinde terör örgütü Boko Haram tarafından düzenlenen kanlı saldırıda 56 kişi yaşamını yitirdi, 145 kişi yaralandı.",
-    "kaynak": "CNN TÜRK",
-    "zaman": "27 Aralık 14:50",
-    "url": "https://www.cnnturk.com/video/dunya/cadda-kanli-boko-haram-saldirisi-56-olu-145-yarali-3514328"
+    "baslik": "Kaliforniya'daki Sih Tapınağına Silahlı Saldırı",
+    "ozet": "ABD'nin Kaliforniya eyaletindeki bir Sih tapınağına düzenlenen silahlı saldırıda 1 kişi hayatını kaybetti, 5 kişi yaralandı. Yetkililer olayın izole bir saldırı olduğunu belirtti.",
+    "kaynak": "NBC News",
+    "zaman": "29 Aralık 03:44",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOc0ZTOGRvcVpYNXlna1VJQlRIYlNwQkUzd2thVUwtejcxdF9MNDVZSTFqZzhqcjB0YU15Y05RSVh6Q010WjBhQkgxQzd3OHFvWXdWUWRraFdzb1JibXVWR0NIYlJySnMxTWR5eUFGWUFqSmFmc2docENWc2pGcGJTX1VvYzhOakJXbllVdHg0NERpamJiM013a2l3?oc=5"
    },
    {
     "kategori": "Dünya",
     "onemli": true,
-    "baslik": "Kaliforniya'da Sih Tapınağına Hedefli Saldırı",
-    "ozet": "ABD'nin Kaliforniya eyaletindeki bir Sih tapınağına düzenlenen silahlı saldırıda 6 kişi yaralanırken, bir şüpheli gözaltına alındı.",
-    "kaynak": "Son Dakika",
-    "zaman": "28 Aralık 06:14",
-    "url": "https://www.sondakika.com/dunya/haber-kaliforniyada-sih-tapinagina-silahli-saldiri-20568087/"
+    "baslik": "ABD ve Küba Arasında Askeri Gerilim",
+    "ozet": "ABD Başkanı Trump, Amerikan ordusunun Havana'daki askeri tesisleri hedef aldığını açıkladı. Küba yönetimi saldırıyı hainlik olarak nitelendirerek tam savaş hazırlığına geçildiğini duyurdu.",
+    "kaynak": "Haberler.com",
+    "zaman": "28 Aralık 05:55",
+    "url": "https://www.haberler.com/haber/abd-kuba-savasi-son-dakika-amerika-kuba-arasinda-20567919-haberi/"
    },
    {
     "kategori": "Güvenlik",
     "onemli": true,
-    "baslik": "Kırıkhan'da Silahlı Saldırı: Uzman Çavuş ve Emekli İmam Hayatını Kaybetti",
-    "ozet": "Kırıkhan'da bir çorbacıya yönelik düzenlenen silahlı saldırıda bir uzman çavuş ile emekli imam hayatını kaybetti, 4 kişi yaralandı.",
+    "baslik": "Kırıkhan'da Çorbacıya Silahlı Saldırı",
+    "ozet": "Hatay'ın Kırıkhan ilçesinde bir restorana düzenlenen saldırıda bir uzman çavuş ve emekli bir imam hayatını kaybetti. Olayda toplam 4 kişi yaralandı.",
     "kaynak": "Son Dakika",
-    "zaman": "28 Aralık 14:05",
+    "zaman": "29 Aralık 04:05",
     "url": "https://www.sondakika.com/3-sayfa/haber-kirikhan-da-corbaci-saldirisinda-uzman-cavus-ile-20570681/"
    },
    {
-    "kategori": "Güvenlik",
-    "baslik": "Sagopa Kajmer'in Eski Menajerinin Evine Silahlı Saldırı",
-    "ozet": "İstanbul Sarıyer'de rapçi Sagopa Kajmer'in eski menajeri Alican Parlak'ın evine yapılan silahlı saldırıyla ilgili 5 şüpheli adliyeye sevk edildi, sanatçı da ifade verdi.",
-    "kaynak": "Ege'de Sonsöz",
-    "zaman": "28 Aralık 15:31",
-    "url": "https://www.egedesonsoz.com/sagopa-kajmerin-eski-menajerinin-evine-silahli-saldiri-5-supheli-adliyeye-sevk-edildi"
+    "kategori": "Dünya",
+    "baslik": "Güney Sudan'da Silahlı Saldırılar Nedeniyle Klinikler Kapandı",
+    "ozet": "Sınır Tanımayan Doktorlar (MSF), Güney Sudan'da artan silahlı saldırılar nedeniyle bölgedeki kliniklerini geçici olarak kapatma kararı aldı.",
+    "kaynak": "The Straits Times",
+    "zaman": "29 Aralık 14:06",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUVU3OThDazAxUVVKVEpaM2tUakNIMGptU2oybHIzdWZ3SXBKSElOSjNUb04zZWZ0OG1FTHdrQU9JY1I5SzRMN1dfcGV4MTMxTlE5MDh2MjhSU2tMZTlDMU1mSjFMQm5sUnUycFlpdU9qYWltQ184UVJzQXk4cnctR1F4alpVYjdnVHVHU1ZQX3ZyVEVVYTFFNzZUOFF6bmpkYjdPTkQ2Y29tSm8?oc=5"
    },
    {
-    "kategori": "Son Dakika",
-    "baslik": "Trump'tan Küba'ya Yeni Saldırı Tehdidi",
-    "ozet": "ABD Başkanı Donald Trump, Küba'ya yönelik askeri operasyonun ardından açıklama yaparak saldırıların artabileceğini ve gizli silah programlarının hedef alındığını belirtti.",
-    "kaynak": "Mynet",
-    "zaman": "28 Aralık 13:37",
-    "url": "https://www.mynet.com/haber/son-dakika-trump-tan-kuba-ya-yeni-saldiri-tehdidi-gizlice-silah-programi-yurutuyordu-110107326996"
+    "kategori": "Güvenlik",
+    "baslik": "Rus Füzesinin Finlandiya Hava Sahasına Girmesi",
+    "ozet": "Rusya Devlet Başkanı Putin, Finlandiya hava sahasına giren füzenin teknik bir arıza kaynaklı olduğunu açıkladı.",
+    "kaynak": "Yahoo News Singapore",
+    "zaman": "29 Aralık 06:50",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1HVWIyZDk0bmFRdzhkd0NuajAwS25TS0g3LVoyWWV2M19xYzZ4MUZLaTVxZ2liVDBpZlc0TUdiWVNpV1YtdnRkWjRZM0l2bnRoUjdJZW9IQjBjaHQ0eGFzM3Rzb3d1bHQ2dDAyb3F1MFR2ZmRFVmtUVFRqZw?oc=5"
+   },
+   {
+    "kategori": "Dünya",
+    "baslik": "Mozambik'te Pazar Yeri Saldırısı",
+    "ozet": "Mozambik'in Cabo Delgado bölgesinde bir pazar yerine düzenlenen silahlı saldırıda 4'ü güvenlik görevlisi olmak üzere toplam 8 kişi yaşamını yitirdi.",
+    "kaynak": "Arise News",
+    "zaman": "29 Aralık 11:39",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQanN1UnNpcTZEYy16MmhpNjd2cmdMM2trZ1FFd0hWc0EwQkEzLVQxenVWSnJvRE9BRm1MM2dsZkJRTHR0NGpOaHA5UVQzWTY1cFFsc1JDWENZelJzcmxIN2hDQ1JUcklVN2REZDNXMFExMHNIM2JITFBZdW1nNnpaYTU3MWZidzhLVTZHSTZZbzZsVnA1TzliVXNaT2hnLWhXaDVpZUJFaFRKRzROd0xIWlo2bGxlR1FqQzEtVnNzRUtIZTQ?oc=5"
    }
   ],
-  "ipucu": "Bu gelişmeler, Afrika'dan Kuzey Amerika'ya ve Türkiye'ye uzanan coğrafyada terör ve silahlı şiddet eylemlerinin küresel düzeyde güvenlik risklerini artırmaya devam ettiğini göstermektedir.",
+  "ipucu": "Bu gelişmeler, devletler arası askeri gerilimlerin tırmanması ve sivil alanlara yönelik silahlı saldırıların artması nedeniyle küresel güvenlik açısından kritik bir döneme işaret ediyor.",
   "kaynaklar": []
  }
 }
