@@ -2,64 +2,72 @@
  "tarih": "2026-12-30",
  "modul": "gundem",
  "kaynak": "zamanlanmis",
- "olusturma": "2026-12-30T15:36:39.006Z",
+ "olusturma": "2026-12-30T19:34:34.744Z",
  "veri": {
-  "baslik": "S-400 Sistemleri Ülkemizden Ayrıldı ve Piyasalar ile Sağlık Gündemi Öne Çıktı",
-  "giris": "Milli Savunma Bakanlığı, S-400 hava savunma sistemlerinin Türkiye'den ayrıldığını duyururken, ekonomi alanında enerji ve vergi zamları dikkat çekti. Öte yandan spor dünyasından ve bilim ödüllerinden önemli gelişmeler yaşandı.",
+  "baslik": "Savunma ve Uluslararası Diplomaside Kritik Gelişmeler",
+  "giris": "Yılın son günlerine girilirken savunma sanayisi ve küresel diplomaside önemli adımlar atılıyor. Türkiye'de bilim ve spor alanındaki başarılar öne çıkarken sağlık ve ekonomi gündemindeki yeni kararlar da dikkat çekiyor.",
   "haberler": [
    {
     "kategori": "Türkiye",
     "onemli": true,
-    "baslik": "S-400 Hava Savunma Sistemleri Türkiye'den Ayrıldı",
-    "ozet": "Milli Savunma Bakanlığı, S-400 Uzun Menzilli Hava ve Füze Savunma Sistemleri'nin Türkiye'den ayrıldığını açıkladı. Konuya ilişkin mektubun Milli Savunma Bakanı tarafından iletildiği belirtildi.",
-    "kaynak": "Ekonomim.com",
-    "zaman": "30 Aralık 05:50",
-    "url": "https://www.ekonomim.com/gundem/msb-acikladi-s-400-hava-savunma-sistemleri-ulkemizden-ayrildi-haberi-940667"
+    "baslik": "MSB: S-400 Sistemleri Türkiye'den Ayrıldı",
+    "ozet": "Milli Savunma Bakanlığı, S-400 Uzun Menzilli Hava ve Füze Savunma Sistemleri'nin Türkiye'den ayrıldığını açıkladı.",
+    "kaynak": "Anadolu Ajansı",
+    "zaman": "30 Aralık 14:07",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNG8tdHlQNnoxMDNPVlJDNDhpT2NMNF9mZHJRWGF0bzRTS2N3MU5RSmtRZjhOWDZVMmtQcnZkT2RVdUdiM3NITnVrRzd1clVpXzdaWlJYYWtrNjNtcnR6cUgwaHU3bEhpbGdfSFNlUkozQWVYdjhlMGZQN0N0eUo5Y3BVSFpxU0Foc1plbVI2aVplS2lmQWhBSUZlQ1hzSlV5Z0RJcnV1WlVHQTBycW84?oc=5"
+   },
+   {
+    "kategori": "Dünya",
+    "onemli": true,
+    "baslik": "Trump: Rusya ile Ukrayna 1400 Esiri Takas Edecek",
+    "ozet": "Donald Trump, Rusya ile Ukrayna arasında 1400 esiri kapsayan bir takas gerçekleştirileceğini bildirdi.",
+    "kaynak": "Habertürk",
+    "zaman": "29 Aralık 23:39",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNUdFQ283OUtsUkFvaVZ4cW9pc1QzXzBIQTBRRGpsdHVMNzFONmVQdVJaQXF6M3pUcDc3T2hGT1JRWnAtck53bWtFRFd5NUtYVjFobEpvbml2MVE0RW8tWHpiUWMzdVBfQlNwdXk2R01lWlZNSkNzT0JRcmtLMGdhbVRkYlJ6Mnl3LUxZUUd2RE0?oc=5"
+   },
+   {
+    "kategori": "Spor",
+    "onemli": true,
+    "baslik": "Satrançta Tarihi Başarı: Ediz Gürel Dünya İkincisi",
+    "ozet": "Milli sporcu Ediz Gürel, satranç branşında elde ettiği dereceyle dünya ikincisi olmayı başardı.",
+    "kaynak": "Hürriyet",
+    "zaman": "30 Aralık 19:12",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZ2pCd2ZhTk93dlQzTm1uMFUzV2EzM0ZaeFBsYnVnOW80amRTSzM4QWN0TC12b205a3hDaTdmOVZULWprM1VfcTBaMnZ1V3BWRzVDWDMxSjBMWFE1eVlRdXQ0YnpmV28yalprY0JPMUlDcUJjdlZTRkpCWFE4MmVGdEN0aG8wbXhfZjZHNlREWkFkM3VIZF9rVTNsdzM?oc=5"
    },
    {
     "kategori": "Bilim ve teknoloji",
     "baslik": "2026 Bilim Ödülleri Sahiplerini Buldu",
-    "ozet": "Türkiye’de bilimsel araştırmaları teşvik etmek amacıyla verilen 2026 TÜBA ve TÜBİTAK Bilim Ödülleri, Beştepe’de düzenlenen törenle 72 bilim insanına takdim edildi.",
+    "ozet": "Beştepe'de düzenlenen törenle üç ayrı program kapsamında 72 bilim insanına TÜBA ve TÜBİTAK Bilim Ödülleri takdim edildi.",
     "kaynak": "KARAR",
     "zaman": "30 Aralık 05:10",
     "url": "https://www.karar.com/teknoloji-haberleri/2026-bilim-odulleri-sahiplerini-buldu-72-bilim-insani-odullendirildi-2093572"
    },
    {
     "kategori": "Ekonomi",
-    "baslik": "EPDK'dan Enerji Sektörüne İdari Para Cezası Artışı",
-    "ozet": "Enerji Piyasası Düzenleme Kurumu, doğalgaz, petrol, LPG ve elektrik piyasalarında gelecek yıl uygulanacak idari para cezalarını yüzde 27,83 oranında artırdı.",
+    "baslik": "EPDK İdari Para Cezalarını Yüzde 27,83 Artırdı",
+    "ozet": "Enerji Piyasası Düzenleme Kurumu; doğalgaz, petrol, LPG ve elektrik piyasalarında gelecek yıl uygulanacak cezaları yüzde 27,83 oranında yükseltti.",
     "kaynak": "Bloomberg HT",
     "zaman": "29 Aralık 19:00",
     "url": "https://www.bloomberght.com/tum-ekonomi-haberleri"
    },
    {
-    "kategori": "Spor",
-    "onemli": true,
-    "baslik": "Hull City Premier Lig'de Leeds United'a Mağlup Oldu",
-    "ozet": "Premier Lig'in 18. haftasında Hull City, sahasında Leeds United'a 5-0 mağlup olarak kusursuz serisini kaybetti.",
-    "kaynak": "Hürriyet on MSN",
-    "zaman": "29 Aralık 20:06",
-    "url": "https://www.msn.com/tr-tr/spor/other/hull-city-evinde-5-golle-da%C4%9F%C4%B1ld%C4%B1-kusursuz-seri-sona-erdi/ar-AA2kzJR5"
+    "kategori": "Türkiye",
+    "baslik": "Türkiye'nin İklim ve Sağlık Politikaları DSÖ Platformunda",
+    "ozet": "Türkiye'de İklim Değişikliği ve Sağlık Politika Çerçevesi belgesi, Dünya Sağlık Örgütü platformunda yayımlandı.",
+    "kaynak": "Sabah",
+    "zaman": "30 Aralık 07:39",
+    "url": "https://www.sabah.com.tr/saglik/2026/12/30/turkiyenin-iklim-ve-saglik-politikalari-dso-platformunda-yayimlandi"
    },
    {
-    "kategori": "Dünya",
-    "onemli": true,
-    "baslik": "BM'de Küba İçin Acil Toplantı Düzenlendi",
-    "ozet": "Birleşmiş Milletler'de Küba'daki gelişmeler üzerine acil toplantı gerçekleştirildi ve ABD'nin müdahalesi eleştirildi.",
-    "kaynak": "BirGün Gazetesi",
-    "zaman": "30 Aralık 11:52",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPY3A3cTFwMjJrTXpEWk1NQ1lSbDljaUZVMGdYTDZzSFN3VGNuSlhzckFDY3NoM3JwT1loQkpzbUd4aUkxNFVQc1ZIclA5dVBEeFhVQ2YzZTVmYTR6dkt4d2F1OG5ReWNZRXotdHllcEJfb09oSmRJdUduZkFjVWd3dW9tNC1oaFBpZUUzbU1EVklWbHE3TUpmdm16NGJoNG16Q0RUc1N6cXcteWtac3c?oc=5"
-   },
-   {
-    "kategori": "Spor",
-    "baslik": "Brezilya'da Feci Tekne Kazası",
-    "ozet": "Brezilya'da meydana gelen tekne kazasında Santos kalecisi Diógenes, annesi ve 11 aylık oğlu yaşamını yitirdi.",
-    "kaynak": "Transfermarkt",
-    "zaman": "30 Aralık 16:34",
-    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQOUNLcWdoN0hzQnJWWVpuTE1KV2txWHF1cHVhaDhTRlZoUi1WX0FNUDNWTFVuSnd6OHI4NEFWWGRoZDFPUlBDRnY5dEdJLVc3dXROTWhzdkprd1lhTEk1MWFzb2g4bEM0ZWVVT0tvaUM4TTFtd0R5VkljREVuTWRfWDRXRVdQLUhwMGJ6Y3B2MzhkR1RJbXVqNFRiNVFHUVFjSTMwVmRXY0wwOWczSUJPZUVZTEJYV2I1WUp5ekt5NFVBRlRIdTZ5ZkZMcjFNTmxfWWJTMzZodkY5SWRTMFE?oc=5"
+    "kategori": "Türkiye",
+    "baslik": "İnfluenza İki İlde Can Kaybına Yol Açtı",
+    "ozet": "Üst solunum yolu enfeksiyonlarının yayılımı sürerken Afyonkarahisar ve Tokat'ta influenza nedeniyle iki kişi hayatını kaybetti.",
+    "kaynak": "nefes",
+    "zaman": "30 Aralık 11:53",
+    "url": "https://www.nefes.com.tr/influenza-iki-ilde-can-aldi-uzmanlardan-pes-pese-uyarilar-geldi-174596"
    }
   ],
-  "ipucu": "Bu gelişmeler, Türkiye'nin savunma politikalarındaki kritik adımları, ekonomik düzenlemeleri ve uluslararası diplomasi ile spordaki güncel yankıları yansıtması açısından önem taşımaktadır.",
+  "ipucu": "Savunma ve diplomasi alanındaki hamleler bölgesel dengeleri etkilerken, enerji piyasasındaki düzenlemeler ve sağlık uyarıları doğrudan vatandaşın günlük yaşamına yansıyor.",
   "kaynaklar": []
  }
 }

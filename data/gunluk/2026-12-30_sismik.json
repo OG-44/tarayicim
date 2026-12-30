@@ -2,19 +2,19 @@
  "tarih": "2026-12-30",
  "modul": "sismik",
  "kaynak": "zamanlanmis",
- "olusturma": "2026-12-30T15:37:01.122Z",
+ "olusturma": "2026-12-30T19:35:33.774Z",
  "veri": {
-  "baslik": "Latin Amerika'da Yeni Oben Sözleşmesi ve Akdeniz Depremi",
-  "giris": "Dünya deniz sismiği sektöründe yeni okyanus tabanlı düğüm (OBN) sözleşmeleri imzalanırken, bölgemizde deprem hareketliliği takip edilmektedir. Sektördeki en son gelişmeler ve sismik hareketler bültenimizde yer almaktadır.",
+  "baslik": "TGS Latin Amerika'da OBN Sözleşmesi Kazandı, Akdeniz'de Deprem Kaydedildi",
+  "giris": "TGS, Latin Amerika'da saha geliştirme ve sondaj faaliyetlerini desteklemek üzere yüksek çözünürlüklü 3B OBN sismik veri toplama ve görüntüleme sözleşmesi imzaladı. Akdeniz'de ise Girit Adası açıklarında 3,2 büyüklüğünde hafif şiddetli bir deprem meydana geldi.",
   "haberler": [
    {
     "kategori": "Deniz sismiği",
     "onemli": true,
-    "baslik": "TGS'den Latin Amerika'da OBN Sözleşmesi",
-    "ozet": "TGS, Latin Amerika'da saha geliştirme ve sondaj çalışmalarını desteklemek amacıyla yüksek çözünürlüklü bir 3D sismik sörvey içeren okyanus tabanlı düğüm (OBN) toplama ve görüntüleme sözleşmesi kazandı. Veri toplama çalışmalarının 2027 yılının ikinci çeyreğinde başlaması planlanıyor.",
-    "kaynak": "MarketScreener",
-    "zaman": "30 Aralık 08:00",
-    "url": "https://www.marketscreener.com/news/tgs-wins-ocean-bottom-node-acquisition-and-imaging-contract-in-latin-america-ce7959d8dc80f627"
+    "baslik": "TGS, Latin Amerika'da OBN Veri Toplama ve Görüntüleme Sözleşmesi Kazandı",
+    "ozet": "TGS, Latin Amerika'da saha geliştirme ve sondaj çalışmalarını destekleyecek yüksek çözünürlüklü 3B sismik sörveyi kapsayan bir OBN sözleşmesi imzaladı. Veri toplama operasyonlarının 2027'nin ikinci çeyreğinde başlaması planlanıyor.",
+    "kaynak": "oceannews",
+    "zaman": "30 Aralık 09:58",
+    "url": "https://oceannews.com/news/subsea-and-survey/tgs-wins-obn-acquisition-and-imaging-contract-in-latin-america/"
    },
    {
     "kategori": "Depremler",
@@ -81,7 +81,7 @@
     "url": "https://deprem.afad.gov.tr/last-earthquakes"
    }
   ],
-  "ipucu": "Deniz tabanlı düğüm (OBN) teknolojisindeki yeni projeler, arama ve sondaj faaliyetlerinin hassasiyetini artırırken, bölgesel deprem verileri sismik risk analizleri için önem arz etmektedir.",
+  "ipucu": "OBN teknolojisinin karmaşık rezervuar geliştirme projelerinde tercih edilmesi ve Akdeniz'deki sismik hareketlilik bölgesel jeolojik dinamikler açısından önem taşımaktadır.",
   "kaynaklar": [],
   "gorsel": {
    "aciklama": "Son 3 günde dünyada M6 ve üzeri, Türkiye çevresinde M4 ve üzeri depremler (USGS, AFAD)",

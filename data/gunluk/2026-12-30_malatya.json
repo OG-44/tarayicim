@@ -2,71 +2,72 @@
  "tarih": "2026-12-30",
  "modul": "malatya",
  "kaynak": "zamanlanmis",
- "olusturma": "2026-12-30T15:37:11.024Z",
+ "olusturma": "2026-12-30T19:35:48.536Z",
  "veri": {
-  "baslik": "Malatya'da Günün Öne Çıkan Gelişmeleri",
-  "giris": "Malatya genelinde kar yağışı ve olumsuz hava koşulları etkisini gösterirken, yılbaşı tedbirleri ve belediye hizmetleri aralıksız sürdürülüyor.",
+  "baslik": "Malatya'da Kar Nedeniyle 53 Mahalle Yolu Kapandı, Yılbaşı İçin Güvenlik Önlemleri Artırıldı",
+  "giris": "Malatya'da etkili olan kar yağışı nedeniyle 53 mahalle yolu ulaşıma kapanırken belediye ekipleri karla mücadele çalışmalarını sürdürüyor. Valilik yılbaşı için 6 bini aşkın personelle güvenlik tedbirleri alırken kent genelinde planlı elektrik kesintileri ve kentsel dönüşüm projeleri devam ediyor.",
   "haberler": [
    {
     "kategori": "Hava ve hizmetler",
     "onemli": true,
-    "baslik": "Kar nedeniyle 53 mahalle yolu kapandı",
-    "ozet": "Malatya Büyükşehir Belediyesi, etkili olan kar yağışı nedeniyle kent genelinde 53 mahalle yolunun ulaşıma kapandığını duyurdu. Ekipler kırsal kesimlerde karla mücadele çalışmalarına devam ediyor.",
+    "baslik": "Malatya'da Kar Nedeniyle 53 Mahalle Yolu Ulaşıma Kapandı",
+    "ozet": "Malatya Büyükşehir Belediyesi, etkili olan kar yağışı sebebiyle kent genelinde 53 mahalle yolunun kapandığını bildirdi. Kırsal mahallelerde ulaşımın sağlanabilmesi amacıyla ekiplerin karla mücadele çalışmalarına devam ettiği açıklandı.",
     "kaynak": "Haberler.com",
     "zaman": "30 Aralık 07:28",
     "url": "https://www.haberler.com/guncel/malatya-buyuksehir-belediyesi-kar-nedeniyle-53-20575209-haberi/"
    },
    {
-    "kategori": "Hava ve hizmetler",
-    "baslik": "Meteoroloji'den Malatya için kar uyarısı",
-    "ozet": "Meteoroloji Genel Müdürlüğü verilerine göre Malatya merkezde karla karışık yağmur beklenirken, 6 ilçede yoğun kar yağışının etkili olacağı bildirildi.",
-    "kaynak": "malatyanethaber",
-    "zaman": "30 Aralık 02:32",
-    "url": "https://www.malatyanethaber.com.tr/meteoroloji-den-pes-pese-uyari-yil-bitmeden-malatya-ya-kar-geliyor/119061/"
-   },
-   {
     "kategori": "Gündem",
     "onemli": true,
-    "baslik": "Yılbaşı için 6 bin 217 güvenlik personeli görev yapacak",
-    "ozet": "Malatya Valiliği, yılbaşının huzur ve güven ortamında geçmesi amacıyla 3 gün boyunca 6 bin 217 güvenlik personelinin görev yapacağını ve tedbirlerin artırıldığını açıkladı.",
-    "kaynak": "malatyatarafsiz.com",
-    "zaman": "29 Aralık 22:32",
-    "url": "https://www.malatyatarafsiz.com/malatyada-6-bin-217-guvenlik-personeli-gorev-yapacak/182622"
+    "baslik": "Malatya'da Yılbaşı Tedbirleri Kapsamında 6 Bin 217 Personel Görev Yapacak",
+    "ozet": "Malatya Valiliği tarafından açıklanan yılbaşı tedbirleri kapsamında 3 gün boyunca kent genelinde 6 bin 217 güvenlik personeli görev alacak. Güvenlik ve asayiş denetimlerine havadan 11 drone da destek verecek.",
+    "kaynak": "Malatyadan",
+    "zaman": "30 Aralık 12:00",
+    "url": "https://www.malatyadan.com/haber/malatyada-yilbasi-alarmi-6-bin-217-guvenlik-personeli-gorev-yapacak"
    },
    {
     "kategori": "Ekonomi ve kent",
-    "baslik": "MOTAŞ'a noter huzurunda 30 şoför alındı",
-    "ozet": "Malatya Büyükşehir Belediyesi bünyesindeki MOTAŞ için noter huzurunda kura çekimi yapılarak 30 şoför istihdam edildi.",
+    "onemli": true,
+    "baslik": "Yeşilyurt'ta 5 Mahallede Kentsel Dönüşüm Projesi",
+    "ozet": "Yeşilyurt Belediye Başkanı, 2026 yılında ulaşıma 6 milyar TL'nin üzerinde yatırım yapıldığını ve 5 mahallede 419 konut ile 174 ticaret alanı inşa edileceğini bildirdi.",
+    "kaynak": "malatyadetay",
+    "zaman": "30 Aralık 01:33",
+    "url": "https://www.malatyadetay.com/baskan-gecit-acikladi-malatya-da-5-mahallede-buyuk-donusum/12558/"
+   },
+   {
+    "kategori": "Gündem",
+    "baslik": "MOTAŞ Bünyesine Noter Kurasıyla 30 Şoför Alındı",
+    "ozet": "Malatya Büyükşehir Belediyesi ulaşım kuruluşu MOTAŞ'a alınacak 30 şoför noter huzurunda yapılan kura çekimiyle belirlendi. Büyükşehir Belediye Başkanı, personel alımlarında liyakat esaslı kura uygulamasını sürdürdüklerini belirtti.",
     "kaynak": "Malatya Sonsöz Haber",
-    "zaman": "29 Aralık 21:09",
+    "zaman": "30 Aralık 11:09",
     "url": "https://malatyasonsoz.com.tr/haber/29425490/sami-er-malatya-buyuksehir-belediyesinde-torpili-kaldirdim"
    },
    {
     "kategori": "Hava ve hizmetler",
-    "baslik": "4 ilçede planlı elektrik kesintisi",
-    "ozet": "Malatya'da yürütülen çalışmalar kapsamında Yeşilyurt, Arapgir, Akçadağ ve Yazıhan ilçelerinde 15 mahallede elektrik kesintisi uygulanacağı açıklandı.",
-    "kaynak": "Güneş Tv",
-    "zaman": "29 Aralık 15:30",
-    "url": "https://www.gunestv.com/malatyada-30-aralikta-15-mahallede-elektrik-kesintisi-bazi-bolgelerde-8-saat-surecek"
+    "baslik": "31 Aralık'ta 6 İlçede Planlı Elektrik Kesintisi Yapılacak",
+    "ozet": "Yeşilyurt, Battalgazi, Akçadağ, Darende, Hekimhan ve Kuluncak ilçelerine bağlı 35 mahallede bakım ve işletme çalışmaları nedeniyle 8 saate varan elektrik kesintisi uygulanacak.",
+    "kaynak": "Busabah Malatya",
+    "zaman": "30 Aralık 11:55",
+    "url": "https://www.busabahmalatya.com/malatyada-yarin-6-ilcede-35-mahallede-8-saate-varan-elektrik-kesintisi-tam-liste-belli-oldu"
    },
    {
     "kategori": "Ekonomi ve kent",
-    "baslik": "Malatya kayısısında ihracat hareketliliği",
-    "ozet": "Zirai don ve sağanak yağışların ardından Avrupa Birliği tescilli kuru kayısıda pazar kayıpları onarılmaya başlandı, 4 ayda 1.500 tonluk sevkiyat gerçekleşti.",
+    "baslik": "Kuru Kayısı İhracatında 4 Ayda 1.500 Tonluk Sevkiyat",
+    "ozet": "İklim şartlarının üretimi baskılamasına rağmen coğrafi işaret tescilli Malatya kuru kayısısında pazar kayıpları telafi edilerek 4 ayda 1.500 tonluk sevkiyat gerçekleştirildi.",
     "kaynak": "KARAR",
     "zaman": "29 Aralık 06:08",
     "url": "https://www.karar.com/guncel-haberler/malatya-kayisisi-ara-verilen-pazara-geri-dondu-don-ve-saganak-sonrasi-4-2093337"
    },
    {
     "kategori": "Yaşam",
-    "baslik": "Yeşilyurt'ta yeni taziye evi hizmete açıldı",
-    "ozet": "Yeşilyurt ilçesine bağlı Topsöğüt Mahallesi'nde hayırseverlerin desteğiyle inşa edilen taziye evi törenle hizmete girdi.",
-    "kaynak": "bha.net.tr",
-    "zaman": "29 Aralık 22:09",
-    "url": "https://www.bha.net.tr/malatya/malatyanin-yesilyurt-ilcesinde-6nci-taziye-evi-hizmete-acildi/473011"
+    "baslik": "Kırsal Mahallelerde Zabıta Ekiplerinden Gıda Denetimi",
+    "ozet": "Malatya Büyükşehir Belediyesi zabıta ekipleri, vatandaşların güvenilir gıdaya ulaşabilmesi ve hijyen standartlarının korunması amacıyla kırsal mahallelerdeki işletmelerde denetim gerçekleştirdi.",
+    "kaynak": "İhlas Haber Ajansı on MSN",
+    "zaman": "30 Aralık 04:30",
+    "url": "https://www.msn.com/tr-tr/yiyecek-ve-i%C3%A7ecek/genel/malatya-da-k%C4%B1rsal-mahallelerde-zab%C4%B1ta-denetimi/ar-AA2kAM4e"
    }
   ],
-  "ipucu": "Bu gelişmeler, kentteki olumsuz hava koşullarının günlük yaşamı ve ulaşımı etkilediğini, yerel yönetimlerin ise kış ve yılbaşı önlemlerini artırdığını göstermektedir.",
+  "ipucu": "Yoğun kar yağışının kırsal ulaşımı aksatması ve yılbaşı öncesi alınan kapsamlı güvenlik ile altyapı tedbirleri Malatya halkının günlük yaşamını doğrudan etkiliyor.",
   "kaynaklar": []
  }
 }

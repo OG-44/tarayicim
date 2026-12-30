@@ -2,39 +2,72 @@
  "tarih": "2026-12-30",
  "modul": "m-my0xtq9n",
  "kaynak": "zamanlanmis",
- "olusturma": "2026-12-30T15:37:28.123Z",
+ "olusturma": "2026-12-30T19:36:52.706Z",
  "veri": {
-  "baslik": "30 Aralık 2026 Terör ve Güvenlik Bülteni",
-  "giris": "Son 24 saat içinde Pakistan ve uluslararası alanda yaşanan güvenlik olayları ile terör bağlantılı gelişmeler öne çıkmaktadır. Güvenlik güçleri tehditlere karşı operasyonlarını sürdürmektedir.",
+  "baslik": "Dünyada ve Türkiye'de Silahlı Eylemler ile Terör Tehditleri Sürüyor",
+  "giris": "30 Aralık 2026 itibarıyla kilise baskınından uçak kaçırma davasına kadar küresel çaptaki terör eylemleri ve soruşturmaları dikkat çekiyor. Yurt içinde ise Batman, Silvan ve İstanbul'da meydana gelen silahlı saldırılar ve bunlara yönelik adli süreçler öne çıkıyor.",
   "haberler": [
    {
     "kategori": "Dünya",
     "onemli": true,
-    "baslik": "Tel Aviv Seferini Yapan Uçağa Saldırı Girişiminde Pilot Yargılanacak",
-    "ozet": "Flydubai pilotu Hamam al-Hammami, Tel Aviv seferini yapan uçakta planlı terör saldırısı girişimi, uçak kaçırma ve cinayete teşebbüs suçlamalarıyla ceza mahkemesine sevk edildi.",
+    "baslik": "Noel Ayininde Terör Saldırısı: En Az 34 Kişi Hayatını Kaybetti",
+    "ozet": "Silahlı saldırganların yaklaşık 40 evi ve bir kiliseyi ateşe verdiği terör saldırısında en az 34 sivil katledildi.",
+    "kaynak": "Daily Star",
+    "zaman": "29 Aralık 07:30",
+    "url": "https://www.dailystar.co.uk/news/latest-news/34-beheaded-during-christmas-prayer-38020094"
+   },
+   {
+    "kategori": "Dünya",
+    "onemli": true,
+    "baslik": "Flydubai Pilotu Terör Saldırısı Suçlamasıyla Mahkemeye Sevk Edildi",
+    "ozet": "Yardımcı Pilot Hamam al-Hammami, Tel Aviv seferinde planlı terör saldırısı teşebbüsü, uçak kaçırma ve cinayete teşebbüs suçlamalarıyla ceza mahkemesinde yargılanacak.",
     "kaynak": "Paddle Your Own Kanoo",
     "zaman": "30 Aralık 07:46",
     "url": "https://www.paddleyourownkanoo.com/2026/12/30/prosecutors-refer-flydubai-pilot-for-criminal-trial-over-alleged-premeditated-terror-attack-on-tel-aviv-bound-flight/"
    },
    {
-    "kategori": "Güvenlik",
+    "kategori": "Son Dakika",
     "onemli": true,
-    "baslik": "Peşaver Yakınındaki Karakola Silahlı Saldırı",
-    "ozet": "Pakistan'ın Peşaver dış eteklerindeki Hassan Khel bölgesinde bulunan kontrol noktasına düzenlenen terör saldırısı girişiminde iki polis yaralandı, saldırı püskürtüldü.",
+    "baslik": "Batman'da Silahlı Saldırı: 21 Yaşındaki Genç Yaşamını Yitirdi",
+    "ozet": "Batman'da meydana gelen silahlı saldırı olayında 21 yaşındaki Bedirhan Özkoç hayatını kaybetti.",
+    "kaynak": "Cumhuriyet",
+    "zaman": "29 Aralık 17:34",
+    "url": "https://www.cumhuriyet.com.tr/turkiye/batman-da-silahli-saldiri-21-yasindaki-genc-hayatini-kaybetti-2569125"
+   },
+   {
+    "kategori": "Dünya",
+    "baslik": "Pakistan'da Polis Kontrol Noktasına Terör Saldırısı Düzenlendi",
+    "ozet": "Peşaver sınırındaki Spin Wala polis kontrol noktasına düzenlenen terör saldırısı püskürtülürken çıkan olayda 2 polis memuru yaralandı.",
     "kaynak": "Daily Times on MSN",
     "zaman": "29 Aralık 23:09",
     "url": "https://www.msn.com/en-xl/news/news/two-cops-injured-in-terror-attack-on-hassan-khel-postpublished-on-december-30-2026-3-39-am/ar-AA2kzA97"
    },
    {
     "kategori": "Dünya",
-    "baslik": "Fransız Cumhurbaşkanı Adayından Yeni Terör Saldırısı Şartıyla Abaya Yasağı",
-    "ozet": "Fransa'da cumhurbaşkanı adayı David Lisnard, seçilmesi ve ülkede yeni bir terör saldırısı yaşanması durumunda abaya giyilmesini yasaklamak istediğini belirtti.",
+    "baslik": "Pentagon: Çin'in Terör Saldırısı Sonrası Desteği Hindistan ile İlişkileri Gerdi",
+    "ozet": "ABD raporuna göre, Pekin'in Pahalgam terör saldırısı sonrasında Pakistan'a verdiği destek, 2025 yılında Hindistan ile ilişkileri geliştirme çabalarına darbe vurdu.",
+    "kaynak": "ABP News on MSN",
+    "zaman": "30 Aralık 06:19",
+    "url": "https://www.msn.com/en-in/news/other/china-s-pakistan-support-during-pahalgam-attack-mega-dam-project-strained-ties-with-india-pentagon/ar-AA2kAvKF"
+   },
+   {
+    "kategori": "Son Dakika",
+    "baslik": "Diyarbakır Silvan'da İş Yerine Motosikletli Silahlı Saldırı",
+    "ozet": "Silvan'da bir iş yerine motosikletli kişilerce düzenlenen silahlı saldırı güvenlik kamerasına yansıdı; olayla ilgili 2 şüpheli hakkında adli süreç başlatıldı.",
     "kaynak": "Son Dakika",
-    "zaman": "29 Aralık 18:13",
-    "url": "https://www.sondakika.com/guncel/haber-lisnard-abaya-yasagini-secilme-ve-yeni-teror-20573723/"
+    "zaman": "30 Aralık 10:15",
+    "url": "https://www.sondakika.com/guncel/haber-diyarbakir-silvan-da-is-yerine-silahli-saldiri-o-20575930/"
+   },
+   {
+    "kategori": "Güvenlik",
+    "baslik": "Eski Menajerin Evine Silahlı Saldırıda 5 Şüpheli Adliyeye Sevk Edildi",
+    "ozet": "Sagopa Kajmer'in eski menajeri Alican Parlak'ın evine gerçekleştirilen silahlı saldırıyla ilgili yakalanan 5 şüpheli adliyeye çıkarıldı.",
+    "kaynak": "Yeni Alanya Gazetesi",
+    "zaman": "29 Aralık 06:22",
+    "url": "https://www.yenialanya.com/sagopa-kajmerin-eski-menajerine-silahli-saldiri-unlu-rapciden-aciklama"
    }
   ],
-  "ipucu": "Bu gelişmeler, uluslararası havacılık güvenliği ve sınır ötesi terör tehditlerinin devam eden risklerini gözler önüne sermektedir.",
+  "ipucu": "Uluslararası alanda ibadethanelere ve sivil havacılığa yönelik terör eylemleri küresel güvenlik risklerini artırırken, yurt içindeki münferit silahlı saldırılar asayiş önlemlerinin önemini gösteriyor.",
   "kaynaklar": []
  }
 }
