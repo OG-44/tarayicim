@@ -2,19 +2,27 @@
  "tarih": "2026-12-30",
  "modul": "sismik",
  "kaynak": "zamanlanmis",
- "olusturma": "2026-12-30T11:35:40.461Z",
+ "olusturma": "2026-12-30T15:37:01.122Z",
  "veri": {
-  "baslik": "TGS Latin Amerika'da Yeni Sismik Proje Kazandı, Bölgesel Depremler Kaydedildi",
-  "giris": "30 Aralık 2026 itibarıyla küresel deniz sismiği sektöründe TGS'nin Latin Amerika'daki yeni OBN sözleşmesi öne çıkarken, Akdeniz ve Türkiye'nin farklı bölgelerinde sismik hareketlilikler kaydedildi. Sektörde yüksek çözünürlüklü 3D OBN teknolojilerine yönelik yatırımlar devam ediyor.",
+  "baslik": "Latin Amerika'da Yeni Oben Sözleşmesi ve Akdeniz Depremi",
+  "giris": "Dünya deniz sismiği sektöründe yeni okyanus tabanlı düğüm (OBN) sözleşmeleri imzalanırken, bölgemizde deprem hareketliliği takip edilmektedir. Sektördeki en son gelişmeler ve sismik hareketler bültenimizde yer almaktadır.",
   "haberler": [
    {
     "kategori": "Deniz sismiği",
     "onemli": true,
-    "baslik": "TGS, Latin Amerika'da OBN Veri Toplama ve Görüntüleme Sözleşmesi Kazandı",
-    "ozet": "TGS, Latin Amerika'da yüksek çözünürlüklü 3D sismik arama projesi kapsamında OBN veri toplama ve görüntüleme sözleşmesi üstlendi. Veri alım çalışmalarının 2027 yılının ikinci çeyreğinde başlaması planlanıyor.",
+    "baslik": "TGS'den Latin Amerika'da OBN Sözleşmesi",
+    "ozet": "TGS, Latin Amerika'da saha geliştirme ve sondaj çalışmalarını desteklemek amacıyla yüksek çözünürlüklü bir 3D sismik sörvey içeren okyanus tabanlı düğüm (OBN) toplama ve görüntüleme sözleşmesi kazandı. Veri toplama çalışmalarının 2027 yılının ikinci çeyreğinde başlaması planlanıyor.",
     "kaynak": "MarketScreener",
-    "zaman": "30 Aralık 03:59",
+    "zaman": "30 Aralık 08:00",
     "url": "https://www.marketscreener.com/news/tgs-wins-ocean-bottom-node-acquisition-and-imaging-contract-in-latin-america-ce7959d8dc80f627"
+   },
+   {
+    "kategori": "Depremler",
+    "baslik": "M6.0 deprem: 50 km WNW of San Antonio de los Cobres, Argentina",
+    "ozet": "187 km derinlikte, 30 Aralık 16:08 (TSİ). Veri: USGS.",
+    "kaynak": "USGS",
+    "zaman": "30 Aralık 16:08",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9d2"
    },
    {
     "kategori": "Depremler",
@@ -71,21 +79,13 @@
     "kaynak": "AFAD",
     "zaman": "28 Aralık 08:54",
     "url": "https://deprem.afad.gov.tr/last-earthquakes"
-   },
-   {
-    "kategori": "Depremler",
-    "baslik": "M4.0 deprem: Ege Denizi - [135.92 km] Datça (Muğla)",
-    "ozet": "5 km derinlikte, 30 Aralık 09:25 (TSİ). Veri: AFAD.",
-    "kaynak": "AFAD",
-    "zaman": "30 Aralık 09:25",
-    "url": "https://deprem.afad.gov.tr/last-earthquakes"
    }
   ],
-  "ipucu": "TGS'nin kazandığı OBN sözleşmesi denizaltı düğüm teknolojilerinin saha geliştirmedeki önemini gösterirken, Akdeniz ve Doğu Anadolu'daki sismik hareketlilikler bölgesel fay takibinin kritik olduğunu ortaya koyuyor.",
+  "ipucu": "Deniz tabanlı düğüm (OBN) teknolojisindeki yeni projeler, arama ve sondaj faaliyetlerinin hassasiyetini artırırken, bölgesel deprem verileri sismik risk analizleri için önem arz etmektedir.",
   "kaynaklar": [],
   "gorsel": {
    "aciklama": "Son 3 günde dünyada M6 ve üzeri, Türkiye çevresinde M4 ve üzeri depremler (USGS, AFAD)",
-   "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 458' font-family='Segoe UI, Arial, sans-serif'><rect width='800' height='458' fill='#ffffff'/><rect width='800' height='8' fill='#0e6e86'/><text x='30' y='48' font-size='22' font-weight='700' fill='#1d2b3a'>Son 3 günün önemli depremleri</text><text x='30' y='98' font-size='14' fill='#1d2b3a'>43 km NW of Fry, Greece</text><rect x='380' y='80' width='194' height='26' rx='6' fill='#0e6e86'/><text x='582' y='99' font-size='15' font-weight='700' fill='#1d2b3a'>M5.3</text><text x='30' y='115' font-size='13' fill='#5a6470'>28 Aralık 01:04 · 10 km</text><text x='30' y='144' font-size='14' fill='#1d2b3a'>37 km WNW of Fry, Greece</text><rect x='380' y='126' width='183' height='26' rx='6' fill='#0e6e86'/><text x='571' y='145' font-size='15' font-weight='700' fill='#1d2b3a'>M5.0</text><text x='30' y='161' font-size='13' fill='#5a6470'>28 Aralık 13:27 · 10 km</text><text x='30' y='190' font-size='14' fill='#1d2b3a'>31 km WNW of Fry, Greece</text><rect x='380' y='172' width='180' height='26' rx='6' fill='#0e6e86'/><text x='568' y='191' font-size='15' font-weight='700' fill='#1d2b3a'>M4.9</text><text x='30' y='207' font-size='13' fill='#5a6470'>28 Aralık 01:30 · 10 km</text><text x='30' y='236' font-size='14' fill='#1d2b3a'>36 km WNW of Fry, Greece</text><rect x='380' y='218' width='180' height='26' rx='6' fill='#0e6e86'/><text x='568' y='237' font-size='15' font-weight='700' fill='#1d2b3a'>M4.9</text><text x='30' y='253' font-size='13' fill='#5a6470'>28 Aralık 00:06 · 10 km</text><text x='30' y='282' font-size='14' fill='#1d2b3a'>Ege Denizi - [144.13 km] Datça (Muğla)</text><rect x='380' y='264' width='176' height='26' rx='6' fill='#0e6e86'/><text x='564' y='283' font-size='15' font-weight='700' fill='#1d2b3a'>M4.8</text><text x='30' y='299' font-size='13' fill='#5a6470'>28 Aralık 14:26 · 11 km</text><text x='30' y='328' font-size='14' fill='#1d2b3a'>Ege Denizi - [159.00 km] Datça (Muğla)</text><rect x='380' y='310' width='165' height='26' rx='6' fill='#0e6e86'/><text x='553' y='329' font-size='15' font-weight='700' fill='#1d2b3a'>M4.5</text><text x='30' y='345' font-size='13' fill='#5a6470'>28 Aralık 03:29 · 6 km</text><text x='30' y='374' font-size='14' fill='#1d2b3a'>Muradiye (Van)</text><rect x='380' y='356' width='161' height='26' rx='6' fill='#0e6e86'/><text x='549' y='375' font-size='15' font-weight='700' fill='#1d2b3a'>M4.4</text><text x='30' y='391' font-size='13' fill='#5a6470'>28 Aralık 08:54 · 13 km</text><text x='30' y='420' font-size='14' fill='#1d2b3a'>Ege Denizi - [135.92 km] Datça (Muğla)</text><rect x='380' y='402' width='147' height='26' rx='6' fill='#0e6e86'/><text x='535' y='421' font-size='15' font-weight='700' fill='#1d2b3a'>M4.0</text><text x='30' y='437' font-size='13' fill='#5a6470'>30 Aralık 09:25 · 5 km</text></svg>"
+   "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 458' font-family='Segoe UI, Arial, sans-serif'><rect width='800' height='458' fill='#ffffff'/><rect width='800' height='8' fill='#0e6e86'/><text x='30' y='48' font-size='22' font-weight='700' fill='#1d2b3a'>Son 3 günün önemli depremleri</text><text x='30' y='98' font-size='14' fill='#1d2b3a'>50 km WNW of San Antonio de los…</text><rect x='380' y='80' width='220' height='26' rx='6' fill='#c25e00'/><text x='608' y='99' font-size='15' font-weight='700' fill='#1d2b3a'>M6.0</text><text x='30' y='115' font-size='13' fill='#5a6470'>30 Aralık 16:08 · 187 km</text><text x='30' y='144' font-size='14' fill='#1d2b3a'>43 km NW of Fry, Greece</text><rect x='380' y='126' width='194' height='26' rx='6' fill='#0e6e86'/><text x='582' y='145' font-size='15' font-weight='700' fill='#1d2b3a'>M5.3</text><text x='30' y='161' font-size='13' fill='#5a6470'>28 Aralık 01:04 · 10 km</text><text x='30' y='190' font-size='14' fill='#1d2b3a'>37 km WNW of Fry, Greece</text><rect x='380' y='172' width='183' height='26' rx='6' fill='#0e6e86'/><text x='571' y='191' font-size='15' font-weight='700' fill='#1d2b3a'>M5.0</text><text x='30' y='207' font-size='13' fill='#5a6470'>28 Aralık 13:27 · 10 km</text><text x='30' y='236' font-size='14' fill='#1d2b3a'>31 km WNW of Fry, Greece</text><rect x='380' y='218' width='180' height='26' rx='6' fill='#0e6e86'/><text x='568' y='237' font-size='15' font-weight='700' fill='#1d2b3a'>M4.9</text><text x='30' y='253' font-size='13' fill='#5a6470'>28 Aralık 01:30 · 10 km</text><text x='30' y='282' font-size='14' fill='#1d2b3a'>36 km WNW of Fry, Greece</text><rect x='380' y='264' width='180' height='26' rx='6' fill='#0e6e86'/><text x='568' y='283' font-size='15' font-weight='700' fill='#1d2b3a'>M4.9</text><text x='30' y='299' font-size='13' fill='#5a6470'>28 Aralık 00:06 · 10 km</text><text x='30' y='328' font-size='14' fill='#1d2b3a'>Ege Denizi - [144.13 km] Datça (Muğla)</text><rect x='380' y='310' width='176' height='26' rx='6' fill='#0e6e86'/><text x='564' y='329' font-size='15' font-weight='700' fill='#1d2b3a'>M4.8</text><text x='30' y='345' font-size='13' fill='#5a6470'>28 Aralık 14:26 · 11 km</text><text x='30' y='374' font-size='14' fill='#1d2b3a'>Ege Denizi - [159.00 km] Datça (Muğla)</text><rect x='380' y='356' width='165' height='26' rx='6' fill='#0e6e86'/><text x='553' y='375' font-size='15' font-weight='700' fill='#1d2b3a'>M4.5</text><text x='30' y='391' font-size='13' fill='#5a6470'>28 Aralık 03:29 · 6 km</text><text x='30' y='420' font-size='14' fill='#1d2b3a'>Muradiye (Van)</text><rect x='380' y='402' width='161' height='26' rx='6' fill='#0e6e86'/><text x='549' y='421' font-size='15' font-weight='700' fill='#1d2b3a'>M4.4</text><text x='30' y='437' font-size='13' fill='#5a6470'>28 Aralık 08:54 · 13 km</text></svg>"
   }
  }
 }

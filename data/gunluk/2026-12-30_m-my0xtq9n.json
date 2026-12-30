@@ -2,63 +2,39 @@
  "tarih": "2026-12-30",
  "modul": "m-my0xtq9n",
  "kaynak": "zamanlanmis",
- "olusturma": "2026-12-30T11:38:17.523Z",
+ "olusturma": "2026-12-30T15:37:28.123Z",
  "veri": {
-  "baslik": "30 Aralık 2026 Terör ve Silahlı Saldırı Gelişmeleri",
-  "giris": "Dünyada ve Türkiye'de son 24 saatte gerçekleşen silahlı saldırılar ve terör eylemleri gündemi hareketlendirdi. Birleşik Arap Emirlikleri'ndeki terör eylemi davası ve Pakistan'daki karakol saldırısı öne çıkan ana gelişmeler arasında yer alıyor.",
+  "baslik": "30 Aralık 2026 Terör ve Güvenlik Bülteni",
+  "giris": "Son 24 saat içinde Pakistan ve uluslararası alanda yaşanan güvenlik olayları ile terör bağlantılı gelişmeler öne çıkmaktadır. Güvenlik güçleri tehditlere karşı operasyonlarını sürdürmektedir.",
   "haberler": [
    {
     "kategori": "Dünya",
     "onemli": true,
-    "baslik": "BAE'de Uçak Kaçırma ve Terör Girişimiyle İlgili Dava Açıldı",
-    "ozet": "Birleşik Arap Emirlikleri Başsavcılığı, İsrail'e giden bir flydubai uçağını kaçırma teşebbüsü, adam öldürmeye teşebbüs ve terör propagandası yapmakla suçlanan Ummanlı ikinci pilotun yargılanmasına karar verdi.",
-    "kaynak": "The Times of Israel",
-    "zaman": "30 Aralık 04:14",
-    "url": "https://www.timesofisrael.com/liveblog_entry/uae-orders-trial-of-copilot-in-flydubai-terror-hijacking-attempt/"
+    "baslik": "Tel Aviv Seferini Yapan Uçağa Saldırı Girişiminde Pilot Yargılanacak",
+    "ozet": "Flydubai pilotu Hamam al-Hammami, Tel Aviv seferini yapan uçakta planlı terör saldırısı girişimi, uçak kaçırma ve cinayete teşebbüs suçlamalarıyla ceza mahkemesine sevk edildi.",
+    "kaynak": "Paddle Your Own Kanoo",
+    "zaman": "30 Aralık 07:46",
+    "url": "https://www.paddleyourownkanoo.com/2026/12/30/prosecutors-refer-flydubai-pilot-for-criminal-trial-over-alleged-premeditated-terror-attack-on-tel-aviv-bound-flight/"
    },
    {
-    "kategori": "Dünya",
+    "kategori": "Güvenlik",
     "onemli": true,
-    "baslik": "Pakistan'da Polis Kontrol Noktasına Terör Saldırısı",
-    "ozet": "Peşaver kenti yakınlarındaki Spin Wala polis kontrol noktasına teröristlerce düzenlenen saldırı püskürtüldü. Olayda iki polis memuru yaralandı.",
+    "baslik": "Peşaver Yakınındaki Karakola Silahlı Saldırı",
+    "ozet": "Pakistan'ın Peşaver dış eteklerindeki Hassan Khel bölgesinde bulunan kontrol noktasına düzenlenen terör saldırısı girişiminde iki polis yaralandı, saldırı püskürtüldü.",
     "kaynak": "Daily Times on MSN",
     "zaman": "29 Aralık 23:09",
     "url": "https://www.msn.com/en-xl/news/news/two-cops-injured-in-terror-attack-on-hassan-khel-postpublished-on-december-30-2026-3-39-am/ar-AA2kzA97"
    },
    {
-    "kategori": "Güvenlik",
-    "baslik": "Burhaniye'de Eğlence Mekanına Silahlı Saldırı",
-    "ozet": "Balıkesir'in Burhaniye ilçesinde bir eğlence mekanına gece saatlerinde düzenlenen silahlı saldırıda 1 kişi hayatını kaybetti, mekan sahibi ise hafif yaralandı.",
-    "kaynak": "Son Dakika",
-    "zaman": "29 Aralık 17:09",
-    "url": "https://www.sondakika.com/yerel/haber-burhaniye-de-eglence-mekanina-yapilan-silahli-20575138/"
-   },
-   {
-    "kategori": "Güvenlik",
-    "baslik": "Batman'da Silahlı Saldırıya Uğrayan Genç Hayatını Kaybetti",
-    "ozet": "Batman Kültür Mahallesi'nde silahlı saldırıya uğrayan 21 yaşındaki Bedirhan Özkoç, kaldırıldığı hastanede yapılan tüm müdahalelere rağmen kurtarılamadı.",
-    "kaynak": "Son Dakika",
-    "zaman": "29 Aralık 17:45",
-    "url": "https://www.sondakika.com/3-sayfa/haber-batman-da-silahli-saldiri-sonucu-21-yasindaki-genc-20573669/"
-   },
-   {
     "kategori": "Dünya",
-    "baslik": "Fransa'da Cumhurbaşkanı Adayından Terör Saldırısı Şartıyla Yasa Teklifi",
-    "ozet": "Fransa cumhurbaşkanı adayı David Lisnard, seçilmesi ve ülkede yeni bir terör saldırısı gerçekleşmesi durumunda abaya giyilmesinin yasaklanmasını teklif etti.",
+    "baslik": "Fransız Cumhurbaşkanı Adayından Yeni Terör Saldırısı Şartıyla Abaya Yasağı",
+    "ozet": "Fransa'da cumhurbaşkanı adayı David Lisnard, seçilmesi ve ülkede yeni bir terör saldırısı yaşanması durumunda abaya giyilmesini yasaklamak istediğini belirtti.",
     "kaynak": "Son Dakika",
     "zaman": "29 Aralık 18:13",
     "url": "https://www.sondakika.com/guncel/haber-lisnard-abaya-yasagini-secilme-ve-yeni-teror-20573723/"
-   },
-   {
-    "kategori": "Son Dakika",
-    "baslik": "Sagopa Kajmer'in Eski Menajerinin Evine Silahlı Saldırı",
-    "ozet": "Rap sanatçısı Sagopa Kajmer'in eski menajeri Alican Parlak'ın Sarıyer'deki evine silahlı saldırı düzenlendi. Olayla ilgili yürütülen soruşturmada 5 şüpheli gözaltına alındı.",
-    "kaynak": "Milliyet on MSN",
-    "zaman": "29 Aralık 02:34",
-    "url": "https://www.msn.com/tr-tr/haber/diger/evi-kur%C5%9Funlanan-eski-menajeri-sagopa-kajmer-i-su%C3%A7lad%C4%B1-%C3%BCnl%C3%BC-rap%C3%A7iden-a%C3%A7%C4%B1klama-geldi/ar-AA2kw7Dh"
    }
   ],
-  "ipucu": "Uluslararası alanda hava yolu güvenliğine yönelik terör girişimleri ve karakol saldırıları küresel tehdit seviyesinin yüksek olduğunu gösterirken, yerel çete ve silahlı eylemler asayiş risklerini artırmaktadır.",
+  "ipucu": "Bu gelişmeler, uluslararası havacılık güvenliği ve sınır ötesi terör tehditlerinin devam eden risklerini gözler önüne sermektedir.",
   "kaynaklar": []
  }
 }

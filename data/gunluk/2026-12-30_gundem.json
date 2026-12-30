@@ -2,63 +2,64 @@
  "tarih": "2026-12-30",
  "modul": "gundem",
  "kaynak": "zamanlanmis",
- "olusturma": "2026-12-30T11:32:04.025Z",
+ "olusturma": "2026-12-30T15:36:39.006Z",
  "veri": {
-  "baslik": "30 Aralık 2026 Gündemi: Türkiye ve Dünyada Öne Çıkan Gelişmeler",
-  "giris": "Milli Savunma Bakanlığı S-400 hava savunma sisteminin Türkiye'den ayrıldığını duyururken, ekonomi tarafında gram altın son 13 yılın en sert düşüşünü yaşadı. Bilim alanında ise Beştepe'de düzenlenen törenle 72 bilim insanına TÜBA ve TÜBİTAK ödülleri verildi.",
+  "baslik": "S-400 Sistemleri Ülkemizden Ayrıldı ve Piyasalar ile Sağlık Gündemi Öne Çıktı",
+  "giris": "Milli Savunma Bakanlığı, S-400 hava savunma sistemlerinin Türkiye'den ayrıldığını duyururken, ekonomi alanında enerji ve vergi zamları dikkat çekti. Öte yandan spor dünyasından ve bilim ödüllerinden önemli gelişmeler yaşandı.",
   "haberler": [
    {
     "kategori": "Türkiye",
     "onemli": true,
-    "baslik": "MSB: S-400 hava savunma sistemi Türkiye'den ayrıldı",
-    "ozet": "Milli Savunma Bakanlığı, S-400 hava savunma sisteminin ülkeden ayrıldığını resmi olarak açıkladı.",
-    "kaynak": "TRT Haber",
-    "zaman": "30 Aralık 10:48",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVmllMFVfMDJUVG9OU0xtZWhnaEtyRkFPV0x5QWN5X2wwYXYwUFJVUHlTdzFJSVJiNWdXTWZ0Y1F0RG9NZ0s5Z3VoNUtkX2ZPRWdmQkxiQUNjbFV0dngzeXA3UlVKMEkxQldlTVhOaEdNTkFtRGZFT1FFYjBHSmtkNy1Gb1Fsa3dIZndoZnZDTlFFTDh1RjlmWFVVd3BfbUM0?oc=5"
-   },
-   {
-    "kategori": "Ekonomi",
-    "onemli": true,
-    "baslik": "Gram altın 5 bin 900 liranın altına geriledi",
-    "ozet": "Altın fiyatlarında son 13 yılın en sert düşüşü yaşanırken gram altın 5 bin 900 liranın altına indi.",
-    "kaynak": "Uzmanpara",
-    "zaman": "30 Aralık 07:45",
-    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPVnpfbjItRkdvRThyM2ZUYXV1UWVQRmV5UTNnczE2ejBHWUVYTHMzZ3p5UURDelluM0NJaEpqNGUyQ0F6UWZVNUlnS19lNGxXQXhnQ3ZGMXhXb2RMWHpRX1JIWGlaN0toa1lzZUhlUE5lWnZDdGJ3dk41VkxXVzZvZHQ3S191LXZvSHdOZmZLOU5PTjIxaFpUYzZZV2ItVjZHMV9WcXZ0TkJmdThOREFDVWJub3RUZks0c0tOQU9waGNHcTlJYmhJWXBxTDJsR2JKUkRReXhxSVJ3c3VDQnFvZTdR?oc=5"
+    "baslik": "S-400 Hava Savunma Sistemleri Türkiye'den Ayrıldı",
+    "ozet": "Milli Savunma Bakanlığı, S-400 Uzun Menzilli Hava ve Füze Savunma Sistemleri'nin Türkiye'den ayrıldığını açıkladı. Konuya ilişkin mektubun Milli Savunma Bakanı tarafından iletildiği belirtildi.",
+    "kaynak": "Ekonomim.com",
+    "zaman": "30 Aralık 05:50",
+    "url": "https://www.ekonomim.com/gundem/msb-acikladi-s-400-hava-savunma-sistemleri-ulkemizden-ayrildi-haberi-940667"
    },
    {
     "kategori": "Bilim ve teknoloji",
-    "baslik": "2026 Bilim Ödülleri Beştepe'de düzenlenen törenle verildi",
-    "ozet": "TÜBA ve TÜBİTAK Bilim Ödülleri kapsamında 72 bilim insanı Beştepe'deki törende ödüllerini aldı.",
+    "baslik": "2026 Bilim Ödülleri Sahiplerini Buldu",
+    "ozet": "Türkiye’de bilimsel araştırmaları teşvik etmek amacıyla verilen 2026 TÜBA ve TÜBİTAK Bilim Ödülleri, Beştepe’de düzenlenen törenle 72 bilim insanına takdim edildi.",
     "kaynak": "KARAR",
     "zaman": "30 Aralık 05:10",
     "url": "https://www.karar.com/teknoloji-haberleri/2026-bilim-odulleri-sahiplerini-buldu-72-bilim-insani-odullendirildi-2093572"
    },
    {
-    "kategori": "Dünya",
-    "baslik": "ABD'de iki F-16 uçağı pistte çarpıştı",
-    "ozet": "Amerika Birleşik Devletleri'nde iki adet F-16 savaş uçağının pistte kaza yaparak çarpıştığı bildirildi.",
-    "kaynak": "Sözcü Gazetesi",
-    "zaman": "30 Aralık 03:45",
-    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1udTZUaDEteDhWWW9ud1RPbzB2SklHSHJSbDhSa2VPc0lUTWFBSmhjcXduOE5KOG90MExHdkVhUEhVcjJrOGh6dG5KZUljT2VYejFIanNmTXREVWx4RHh4aTNoV2lSTXdiVlBfaWNPQWtHWkR0MnFJ?oc=5"
-   },
-   {
-    "kategori": "Türkiye",
-    "baslik": "Fon vurgunu davasında 4 kişiye tahliye kararı",
-    "ozet": "Soruşturma kapsamında aralarında eski BDDK 4. Daire Başkanı Mustafa Alper Taş'ın da bulunduğu 4 kişi tahliye edildi.",
-    "kaynak": "Cumhuriyet",
-    "zaman": "30 Aralık 10:29",
-    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQMXZoTnU1R3Qwc1V2MWxvbGp6SXFZWktUeko5eVFkM1NpWTVwUXVEVl9fSWNfWXFKQlNTYnBDRHA2T2xBZ2NfaU96dENHaXEzUk5nLVpHUHBTVFJLa3pMNzdXazRaTkRfc2JmalRzaHBBT1FRMzZ0aDRRUXRnTXRDYjFwakxhU1c2ZVRfOHRDRjEwZ3p0VTFKWUV5YXR4V0hzeU1IMzNZdTJTc1FjcWktSDIxNWs0UkkzZmtPbTkyQTBlYnFWTkgzUUowdjBEc043dS1MN3paWHVKYl9tSWRiQk5fbjRlZFBFejVyMA?oc=5"
+    "kategori": "Ekonomi",
+    "baslik": "EPDK'dan Enerji Sektörüne İdari Para Cezası Artışı",
+    "ozet": "Enerji Piyasası Düzenleme Kurumu, doğalgaz, petrol, LPG ve elektrik piyasalarında gelecek yıl uygulanacak idari para cezalarını yüzde 27,83 oranında artırdı.",
+    "kaynak": "Bloomberg HT",
+    "zaman": "29 Aralık 19:00",
+    "url": "https://www.bloomberght.com/tum-ekonomi-haberleri"
    },
    {
     "kategori": "Spor",
-    "baslik": "Trabzonspor stadyumunun yeni ismi resmiyet kazandı",
-    "ozet": "Trabzonspor'da stadyumun isim değişikliğine ilişkin sponsorluk anlaşması resmen açıklandı.",
-    "kaynak": "Sözcü Gazetesi",
-    "zaman": "30 Aralık 13:56",
-    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZnZyQ2ZHdjRJWUZRX3Jxam5ueEJsRlZ0N2YtS3RUOFdhT1FISGFhWDlZN0VhWk9manRPSV9xZ3U5YU9uVURaWDQ4ZlcxRVVJVUt1YzRYT0dIWm1VVXJnRV9GMWZHQXhINzNNSi15QlI2Unl4cTVweE9aYTlsMUxzN0pNaHJxN3h1UUVXSk1vX2hlRTVVOHJZa1Zn?oc=5"
+    "onemli": true,
+    "baslik": "Hull City Premier Lig'de Leeds United'a Mağlup Oldu",
+    "ozet": "Premier Lig'in 18. haftasında Hull City, sahasında Leeds United'a 5-0 mağlup olarak kusursuz serisini kaybetti.",
+    "kaynak": "Hürriyet on MSN",
+    "zaman": "29 Aralık 20:06",
+    "url": "https://www.msn.com/tr-tr/spor/other/hull-city-evinde-5-golle-da%C4%9F%C4%B1ld%C4%B1-kusursuz-seri-sona-erdi/ar-AA2kzJR5"
+   },
+   {
+    "kategori": "Dünya",
+    "onemli": true,
+    "baslik": "BM'de Küba İçin Acil Toplantı Düzenlendi",
+    "ozet": "Birleşmiş Milletler'de Küba'daki gelişmeler üzerine acil toplantı gerçekleştirildi ve ABD'nin müdahalesi eleştirildi.",
+    "kaynak": "BirGün Gazetesi",
+    "zaman": "30 Aralık 11:52",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPY3A3cTFwMjJrTXpEWk1NQ1lSbDljaUZVMGdYTDZzSFN3VGNuSlhzckFDY3NoM3JwT1loQkpzbUd4aUkxNFVQc1ZIclA5dVBEeFhVQ2YzZTVmYTR6dkt4d2F1OG5ReWNZRXotdHllcEJfb09oSmRJdUduZkFjVWd3dW9tNC1oaFBpZUUzbU1EVklWbHE3TUpmdm16NGJoNG16Q0RUc1N6cXcteWtac3c?oc=5"
+   },
+   {
+    "kategori": "Spor",
+    "baslik": "Brezilya'da Feci Tekne Kazası",
+    "ozet": "Brezilya'da meydana gelen tekne kazasında Santos kalecisi Diógenes, annesi ve 11 aylık oğlu yaşamını yitirdi.",
+    "kaynak": "Transfermarkt",
+    "zaman": "30 Aralık 16:34",
+    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQOUNLcWdoN0hzQnJWWVpuTE1KV2txWHF1cHVhaDhTRlZoUi1WX0FNUDNWTFVuSnd6OHI4NEFWWGRoZDFPUlBDRnY5dEdJLVc3dXROTWhzdkprd1lhTEk1MWFzb2g4bEM0ZWVVT0tvaUM4TTFtd0R5VkljREVuTWRfWDRXRVdQLUhwMGJ6Y3B2MzhkR1RJbXVqNFRiNVFHUVFjSTMwVmRXY0wwOWczSUJPZUVZTEJYV2I1WUp5ekt5NFVBRlRIdTZ5ZkZMcjFNTmxfWWJTMzZodkY5SWRTMFE?oc=5"
    }
   ],
-  "ipucu": "Savunma alanındaki kritik S-400 gelişmesi ve piyasalardaki sert altın düşüşü, yılın son günlerinde iç ve dış siyasette ile ekonomide önemli etkilere yol açabilecek niteliktedir.",
+  "ipucu": "Bu gelişmeler, Türkiye'nin savunma politikalarındaki kritik adımları, ekonomik düzenlemeleri ve uluslararası diplomasi ile spordaki güncel yankıları yansıtması açısından önem taşımaktadır.",
   "kaynaklar": []
  }
 }
