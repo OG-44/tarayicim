@@ -1,0 +1,121 @@
+{
+ "tarih": "2026-12-30",
+ "modul": "vet",
+ "kaynak": "zamanlanmis",
+ "olusturma": "2026-12-30T01:37:56.497Z",
+ "veri": {
+  "baslik": "Karaciğer enzimleri: ALT, AST, ALP, GGT",
+  "giris": "Yeni mezun bir veteriner hekim için karaciğer enzimleri, hepatosellüler hasar ile kolestazı ayırt etmede ve organın fonksiyonel durumunu değerlendirmede temel biyokimyasal belirteçlerdir. Küçük hayvan hekimliğinde doğru enzim paneli yorumu, erken tanının ve prognozun anahtarıdır.",
+  "gorsel": {
+   "aciklama": "Enzim Yorumlama Akışı",
+   "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 444' font-family='Segoe UI, Arial, sans-serif'><rect width='800' height='444' fill='#ffffff'/><rect width='800' height='8' fill='#0b7f82'/><text x='40' y='50' font-size='22' font-weight='700' fill='#0b7f82'>Enzim Yorumlama Akışı</text><rect x='100' y='78' width='640' height='46' rx='12' fill='#f3f6f8' stroke='#0b7f82' stroke-width='2'/><circle cx='62' cy='101' r='19' fill='#0b7f82'/><text x='62' y='107' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>1</text><text x='120' y='107' font-size='16' fill='#1d2b3a'>Anamnez ve fiziksel muayene bulgularını birleştir</text><line x1='420' y1='126' x2='420' y2='142' stroke='#0b7f82' stroke-width='3'/><polygon points='412,140 428,140 420,150' fill='#0b7f82'/><rect x='100' y='152' width='640' height='46' rx='12' fill='#ffffff' stroke='#0b7f82' stroke-width='2'/><circle cx='62' cy='175' r='19' fill='#0b7f82'/><text x='62' y='181' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>2</text><text x='120' y='181' font-size='16' fill='#1d2b3a'>ALT ve AST yüksekliğini hepatosellüler hasara yor</text><line x1='420' y1='200' x2='420' y2='216' stroke='#0b7f82' stroke-width='3'/><polygon points='412,214 428,214 420,224' fill='#0b7f82'/><rect x='100' y='226' width='640' height='46' rx='12' fill='#f3f6f8' stroke='#0b7f82' stroke-width='2'/><circle cx='62' cy='249' r='19' fill='#0b7f82'/><text x='62' y='255' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>3</text><text x='120' y='255' font-size='16' fill='#1d2b3a'>ALP ve GGT yüksekliğini kolestaz açısından incele</text><line x1='420' y1='274' x2='420' y2='290' stroke='#0b7f82' stroke-width='3'/><polygon points='412,288 428,288 420,298' fill='#0b7f82'/><rect x='100' y='300' width='640' height='46' rx='12' fill='#ffffff' stroke='#0b7f82' stroke-width='2'/><circle cx='62' cy='323' r='19' fill='#0b7f82'/><text x='62' y='329' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>4</text><text x='120' y='329' font-size='16' fill='#1d2b3a'>Kedi ile köpek türsel hassasiyet farklarını gözet</text><line x1='420' y1='348' x2='420' y2='364' stroke='#0b7f82' stroke-width='3'/><polygon points='412,362 428,362 420,372' fill='#0b7f82'/><rect x='100' y='374' width='640' height='46' rx='12' fill='#f3f6f8' stroke='#0b7f82' stroke-width='2'/><circle cx='62' cy='397' r='19' fill='#0b7f82'/><text x='62' y='403' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>5</text><text x='120' y='403' font-size='16' fill='#1d2b3a'>Gerekirse safra asitleri ve ultrason ile destekle</text></svg>"
+  },
+  "bolumler": [
+   {
+    "baslik": "ALT ve AST: Hepatosellüler Hasar Belirteçleri",
+    "maddeler": [
+     "ALT (Alanin Aminotransferaz), köpek ve kedilerde hepatosellüler hasarın en spesifik sitoplazmik enzimidir.",
+     "AST (Aspartat Aminotransferaz) mitokondriyal ve sitoplazmik kaynaklıdır; karaciğerin yanı sıra kas hasarında da yükselir.",
+     "Akut karaciğer nekrozu, toksik hepatopati ve hipoksi durumlarında bu enzimlerde belirgin artışlar görülür.",
+     "Kedilerde ALT'nin yarı ömrü kısa (yaklaşık 3-4 saat) olduğundan, hafif yükseklikler bile klinikte değerlidir."
+    ]
+   },
+   {
+    "baslik": "ALP ve GGT: Kolestaz Belirteçleri",
+    "maddeler": [
+     "ALP (Alkalin Fosfataz) safra kanalı epiteli ve hepatosit membranlarında yer alır; kolestazda ve safra akışı bozukluklarında yükselir.",
+     "Köpeklerde kortikosteroid kaynaklı (c-ALP) izoenzim bulunur; steroid tedavisi veya hiperadrenokortisizm ALP'yi belirgin artırır.",
+     "GGT (Gama-Glutamil Transferaz), safra yolu hastalıklarında ve kedilerdeki kolestatik durumlarda ALP'den daha hassas olabilir.",
+     "Kedilerin karaciğer hastalıklarında GGT yüksekliği kolestaz ve lipidozis tanısında önemli ipuçları sunar."
+    ]
+   }
+  ],
+  "tablo": {
+   "ad": "Küçük Hayvanlarda Karaciğer Enzim Özeti",
+   "basliklar": [
+    "Enzim",
+    "Başlıca Kaynak",
+    "Yüksekliğin Ana Nedeni",
+    "Klinik Not"
+   ],
+   "satirlar": [
+    [
+     "ALT",
+     "Hepatosit sitoplazması",
+     "Hepatit, toksin, hipoksi",
+     "Köpek ve kedide spesifik"
+    ],
+    [
+     "AST",
+     "Karaciğer, iskelet ve kalp kası",
+     "Şiddetli karaciğer veya kas nekrozu",
+     "Kas hasarı ile ayırt edilmeli"
+    ],
+    [
+     "ALP",
+     "Safra kanalı, kemik, (köpekte steroid)",
+     "Kolestaz, steroid, kemik büyümesi",
+     "Kedide yarı ömrü çok kısadır"
+    ],
+    [
+     "GGT",
+     "Safra epiteli, pankreas",
+     "Safra stazı, lipidozis (kedi)",
+     "Kolestazda yüksek hassasiyet"
+    ]
+   ]
+  },
+  "vaka": {
+   "soru": "10 yaşında, Maltese Irkı bir köpek halsizlik ve iştahsızlık şikayetiyle getirildi. Biyokimyasal analizde ALT: 450 U/L (Normal: 10-100), ALP: 1200 U/L (Normal: 20-150) ve GGT hafif yüksek bulundu. Abdominal ultrasonda karaciğerde hiperekojenite ve boyut artışı izlendi. En olası ön tanı nedir?",
+   "cevap": "Belirgin ALP yüksekliği ile birlikte görülen ALT yüksekliği, köpekte hem hepatosellüler hasar hem de kolestaz veya hiperadrenokortisizm/steroid hepatopatisini düşündürür. Yaşlı küçük ırk köpekte Cushin sendromu veya vakumlu vakalarda glukokortikoid kaynaklı c-ALP artışı bu tabloya sık sebep olur."
+  },
+  "sorular": [
+   {
+    "soru": "Aşağıdaki enzimlerden hangisi kedilerde hepatosellüler hasar için en spesifiktir?",
+    "secenekler": [
+     "ALP",
+     "ALT",
+     "GGT",
+     "CK"
+    ],
+    "dogru": 1,
+    "aciklama": "ALT, kedi ve köpeklerde hepatosellüler hasarın en spesifik sitoplazmik göstergesidir."
+   },
+   {
+    "soru": "Köpeklerde hangi enzimin belirgin artışı endojen veya eksojen kortikosteroid maruziyetini düşündürür?",
+    "secenekler": [
+     "c-ALP (Kortikosteroid ile indüklenen ALP)",
+     "AST",
+     "GGT",
+     "Amilaz"
+    ],
+    "dogru": 0,
+    "aciklama": "Köpeklerde kortikosteroidler özel bir ALP izoenzimini (c-ALP) indükleyerek serum seviyelerini yükseltir."
+   },
+   {
+    "soru": "Kedilerde karaciğer enzimlerinin yarı ömrü ile ilgili aşağıdakilerden hangisi doğrudur?",
+    "secenekler": [
+     "ALT yarı ömrü köpeklerden çok daha uzundur",
+     "ALP yarı ömrü yaklaşık 3 gündür ve çok stabildir",
+     "ALT yarı ömrü oldukça kısadır (yaklaşık 3-4 saat)",
+     "GGT kedilerde ölçülemez"
+    ],
+    "dogru": 2,
+    "aciklama": "Kedilerde ALT'nin yarı ömrü köpeklere göre oldukça kısadır (3-4 saat), bu da akut değişimlerin hızla fark edilmesini sağlar."
+   }
+  ],
+  "ipucu": "Karaciğer enzim yüksekliklerini yorumlarken sadece sayısal değere odaklanmayın; hastanın yaşı, türü, klinik bulguları ve diğer organ parametrelerini (bilirubin, safra asitleri, albümin) bir bütün olarak değerlendirin.",
+  "gorev": null,
+  "kaynaklar": [
+   {
+    "ad": "Merck Veterinary Manual",
+    "url": "https://www.merckvetmanual.com/"
+   },
+   {
+    "ad": "BSAVA Small Animal Manual",
+    "url": "https://www.bsava.com/"
+   }
+  ],
+  "uyari": "Referans aralıkları ve laboratuvar test sonuçları kullanılan kiti ve laboratuvara göre değişiklik gösterebilir; tedavi ve dozaj planları güncel veteriner farmakoloji kılavuzlarına (Plumb's vb.) göre hastaya özel olarak kontrol edilmelidir."
+ }
+}

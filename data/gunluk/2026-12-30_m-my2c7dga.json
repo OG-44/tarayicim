@@ -1,0 +1,81 @@
+{
+ "tarih": "2026-12-30",
+ "modul": "m-my2c7dga",
+ "kaynak": "zamanlanmis",
+ "olusturma": "2026-12-30T01:38:51.289Z",
+ "veri": {
+  "baslik": "Deniz Jeolojisi ve Yanal Taramalı Sonar (Side Scan Sonar) Uygulamaları",
+  "giris": "Bugünkü NAV modülünde, deniz tabanı morfolojisini yüksek çözünürlükle görüntülemenin anahtarı olan Side Scan Sonar (Yanal Taramalı Sonar) sistemlerini ve akustik yansıma prensiplerini inceliyoruz. Bu teknoloji, jeofiziksel verilerle birleşerek deniz tabanındaki en küçük detayların haritalandırılmasını sağlar.",
+  "gorsel": {
+   "aciklama": "Sonar Verisi İşleme Adımları",
+   "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 370' font-family='Segoe UI, Arial, sans-serif'><rect width='800' height='370' fill='#ffffff'/><rect width='800' height='8' fill='#1d2b3a'/><text x='40' y='50' font-size='22' font-weight='700' fill='#1d2b3a'>Sonar Verisi İşleme Adımları</text><rect x='100' y='78' width='640' height='46' rx='12' fill='#f3f6f8' stroke='#1d2b3a' stroke-width='2'/><circle cx='62' cy='101' r='19' fill='#1d2b3a'/><text x='62' y='107' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>1</text><text x='120' y='107' font-size='16' fill='#1d2b3a'>Su kolonunun veriden arındırılması</text><line x1='420' y1='126' x2='420' y2='142' stroke='#1d2b3a' stroke-width='3'/><polygon points='412,140 428,140 420,150' fill='#1d2b3a'/><rect x='100' y='152' width='640' height='46' rx='12' fill='#ffffff' stroke='#1d2b3a' stroke-width='2'/><circle cx='62' cy='175' r='19' fill='#1d2b3a'/><text x='62' y='181' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>2</text><text x='120' y='181' font-size='16' fill='#1d2b3a'>Geometrik ve slant-range düzeltmesi</text><line x1='420' y1='200' x2='420' y2='216' stroke='#1d2b3a' stroke-width='3'/><polygon points='412,214 428,214 420,224' fill='#1d2b3a'/><rect x='100' y='226' width='640' height='46' rx='12' fill='#f3f6f8' stroke='#1d2b3a' stroke-width='2'/><circle cx='62' cy='249' r='19' fill='#1d2b3a'/><text x='62' y='255' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>3</text><text x='120' y='255' font-size='16' fill='#1d2b3a'>TVG ile kazanç dengesinin kurulması</text><line x1='420' y1='274' x2='420' y2='290' stroke='#1d2b3a' stroke-width='3'/><polygon points='412,288 428,288 420,298' fill='#1d2b3a'/><rect x='100' y='300' width='640' height='46' rx='12' fill='#ffffff' stroke='#1d2b3a' stroke-width='2'/><circle cx='62' cy='323' r='19' fill='#1d2b3a'/><text x='62' y='329' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>4</text><text x='120' y='329' font-size='16' fill='#1d2b3a'>Mozaikleme ve akustik harita üretimi</text></svg>"
+  },
+  "bolumler": [
+   {
+    "baslik": "Side Scan Sonar Çalışma Prensibi ve Akustik Yansımalar",
+    "maddeler": [
+     "Yüksek frekanslı ses dalgaları deniz tabanına gönderilerek yansıma süreleri ve şiddetleri kaydedilir.",
+     "Sert zeminler (kaya, metal kalıntılar) güçlü yansıma yaparak sonar kaydında koyu tonlarda görünür.",
+     "Yumuşak çökeller ve çukurluklar sesi soğurarak zayıf yansıma üretir ve açık tonlu alanlar oluşturur.",
+     "Sonar towfish yüksekliğinin deniz tabanından ideal mesafede tutulması veri kalitesi için kritik önem taşır."
+    ]
+   },
+   {
+    "baslik": "Jeofiziksel Yorumlama ve Hedef Tespiti",
+    "maddeler": [
+     "Batıklar, boru hatları ve jeolojik kopmalar sonar kayıtlarındaki karakteristik gölge boylarıyla tespit edilir.",
+     "Multibeam batimetri verileri ile SSS görüntüleri entegre edilerek 3D detaylı deniz tabanı modelleri elde edilir.",
+     "Akustik gölgeleme analizi sayesinde nesnelerin yükseklikleri trigonometrik olarak hesaplanabilir."
+    ]
+   }
+  ],
+  "tablo": {
+   "ad": "Sonar Frekans Karşılaştırması",
+   "basliklar": [
+    "Frekans Bandı",
+    "Tipik Frekans",
+    "Kullanım Amacı",
+    "Çözünürlük"
+   ],
+   "satirlar": [
+    [
+     "Yüksek Frekans",
+     "400 - 900 kHz",
+     "Detaylı arama, batık tespiti",
+     "Çok Yüksek"
+    ],
+    [
+     "Düşük Frekans",
+     "100 - 300 kHz",
+     "Geniş alan tarama, jeolojik inceleme",
+     "Orta"
+    ]
+   ]
+  },
+  "vaka": {
+   "soru": "Derin deniz sismik ve sonar operasyonlarında towfish salınımının (bird) veriye etkileri nasıl minimize edilir?",
+   "cevap": "Towfish derinliği, kablo uzunluğu ve gemi hızı dinamik olarak ayarlanarak akustik gürültü ve salınım minimumda tutulur."
+  },
+  "sorular": [
+   {
+    "soru": "Side Scan Sonar kayıtlarında sert zeminler genellikle nasıl görünür?",
+    "secenekler": [
+     "Açık renkli ve zayıf sinyal",
+     "Koyu renkli ve güçlü yansıma",
+     "Tamamen siyah boşluk",
+     "Mavi renkli dalga formu"
+    ],
+    "dogru": 1,
+    "aciklama": "Sert zeminler akustik dalgaları güçlü şekilde yansıtarak kayıtlarda koyu (yüksek intensiteli) tonlar oluşturur."
+   }
+  ],
+  "ipucu": "Sonar mozaikleme yaparken hat bindirme (overlap) oranını en az yüzde 20-30 tutmak veri boşluklarını engeller.",
+  "gorev": "Bugün Qinsy veya ilgili yazılımınızda bir Side Scan Sonar hattının slant-range düzeltme parametrelerini gözden geçirin.",
+  "kaynaklar": [
+   {
+    "ad": "NOAA Sonar Primer and Processing Guide"
+   }
+  ],
+  "uyari": "Towfish çekme operasyonlarında deniz tabanı engellerine çarpma riskine karşı winch hızını ve derinlik sensörlerini sürekli takip edin."
+ }
+}

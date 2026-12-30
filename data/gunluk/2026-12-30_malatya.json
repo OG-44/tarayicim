@@ -1,0 +1,73 @@
+{
+ "tarih": "2026-12-30",
+ "modul": "malatya",
+ "kaynak": "zamanlanmis",
+ "olusturma": "2026-12-30T01:38:35.951Z",
+ "veri": {
+  "baslik": "Malatya'da 30 Aralık 2026 Gündemi: Yatırımlar, Altyapı ve Hava Olayları",
+  "giris": "Malatya genelinde yürütülen projeler ve yatırımlar masaya yatırılırken, kentte planlı elektrik kesintileri ve hava durumu uyarıları öne çıkıyor.",
+  "haberler": [
+   {
+    "kategori": "Hava ve hizmetler",
+    "onemli": true,
+    "baslik": "Malatya'da Okulların Tatil Edildiğine Dair Karar Yok",
+    "ozet": "Malatya Valiliği tarafından 30 Aralık Çarşamba günü için yapılmış resmi bir kar tatili açıklaması bulunmuyor.",
+    "kaynak": "Haberler.com",
+    "zaman": "29 Aralık 12:30",
+    "url": "https://www.haberler.com/haber/malatya-okullar-tatil-mi-30-aralik-carsamba-yarin-20573063-haberi/"
+   },
+   {
+    "kategori": "Gündem",
+    "onemli": true,
+    "baslik": "Kent Genelindeki Projeler İstişare Edildi",
+    "ozet": "Yeni Vali, Büyükşehir Belediye Başkanı'nı ziyaret ederek kent genelinde yürütülen çalışmalar ve devam eden yatırımlar hakkında görüştü.",
+    "kaynak": "Malatya Haber",
+    "zaman": "29 Aralık 12:45",
+    "url": "https://malatyahaber.com/malatyamizin-gelisimine-yonelik-projeler-hakkinda-istisarelerde-bulunduk"
+   },
+   {
+    "kategori": "Hava ve hizmetler",
+    "baslik": "Meteoroloji'den Malatya İçin Yağmur Uyarısı",
+    "ozet": "Meteoroloji Genel Müdürlüğü'nün son verilerine göre, Malatya genelinde aralıklı ve yer yer kuvvetli yağmur bekleniyor.",
+    "kaynak": "malatyanethaber",
+    "zaman": "29 Aralık 02:32",
+    "url": "https://www.malatyanethaber.com.tr/meteoroloji-den-kritik-uyari-malatya-da-yagmur-etkili-olacak/119020/"
+   },
+   {
+    "kategori": "Hava ve hizmetler",
+    "onemli": true,
+    "baslik": "4 İlçede Planlı Elektrik Kesintisi",
+    "ozet": "İşletme ve bakım çalışmaları nedeniyle 30 Aralık 2026 Çarşamba günü Malatya'da 4 ilçeye bağlı 15 mahallede planlı elektrik kesintisi uygulanacak.",
+    "kaynak": "Malatya Sonsöz Haber",
+    "zaman": "29 Aralık 10:30",
+    "url": "https://malatyasonsoz.com.tr/haber/29419433/malatyada-4-ilcede-elektrik-kesintisi-yasanacak"
+   },
+   {
+    "kategori": "Ekonomi ve kent",
+    "baslik": "Malatya Kayısısında Sevkiyat Yeniden Başladı",
+    "ozet": "Zirai don ve sağanak yağışların üretimi baskılamasına rağmen, coğrafi işaret tescilli kuru kayısılarda pazar kayıpları onarılarak sevkiyat başladı.",
+    "kaynak": "KARAR",
+    "zaman": "29 Aralık 06:08",
+    "url": "https://www.karar.com/guncel-haberler/malatya-kayisisi-ara-verilen-pazara-geri-dondu-don-ve-saganak-sonrasi-4-2093337"
+   },
+   {
+    "kategori": "Ekonomi ve kent",
+    "baslik": "Sembol Cami İçin Yeniden İnşa Protokolü",
+    "ozet": "Depremlerde yıkılan Niyazi Mısri Camii'nin yeniden inşası için protokol imzalandı ve yapımını bir hayırsever üstlendi.",
+    "kaynak": "Malatya Sonsöz Haber",
+    "zaman": "28 Aralık 09:26",
+    "url": "https://malatyasonsoz.com.tr/haber/29413092/malatyanin-sembol-camisi-icin-imzalar-atildi"
+   },
+   {
+    "kategori": "Yaşam",
+    "baslik": "Dijital Eğitim Platformu Öğrencilerle Buluştu",
+    "ozet": "Bir dijital eğitim platformu, Malatya'da öğrenci ve ailelerle bir araya gelerek yeni nesil öğrenme metotlarını ve sınav süreçlerini konuştu.",
+    "kaynak": "DHA",
+    "zaman": "28 Aralık 07:36",
+    "url": "https://www.dha.com.tr/egitim/dijital-egitim-platformu-doping-hafiza-malatyada-ogrenci-ve-ailelerle-bir-araya-geldi-3008390"
+   }
+  ],
+  "ipucu": "Bu gelişmeler, Malatya'daki altyapı çalışmaları, eğitim durumu, tarımsal ticaret ve kentteki yeniden imar faaliyetlerinin son durumunu yansıtması açısından önem taşımaktadır.",
+  "kaynaklar": []
+ }
+}

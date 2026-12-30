@@ -1,0 +1,81 @@
+{
+ "tarih": "2026-12-30",
+ "modul": "gundem",
+ "kaynak": "zamanlanmis",
+ "olusturma": "2026-12-30T01:37:46.418Z",
+ "veri": {
+  "baslik": "30 Aralık 2026 Gündem Bülteni: Türkiye ve Dünyadan Öne Çıkan Gelişmeler",
+  "giris": "Ekonomik güven endeksindeki düşüş ve yerli savunma sanayiindeki son gelişmeler bugün öne çıkan başlıklar arasında yer alıyor. Uluslararası alanda ise diplomatik temaslar ve bölgesel gelişmeler dikkat çekiyor.",
+  "haberler": [
+   {
+    "kategori": "Ekonomi",
+    "onemli": true,
+    "baslik": "Ekonomik Güven Endeksi Aralık'ta Geriledi",
+    "ozet": "TÜİK verilerine göre ekonomik güven endeksi Aralık ayında yüzde 2,6 oranında azalarak 95,9'a geriledi. Bu oran son iki yılın en düşük seviyesi olarak kayda geçti.",
+    "kaynak": "Bloomberg HT",
+    "zaman": "28 Aralık 05:04",
+    "url": "https://www.bloomberght.com/ekonomik-guven-2-yilin-en-dusuk-seviyesinde-3799019"
+   },
+   {
+    "kategori": "Türkiye",
+    "onemli": true,
+    "baslik": "Milli Füze TAYFUN Blok-3 Envantere Girdi",
+    "ozet": "Türkiye'nin geliştirdiği milli füze TAYFUN Blok-3 envantere alındı. Gelişme uluslararası kamuoyunda da yankı uyandırdı.",
+    "kaynak": "Hürriyet",
+    "zaman": "29 Aralık 17:57",
+    "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOTnpraTNSMm1ycGZpQV9SNnhJWjJMcGFneWpDZGRfTVBpb3Q5eldkZGp6dG9wWWt3UXNhanBtNUZqVFllblpFTkpoN3IyUkhWWDJNNElLODl3LVFYbmJnLTFCZC1nazY3VURqVS15cXZoc0JhNGhLZEpUZ21GZ1RrdTMzbkh3dmdIdlhfN0llbF9ucUxfUDN4cVRsTjhRZzc0cHJFWk1WNmYyNUgzeFNZU0gyRWRBU0xVbWtqR2ZPUmNGN3hKUkZVZW9wdlN2NUNfbnVyaFNjUXZRemNwbEtRUXBjNVA1NzZuVl8xSU9Uc1BoSi1LRmFrV1Q3RjJIT0h4M1A3N18ybVNEUQ?oc=5"
+   },
+   {
+    "kategori": "Ekonomi",
+    "baslik": "Ekonomi Yönetiminden 'Made in EU' Mesajı",
+    "ozet": "Ekonomi Koordinasyon Kurulu toplantısında, Avrupa Birliği'nin Türkiye'nin itiraz ettiği korumacı önlemlerinin yakından takip edildiği vurgulandı.",
+    "kaynak": "Ekonomim.com",
+    "zaman": "28 Aralık 09:33",
+    "url": "https://www.ekonomim.com/ekonomi/ekonomi-yonetiminden-made-in-eu-mesaji-yakindan-takip-ediyoruz-haberi-940266"
+   },
+   {
+    "kategori": "Dünya",
+    "baslik": "Rusya ile Ukrayna Arasında Esir Takası",
+    "ozet": "Amerika Birleşik Devletleri Başkanı Trump, Rusya ile Ukrayna'nın 1400 esiri takas edeceğini açıkladı.",
+    "kaynak": "Habertürk",
+    "zaman": "29 Aralık 23:39",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNUdFQ283OUtsUkFvaVZ4cW9pc1QzXzBIQTBRRGpsdHVMNzFONmVQdVJaQXF6M3pUcDc3T2hGT1JRWnAtck53bWtFRFd5NUtYVjFobEpvbml2MVE0RW8tWHpiUWMzdVBfQlNwdXk2R01lWlZNSkNzT0JRcmtLMGdhbVRkYlJ6Mnl3LUxZUUd2RE0?oc=5"
+   },
+   {
+    "kategori": "Türkiye",
+    "baslik": "KPSS 2026/3 Tercih Kılavuzu Yayımlandı",
+    "ozet": "Sağlık Bakanlığı personel alımı için KPSS 2026/3 tercih kılavuzu erişime açıldı. Adaylar tercihlerini kılavuz doğrultusunda yapabilecek.",
+    "kaynak": "NTV Haber",
+    "zaman": "29 Aralık 14:33",
+    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOZk9Eb1VRMm9EU1M0cEJHbU9tblhoaDZxenZ6M0J3cmY3enVWZk0tbTBHbVAzVnZuQnVXSGdyb3ZGbHk2RTk3aHk4TUM3OVVsaDVFQkhiUkFqT0gtSVZkcHk0OHJ3alVCT1dxNFhzUUt4ZFpBU2dlMThrdzBjMGtxaXRlamJDdzN2cktfdnY0UnNTbDljTzlIcjdDYXdUa1Q0TEExdURNZ0w1a2pvcDMwaUdSZEQyamY1Z0ZTdnVXY2NkbGNXOXFZNVVCVDdlMWpWb056bG1NUdIB3AFBVV95cUxOS2tDWWd0aDlNWmVNQzEtN1REbzRuTS1jX3h2Y2JHNWdzcWwxLVhjMjMyU0YxelhZd0xmRlp6cHpLWlBCTEtpcENGWHA2RmdtRUZZZ0ttS0JpNGpNeERwbXJYbURDbHdNbEhOdFliY3ZsZXBLM1BubllwRFAxdGUzTmZHZGwwQjNZTFhSY3FXWWdlMkFlZHNmZi1HSV9iaHBoMzNVY1FVc1R0Ymdka3dwLVZGcjY0VkFxTFpBZnhCeDJVR2NQXzh0MmFGLWY2MG5QX2dmZDlKaG1Oa3dn?oc=5"
+   },
+   {
+    "kategori": "Bilim ve teknoloji",
+    "onemli": true,
+    "baslik": "Yapay Zeka Kalp Krizinin Gizli Habercisini Tespit Etti",
+    "ozet": "Oxford Üniversitesi'nde geliştirilen yapay zeka sistemi, kalp krizinin gizli habercilerini erken aşamada tespit etmeyi başardı.",
+    "kaynak": "NTV Haber",
+    "zaman": "29 Aralık 21:33",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOcWI2eTJxMnVReEpjVHBzcVBsRzF4YUJlMm9ubThWQ0x5dGkwRU9UX3c3dHp6aUE1Q1gwcm14d202cDdwdndlZmVUNjhUTW9NWk1RVWo5dHVicG9nSXhMLVdmRGFXdTIwNHcwbE1NYWNxb2N6V3MtakYwdDBBdXhpR1A1WDZqN29NQTZrYjJRWGR3ZVhfLTl2S3BGaU9MT3dLZVYzYVU4NXdCY0xvczVYRGx4d0tJazR1bFdkMHJ6WmQxcVBaZXlJ?oc=5"
+   },
+   {
+    "kategori": "Dünya",
+    "baslik": "Yunanistan'da Maske Zorunluluğu Geri Döndü",
+    "ozet": "Yunanistan'da artan grip ve Covid-19 vakaları nedeniyle maske zorunluluğu yeniden yürürlüğe girdi.",
+    "kaynak": "Cumhuriyet",
+    "zaman": "29 Aralık 09:01",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOV0l3aS13alNaRV9zekptZFd5SkNQbkswcV81NEpybjU3U1FRbDZ2dGRMZlJqUlVZQ3htcnJGVG15WGV2STktRHd0X2pxZmswckoyaGVpNmg0RGxkRE8xNklXc2Q3SF8yT3ZGaEM0Um9XT3pScHdnUGVVY1VsUkJMX1FKQnlqWEtUTDBSMWNPOE14N0czQTNNX2VDWnFaNDUtZVJja0dzbWRGRlpBRUgw?oc=5"
+   },
+   {
+    "kategori": "Spor",
+    "baslik": "Eyüpspor'da Sportif Direktörlüğe Zafer Turan Getirildi",
+    "ozet": "Eyüpspor kulübünden yapılan açıklamaya göre sportif direktörlük görevine Zafer Turan getirildi.",
+    "kaynak": "NTVSpor",
+    "zaman": "29 Aralık 23:28",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOelZzbDBFYmkzUDNiX1o3bzMyai0ySW9uMzlMallrV1JDSGRrOHVoUjBmRnRwdWFiYWo4ejdhYkZTSEl2WldpblhOQXVDRDhzUXE5bm5HTlk2YnU5NVg2T0hEeEFxOWVpS3Jxd3BGajJMY2I3bDhwTXkwNXMyaDlHYTY3cXhUajdoNlUza2JZVkduSkpudVHSAZsBQVVfeXFMUFltYjg5R2hHaExlQTRRQ3V0enhza3hnZzBjYzdjeENWUDU0VDVIdW5YUHR0VkNmOUJQQ0llNjlZYm8tNkUxc1BERFEzcW5adFBKV1RJRTdWTGlZZDM0UE55dXpuRUN1dnJlOXktWUR0bDVUX2trUi10czJIeS1NQkFiQm1kYkxfX204YmhUbm9iNDlHOVpEbTJMRzg?oc=5"
+   }
+  ],
+  "ipucu": "Ekonomik verilerdeki değişimler ve teknolojik yenilikler hem iç piyasayı hem de uluslararası ilişkileri doğrudan etkiliyor. Bu gelişmeler önümüzdeki dönemin stratejik adımlarına ışık tutuyor.",
+  "kaynaklar": []
+ }
+}

@@ -1,0 +1,125 @@
+{
+ "tarih": "2026-12-30",
+ "modul": "ingilizce",
+ "kaynak": "zamanlanmis",
+ "olusturma": "2026-12-30T01:38:00.868Z",
+ "veri": {
+  "baslik": "Belediye ve Resmi Kurumlarda İletişim",
+  "giris": "Bu derste, yerel yönetimler ve kamu dairelerinde işlerinizi kolayca halletmeniz için gerekli pratik kalıpları öğreneceksiniz.",
+  "gorsel": {
+   "aciklama": "Belediye İşlemleri Adımları",
+   "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 370' font-family='Segoe UI, Arial, sans-serif'><rect width='800' height='370' fill='#ffffff'/><rect width='800' height='8' fill='#2a55cc'/><text x='40' y='50' font-size='22' font-weight='700' fill='#2a55cc'>Belediye İşlemleri Adımları</text><rect x='100' y='78' width='640' height='46' rx='12' fill='#f3f6f8' stroke='#2a55cc' stroke-width='2'/><circle cx='62' cy='101' r='19' fill='#2a55cc'/><text x='62' y='107' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>1</text><text x='120' y='107' font-size='16' fill='#1d2b3a'>İlgili departmanı bulma</text><line x1='420' y1='126' x2='420' y2='142' stroke='#2a55cc' stroke-width='3'/><polygon points='412,140 428,140 420,150' fill='#2a55cc'/><rect x='100' y='152' width='640' height='46' rx='12' fill='#ffffff' stroke='#2a55cc' stroke-width='2'/><circle cx='62' cy='175' r='19' fill='#2a55cc'/><text x='62' y='181' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>2</text><text x='120' y='181' font-size='16' fill='#1d2b3a'>Gerekli evrakları teslim etme</text><line x1='420' y1='200' x2='420' y2='216' stroke='#2a55cc' stroke-width='3'/><polygon points='412,214 428,214 420,224' fill='#2a55cc'/><rect x='100' y='226' width='640' height='46' rx='12' fill='#f3f6f8' stroke='#2a55cc' stroke-width='2'/><circle cx='62' cy='249' r='19' fill='#2a55cc'/><text x='62' y='255' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>3</text><text x='120' y='255' font-size='16' fill='#1d2b3a'>Evrak durumunu takip etme</text><line x1='420' y1='274' x2='420' y2='290' stroke='#2a55cc' stroke-width='3'/><polygon points='412,288 428,288 420,298' fill='#2a55cc'/><rect x='100' y='300' width='640' height='46' rx='12' fill='#ffffff' stroke='#2a55cc' stroke-width='2'/><circle cx='62' cy='323' r='19' fill='#2a55cc'/><text x='62' y='329' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>4</text><text x='120' y='329' font-size='16' fill='#1d2b3a'>Ödeme işlemlerini tamamlama</text></svg>"
+  },
+  "kelimeler": [
+   {
+    "kelime": "department",
+    "okunus": "/dɪˈpɑːrt.mənt/",
+    "tur": "isim",
+    "anlam": "departman, daire, şube",
+    "ornek": "Which department deals with water bills?",
+    "ornek_tr": "Su faturalarıyla hangi departman ilgileniyor?"
+   },
+   {
+    "kelime": "document",
+    "okunus": "/ˈdɒk.jʊ.mənt/",
+    "tur": "isim",
+    "anlam": "belge, evrak",
+    "ornek": "Please bring your ID document to the desk.",
+    "ornek_tr": "Lütfen kimlik belgenizi gişeye getirin."
+   },
+   {
+    "kelime": "process",
+    "okunus": "/ˈprəʊ.ses/",
+    "tur": "fiil",
+    "anlam": "işleme koymak, yürütmek",
+    "ornek": "It takes three days to process your request.",
+    "ornek_tr": "Talebinizi işleme koymak üç gün sürer."
+   },
+   {
+    "kelime": "request",
+    "okunus": "/rɪˈkwest/",
+    "tur": "isim",
+    "anlam": "istek, talep",
+    "ornek": "I would like to make a housing request.",
+    "ornek_tr": "Konut talebinde bulunmak istiyorum."
+   },
+   {
+    "kelime": "staff",
+    "okunus": "/stɑːf/",
+    "tur": "isim",
+    "anlam": "personel, çalışanlar",
+    "ornek": "The staff here is very helpful and polite.",
+    "ornek_tr": "Buradaki personel çok yardımsever ve kibar."
+   }
+  ],
+  "cumleler": [
+   {
+    "en": "Could you tell me which department I need to visit?",
+    "tr": "Hangi departmanı ziyaret etmem gerektiğini söyleyebilir misiniz?",
+    "not": "Kamu binalarında doğru birimi sormak için kullanılır."
+   },
+   {
+    "en": "I would like to request a copy of my tax history.",
+    "tr": "Vergi geçmişimin bir kopyasını talep etmek istiyorum.",
+    "not": "Resmi belgeler için talepte bulunurken nazik bir ifadedir."
+   },
+   {
+    "en": "How long will it take to process this paperwork?",
+    "tr": "Bu evrak işini işleme koymak ne kadar sürer?",
+    "not": "İşlemlerin süresini öğrenmek için idealdir."
+   },
+   {
+    "en": "Is there any other document required for this procedure?",
+    "tr": "Bu prosedür için başka herhangi bir belge gerekiyor mu?",
+    "not": "Eksik evrak kalmaması için soru sorma kalıbıdır."
+   },
+   {
+    "en": "I need to speak with the manager of this office.",
+    "tr": "Bu ofisin müdürüyle görüşmem gerekiyor.",
+    "not": "Çözülemeyen sorunlar için yetkiliyle görüşme talebidir."
+   }
+  ],
+  "alistirma": [
+   {
+    "tip": "bosluk",
+    "soru": "Please talk to the front desk ___ for more information.",
+    "cevap": "staff"
+   },
+   {
+    "tip": "bosluk",
+    "soru": "You must show your identity ___ at the entrance.",
+    "cevap": "document"
+   },
+   {
+    "tip": "bosluk",
+    "soru": "Which ___ handles rubbish collection complaints?",
+    "cevap": "department"
+   },
+   {
+    "tip": "ceviri",
+    "soru": "Çevir: Bu talebi ne kadar sürede işleme koyarsınız?",
+    "cevap": "How long will you process this request?"
+   },
+   {
+    "tip": "ceviri",
+    "soru": "Çevir: İlgili memurla konuşmak istiyorum.",
+    "cevap": "I want to speak with the relevant officer."
+   },
+   {
+    "tip": "ceviri",
+    "soru": "Çevir: Lütfen bu belgeyi doldurun.",
+    "cevap": "Please fill out this document."
+   }
+  ],
+  "kaynaklar": [
+   {
+    "ad": "Cambridge Dictionary",
+    "url": "https://dictionary.cambridge.org/"
+   },
+   {
+    "ad": "Oxford Learner's Dictionaries",
+    "url": "https://www.oxfordlearnersdictionaries.com/"
+   }
+  ]
+ }
+}

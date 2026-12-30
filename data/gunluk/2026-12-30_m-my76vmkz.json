@@ -1,0 +1,93 @@
+{
+ "tarih": "2026-12-30",
+ "modul": "m-my76vmkz",
+ "kaynak": "zamanlanmis",
+ "olusturma": "2026-12-30T01:39:13.306Z",
+ "veri": {
+  "baslik": "KPSS Tarih Günlük Modül: Türk-İslam Devletlerinde Kültür ve Medeniyet",
+  "giris": "Bugünkü dersimizde Türk-İslam devletlerindeki teşkilatlanma, idari yapı, hukuk ve sosyal hayatı inceliyoruz. ÖSYM'nin lisans sınavında bu konulardan sıkça detay soru sorduğunu unutmayalım.",
+  "gorsel": {
+   "aciklama": "Türk-İslam Devletlerinde Divan Teşkilatı",
+   "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 444' font-family='Segoe UI, Arial, sans-serif'><rect width='800' height='444' fill='#ffffff'/><rect width='800' height='8' fill='#1d2b3a'/><text x='40' y='50' font-size='22' font-weight='700' fill='#1d2b3a'>Türk-İslam Devletlerinde Divan Teşkilatı</text><rect x='100' y='78' width='640' height='46' rx='12' fill='#f3f6f8' stroke='#1d2b3a' stroke-width='2'/><circle cx='62' cy='101' r='19' fill='#1d2b3a'/><text x='62' y='107' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>1</text><text x='120' y='107' font-size='16' fill='#1d2b3a'>Divan-ı Saltanat (Büyük Divan) merkez teşkilatıdır</text><line x1='420' y1='126' x2='420' y2='142' stroke='#1d2b3a' stroke-width='3'/><polygon points='412,140 428,140 420,150' fill='#1d2b3a'/><rect x='100' y='152' width='640' height='46' rx='12' fill='#ffffff' stroke='#1d2b3a' stroke-width='2'/><circle cx='62' cy='175' r='19' fill='#1d2b3a'/><text x='62' y='181' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>2</text><text x='120' y='181' font-size='16' fill='#1d2b3a'>Divan-ı Arz: Askeri işler ve ordunun ikmali</text><line x1='420' y1='200' x2='420' y2='216' stroke='#1d2b3a' stroke-width='3'/><polygon points='412,214 428,214 420,224' fill='#1d2b3a'/><rect x='100' y='226' width='640' height='46' rx='12' fill='#f3f6f8' stroke='#1d2b3a' stroke-width='2'/><circle cx='62' cy='249' r='19' fill='#1d2b3a'/><text x='62' y='255' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>3</text><text x='120' y='255' font-size='16' fill='#1d2b3a'>Divan-ı İsraf: Mali ve idari denetim</text><line x1='420' y1='274' x2='420' y2='290' stroke='#1d2b3a' stroke-width='3'/><polygon points='412,288 428,288 420,298' fill='#1d2b3a'/><rect x='100' y='300' width='640' height='46' rx='12' fill='#ffffff' stroke='#1d2b3a' stroke-width='2'/><circle cx='62' cy='323' r='19' fill='#1d2b3a'/><text x='62' y='329' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>4</text><text x='120' y='329' font-size='16' fill='#1d2b3a'>Divan-ı İnşa: İç ve dış yazışmalar</text><line x1='420' y1='348' x2='420' y2='364' stroke='#1d2b3a' stroke-width='3'/><polygon points='412,362 428,362 420,372' fill='#1d2b3a'/><rect x='100' y='374' width='640' height='46' rx='12' fill='#f3f6f8' stroke='#1d2b3a' stroke-width='2'/><circle cx='62' cy='397' r='19' fill='#1d2b3a'/><text x='62' y='403' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>5</text><text x='120' y='403' font-size='16' fill='#1d2b3a'>Divan-ı İstifa: Mali işler ve hazine yönetimi</text></svg>"
+  },
+  "bolumler": [
+   {
+    "baslik": "Merkez ve Saray Teşkilatı",
+    "maddeler": [
+     "Hükümdar; sultan, han, hakan unvanları kullanır ve hutbe okutup sikke bastırarak egemenlik yetkisini gösterirdi.",
+     "Sarayda, hükümdarın güvenliğini ve saray protokolünü sağlayan Hacıp (Hacibü'l-hüccab) en önemli görevlilerden biriydi.",
+     "Gulam Sistemi ile yetiştirilen askerler, hem sarayın korunmasında hem de devletin kilit kademelerinde görev alırdı."
+    ]
+   },
+   {
+    "baslik": "Hukuk ve Sosyal Hayat",
+    "maddeler": [
+     "Hukuk sistemi Şeri (İslam hukuku) ve Örfi (hükümdarın koyduğu kurallar) olmak üzere ikiye ayrılırdı.",
+     "Örfi davalara bakan mahkemelerin başında 'Emr-i Dad' adı verilen görevli bulunurdu.",
+     "Şeri davaların başında ise kadılar görev yapar ve kadılar bağımsız karar yetkisine sahipti."
+    ]
+   }
+  ],
+  "tablo": {
+   "ad": "Türk-İslam Devletlerinde Önemli Görevler ve Anlamları",
+   "basliklar": [
+    "Görev Adı",
+    "Sorumluluk Alanı"
+   ],
+   "satirlar": [
+    [
+     "Amil",
+     "Vergi toplamakla görevli memur"
+    ],
+    [
+     "Muhtesip",
+     "Belediye işleri, pazar ve ticaret denetimi"
+    ],
+    [
+     "Naip",
+     "Hükümdar başkentte olmadığında ona vekalet eden kişi"
+    ],
+    [
+     "Subaşı",
+     "Şehirlerin güvenlik ve asayiş işlerinden sorumlu"
+    ]
+   ]
+  },
+  "vaka": {
+   "soru": "Karahanlılar döneminde idari ve mali işleri denetlemekle görevli olan, vezirin başkanlığında toplanan yüksek kurulun adı nedir?",
+   "cevap": "Divan-ı Saltanat (Büyük Divan)"
+  },
+  "sorular": [
+   {
+    "soru": "Türk-İslam devletlerinde askeri işlerin görüşülüp karara bağlandığı, başkomutanlığını vekaleten emîr-i ârdın yaptığı divan aşağıdakilerden hangisidir?",
+    "secenekler": [
+     "A) Divan-ı İnşa",
+     "B) Divan-ı Arz",
+     "C) Divan-ı İsraf",
+     "D) Divan-ı İstifa"
+    ],
+    "dogru": 1,
+    "aciklama": "Divan-ı Arz, orduunun ihtiyaçlarının karşılanması, askerlerin maaşları ve teftişi ile ilgilenen divandır."
+   },
+   {
+    "soru": "Aşağıdakilerden hangisi Türk-İslam devletlerinde saray görevlileri arasında yer almaz?",
+    "secenekler": [
+     "A) Hacıp",
+     "B) Candandar",
+     "C) Şihne",
+     "D) Emir-i Alem"
+    ],
+    "dogru": 2,
+    "aciklama": "Şihne, saray görevlisi değil, taşrada (eyaletlerde) güvenlik işlerinden sorumlu askeri vali veya komutandır."
+   }
+  ],
+  "ipucu": "Divan çeşitlerini ezberlerken isim köklerinden yola çıkın: 'İnşa' yazışma demektir, 'İstifa' maliye/hesap işleri ile ilgilidir.",
+  "gorev": "Bugün işlenen Divan teşkilatı görevlileri ile ilgili tabloyu kendi cümlelerinizle bir kez deftere yazarak özetleyin.",
+  "kaynaklar": [
+   {
+    "ad": "İslamiyet Öncesi ve Türk-İslam Devletleri Tarihi Ders Kitabı"
+   }
+  ],
+  "uyari": "ÖSYM, Divan birimlerinin görevleri ile ilgili çeldirici sorular sormayı sever; özellikle Divan-ı Arz ile Divan-ı İsraf görevlerini karıştırmayın."
+ }
+}

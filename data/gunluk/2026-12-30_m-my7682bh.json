@@ -1,0 +1,112 @@
+{
+ "tarih": "2026-12-30",
+ "modul": "m-my7682bh",
+ "kaynak": "zamanlanmis",
+ "olusturma": "2026-12-30T01:39:01.769Z",
+ "veri": {
+  "baslik": "Türkiye'nin Yer Şekilleri: Platolar",
+  "giris": "Bugünkü dersimizde KPSS Lisans coğrafya formatına uygun olarak Türkiye'nin platolarını oluşum kökenlerine göre ayrıntılı bir şekilde inceleyeceğiz. ÖSYM'nin her yıl soru getirdiği bu kritik konuda platoların özelliklerini ve dağılımını öğreneceğiz.",
+  "gorsel": {
+   "aciklama": "Plato Oluşum Türleri",
+   "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 444' font-family='Segoe UI, Arial, sans-serif'><rect width='800' height='444' fill='#ffffff'/><rect width='800' height='8' fill='#1d2b3a'/><text x='40' y='50' font-size='22' font-weight='700' fill='#1d2b3a'>Plato Oluşum Türleri</text><rect x='100' y='78' width='640' height='46' rx='12' fill='#f3f6f8' stroke='#1d2b3a' stroke-width='2'/><circle cx='62' cy='101' r='19' fill='#1d2b3a'/><text x='62' y='107' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>1</text><text x='120' y='107' font-size='16' fill='#1d2b3a'>Yüksek düzlüklerin akarsularla yarılması</text><line x1='420' y1='126' x2='420' y2='142' stroke='#1d2b3a' stroke-width='3'/><polygon points='412,140 428,140 420,150' fill='#1d2b3a'/><rect x='100' y='152' width='640' height='46' rx='12' fill='#ffffff' stroke='#1d2b3a' stroke-width='2'/><circle cx='62' cy='175' r='19' fill='#1d2b3a'/><text x='62' y='181' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>2</text><text x='120' y='181' font-size='16' fill='#1d2b3a'>Tabaka düzlüklerinin yatay duruşu</text><line x1='420' y1='200' x2='420' y2='216' stroke='#1d2b3a' stroke-width='3'/><polygon points='412,214 428,214 420,224' fill='#1d2b3a'/><rect x='100' y='226' width='640' height='46' rx='12' fill='#f3f6f8' stroke='#1d2b3a' stroke-width='2'/><circle cx='62' cy='249' r='19' fill='#1d2b3a'/><text x='62' y='255' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>3</text><text x='120' y='255' font-size='16' fill='#1d2b3a'>Volkanik lavların yüzeyi örtmesi</text><line x1='420' y1='274' x2='420' y2='290' stroke='#1d2b3a' stroke-width='3'/><polygon points='412,288 428,288 420,298' fill='#1d2b3a'/><rect x='100' y='300' width='640' height='46' rx='12' fill='#ffffff' stroke='#1d2b3a' stroke-width='2'/><circle cx='62' cy='323' r='19' fill='#1d2b3a'/><text x='62' y='329' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>4</text><text x='120' y='329' font-size='16' fill='#1d2b3a'>Karstik arazilerde çözünme</text><line x1='420' y1='348' x2='420' y2='364' stroke='#1d2b3a' stroke-width='3'/><polygon points='412,362 428,362 420,372' fill='#1d2b3a'/><rect x='100' y='374' width='640' height='46' rx='12' fill='#f3f6f8' stroke='#1d2b3a' stroke-width='2'/><circle cx='62' cy='397' r='19' fill='#1d2b3a'/><text x='62' y='403' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>5</text><text x='120' y='403' font-size='16' fill='#1d2b3a'>Eski aşınım yüzeylerinin yükselmesi</text></svg>"
+  },
+  "bolumler": [
+   {
+    "baslik": "Yatay Durumlu Platolar",
+    "maddeler": [
+     "Genellikle tortul tabakaların yatay uzandığı sahalarda akarsular tarafından derin şekilde yarılarak oluşmuştur.",
+     "İç Anadolu Bölgesi'nde yaygındır ve tarım ile küçükbaş hayvancılık faaliyetleri yoğun olarak yapılır.",
+     "Haymana, Cihanbeyli, Bozok, Uzunyayla ve Çatalca-Kocaeli (aşınım) bu grupta incelenir."
+    ]
+   },
+   {
+    "baslik": "Karstik ve Volkanik Platolar",
+    "maddeler": [
+     "Karstik platolar, çözünebilen kayaçların (kalker, jips) yaygın olduğu Akdeniz'de görülür (Teke ve Taşeli).",
+     "Taşeli ve Teke platoları engebeli yapısı ve su yetersizliği nedeniyle seyreltik nüfusludur.",
+     "Volkanik (Lav) platolar ise lav akıntılarının örtmesiyle oluşmuş olup Doğu Anadolu'da yer alır (Erzurum-Kars)."
+    ]
+   }
+  ],
+  "tablo": {
+   "ad": "Türkiye'nin Başlıca Platoları ve Oluşum Kökenleri",
+   "basliklar": [
+    "Plato Adı",
+    "Bulunduğu Bölge",
+    "Oluşum Kökeni"
+   ],
+   "satirlar": [
+    [
+     "Erzurum-Kars",
+     "Doğu Anadolu",
+     "Volkanik (Lav) Plato"
+    ],
+    [
+     "Teke ve Taşeli",
+     "Akdeniz",
+     "Karstik Plato"
+    ],
+    [
+     "Haymana ve Cihanbeyli",
+     "İç Anadolu",
+     "Yatay Durumlu Plato"
+    ],
+    [
+     "Çatalca-Kocaeli",
+     "Marmara",
+     "Aşınım Yüzeyi (Düzlüğü)"
+    ]
+   ]
+  },
+  "vaka": {
+   "soru": "Yaz yağışlarıyla gürleşen çayır örtüsüne sahip olan ve büyükbaş meralı hayvancılığın geliştiği volkanik kökenli plato hangi coğrafi bölgemizdedir?",
+   "cevap": "Doğu Anadolu Bölgesi'nde yer alan Erzurum-Kars Platosu'dur."
+  },
+  "sorular": [
+   {
+    "soru": "Aşağıdaki platolardan hangisi oluşum kökeni bakımından diğerlerinden farklıdır?",
+    "secenekler": [
+     "A) Haymana",
+     "B) Cihanbeyli",
+     "C) Taşeli",
+     "D) Bozok"
+    ],
+    "dogru": 2,
+    "aciklama": "Taşeli Platosu karstik yapılıdır; Haymana, Cihanbeyli ve Bozok ise yatay durumlu (tabaka düzlüğü) platolardır."
+   },
+   {
+    "soru": "Erzurum-Kars Platosu'nun diğer platolara göre geç yerleşime açılması ve tarım çeşitliliğinin az olmasında temel etken aşağıdakilerden hangisidir?",
+    "secenekler": [
+     "A) Yükseltisinin az olması",
+     "B) Karstik kayaçların yaygın olması",
+     "C) Sert karasal iklim ve yükselti",
+     "D) Sanayi merkezlerine çok yakın olması"
+    ],
+    "dogru": 2,
+    "aciklama": "Erzurum-Kars Platosu yüksekte yer aldığı ve sert karasal iklim koşullarına sahip olduğu için tarım dönemi kısa sürer."
+   },
+   {
+    "soru": "Teke ve Taşeli platolarında nüfusun seyrek olmasında ve tarımsal faaliyetlerin kısıtlanmasında öncelikli faktör nedir?",
+    "secenekler": [
+     "A) Arazinin karstik yapısı nedeniyle suyun yer altına sızması",
+     "B) Yıl boyunca düzenli rejimli akarsuların bulunması",
+     "C) Bitki örtüsünün tamamen ormansız olması",
+     "D) Düzlük alanların çok geniş yer kaplaması"
+    ],
+    "dogru": 0,
+    "aciklama": "Karstik araziler suyu geçirdiği için yüzey suları fakirdir, bu da tarımı ve yerleşmeyi olumsuz etkiler."
+   }
+  ],
+  "ipucu": "ÖSYM platoları sorarken genellikle Erzurum-Kars'ı 'volkanik ve çayır', Teke-Taşeli'ni 'karstik ve susuz', Çatalca-Kocaeli'ni ise 'en alçak ve sanayi' özellikleri ile kodlar.",
+  "gorev": "Türkiye'nin platoları haritasını açarak her bir platonun hangi il sınırları içinde kaldığını ve ekonomik faaliyetlerini harita üzerinde 10 dakika inceleyin.",
+  "kaynaklar": [
+   {
+    "ad": "ÖSYM Coğrafya Soru Bankası"
+   },
+   {
+    "ad": "MEB Coğrafya Ders Kitapları"
+   }
+  ],
+  "uyari": "Platoların ovalarla karıştırılmamasına dikkat edin; platolar akarsular tarafından *derin vadilerle yarılarak* deniz seviyesine göre yüksekte kalmış düzlüklerdir."
+ }
+}

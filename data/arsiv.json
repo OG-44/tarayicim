@@ -5,7 +5,8 @@
   "Lökogram: nötrofil, lenfosit, stres lökogramı",
   "Trombositler ve koagülasyon testleri (PT, aPTT)",
   "Serum biyokimya paneline genel bakış",
-  "Böbrek parametreleri: üre, kreatinin, SDMA, idrar dansitesi"
+  "Böbrek parametreleri: üre, kreatinin, SDMA, idrar dansitesi",
+  "Karaciğer enzimleri: ALT, AST, ALP, GGT"
  ],
  "kisisel": [
   "Beden dili: ilk izlenimin ilk saniyeleri",
@@ -21,7 +22,8 @@
   "Enerji Sektörü ve Teknik İletişim",
   "Veterinerlik Kliniğinde Acil Durum ve Hasta Takibi",
   "Kamu Hizmetlerinde İletişim ve Resmi İşlemler",
-  "Belediye İşlemleri ve Vatandaşlık Hizmetleri"
+  "Belediye İşlemleri ve Vatandaşlık Hizmetleri",
+  "Belediye ve Resmi Kurumlarda İletişim"
  ],
  "ingilizce_kelimeler": [
   "eligible",
@@ -53,7 +55,12 @@
   "form",
   "queue",
   "fee",
-  "counter"
+  "counter",
+  "department",
+  "document",
+  "process",
+  "request",
+  "staff"
  ],
  "gundem": [
   "24 Aralık 2026: Savunma Sanayisinde Tarihi Adımlar ve Kritik Diplomatik Gelişmeler",
@@ -61,7 +68,8 @@
   "26 Aralık 2026 Gündemi: Rusya'nın Füze Saldırıları, Siyasette Ziyaret Diplomasisi ve Siber Operasyonlar",
   "27 Aralık 2026 Gündem: Türkiye ve Dünyadan Öne Çıkan Gelişmeler",
   "28 Aralık 2026 Gündem Özeti: Ekonomi ve İç Gelişmeler Öne Çıkıyor",
-  "29 Aralık 2026 Gündem: Savunma Sanayisinde Kritik Adım ve Siber Saldırı Şoku"
+  "29 Aralık 2026 Gündem: Savunma Sanayisinde Kritik Adım ve Siber Saldırı Şoku",
+  "30 Aralık 2026 Gündem Bülteni: Türkiye ve Dünyadan Öne Çıkan Gelişmeler"
  ],
  "enerji": [
   "Küresel Enerjide Düşüş Eğilimi: Petrol ve Doğal Gaz Fiyatları Geriledi",
@@ -69,7 +77,8 @@
   "Katar'ın Ezber Bozan LNG Hamlesi ve Türkiye'nin Enerji Depolama Hedefleri Öne Çıkıyor",
   "EPDK'den 2027 Enerji Piyasası Düzenlemeleri ve Akaryakıt Fiyatları",
   "Küresel Jeopolitik Riskler Petrol ve LNG Piyasalarını Şekillendiriyor",
-  "EPDK Tarifeler İçin Toplanıyor, YEKA İmzaları Atıldı"
+  "EPDK Tarifeler İçin Toplanıyor, YEKA İmzaları Atıldı",
+  "Enerji Piyasalarında Yeni Yıl Öncesi Yoğun Gündem: Zam Beklentileri, Tavan Fiyat ve Yaptırımlar"
  ],
  "sismik": [
   "Deniz Sismiğinde Gemi Satışları ve Türkiye'nin Sondaj Hamleleri Öne Çıkıyor",
@@ -77,7 +86,8 @@
   "Küresel Deniz Sismiği İhaleleri ve Türkiye'nin Enerji Hamleleri Öne Çıkıyor",
   "Deniz Sismiği Sektöründe Yeni SÖzleşmeler ve Hint Okyanusu'ndaki Hamleler Gündemde",
   "Batı Afrika'da OBN Sözleşmesi ve Ege ile Van'daki Deprem Hareketliliği Gündemde",
-  "Küresel Deniz Sismiğinde Yeni OBN Sözleşmeleri ve Yurt İçinde Sismik Hareketlilik"
+  "Küresel Deniz Sismiğinde Yeni OBN Sözleşmeleri ve Yurt İçinde Sismik Hareketlilik",
+  "Deniz Sismiğinde Büyük OBN Sözleşmeleri ve Bölgesel Deprem Hareketliliği"
  ],
  "malatya": [
   "Malatya'da İmar Çalışmaları, TOKİ Kurası ve Asayiş Gelişmeleri Öne Çıkıyor",
@@ -85,7 +95,8 @@
   "Malatya'da 2027 Kent Vizyonu, Hizmet Kesintileri ve Güncel Gelişmeler",
   "Malatya'da Altyapı Çalışmaları ve Sosyal Gelişmeler Gündemde",
   "Malatya'da Güncel Gelişmeler: Altyapı Çalışmaları ve Yeniden İnşa Protokolleri",
-  "Malatya'da Günün Öne Çıkan Gelişmeleri"
+  "Malatya'da Günün Öne Çıkan Gelişmeleri",
+  "Malatya'da 30 Aralık 2026 Gündemi: Yatırımlar, Altyapı ve Hava Olayları"
  ],
  "m-my0xtq9n": [
   "Pakistan'da Cenaze Törenine İntihar Saldırısı ve Bölgesel Terör Tehditleri",
@@ -93,21 +104,25 @@
   "Çad'da Kanlı Boko Haram Saldırısı ve Finlandiya-Rusya Hattında Hava Sahası Gerilimi",
   "27 Aralık 2026 Terör ve Güvenlik Bülteni",
   "28 Aralık 2026 Terör ve Silahlı Eylem Bülteni",
-  "29 Aralık 2026 Küresel ve Ulusal Terör ile Silahlı Eylem Bülteni"
+  "29 Aralık 2026 Küresel ve Ulusal Terör ile Silahlı Eylem Bülteni",
+  "30 Aralık 2026 Güvenlik ve Terör Olayları Bülteni"
  ],
  "m-my2c7dga": [
   "Sismik Navigasyona Giriş ve Temel Akustik Konumlandırma",
   "ORCA ve Qinsy ile Sismik Navigasyon ve Entegrasyon",
   "Nautilus Yazılımı ve Çok Iınlı (Multibeam) Batimetrik Haritalama",
   "Sismik Alıcı Kablo (Streamer) Konumlandırma ve Akustik Ağ QA/QC",
-  "Jeofiziksel Veri Entegrasyonu ve Deniz Tabanı Karakterizasyonu"
+  "Jeofiziksel Veri Entegrasyonu ve Deniz Tabanı Karakterizasyonu",
+  "Deniz Jeolojisi ve Yanal Taramalı Sonar (Side Scan Sonar) Uygulamaları"
  ],
  "m-my7682bh": [
   "Türkiye'nin Coğrafi Konumu: Matematiksel ve Özel Konum",
-  "Türkiye'nin Yer Şekilleri: Dağlar ve Oluşum Kökenleri"
+  "Türkiye'nin Yer Şekilleri: Dağlar ve Oluşum Kökenleri",
+  "Türkiye'nin Yer Şekilleri: Platolar"
  ],
  "m-my76vmkz": [
   "İslamiyet Öncesi Türk Tarihi ve Kültür - Medeniyet",
-  "Türk-İslam Tarihi: İlk Türk-İslam Devletleri ve Siyasi Gelişmeler"
+  "Türk-İslam Tarihi: İlk Türk-İslam Devletleri ve Siyasi Gelişmeler",
+  "KPSS Tarih Günlük Modül: Türk-İslam Devletlerinde Kültür ve Medeniyet"
  ]
 }
