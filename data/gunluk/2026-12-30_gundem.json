@@ -2,72 +2,63 @@
  "tarih": "2026-12-30",
  "modul": "gundem",
  "kaynak": "zamanlanmis",
- "olusturma": "2026-12-30T07:49:47.523Z",
+ "olusturma": "2026-12-30T11:32:04.025Z",
  "veri": {
-  "baslik": "30 Aralık 2026: Bilim ödülleri, ekonomik piyasalardaki hareketlilik ve dış politika gündemi",
-  "giris": "Bugün Türkiye'de bilim dünyasının en prestijli ödülleri sahiplerini bulurken, ekonomi piyasalarında altın fiyatlarındaki sert düşüş ve dış politikada bölgesel gerilimler öne çıkıyor. Yılın son günlerine girerken hem akademik başarılar hem de finansal piyasalardaki değişimler dikkat çekiyor.",
+  "baslik": "30 Aralık 2026 Gündemi: Türkiye ve Dünyada Öne Çıkan Gelişmeler",
+  "giris": "Milli Savunma Bakanlığı S-400 hava savunma sisteminin Türkiye'den ayrıldığını duyururken, ekonomi tarafında gram altın son 13 yılın en sert düşüşünü yaşadı. Bilim alanında ise Beştepe'de düzenlenen törenle 72 bilim insanına TÜBA ve TÜBİTAK ödülleri verildi.",
   "haberler": [
    {
-    "kategori": "Bilim ve teknoloji",
+    "kategori": "Türkiye",
     "onemli": true,
-    "baslik": "2026 TÜBA ve TÜBİTAK Bilim Ödülleri sahiplerini buldu",
-    "ozet": "Türkiye'de bilimsel araştırmaları teşvik etmek amacıyla düzenlenen 2026 Bilim Ödülleri, Beştepe'de gerçekleştirilen törenle 72 bilim insanına takdim edildi.",
-    "kaynak": "KARAR",
-    "zaman": "29 Aralık 15:10",
-    "url": "https://www.karar.com/teknoloji-haberleri/2026-bilim-odulleri-sahiplerini-buldu-72-bilim-insani-odullendirildi-2093572"
+    "baslik": "MSB: S-400 hava savunma sistemi Türkiye'den ayrıldı",
+    "ozet": "Milli Savunma Bakanlığı, S-400 hava savunma sisteminin ülkeden ayrıldığını resmi olarak açıkladı.",
+    "kaynak": "TRT Haber",
+    "zaman": "30 Aralık 10:48",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVmllMFVfMDJUVG9OU0xtZWhnaEtyRkFPV0x5QWN5X2wwYXYwUFJVUHlTdzFJSVJiNWdXTWZ0Y1F0RG9NZ0s5Z3VoNUtkX2ZPRWdmQkxiQUNjbFV0dngzeXA3UlVKMEkxQldlTVhOaEdNTkFtRGZFT1FFYjBHSmtkNy1Gb1Fsa3dIZndoZnZDTlFFTDh1RjlmWFVVd3BfbUM0?oc=5"
    },
    {
     "kategori": "Ekonomi",
     "onemli": true,
-    "baslik": "Altın fiyatlarında 13 yılın en sert düşüşü",
-    "ozet": "Gram altın 5 bin 900 liranın altına gerileyerek son 13 yılın en keskin düşüşünü yaşadı; piyasalar Fed'in atacağı adımlara odaklandı.",
+    "baslik": "Gram altın 5 bin 900 liranın altına geriledi",
+    "ozet": "Altın fiyatlarında son 13 yılın en sert düşüşü yaşanırken gram altın 5 bin 900 liranın altına indi.",
     "kaynak": "Uzmanpara",
     "zaman": "30 Aralık 07:45",
     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPVnpfbjItRkdvRThyM2ZUYXV1UWVQRmV5UTNnczE2ejBHWUVYTHMzZ3p5UURDelluM0NJaEpqNGUyQ0F6UWZVNUlnS19lNGxXQXhnQ3ZGMXhXb2RMWHpRX1JIWGlaN0toa1lzZUhlUE5lWnZDdGJ3dk41VkxXVzZvZHQ3S191LXZvSHdOZmZLOU5PTjIxaFpUYzZZV2ItVjZHMV9WcXZ0TkJmdThOREFDVWJub3RUZks0c0tOQU9waGNHcTlJYmhJWXBxTDJsR2JKUkRReXhxSVJ3c3VDQnFvZTdR?oc=5"
    },
    {
-    "kategori": "Dünya",
-    "onemli": true,
-    "baslik": "İran Cumhurbaşkanı Pezeşkiyan'dan ilaç temini eleştirisi",
-    "ozet": "İran Cumhurbaşkanı Pezeşkiyan, ilaçları Türkiye'den almak yerine Hindistan'dan 10 kat daha pahalıya temin ettiklerini belirterek duruma tepki gösterdi.",
-    "kaynak": "Son Dakika",
-    "zaman": "30 Aralık 09:23",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSFRWY2pnUnNuN21PT0NNTUpjZEJrZEdZUWRMQ09ZNWNzZzQyWlFFc19zTzIwam50QUhjYnRnaFlPMzQtdWRpbmU2M3Q5OFBvY2dLLWsyMkhTS3gxczN1VzhabW9uUXhyOEpLZmdrbklCMzhpWTRmemF0SEhBR1VMeGYwNlpZU2RpQWtCUlhHZFFHOFo4UFZaV211YW5IZ9IBmwFBVV95cUxOeFpaUkZXNUJXNlBFR3NkQmpDbTZSV2NrekFlOVUySVVTdFFSZkhZdlVwMnJiTWxRVXVSQ3pNMjRwNjlsZktrQ2FOZHByY3otaVgxZmN6a3NLXzNLWkxLMEFmTlE4LU82cE55ZmtKSlBabDczTGNsTkc5XzR3blhaZGpJVU4yZWNNRnd0bGhfN3RsLV9NZUhNMmtSYw?oc=5"
-   },
-   {
-    "kategori": "Türkiye",
-    "baslik": "Beyin cerrahlarına rüşvet operasyonu",
-    "ozet": "Yürütülen bir rüşvet soruşturması kapsamında sekiz beyin cerrahı tutuklanarak cezaevine gönderildi.",
-    "kaynak": "Diken",
-    "zaman": "30 Aralık 07:26",
-    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBobXZxVlNlREJnMkVXVHJjZDI0c0dKUlQ0ZHFOQWFNVVBJai1tbTdaa2p2Rnl2U1poMnB3dERBQy13SURYRmsxVERQXzh2bkdZWXdPR1BxNmluOUUzWDMyM0xFV0stMnlVUWZhelVaQ0xoUzlNWkxRbnk3V0ZOM3M?oc=5"
+    "kategori": "Bilim ve teknoloji",
+    "baslik": "2026 Bilim Ödülleri Beştepe'de düzenlenen törenle verildi",
+    "ozet": "TÜBA ve TÜBİTAK Bilim Ödülleri kapsamında 72 bilim insanı Beştepe'deki törende ödüllerini aldı.",
+    "kaynak": "KARAR",
+    "zaman": "30 Aralık 05:10",
+    "url": "https://www.karar.com/teknoloji-haberleri/2026-bilim-odulleri-sahiplerini-buldu-72-bilim-insani-odullendirildi-2093572"
    },
    {
     "kategori": "Dünya",
     "baslik": "ABD'de iki F-16 uçağı pistte çarpıştı",
-    "ozet": "ABD'de gerçekleşen olayda iki F-16 savaş uçağının pist üzerinde çarpıştığı bildirildi.",
+    "ozet": "Amerika Birleşik Devletleri'nde iki adet F-16 savaş uçağının pistte kaza yaparak çarpıştığı bildirildi.",
     "kaynak": "Sözcü Gazetesi",
     "zaman": "30 Aralık 03:45",
     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1udTZUaDEteDhWWW9ud1RPbzB2SklHSHJSbDhSa2VPc0lUTWFBSmhjcXduOE5KOG90MExHdkVhUEhVcjJrOGh6dG5KZUljT2VYejFIanNmTXREVWx4RHh4aTNoV2lSTXdiVlBfaWNPQWtHWkR0MnFJ?oc=5"
    },
    {
-    "kategori": "Ekonomi",
-    "baslik": "Akaryakıt fiyatlarında indirim beklentisi",
-    "ozet": "Piyasalardaki güncel veriler ışığında akaryakıt fiyatlarında yeni bir indirim beklentisi oluştu.",
-    "kaynak": "Haber 7",
-    "zaman": "30 Aralık 09:23",
-    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTGNKQW40b3B6UVBJWEJWYjVoRzlZN0JNLThmejN5UGJCT0VFUG1CalZxVUk3eXJ6MU92aDVVVFFHQTkxUnE3c2haNXFuVlYtRlVTajZOZjhjRklyUWxWVnFnNFE3eXZ5aUt3VlJuMlg2aU9EcTNjQkZKdk1Sd1VHSVg4X0lEYXhXT1lTdXpvYzNxU0NwMnA40gGiAUFVX3lxTE1QVm5wcnVaT2NrVlNmY2c4d2VMSDN5bVJYelRKT3VqS043NHl2RlotelJWeExlY0hGSUFKWGVXS3BqLUxrV0U4c0xxTU5OU2FhVFFxLXBvMGg1NVpxX19icl9ZUEhmZkxIYm5mdmFaZEVrNUZkeFBLbVY4QWVxT0F6RFFiTmlUcy1BVFFEZVI3LTZ6WnBuTkhIUTlZNDducmtQUQ?oc=5"
+    "kategori": "Türkiye",
+    "baslik": "Fon vurgunu davasında 4 kişiye tahliye kararı",
+    "ozet": "Soruşturma kapsamında aralarında eski BDDK 4. Daire Başkanı Mustafa Alper Taş'ın da bulunduğu 4 kişi tahliye edildi.",
+    "kaynak": "Cumhuriyet",
+    "zaman": "30 Aralık 10:29",
+    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQMXZoTnU1R3Qwc1V2MWxvbGp6SXFZWktUeko5eVFkM1NpWTVwUXVEVl9fSWNfWXFKQlNTYnBDRHA2T2xBZ2NfaU96dENHaXEzUk5nLVpHUHBTVFJLa3pMNzdXazRaTkRfc2JmalRzaHBBT1FRMzZ0aDRRUXRnTXRDYjFwakxhU1c2ZVRfOHRDRjEwZ3p0VTFKWUV5YXR4V0hzeU1IMzNZdTJTc1FjcWktSDIxNWs0UkkzZmtPbTkyQTBlYnFWTkgzUUowdjBEc043dS1MN3paWHVKYl9tSWRiQk5fbjRlZFBFejVyMA?oc=5"
    },
    {
     "kategori": "Spor",
-    "baslik": "Galatasaray'dan Osimhen hamlesi",
-    "ozet": "Galatasaray, Victor Osimhen'in yokluğunda kadrosunu güçlendirmek için yeni bir isimle görüşmelere başladı.",
-    "kaynak": "NTVSpor",
-    "zaman": "30 Aralık 07:30",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQT21POExTR2hwUUZqWDZQaG11U3d3aUJDQ3dmQ3VfekFjdWV0ZndkMTdaRDduT3VVa1pjTXVKMzBpanZZYm4xRVB3YmtiTmFhVEF5aGlEYlQ5cDE2eDJTY21YWEVqdTFiQWJzTGJjU2F4dTBqbjR1cE5LQXZwd2VmYmYtai0wbmZXeDJKeUFCZmFCRkJMT2NnWUhJdmdBSGlrU2hlN3diaUlhT004bGRDSm9GbzbSAboBQVVfeXFMTkM3SWRRdkpfcTN5QjktN1VrSUt1aDVwUnIxYkMwRXRCUGcyUXJDbElXdk1xZ1N3SkdjZ1dpaFh0Q29jeVh6OWpkTEFremVPZGR4enNaRW1WNWc5RFlFUWJaX3Z6X05Ybl9yTWNyZ01mVXJnQ0E1c09UNE4xbWZnTmh5QUwtdEhwdlpiZXFIWEJkdkViMnBNYlJTR3hQSkpCWFNDSDh4U0JaVjNudlpsZ0liM3ctUWRRRy13?oc=5"
+    "baslik": "Trabzonspor stadyumunun yeni ismi resmiyet kazandı",
+    "ozet": "Trabzonspor'da stadyumun isim değişikliğine ilişkin sponsorluk anlaşması resmen açıklandı.",
+    "kaynak": "Sözcü Gazetesi",
+    "zaman": "30 Aralık 13:56",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZnZyQ2ZHdjRJWUZRX3Jxam5ueEJsRlZ0N2YtS3RUOFdhT1FISGFhWDlZN0VhWk9manRPSV9xZ3U5YU9uVURaWDQ4ZlcxRVVJVUt1YzRYT0dIWm1VVXJnRV9GMWZHQXhINzNNSi15QlI2Unl4cTVweE9aYTlsMUxzN0pNaHJxN3h1UUVXSk1vX2hlRTVVOHJZa1Zn?oc=5"
    }
   ],
-  "ipucu": "Bilim ödülleri ülkenin akademik vizyonunu yansıtırken, altın fiyatlarındaki değişimler ve dış politika açıklamaları ekonomik istikrar ve bölgesel ilişkiler açısından kritik öneme sahiptir.",
+  "ipucu": "Savunma alanındaki kritik S-400 gelişmesi ve piyasalardaki sert altın düşüşü, yılın son günlerinde iç ve dış siyasette ile ekonomide önemli etkilere yol açabilecek niteliktedir.",
   "kaynaklar": []
  }
 }

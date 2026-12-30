@@ -2,64 +2,80 @@
  "tarih": "2026-12-30",
  "modul": "malatya",
  "kaynak": "zamanlanmis",
- "olusturma": "2026-12-30T07:50:24.182Z",
+ "olusturma": "2026-12-30T11:36:56.626Z",
  "veri": {
-  "baslik": "Malatya'da Kış Koşulları ve Şehir Gündemi",
-  "giris": "Malatya genelinde beklenen kar yağışı yüksek kesimlerde etkisini göstermeye başlarken, şehirde ulaşım ve altyapı düzenlemeleri öne çıkıyor. Bugün itibarıyla hem kış hazırlıkları hem de yerel yönetimlerin hizmet projeleri gündemdeki yerini koruyor.",
+  "baslik": "Malatya'da Kar Yağışı Ulaşımı Etkiliyor, Ekipler Teyakkuzda",
+  "giris": "Malatya genelinde etkili olan kar yağışı nedeniyle onlarca mahalle yolu ulaşıma kapanırken meteorolojiden yeni uyarılar geldi. Kentte bir yandan kış şartlarıyla mücadele edilirken, diğer yandan altyapı ve denetim çalışmaları sürdürülüyor.",
   "haberler": [
    {
     "kategori": "Hava ve hizmetler",
     "onemli": true,
-    "baslik": "Malatya'da kar yağışı etkisini artırıyor",
-    "ozet": "Meteoroloji uyarılarının ardından Malatya'nın yüksek kesimlerinde ve Darende ilçesinde kar yağışı başladı. Yetkililer buzlanma ve don olaylarına karşı ulaşımda dikkatli olunması konusunda uyarıda bulundu.",
-    "kaynak": "Bu Sabah Malatya",
-    "zaman": "30 Aralık 09:38",
-    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPc0hhZDI3Y3BXNFVZZ215d0NnelVLY20tQktJYkVXUFI1OWMyVWFwbFRGeC1aNzhFa2RqQzRQSHN3bXZ3SkdiY1k0ajJYeTNqaTktUGoyQUpmbTgwWWpGekdvck9YaDFPMU5pZjZEMm1ma0h2aktBZXdPX3l0YnNoU3dXWTZ5VkJpS0VtTGN3MlFnbGl5THc2YUpVa2lRWnhveWYwUms2VTNZMUZo?oc=5"
+    "baslik": "Meteoroloji'den 8 İlçe İçin Kuvvetli Yağış ve Kar Uyarısı",
+    "ozet": "Meteoroloji, Malatya'nın 8 ilçesinde kuvvetli yağış ve yüksek kesimlerde yoğun kar yağışı beklendiğini bildirdi. Vatandaşların buzlanma, don ve ulaşımda aksamalara karşı tedbirli olmaları istendi.",
+    "kaynak": "Malatya Sonsöz Haber",
+    "zaman": "30 Aralık 03:03",
+    "url": "https://malatyasonsoz.com.tr/haber/29421603/malatyada-yil-bitmeden-meteorolojiden-pes-pese-uyarilar"
    },
    {
     "kategori": "Hava ve hizmetler",
     "onemli": true,
-    "baslik": "15 mahallede planlı elektrik kesintisi",
-    "ozet": "Malatya'da bakım ve onarım çalışmaları nedeniyle Yeşilyurt, Arapgir, Akçadağ ve Yazıhan ilçelerine bağlı 15 mahallede 8 saate varan elektrik kesintileri uygulanacak.",
-    "kaynak": "Güneş Tv",
-    "zaman": "29 Aralık 15:30",
-    "url": "https://www.gunestv.com/malatyada-30-aralikta-15-mahallede-elektrik-kesintisi-bazi-bolgelerde-8-saat-surecek"
+    "baslik": "Kar Yağışı Nedeniyle 53 Mahalle Yolu Ulaşıma Kapandı",
+    "ozet": "Malatya Büyükşehir Belediyesi, yoğun kar yağışı sebebiyle kent genelinde 53 mahalle yolunun kapandığını duyurdu. Kırsal bölgelerde ulaşımın yeniden sağlanması için karla mücadele ekipleri çalışma yürütüyor.",
+    "kaynak": "Haberler.com",
+    "zaman": "29 Aralık 17:28",
+    "url": "https://www.haberler.com/guncel/malatya-buyuksehir-belediyesi-kar-nedeniyle-53-20575209-haberi/"
    },
    {
     "kategori": "Ekonomi ve kent",
     "onemli": true,
-    "baslik": "Sağlık personeli alımı başvuruları başladı",
-    "ozet": "Malatya'da 86 sağlık personeli alımı için tercihler bugün itibarıyla başladı. İlan edilen kadrolar arasında hemşire pozisyonunun yer almadığı belirtildi.",
-    "kaynak": "Bu Sabah Malatya",
-    "zaman": "30 Aralık 10:02",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNOEpxTlRtWXlualNoMDIzaVFqSllYUmxDMXlNRzFGMjdiQW90S3NlUEJJQjcxbmtsV1dnbzJ6SC1ZZkxOaG1YZ0s5OWY1WnVzQlYteVhmT1N3MTdxY25DYXJWc255SVFJeXkyQk9DOXJiTm5tU1c1amV1SU8zVDcxeEtLdWRkSVBLbFNQTVV3NmZKS1MxbGNLMXMxUTl6bTFRZnl0Y3lnSDFaZmliZGxvM0NmVQ?oc=5"
+    "baslik": "Malatya Kayısısında Sevkiyatlar Yeniden Hız Kazandı",
+    "ozet": "Olumsuz hava koşullarına rağmen Malatya kuru kayısısında pazar kayıpları telafi edilmeye çalışılıyor. Son 4 ayda gerçekleştirilen 1.500 tonluk sevkiyatla Avrupa pazarına sevkiyatlar devam ediyor.",
+    "kaynak": "KARAR",
+    "zaman": "29 Aralık 06:08",
+    "url": "https://www.karar.com/guncel-haberler/malatya-kayisisi-ara-verilen-pazara-geri-dondu-don-ve-saganak-sonrasi-4-2093337"
    },
    {
-    "kategori": "Ekonomi ve kent",
-    "baslik": "Elektrik şebekesine büyük yatırım",
-    "ozet": "Malatya'da kış şartları öncesinde elektrik şebekesinin güçlendirilmesi amacıyla milyarlık bir yatırım projesi hayata geçiriliyor.",
+    "kategori": "Hava ve hizmetler",
+    "baslik": "4 İlçede 8 Saate Varan Elektrik Kesintisi Yapılacak",
+    "ozet": "Bakım ve işletme çalışmaları nedeniyle Yeşilyurt, Arapgir, Akçadağ ve Yazıhan ilçelerindeki 15 mahallede planlı elektrik kesintisi uygulanacak. Kesintilerin bazı bölgelerde 8 saat süreceği bildirildi.",
     "kaynak": "Malatya Sonsöz Haber",
-    "zaman": "30 Aralık 09:46",
-    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdXhPdlVtQ2xsbGJCTExhS1FTYTRFa3F4NjRjVDZnWklTeGZtS2JXdUZzdC1rU1p2SXFIRllDTWZjYW5WM0NlT2JheUo4VUF0R3dkQlV6U01QZEVfQldha0VzaVVVZkc1dDNXNUZLTTFPTnc2RlpoN2JFQnpCd0FfUGQ0YU5sdUxxdVNXOG5ZOEt6akd1bXJvZnlnTVZyTFUtSFdmWNIBqgFBVV95cUxNS2NBYUItTjIzWEd0Q0JjOE5ETTBHWXBUVHEtR2JYVGE4M2tiaU03cUdWMFI2X19sTS01RDFKTHZaNjB5X2h5c2p2dV9wTDZJQTZWVlVyZTZ3ZHlSb1lZeVlVcDhid3hqOXRxN3liOGRqMFB3eF96QzlJVERKUExxdFNEbE9JYTlfNEZpSlRWQVJnS2FPelFUX2NNQTlkY3ZTV1JxYloxMnN2Zw?oc=5"
-   },
-   {
-    "kategori": "Yaşam",
-    "baslik": "Ceza infaz kurumunda yeni işletme",
-    "ozet": "Malatya'daki ceza infaz kurumunda hükümlülerin mesleki beceri kazanması amacıyla oto yıkama işletmesi hizmete açıldı.",
-    "kaynak": "Malatya Sonsöz Haber",
-    "zaman": "30 Aralık 10:13",
-    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPX1MwY3EzVWloRkQxdG1aV2U5eWhwLVVhcTI2MjJaMC1QcFRUMnpEVTVRSEVPRFNNZGJOa05wVHRLamJFd3lZMmEtNklHX2t2YWd6bmU4ekpfRE4zNm5zRlBCV0JKVWlIcVFSQnVIQjM0RTk0Qjhqb0x4M0dQdU43enpiNlpld3I4UVZaOXlkaGtWbVF6TFpFV19idnFnNXdMOGVDRNIBqgFBVV95cUxNdXI3OTBMOFJFV09WSXZZUmhfTEwwVC02aGdZYm14bE9pVm9rTE5ic09XZnlPQTRBalpsNHU0dTd0TFlkam9aMXJHLTRCc3o1Vm8xT0RSaWtaUG9yUEd6amtkSzRDeVpJdTNhMlA3WnZob2dBZ1hsellFdzhGdmlMdFpqSnhYbVN6YVRLTDFWTWNQWEdpNXZFUnFyT2M2UUptanZGMk44OUo4QQ?oc=5"
+    "zaman": "29 Aralık 10:30",
+    "url": "https://malatyasonsoz.com.tr/haber/29419433/malatyada-4-ilcede-elektrik-kesintisi-yasanacak"
    },
    {
     "kategori": "Gündem",
-    "baslik": "İl Müftüsü'nden yılbaşı açıklaması",
-    "ozet": "Malatya İl Müftüsü, yılbaşı kutlamalarının dini açıdan uygun olmadığına dair bir açıklama yaptı.",
-    "kaynak": "Malatya Sonsöz Haber",
-    "zaman": "30 Aralık 09:47",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUm5TcVdtMFAtN29JZFhnTWZ5MV9FUV9kcTBmdElVMDdGUzVlZ29FRUU2NjIzY3dKaW9NQXZBTXQ1R1BaRFJicDFRaUtpTTZ0cmRueFgtQkRhTkdxY0R0Y0hpNVJfdEVmY215b19vamdwa3ZsSW94U01JZlBKNWFPZHlrWjRTend0V3dUNWNvNEhqN2pYOTRGeFdoTzZLcXJkSmRLb2Z30gGrAUFVX3lxTE1LUHZYTlo0TTJwdWN0Rm9TVFJfdDllek5GdkJaN0gtMHhZU0F1VFBja0JhSG1OOWVyWWEtdlRPdXFGdk5zdWlCUnBkQTlwWXNmR09BUDFSWThvWFNqSVdMWFA0bjhLbDVTSi11RzctZkhrd2lqRzAxeUM3cTZJRlhaZkw4ZW02ZEdtMnFlN3dUbHRnaW9XTGk4dTRLVmktZlYyX3RLLXpRN19zdw?oc=5"
+    "baslik": "Yerel Yönetimden Kent Projeleri İçin İstişare Toplantısı",
+    "ozet": "Malatya Valiliği ile Malatya Büyükşehir Belediyesi kentte devam eden yatırımları ve kentsel gelişim projelerini değerlendirdi. Ziyarette yürütülen çalışmalar hakkında görüş alışverişinde bulunuldu.",
+    "kaynak": "malatyatime",
+    "zaman": "30 Aralık 06:12",
+    "url": "https://www.malatyatime.com/haber/vali-erin-malatyanin-gelisimine-yonelik-projeleri-baskan-er-ile-istisare-etti-120726"
+   },
+   {
+    "kategori": "Ekonomi ve kent",
+    "baslik": "Zabıta Ekiplerinden Kırsal Mahallelerde Saha Denetimi",
+    "ozet": "Büyükşehir Belediyesi zabıta ekipleri, kırsaldaki işletmelerde hijyen, gramaj ve fiyat etiketi denetimi yaptı. Tüketici haklarını korumak amacıyla kontrollerin devam edeceği belirtildi.",
+    "kaynak": "Malatyadan",
+    "zaman": "30 Aralık 06:28",
+    "url": "https://www.malatyadan.com/haber/malatyada-zabita-ekipleri-isletmeleri-mercek-altina-aldi"
+   },
+   {
+    "kategori": "Gündem",
+    "baslik": "Okulların Tatil Edildiğine Dair Resmi Karar Bulunmuyor",
+    "ozet": "Malatya Valiliği tarafından eğitime ara verildiğine ilişkin herhangi bir resmi açıklama yapılmadı. Yeni bir duyuru gelmediği sürece okullarda dersler planlandığı gibi devam edecek.",
+    "kaynak": "Haberler.com",
+    "zaman": "29 Aralık 12:30",
+    "url": "https://www.haberler.com/haber/malatya-okullar-tatil-mi-30-aralik-carsamba-yarin-20573063-haberi/"
+   },
+   {
+    "kategori": "Yaşam",
+    "baslik": "Camide Yaşanan Ayakkabı Hırsızlığı Kameraya Yansıdı",
+    "ozet": "Yeşilyurt ilçesindeki bir camide yatsı namazı sırasında yeni botu alıp yerine eski ayakkabı bırakan şahıs güvenlik kamerasınca görüntülendi. Mağdur kişinin şikayeti üzerine olayla ilgili inceleme başlatıldı.",
+    "kaynak": "Haberler.com on MSN",
+    "zaman": "30 Aralık 03:08",
+    "url": "https://www.msn.com/tr-tr/haber/other/malatya-da-bir-%C5%9Fah%C4%B1s-camide-yeni-botu-al%C4%B1p-ayakkab%C4%B1l%C4%B1%C4%9Fa-eski-ayakkab%C4%B1lar%C4%B1n%C4%B1-koydu/vi-AA2kAWmm"
    }
   ],
-  "ipucu": "Malatya'da bugün etkili olan kar yağışı ulaşımı zorlaştırırken, planlı elektrik kesintileri günlük yaşamı etkileyen en önemli hizmet başlıkları arasında yer alıyor.",
+  "ipucu": "Yoğun kar yağışı ve planlı elektrik kesintileri günlük ulaşım ile altyapı hizmetlerini doğrudan etkilediği için vatandaşların dikkatli olması önerilmektedir.",
   "kaynaklar": []
  }
 }

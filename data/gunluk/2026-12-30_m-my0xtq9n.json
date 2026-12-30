@@ -2,64 +2,63 @@
  "tarih": "2026-12-30",
  "modul": "m-my0xtq9n",
  "kaynak": "zamanlanmis",
- "olusturma": "2026-12-30T07:50:30.785Z",
+ "olusturma": "2026-12-30T11:38:17.523Z",
  "veri": {
-  "baslik": "Dünya genelinde terör ve şiddet olayları tırmanıyor",
-  "giris": "30 Aralık 2026 itibarıyla Pakistan'daki güvenlik saldırıları ve uluslararası terör endişeleri öne çıkıyor. Bölgesel çatışmalar ve güvenlik tehditleri dünya gündemini meşgul etmeye devam ediyor.",
+  "baslik": "30 Aralık 2026 Terör ve Silahlı Saldırı Gelişmeleri",
+  "giris": "Dünyada ve Türkiye'de son 24 saatte gerçekleşen silahlı saldırılar ve terör eylemleri gündemi hareketlendirdi. Birleşik Arap Emirlikleri'ndeki terör eylemi davası ve Pakistan'daki karakol saldırısı öne çıkan ana gelişmeler arasında yer alıyor.",
   "haberler": [
    {
-    "kategori": "Güvenlik",
+    "kategori": "Dünya",
     "onemli": true,
-    "baslik": "Pakistan'da polis karakoluna terör saldırısı",
-    "ozet": "Pakistan'ın Peşaver kenti yakınlarındaki Hassan Khel bölgesinde bulunan Spin Wala polis kontrol noktasına düzenlenen terör saldırısı güvenlik güçleri tarafından engellendi. Olayda iki polis memuru yaralandı.",
+    "baslik": "BAE'de Uçak Kaçırma ve Terör Girişimiyle İlgili Dava Açıldı",
+    "ozet": "Birleşik Arap Emirlikleri Başsavcılığı, İsrail'e giden bir flydubai uçağını kaçırma teşebbüsü, adam öldürmeye teşebbüs ve terör propagandası yapmakla suçlanan Ummanlı ikinci pilotun yargılanmasına karar verdi.",
+    "kaynak": "The Times of Israel",
+    "zaman": "30 Aralık 04:14",
+    "url": "https://www.timesofisrael.com/liveblog_entry/uae-orders-trial-of-copilot-in-flydubai-terror-hijacking-attempt/"
+   },
+   {
+    "kategori": "Dünya",
+    "onemli": true,
+    "baslik": "Pakistan'da Polis Kontrol Noktasına Terör Saldırısı",
+    "ozet": "Peşaver kenti yakınlarındaki Spin Wala polis kontrol noktasına teröristlerce düzenlenen saldırı püskürtüldü. Olayda iki polis memuru yaralandı.",
     "kaynak": "Daily Times on MSN",
     "zaman": "29 Aralık 23:09",
     "url": "https://www.msn.com/en-xl/news/news/two-cops-injured-in-terror-attack-on-hassan-khel-postpublished-on-december-30-2026-3-39-am/ar-AA2kzA97"
    },
    {
-    "kategori": "Dünya",
-    "onemli": true,
-    "baslik": "Kilise saldırısında 34 kişi hayatını kaybetti",
-    "ozet": "Noel ayini sırasında bir kiliseye düzenlenen terör saldırısında en az 34 Hristiyan ibadet eden kişi katledildi. Saldırganlar ayrıca bölgedeki yaklaşık 40 evi ateşe verdi.",
-    "kaynak": "Daily Star",
-    "zaman": "29 Aralık 07:30",
-    "url": "https://www.dailystar.co.uk/news/latest-news/34-beheaded-during-christmas-prayer-38020094"
-   },
-   {
-    "kategori": "Dünya",
-    "onemli": true,
-    "baslik": "Fransa'da cumhurbaşkanı adayından 'terör' şartlı yasak önerisi",
-    "ozet": "Cumhurbaşkanı adayı David Lisnard, seçilmesi ve ülkede yeni bir terör saldırısı yaşanması durumunda abaya giyilmesini yasaklayacağını açıkladı. Lisnard, abayanın siyasi bir sembol olarak kullanılabileceğini savundu.",
+    "kategori": "Güvenlik",
+    "baslik": "Burhaniye'de Eğlence Mekanına Silahlı Saldırı",
+    "ozet": "Balıkesir'in Burhaniye ilçesinde bir eğlence mekanına gece saatlerinde düzenlenen silahlı saldırıda 1 kişi hayatını kaybetti, mekan sahibi ise hafif yaralandı.",
     "kaynak": "Son Dakika",
-    "zaman": "29 Aralık 18:13",
-    "url": "https://www.sondakika.com/guncel/haber-lisnard-abaya-yasagini-secilme-ve-yeni-teror-20573723/"
+    "zaman": "29 Aralık 17:09",
+    "url": "https://www.sondakika.com/yerel/haber-burhaniye-de-eglence-mekanina-yapilan-silahli-20575138/"
    },
    {
     "kategori": "Güvenlik",
-    "baslik": "Batman'da silahlı saldırı sonucu bir genç hayatını kaybetti",
-    "ozet": "Batman Kültür Mahallesi'nde düzenlenen silahlı saldırıda 21 yaşındaki Bedirhan Özkoç ağır yaralandı; kaldırıldığı hastanede tüm müdahalelere rağmen kurtarılamadı.",
+    "baslik": "Batman'da Silahlı Saldırıya Uğrayan Genç Hayatını Kaybetti",
+    "ozet": "Batman Kültür Mahallesi'nde silahlı saldırıya uğrayan 21 yaşındaki Bedirhan Özkoç, kaldırıldığı hastanede yapılan tüm müdahalelere rağmen kurtarılamadı.",
     "kaynak": "Son Dakika",
     "zaman": "29 Aralık 17:45",
     "url": "https://www.sondakika.com/3-sayfa/haber-batman-da-silahli-saldiri-sonucu-21-yasindaki-genc-20573669/"
    },
    {
-    "kategori": "Son Dakika",
-    "baslik": "Alican Parlak'a yönelik saldırıda 5 şüpheli adliyede",
-    "ozet": "Rapçi Sagopa Kajmer'in eski menajeri Alican Parlak'ın evine düzenlenen silahlı saldırı soruşturmasında gözaltına alınan 5 şüpheli adliyeye sevk edildi.",
-    "kaynak": "Yeni Alanya Gazetesi",
-    "zaman": "29 Aralık 06:22",
-    "url": "https://www.yenialanya.com/sagopa-kajmerin-eski-menajerine-silahli-saldiri-unlu-rapciden-aciklama"
+    "kategori": "Dünya",
+    "baslik": "Fransa'da Cumhurbaşkanı Adayından Terör Saldırısı Şartıyla Yasa Teklifi",
+    "ozet": "Fransa cumhurbaşkanı adayı David Lisnard, seçilmesi ve ülkede yeni bir terör saldırısı gerçekleşmesi durumunda abaya giyilmesinin yasaklanmasını teklif etti.",
+    "kaynak": "Son Dakika",
+    "zaman": "29 Aralık 18:13",
+    "url": "https://www.sondakika.com/guncel/haber-lisnard-abaya-yasagini-secilme-ve-yeni-teror-20573723/"
    },
    {
-    "kategori": "Dünya",
-    "baslik": "Trump'tan Küba'ya yönelik yeni saldırı tehdidi",
-    "ozet": "ABD Başkanı Donald Trump, Küba'nın gizli silah programı yürüttüğünü iddia ederek askeri saldırıların artabileceği yönünde açıklamalarda bulundu.",
-    "kaynak": "Mynet",
-    "zaman": "28 Aralık 13:37",
-    "url": "https://www.mynet.com/haber/son-dakika-trump-tan-kuba-ya-yeni-saldiri-tehdidi-gizlice-silah-programi-yurutuyordu-110107326996"
+    "kategori": "Son Dakika",
+    "baslik": "Sagopa Kajmer'in Eski Menajerinin Evine Silahlı Saldırı",
+    "ozet": "Rap sanatçısı Sagopa Kajmer'in eski menajeri Alican Parlak'ın Sarıyer'deki evine silahlı saldırı düzenlendi. Olayla ilgili yürütülen soruşturmada 5 şüpheli gözaltına alındı.",
+    "kaynak": "Milliyet on MSN",
+    "zaman": "29 Aralık 02:34",
+    "url": "https://www.msn.com/tr-tr/haber/diger/evi-kur%C5%9Funlanan-eski-menajeri-sagopa-kajmer-i-su%C3%A7lad%C4%B1-%C3%BCnl%C3%BC-rap%C3%A7iden-a%C3%A7%C4%B1klama-geldi/ar-AA2kw7Dh"
    }
   ],
-  "ipucu": "Pakistan ve kilise saldırıları, bölgesel istikrarsızlığın ve dini hedeflere yönelik şiddetin arttığını gösteriyor. Siyasi figürlerin terör olaylarını iç politika malzemesi yapması ise güvenlik tartışmalarını derinleştiriyor.",
+  "ipucu": "Uluslararası alanda hava yolu güvenliğine yönelik terör girişimleri ve karakol saldırıları küresel tehdit seviyesinin yüksek olduğunu gösterirken, yerel çete ve silahlı eylemler asayiş risklerini artırmaktadır.",
   "kaynaklar": []
  }
 }

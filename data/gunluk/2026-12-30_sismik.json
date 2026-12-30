@@ -2,18 +2,18 @@
  "tarih": "2026-12-30",
  "modul": "sismik",
  "kaynak": "zamanlanmis",
- "olusturma": "2026-12-30T07:50:14.775Z",
+ "olusturma": "2026-12-30T11:35:40.461Z",
  "veri": {
-  "baslik": "Sismik Sektöründe Yeni Projeler ve Bölgesel Deprem Hareketliliği",
-  "giris": "30 Aralık 2026 itibarıyla küresel deniz sismiği pazarında yeni OBN sözleşmeleri dikkat çekerken, Türkiye genelinde farklı bölgelerde orta ölçekli sismik hareketlilikler yaşanıyor. Sektör, teknolojik yatırımlarla saha geliştirme projelerine odaklanmayı sürdürüyor.",
+  "baslik": "TGS Latin Amerika'da Yeni Sismik Proje Kazandı, Bölgesel Depremler Kaydedildi",
+  "giris": "30 Aralık 2026 itibarıyla küresel deniz sismiği sektöründe TGS'nin Latin Amerika'daki yeni OBN sözleşmesi öne çıkarken, Akdeniz ve Türkiye'nin farklı bölgelerinde sismik hareketlilikler kaydedildi. Sektörde yüksek çözünürlüklü 3D OBN teknolojilerine yönelik yatırımlar devam ediyor.",
   "haberler": [
    {
     "kategori": "Deniz sismiği",
     "onemli": true,
-    "baslik": "TGS'den Latin Amerika'da OBN Sözleşmesi",
-    "ozet": "TGS, Latin Amerika'da yüksek çözünürlüklü 3D deniz tabanı düğümü (OBN) veri toplama ve görüntüleme projesi için yeni bir sözleşme kazandı. Veri toplama işlemlerinin 2027 yılının ikinci çeyreğinde başlaması planlanıyor.",
+    "baslik": "TGS, Latin Amerika'da OBN Veri Toplama ve Görüntüleme Sözleşmesi Kazandı",
+    "ozet": "TGS, Latin Amerika'da yüksek çözünürlüklü 3D sismik arama projesi kapsamında OBN veri toplama ve görüntüleme sözleşmesi üstlendi. Veri alım çalışmalarının 2027 yılının ikinci çeyreğinde başlaması planlanıyor.",
     "kaynak": "MarketScreener",
-    "zaman": "30 Aralık 01:13",
+    "zaman": "30 Aralık 03:59",
     "url": "https://www.marketscreener.com/news/tgs-wins-ocean-bottom-node-acquisition-and-imaging-contract-in-latin-america-ce7959d8dc80f627"
    },
    {
@@ -81,7 +81,7 @@
     "url": "https://deprem.afad.gov.tr/last-earthquakes"
    }
   ],
-  "ipucu": "Deniz sismiği sektöründeki OBN teknolojisi yatırımları, derin deniz sahalarının daha hassas haritalanmasını sağlayarak enerji arama verimliliğini artırıyor. Türkiye'deki depremler ise aktif fay hatlarının sürekli izlenmesinin önemini bir kez daha ortaya koyuyor.",
+  "ipucu": "TGS'nin kazandığı OBN sözleşmesi denizaltı düğüm teknolojilerinin saha geliştirmedeki önemini gösterirken, Akdeniz ve Doğu Anadolu'daki sismik hareketlilikler bölgesel fay takibinin kritik olduğunu ortaya koyuyor.",
   "kaynaklar": [],
   "gorsel": {
    "aciklama": "Son 3 günde dünyada M6 ve üzeri, Türkiye çevresinde M4 ve üzeri depremler (USGS, AFAD)",

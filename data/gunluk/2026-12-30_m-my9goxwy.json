@@ -1,0 +1,87 @@
+{
+ "tarih": "2026-12-30",
+ "modul": "m-my9goxwy",
+ "kaynak": "zamanlanmis",
+ "olusturma": "2026-12-30T11:38:49.203Z",
+ "veri": {
+  "baslik": "1. Gün: Değişimin Başlangıcı ve Temel Adaptasyon",
+  "giris": "114 kilo ve 176 cm boy ile bu yolculuğa başlarken en büyük önceliğimiz eklemlerini korumak ve vücudunu güvenle harekete alıştırmaktır. Bir yıllık bu serüvende acele etmeden, sürdürülebilir bir tempo ile yağ kaybedip kas kütleni artıracağız. Bugün ilk adımı atıyor, disiplinli ve güçlü bir geleceğin temelini atıyoruz.",
+  "gorsel": {
+   "aciklama": "1. Gün Başlangıç Rutini Akışı",
+   "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 444' font-family='Segoe UI, Arial, sans-serif'><rect width='800' height='444' fill='#ffffff'/><rect width='800' height='8' fill='#1d2b3a'/><text x='40' y='50' font-size='22' font-weight='700' fill='#1d2b3a'>1. Gün Başlangıç Rutini Akışı</text><rect x='100' y='78' width='640' height='46' rx='12' fill='#f3f6f8' stroke='#1d2b3a' stroke-width='2'/><circle cx='62' cy='101' r='19' fill='#1d2b3a'/><text x='62' y='107' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>1</text><text x='120' y='107' font-size='16' fill='#1d2b3a'>Sabah 500 ml su iç ve başlangıç kilonu kaydet.</text><line x1='420' y1='126' x2='420' y2='142' stroke='#1d2b3a' stroke-width='3'/><polygon points='412,140 428,140 420,150' fill='#1d2b3a'/><rect x='100' y='152' width='640' height='46' rx='12' fill='#ffffff' stroke='#1d2b3a' stroke-width='2'/><circle cx='62' cy='175' r='19' fill='#1d2b3a'/><text x='62' y='181' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>2</text><text x='120' y='181' font-size='16' fill='#1d2b3a'>Eklemleri ısıtmak için 5 dakika esneme yap.</text><line x1='420' y1='200' x2='420' y2='216' stroke='#1d2b3a' stroke-width='3'/><polygon points='412,214 428,214 420,224' fill='#1d2b3a'/><rect x='100' y='226' width='640' height='46' rx='12' fill='#f3f6f8' stroke='#1d2b3a' stroke-width='2'/><circle cx='62' cy='249' r='19' fill='#1d2b3a'/><text x='62' y='255' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>3</text><text x='120' y='255' font-size='16' fill='#1d2b3a'>20 dakika tempolu düz zemin yürüyüşü yap.</text><line x1='420' y1='274' x2='420' y2='290' stroke='#1d2b3a' stroke-width='3'/><polygon points='412,288 428,288 420,298' fill='#1d2b3a'/><rect x='100' y='300' width='640' height='46' rx='12' fill='#ffffff' stroke='#1d2b3a' stroke-width='2'/><circle cx='62' cy='323' r='19' fill='#1d2b3a'/><text x='62' y='329' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>4</text><text x='120' y='329' font-size='16' fill='#1d2b3a'>3 set sandalye squat ve duvar şınavı uygula.</text><line x1='420' y1='348' x2='420' y2='364' stroke='#1d2b3a' stroke-width='3'/><polygon points='412,362 428,362 420,372' fill='#1d2b3a'/><rect x='100' y='374' width='640' height='46' rx='12' fill='#f3f6f8' stroke='#1d2b3a' stroke-width='2'/><circle cx='62' cy='397' r='19' fill='#1d2b3a'/><text x='62' y='403' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>5</text><text x='120' y='403' font-size='16' fill='#1d2b3a'>Gün boyu 3.5 litre su içip şekeri tamamen kes.</text></svg>"
+  },
+  "bolumler": [
+   {
+    "baslik": "Fiziksel Durum ve Güvenli Başlangıç",
+    "maddeler": [
+     "114 kg ağırlıkta diz ve ayak bileklerine binen yük yüksek olduğu için ilk aşamada koşu yerine düşük darbeli (low-impact) yürüyüş tercih edilmelidir.",
+     "Vücut kitle indeksin obezite kategorisinde olduğu için kardiyo şiddetini nabzını aşırı zorlamadan hafif-orta seviyede tutmalısın.",
+     "Sakatlanmaları önlemek adına antrenman öncesinde dinamik esneme, sonrasında statik soğuma hareketlerini ihmal etmemelisin."
+    ]
+   },
+   {
+    "baslik": "1. Gün Antrenman ve Beslenme Temelleri",
+    "maddeler": [
+     "Metabolizmanı hızlandırmak ve ödem atımını başlatmak için günde en az 3.5 - 4 litre su tüketmelisin.",
+     "İlk gün antrenmanı: 20 dakika tempolu yürüyüş, 3 set 10 tekrar sandalye squat (oturup kalkma) ve 3 set 8 tekrar duvar şınavından oluşur.",
+     "Kas kütleni korumak ve doygunluk sağlamak için her öğününde protein kaynağı (yumurta, tavuk, hindi, lor peyniri) bulundurmalısın.",
+     "Şekerli ve asitli içecekleri tamamen hayatından çıkararak günlük kalori alımını doğrudan düşürmelisin."
+    ]
+   }
+  ],
+  "tablo": {
+   "ad": "1. Gün Egzersiz Programı",
+   "basliklar": [
+    "Hareket Adı",
+    "Set x Tekrar / Süre",
+    "Dinlenme",
+    "Odak Bölge"
+   ],
+   "satirlar": [
+    [
+     "Düz Zemin Yürüyüşü",
+     "20 Dakika",
+     "Yok",
+     "Kardiyovasküler Sistem"
+    ],
+    [
+     "Sandalye Squat",
+     "3 Set x 10 Tekrar",
+     "60 Saniye",
+     "Bacak ve Kalça Kasları"
+    ],
+    [
+     "Duvar Şınavı (Wall Push-up)",
+     "3 Set x 8 Tekrar",
+     "60 Saniye",
+     "Göğüs, Omuz ve Triceps"
+    ]
+   ]
+  },
+  "vaka": {
+   "soru": "32 yaşında, 114 kg ağırlığındaki bir kişi ilk günden yüksek yoğunluklu koşu (HIIT) yapmalı mıdır?",
+   "cevap": "Hayır. Yüksek kilo durumunda direkt koşmak diz, kalça ve omurga eklemlerine aşırı darbe yükü bindirerek sakatlanmaya yol açar. İlk aşamada düşük darbeli tempolu yürüyüşler ve vücut ağırlığı egzersizleriyle kas-iskelet altyapısı güçlendirilmelidir."
+  },
+  "sorular": [
+   {
+    "soru": "176 cm boyunda ve 114 kg ağırlığında olan bir bireyin spor yolculuğunun ilk gününde dikkat etmesi gereken en önemli unsur nedir?",
+    "secenekler": [
+     "Hemen ağır ağırlıklar kaldırmak",
+     "Eklemleri korumak için düşük darbeli egzersizlerle başlamak",
+     "Hiç su içmeden kardiyo yapmak",
+     "Günde 3 saat koşmak"
+    ],
+    "dogru": 1,
+    "aciklama": "Yüksek kiloda eklem sağlığını korumak hayati önem taşır; bu nedenle koşu yerine yürüyüş gibi düşük darbeli hareketlerle başlanmalıdır."
+   }
+  ],
+  "ipucu": "İlk gün kendini bitap düşürecek kadar zorlamak yerine, harekete alışmak ve süreklilik sağlamak 1 yıllık başarının en temel anahtarıdır.",
+  "gorev": "Bugün 20 dakika düz zemin yürüyüşünü tamamla, 3.5 litre su iç ve başlangıç kilon ile bel çevrenin ölçüsünü bir deftere kaydet.",
+  "kaynaklar": [
+   {
+    "ad": "ACSM's Guidelines for Exercise Testing and Prescription"
+   }
+  ],
+  "uyari": "Egzersiz sırasında göğüste sıkışma, aşırı baş dönmesi veya eklemlerde keskin bir ağrı hissettiğinde antrenmanı derhal durdur ve doktoruna danış."
+ }
+}

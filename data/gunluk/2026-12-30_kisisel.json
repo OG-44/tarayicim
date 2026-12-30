@@ -1,0 +1,101 @@
+{
+ "tarih": "2026-12-30",
+ "modul": "kisisel",
+ "kaynak": "zamanlanmis",
+ "olusturma": "2026-12-30T11:32:58.081Z",
+ "veri": {
+  "baslik": "Beden dili: duruş ve güven algısı",
+  "giris": "Sismik araştırma gemisinde saatlerce konsol başında oturmak veya dalgalı denizde gövdeyi dengelemeye çalışmak farkında olmadan duruşunuzu bozar. Açık ve dik bir duruş, sadece omurga sağlığınızı korumakla kalmaz, köprüüstü ve vardiya ekibine yetkin, kararlı ve güvenilir bir profesyonel olduğunuz sinyalini verir.",
+  "gorsel": {
+   "aciklama": "Güvenli Duruş Hizalama Adımları",
+   "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 444' font-family='Segoe UI, Arial, sans-serif'><rect width='800' height='444' fill='#ffffff'/><rect width='800' height='8' fill='#2f8a4a'/><text x='40' y='50' font-size='22' font-weight='700' fill='#2f8a4a'>Güvenli Duruş Hizalama Adımları</text><rect x='100' y='78' width='640' height='46' rx='12' fill='#f3f6f8' stroke='#2f8a4a' stroke-width='2'/><circle cx='62' cy='101' r='19' fill='#2f8a4a'/><text x='62' y='107' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>1</text><text x='120' y='107' font-size='16' fill='#1d2b3a'>Ayakları omuz hizasında tabana tam yerleştirin.</text><line x1='420' y1='126' x2='420' y2='142' stroke='#2f8a4a' stroke-width='3'/><polygon points='412,140 428,140 420,150' fill='#2f8a4a'/><rect x='100' y='152' width='640' height='46' rx='12' fill='#ffffff' stroke='#2f8a4a' stroke-width='2'/><circle cx='62' cy='175' r='19' fill='#2f8a4a'/><text x='62' y='181' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>2</text><text x='120' y='181' font-size='16' fill='#1d2b3a'>Kürek kemiklerini hafifçe geriye ve aşağıya çekin.</text><line x1='420' y1='200' x2='420' y2='216' stroke='#2f8a4a' stroke-width='3'/><polygon points='412,214 428,214 420,224' fill='#2f8a4a'/><rect x='100' y='226' width='640' height='46' rx='12' fill='#f3f6f8' stroke='#2f8a4a' stroke-width='2'/><circle cx='62' cy='249' r='19' fill='#2f8a4a'/><text x='62' y='255' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>3</text><text x='120' y='255' font-size='16' fill='#1d2b3a'>Çeneyi yere paralel, başı omurga hattında tutun.</text><line x1='420' y1='274' x2='420' y2='290' stroke='#2f8a4a' stroke-width='3'/><polygon points='412,288 428,288 420,298' fill='#2f8a4a'/><rect x='100' y='300' width='640' height='46' rx='12' fill='#ffffff' stroke='#2f8a4a' stroke-width='2'/><circle cx='62' cy='323' r='19' fill='#2f8a4a'/><text x='62' y='329' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>4</text><text x='120' y='329' font-size='16' fill='#1d2b3a'>Konsol başındayken göğüs kafesini açık tutun.</text><line x1='420' y1='348' x2='420' y2='364' stroke='#2f8a4a' stroke-width='3'/><polygon points='412,362 428,362 420,372' fill='#2f8a4a'/><rect x='100' y='374' width='640' height='46' rx='12' fill='#f3f6f8' stroke='#2f8a4a' stroke-width='2'/><circle cx='62' cy='397' r='19' fill='#2f8a4a'/><text x='62' y='403' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>5</text><text x='120' y='403' font-size='16' fill='#1d2b3a'>Hareket ederken adımları dengeli ve geniş atın.</text></svg>"
+  },
+  "bolumler": [
+   {
+    "baslik": "Güç Duruşu Miti ve Bilimsel Gerçekler",
+    "maddeler": [
+     "Amy Cuddy'nin 2010 yılındaki '2 dakikalık güç duruşu hormonları değiştirir' iddiası, Ranehill ve arkadaşlarının 2015'teki bağımsız tekrarlama çalışmasıyla hormon bazında doğrulanamamıştır.",
+     "Buna karşın, açık ve genişleyen (expansive) duruşun bireyin özgüven hissini artırdığı ve dış gözlemciler tarafından yetkinlik olarak algılandığı kanıtlanmıştır.",
+     "Dik ve açık duruş, akciğer kapasitesini ve oksijen alımını artırarak vardiyada zihinsel berraklığı ve odaklanmayı destekler."
+    ]
+   },
+   {
+    "baslik": "Sismik Vardiyada ve Denizde Duruş Yönetimi",
+    "maddeler": [
+     "Navigasyon ekranlarına sürekli öne eğilerek bakmak, yorgun ve özgüvensiz bir algı yaratarak dikkat kaybına işaret eder.",
+     "Kaptan veya vardiya amiriyle konuşurken kollarınızı göğüste bağlamak, iletişime kapalı veya savunmacı olduğunuz izlenimini verir.",
+     "Geminin sallantısında dengede kalmak için geniş tabanlı duruş (wide stance) sergilemek, hem fiziksel emniyet sağlar hem de doğal bir otorite sinyali yayar."
+    ]
+   }
+  ],
+  "tablo": {
+   "ad": "Duruş Biçimleri ve Algılanan Sinyaller",
+   "basliklar": [
+    "Duruş Biçimi",
+    "Algılanan Mesaj",
+    "Gemi / Vardiya Etkisi"
+   ],
+   "satirlar": [
+    [
+     "Omuzlar çökük, göğüs kapalı",
+     "Bıkkınlık, özgüvensizlik, yetersizlik",
+     "Navigasyon verilerinde şüphe algısı yaratır"
+    ],
+    [
+     "Kollar göğüste kilitli",
+     "Savunmacı, iletişime kapalı, dirençli",
+     "Sismik operasyon toplantılarında iletişimi aksatır"
+    ],
+    [
+     "Geniş tabanlı, dik ve açık",
+     "Yetkinlik, hakimiyet, güvenilirlik",
+     "Köprüüstü iletişiminde sözel gücü destekler"
+    ],
+    [
+     "Çene fazla yukarıda ve kalkık",
+     "Kibir, üstten bakış, meydan okuma",
+     "Vardiya ekibiyle gereksiz gerilime yol açar"
+    ]
+   ]
+  },
+  "vaka": {
+   "soru": "Sismik hatta girilirken navigasyon ekranında beklenmeyen bir sapma fark ettiniz ve durumu Vardiya Zabiti'ne iletmeniz gerekiyor. Konsolda çökük oturarak konuşmak yerine nasıl bir duruş sergilemelisiniz?",
+   "cevap": "Sandalye sırtlığına omurganızı yaslayıp göğsünüzü açın veya ayağa kalkarak ayaklarınızı yere sağlam basın. Çenenizi yere paralel tutarak açık duruş sergileyin. Bu duruş ses tonunuzun titremesini engeller ve ilettiğiniz teknik verinin arkasında kararlılıkla durduğunuz algısını doğrudan pekiştirir."
+  },
+  "sorular": [
+   {
+    "soru": "Beden dilinde 'güç duruşu' (power pose) ile ilgili bilimsel literatürdeki en güncel doğrulama nedir?",
+    "secenekler": [
+     "2 dakika güç duruşu yapmak kan hormon seviyelerini kesin olarak değiştirir.",
+     "Güç duruşu hormonları doğrudan değiştirmese de kişinin özgüven hissini ve dışarıdan algılanan yetkinliğini artırır.",
+     "Duruşun insan psikolojisi ve algısı üzerinde hiçbir etkisi yoktur.",
+     "Omuzları kapatmak karşı tarafa her zaman saygı sinyali verir."
+    ],
+    "dogru": 1,
+    "aciklama": "Tekrarlama çalışmaları hormon değişim iddialarını doğrulamasa da, açık duruşun özgüven algısını ve hissini güçlendirdiği kanıtlanmıştır."
+   },
+   {
+    "soru": "Sismik araştırma gemisindeki vardiyanız sırasında köprüüstü ile iletişim kurarken hangi duruş güven algısını en iyi şekilde yansıtır?",
+    "secenekler": [
+     "Ekranlara iyice eğilip kolları masaya dayamak",
+     "Kolları göğüste bağlayıp geriye doğru yaslanmak",
+     "Gövdeyi açık tutarak, ayakları sağlam basıp çeneyi yere paralel tutmak",
+     "Kafayı sürekli öne eğerek göz temasından kaçınmak"
+    ],
+    "dogru": 2,
+    "aciklama": "Açık gövde ve dengeli ayak tabanı hem denizde dengeyi sağlar hem de net bir yetkinlik duruşu sergiler."
+   }
+  ],
+  "ipucu": "Konsol başında çalışırken her 30 dakikada bir kürek kemiklerinizi hafifçe arkada birleştirerek omuzlarınızın öne yuvarlanmasını engelleyin.",
+  "gorev": "Bugün 6 saatlik vardiyanız boyunca her saat başında duruşunuzu kontrol edin; omuzlarınız düşmüşse düzeltip ayaklarınızı yere sağlam basarak 3 derin nefes alın.",
+  "kaynaklar": [
+   {
+    "ad": "Ranehill et al. (2015) - Assessing the Robustness of Power Posing"
+   },
+   {
+    "ad": "Joe Navarro - What Every BODY is Saying (Beden Dili)"
+   }
+  ],
+  "uyari": null
+ }
+}

@@ -1,13 +1,13 @@
 {
- "sonTarama": "2026-12-30T07:50:53.004Z",
- "sonOzet": "Yeni iş ilanı yok, 0 yeni arsa ilanı, 0 başvuru sonucu; haberler güncellendi. Sorunlar: Kişisel gelişim dersi yazılamadı; Spor içeriği yazılamadı",
+ "sonTarama": "2026-12-30T11:39:48.375Z",
+ "sonOzet": "Yeni iş ilanı yok, 0 yeni arsa ilanı, 0 başvuru sonucu; haberler güncellendi",
  "yapayZeka": {
-  "model": "gemini-3.1-flash-lite-preview",
-  "cagri": 12
+  "model": "gemini-3.5-flash",
+  "cagri": 13
  },
  "arama": {
-  "bing": 604,
-  "google": 553,
+  "bing": 612,
+  "google": 37,
   "ddg": 0,
   "hata": 0
  }
