@@ -2,72 +2,64 @@
  "tarih": "2026-12-30",
  "modul": "malatya",
  "kaynak": "zamanlanmis",
- "olusturma": "2026-12-30T01:38:35.951Z",
+ "olusturma": "2026-12-30T07:50:24.182Z",
  "veri": {
-  "baslik": "Malatya'da 30 Aralık 2026 Gündemi: Yatırımlar, Altyapı ve Hava Olayları",
-  "giris": "Malatya genelinde yürütülen projeler ve yatırımlar masaya yatırılırken, kentte planlı elektrik kesintileri ve hava durumu uyarıları öne çıkıyor.",
+  "baslik": "Malatya'da Kış Koşulları ve Şehir Gündemi",
+  "giris": "Malatya genelinde beklenen kar yağışı yüksek kesimlerde etkisini göstermeye başlarken, şehirde ulaşım ve altyapı düzenlemeleri öne çıkıyor. Bugün itibarıyla hem kış hazırlıkları hem de yerel yönetimlerin hizmet projeleri gündemdeki yerini koruyor.",
   "haberler": [
    {
     "kategori": "Hava ve hizmetler",
     "onemli": true,
-    "baslik": "Malatya'da Okulların Tatil Edildiğine Dair Karar Yok",
-    "ozet": "Malatya Valiliği tarafından 30 Aralık Çarşamba günü için yapılmış resmi bir kar tatili açıklaması bulunmuyor.",
-    "kaynak": "Haberler.com",
-    "zaman": "29 Aralık 12:30",
-    "url": "https://www.haberler.com/haber/malatya-okullar-tatil-mi-30-aralik-carsamba-yarin-20573063-haberi/"
-   },
-   {
-    "kategori": "Gündem",
-    "onemli": true,
-    "baslik": "Kent Genelindeki Projeler İstişare Edildi",
-    "ozet": "Yeni Vali, Büyükşehir Belediye Başkanı'nı ziyaret ederek kent genelinde yürütülen çalışmalar ve devam eden yatırımlar hakkında görüştü.",
-    "kaynak": "Malatya Haber",
-    "zaman": "29 Aralık 12:45",
-    "url": "https://malatyahaber.com/malatyamizin-gelisimine-yonelik-projeler-hakkinda-istisarelerde-bulunduk"
-   },
-   {
-    "kategori": "Hava ve hizmetler",
-    "baslik": "Meteoroloji'den Malatya İçin Yağmur Uyarısı",
-    "ozet": "Meteoroloji Genel Müdürlüğü'nün son verilerine göre, Malatya genelinde aralıklı ve yer yer kuvvetli yağmur bekleniyor.",
-    "kaynak": "malatyanethaber",
-    "zaman": "29 Aralık 02:32",
-    "url": "https://www.malatyanethaber.com.tr/meteoroloji-den-kritik-uyari-malatya-da-yagmur-etkili-olacak/119020/"
+    "baslik": "Malatya'da kar yağışı etkisini artırıyor",
+    "ozet": "Meteoroloji uyarılarının ardından Malatya'nın yüksek kesimlerinde ve Darende ilçesinde kar yağışı başladı. Yetkililer buzlanma ve don olaylarına karşı ulaşımda dikkatli olunması konusunda uyarıda bulundu.",
+    "kaynak": "Bu Sabah Malatya",
+    "zaman": "30 Aralık 09:38",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPc0hhZDI3Y3BXNFVZZ215d0NnelVLY20tQktJYkVXUFI1OWMyVWFwbFRGeC1aNzhFa2RqQzRQSHN3bXZ3SkdiY1k0ajJYeTNqaTktUGoyQUpmbTgwWWpGekdvck9YaDFPMU5pZjZEMm1ma0h2aktBZXdPX3l0YnNoU3dXWTZ5VkJpS0VtTGN3MlFnbGl5THc2YUpVa2lRWnhveWYwUms2VTNZMUZo?oc=5"
    },
    {
     "kategori": "Hava ve hizmetler",
     "onemli": true,
-    "baslik": "4 İlçede Planlı Elektrik Kesintisi",
-    "ozet": "İşletme ve bakım çalışmaları nedeniyle 30 Aralık 2026 Çarşamba günü Malatya'da 4 ilçeye bağlı 15 mahallede planlı elektrik kesintisi uygulanacak.",
-    "kaynak": "Malatya Sonsöz Haber",
-    "zaman": "29 Aralık 10:30",
-    "url": "https://malatyasonsoz.com.tr/haber/29419433/malatyada-4-ilcede-elektrik-kesintisi-yasanacak"
+    "baslik": "15 mahallede planlı elektrik kesintisi",
+    "ozet": "Malatya'da bakım ve onarım çalışmaları nedeniyle Yeşilyurt, Arapgir, Akçadağ ve Yazıhan ilçelerine bağlı 15 mahallede 8 saate varan elektrik kesintileri uygulanacak.",
+    "kaynak": "Güneş Tv",
+    "zaman": "29 Aralık 15:30",
+    "url": "https://www.gunestv.com/malatyada-30-aralikta-15-mahallede-elektrik-kesintisi-bazi-bolgelerde-8-saat-surecek"
    },
    {
     "kategori": "Ekonomi ve kent",
-    "baslik": "Malatya Kayısısında Sevkiyat Yeniden Başladı",
-    "ozet": "Zirai don ve sağanak yağışların üretimi baskılamasına rağmen, coğrafi işaret tescilli kuru kayısılarda pazar kayıpları onarılarak sevkiyat başladı.",
-    "kaynak": "KARAR",
-    "zaman": "29 Aralık 06:08",
-    "url": "https://www.karar.com/guncel-haberler/malatya-kayisisi-ara-verilen-pazara-geri-dondu-don-ve-saganak-sonrasi-4-2093337"
+    "onemli": true,
+    "baslik": "Sağlık personeli alımı başvuruları başladı",
+    "ozet": "Malatya'da 86 sağlık personeli alımı için tercihler bugün itibarıyla başladı. İlan edilen kadrolar arasında hemşire pozisyonunun yer almadığı belirtildi.",
+    "kaynak": "Bu Sabah Malatya",
+    "zaman": "30 Aralık 10:02",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNOEpxTlRtWXlualNoMDIzaVFqSllYUmxDMXlNRzFGMjdiQW90S3NlUEJJQjcxbmtsV1dnbzJ6SC1ZZkxOaG1YZ0s5OWY1WnVzQlYteVhmT1N3MTdxY25DYXJWc255SVFJeXkyQk9DOXJiTm5tU1c1amV1SU8zVDcxeEtLdWRkSVBLbFNQTVV3NmZKS1MxbGNLMXMxUTl6bTFRZnl0Y3lnSDFaZmliZGxvM0NmVQ?oc=5"
    },
    {
     "kategori": "Ekonomi ve kent",
-    "baslik": "Sembol Cami İçin Yeniden İnşa Protokolü",
-    "ozet": "Depremlerde yıkılan Niyazi Mısri Camii'nin yeniden inşası için protokol imzalandı ve yapımını bir hayırsever üstlendi.",
+    "baslik": "Elektrik şebekesine büyük yatırım",
+    "ozet": "Malatya'da kış şartları öncesinde elektrik şebekesinin güçlendirilmesi amacıyla milyarlık bir yatırım projesi hayata geçiriliyor.",
     "kaynak": "Malatya Sonsöz Haber",
-    "zaman": "28 Aralık 09:26",
-    "url": "https://malatyasonsoz.com.tr/haber/29413092/malatyanin-sembol-camisi-icin-imzalar-atildi"
+    "zaman": "30 Aralık 09:46",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdXhPdlVtQ2xsbGJCTExhS1FTYTRFa3F4NjRjVDZnWklTeGZtS2JXdUZzdC1rU1p2SXFIRllDTWZjYW5WM0NlT2JheUo4VUF0R3dkQlV6U01QZEVfQldha0VzaVVVZkc1dDNXNUZLTTFPTnc2RlpoN2JFQnpCd0FfUGQ0YU5sdUxxdVNXOG5ZOEt6akd1bXJvZnlnTVZyTFUtSFdmWNIBqgFBVV95cUxNS2NBYUItTjIzWEd0Q0JjOE5ETTBHWXBUVHEtR2JYVGE4M2tiaU03cUdWMFI2X19sTS01RDFKTHZaNjB5X2h5c2p2dV9wTDZJQTZWVlVyZTZ3ZHlSb1lZeVlVcDhid3hqOXRxN3liOGRqMFB3eF96QzlJVERKUExxdFNEbE9JYTlfNEZpSlRWQVJnS2FPelFUX2NNQTlkY3ZTV1JxYloxMnN2Zw?oc=5"
    },
    {
     "kategori": "Yaşam",
-    "baslik": "Dijital Eğitim Platformu Öğrencilerle Buluştu",
-    "ozet": "Bir dijital eğitim platformu, Malatya'da öğrenci ve ailelerle bir araya gelerek yeni nesil öğrenme metotlarını ve sınav süreçlerini konuştu.",
-    "kaynak": "DHA",
-    "zaman": "28 Aralık 07:36",
-    "url": "https://www.dha.com.tr/egitim/dijital-egitim-platformu-doping-hafiza-malatyada-ogrenci-ve-ailelerle-bir-araya-geldi-3008390"
+    "baslik": "Ceza infaz kurumunda yeni işletme",
+    "ozet": "Malatya'daki ceza infaz kurumunda hükümlülerin mesleki beceri kazanması amacıyla oto yıkama işletmesi hizmete açıldı.",
+    "kaynak": "Malatya Sonsöz Haber",
+    "zaman": "30 Aralık 10:13",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPX1MwY3EzVWloRkQxdG1aV2U5eWhwLVVhcTI2MjJaMC1QcFRUMnpEVTVRSEVPRFNNZGJOa05wVHRLamJFd3lZMmEtNklHX2t2YWd6bmU4ekpfRE4zNm5zRlBCV0JKVWlIcVFSQnVIQjM0RTk0Qjhqb0x4M0dQdU43enpiNlpld3I4UVZaOXlkaGtWbVF6TFpFV19idnFnNXdMOGVDRNIBqgFBVV95cUxNdXI3OTBMOFJFV09WSXZZUmhfTEwwVC02aGdZYm14bE9pVm9rTE5ic09XZnlPQTRBalpsNHU0dTd0TFlkam9aMXJHLTRCc3o1Vm8xT0RSaWtaUG9yUEd6amtkSzRDeVpJdTNhMlA3WnZob2dBZ1hsellFdzhGdmlMdFpqSnhYbVN6YVRLTDFWTWNQWEdpNXZFUnFyT2M2UUptanZGMk44OUo4QQ?oc=5"
+   },
+   {
+    "kategori": "Gündem",
+    "baslik": "İl Müftüsü'nden yılbaşı açıklaması",
+    "ozet": "Malatya İl Müftüsü, yılbaşı kutlamalarının dini açıdan uygun olmadığına dair bir açıklama yaptı.",
+    "kaynak": "Malatya Sonsöz Haber",
+    "zaman": "30 Aralık 09:47",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUm5TcVdtMFAtN29JZFhnTWZ5MV9FUV9kcTBmdElVMDdGUzVlZ29FRUU2NjIzY3dKaW9NQXZBTXQ1R1BaRFJicDFRaUtpTTZ0cmRueFgtQkRhTkdxY0R0Y0hpNVJfdEVmY215b19vamdwa3ZsSW94U01JZlBKNWFPZHlrWjRTend0V3dUNWNvNEhqN2pYOTRGeFdoTzZLcXJkSmRLb2Z30gGrAUFVX3lxTE1LUHZYTlo0TTJwdWN0Rm9TVFJfdDllek5GdkJaN0gtMHhZU0F1VFBja0JhSG1OOWVyWWEtdlRPdXFGdk5zdWlCUnBkQTlwWXNmR09BUDFSWThvWFNqSVdMWFA0bjhLbDVTSi11RzctZkhrd2lqRzAxeUM3cTZJRlhaZkw4ZW02ZEdtMnFlN3dUbHRnaW9XTGk4dTRLVmktZlYyX3RLLXpRN19zdw?oc=5"
    }
   ],
-  "ipucu": "Bu gelişmeler, Malatya'daki altyapı çalışmaları, eğitim durumu, tarımsal ticaret ve kentteki yeniden imar faaliyetlerinin son durumunu yansıtması açısından önem taşımaktadır.",
+  "ipucu": "Malatya'da bugün etkili olan kar yağışı ulaşımı zorlaştırırken, planlı elektrik kesintileri günlük yaşamı etkileyen en önemli hizmet başlıkları arasında yer alıyor.",
   "kaynaklar": []
  }
 }

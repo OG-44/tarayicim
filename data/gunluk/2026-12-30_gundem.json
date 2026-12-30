@@ -2,80 +2,72 @@
  "tarih": "2026-12-30",
  "modul": "gundem",
  "kaynak": "zamanlanmis",
- "olusturma": "2026-12-30T01:37:46.418Z",
+ "olusturma": "2026-12-30T07:49:47.523Z",
  "veri": {
-  "baslik": "30 Aralık 2026 Gündem Bülteni: Türkiye ve Dünyadan Öne Çıkan Gelişmeler",
-  "giris": "Ekonomik güven endeksindeki düşüş ve yerli savunma sanayiindeki son gelişmeler bugün öne çıkan başlıklar arasında yer alıyor. Uluslararası alanda ise diplomatik temaslar ve bölgesel gelişmeler dikkat çekiyor.",
+  "baslik": "30 Aralık 2026: Bilim ödülleri, ekonomik piyasalardaki hareketlilik ve dış politika gündemi",
+  "giris": "Bugün Türkiye'de bilim dünyasının en prestijli ödülleri sahiplerini bulurken, ekonomi piyasalarında altın fiyatlarındaki sert düşüş ve dış politikada bölgesel gerilimler öne çıkıyor. Yılın son günlerine girerken hem akademik başarılar hem de finansal piyasalardaki değişimler dikkat çekiyor.",
   "haberler": [
-   {
-    "kategori": "Ekonomi",
-    "onemli": true,
-    "baslik": "Ekonomik Güven Endeksi Aralık'ta Geriledi",
-    "ozet": "TÜİK verilerine göre ekonomik güven endeksi Aralık ayında yüzde 2,6 oranında azalarak 95,9'a geriledi. Bu oran son iki yılın en düşük seviyesi olarak kayda geçti.",
-    "kaynak": "Bloomberg HT",
-    "zaman": "28 Aralık 05:04",
-    "url": "https://www.bloomberght.com/ekonomik-guven-2-yilin-en-dusuk-seviyesinde-3799019"
-   },
-   {
-    "kategori": "Türkiye",
-    "onemli": true,
-    "baslik": "Milli Füze TAYFUN Blok-3 Envantere Girdi",
-    "ozet": "Türkiye'nin geliştirdiği milli füze TAYFUN Blok-3 envantere alındı. Gelişme uluslararası kamuoyunda da yankı uyandırdı.",
-    "kaynak": "Hürriyet",
-    "zaman": "29 Aralık 17:57",
-    "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOTnpraTNSMm1ycGZpQV9SNnhJWjJMcGFneWpDZGRfTVBpb3Q5eldkZGp6dG9wWWt3UXNhanBtNUZqVFllblpFTkpoN3IyUkhWWDJNNElLODl3LVFYbmJnLTFCZC1nazY3VURqVS15cXZoc0JhNGhLZEpUZ21GZ1RrdTMzbkh3dmdIdlhfN0llbF9ucUxfUDN4cVRsTjhRZzc0cHJFWk1WNmYyNUgzeFNZU0gyRWRBU0xVbWtqR2ZPUmNGN3hKUkZVZW9wdlN2NUNfbnVyaFNjUXZRemNwbEtRUXBjNVA1NzZuVl8xSU9Uc1BoSi1LRmFrV1Q3RjJIT0h4M1A3N18ybVNEUQ?oc=5"
-   },
-   {
-    "kategori": "Ekonomi",
-    "baslik": "Ekonomi Yönetiminden 'Made in EU' Mesajı",
-    "ozet": "Ekonomi Koordinasyon Kurulu toplantısında, Avrupa Birliği'nin Türkiye'nin itiraz ettiği korumacı önlemlerinin yakından takip edildiği vurgulandı.",
-    "kaynak": "Ekonomim.com",
-    "zaman": "28 Aralık 09:33",
-    "url": "https://www.ekonomim.com/ekonomi/ekonomi-yonetiminden-made-in-eu-mesaji-yakindan-takip-ediyoruz-haberi-940266"
-   },
-   {
-    "kategori": "Dünya",
-    "baslik": "Rusya ile Ukrayna Arasında Esir Takası",
-    "ozet": "Amerika Birleşik Devletleri Başkanı Trump, Rusya ile Ukrayna'nın 1400 esiri takas edeceğini açıkladı.",
-    "kaynak": "Habertürk",
-    "zaman": "29 Aralık 23:39",
-    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNUdFQ283OUtsUkFvaVZ4cW9pc1QzXzBIQTBRRGpsdHVMNzFONmVQdVJaQXF6M3pUcDc3T2hGT1JRWnAtck53bWtFRFd5NUtYVjFobEpvbml2MVE0RW8tWHpiUWMzdVBfQlNwdXk2R01lWlZNSkNzT0JRcmtLMGdhbVRkYlJ6Mnl3LUxZUUd2RE0?oc=5"
-   },
-   {
-    "kategori": "Türkiye",
-    "baslik": "KPSS 2026/3 Tercih Kılavuzu Yayımlandı",
-    "ozet": "Sağlık Bakanlığı personel alımı için KPSS 2026/3 tercih kılavuzu erişime açıldı. Adaylar tercihlerini kılavuz doğrultusunda yapabilecek.",
-    "kaynak": "NTV Haber",
-    "zaman": "29 Aralık 14:33",
-    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOZk9Eb1VRMm9EU1M0cEJHbU9tblhoaDZxenZ6M0J3cmY3enVWZk0tbTBHbVAzVnZuQnVXSGdyb3ZGbHk2RTk3aHk4TUM3OVVsaDVFQkhiUkFqT0gtSVZkcHk0OHJ3alVCT1dxNFhzUUt4ZFpBU2dlMThrdzBjMGtxaXRlamJDdzN2cktfdnY0UnNTbDljTzlIcjdDYXdUa1Q0TEExdURNZ0w1a2pvcDMwaUdSZEQyamY1Z0ZTdnVXY2NkbGNXOXFZNVVCVDdlMWpWb056bG1NUdIB3AFBVV95cUxOS2tDWWd0aDlNWmVNQzEtN1REbzRuTS1jX3h2Y2JHNWdzcWwxLVhjMjMyU0YxelhZd0xmRlp6cHpLWlBCTEtpcENGWHA2RmdtRUZZZ0ttS0JpNGpNeERwbXJYbURDbHdNbEhOdFliY3ZsZXBLM1BubllwRFAxdGUzTmZHZGwwQjNZTFhSY3FXWWdlMkFlZHNmZi1HSV9iaHBoMzNVY1FVc1R0Ymdka3dwLVZGcjY0VkFxTFpBZnhCeDJVR2NQXzh0MmFGLWY2MG5QX2dmZDlKaG1Oa3dn?oc=5"
-   },
    {
     "kategori": "Bilim ve teknoloji",
     "onemli": true,
-    "baslik": "Yapay Zeka Kalp Krizinin Gizli Habercisini Tespit Etti",
-    "ozet": "Oxford Üniversitesi'nde geliştirilen yapay zeka sistemi, kalp krizinin gizli habercilerini erken aşamada tespit etmeyi başardı.",
-    "kaynak": "NTV Haber",
-    "zaman": "29 Aralık 21:33",
-    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOcWI2eTJxMnVReEpjVHBzcVBsRzF4YUJlMm9ubThWQ0x5dGkwRU9UX3c3dHp6aUE1Q1gwcm14d202cDdwdndlZmVUNjhUTW9NWk1RVWo5dHVicG9nSXhMLVdmRGFXdTIwNHcwbE1NYWNxb2N6V3MtakYwdDBBdXhpR1A1WDZqN29NQTZrYjJRWGR3ZVhfLTl2S3BGaU9MT3dLZVYzYVU4NXdCY0xvczVYRGx4d0tJazR1bFdkMHJ6WmQxcVBaZXlJ?oc=5"
+    "baslik": "2026 TÜBA ve TÜBİTAK Bilim Ödülleri sahiplerini buldu",
+    "ozet": "Türkiye'de bilimsel araştırmaları teşvik etmek amacıyla düzenlenen 2026 Bilim Ödülleri, Beştepe'de gerçekleştirilen törenle 72 bilim insanına takdim edildi.",
+    "kaynak": "KARAR",
+    "zaman": "29 Aralık 15:10",
+    "url": "https://www.karar.com/teknoloji-haberleri/2026-bilim-odulleri-sahiplerini-buldu-72-bilim-insani-odullendirildi-2093572"
+   },
+   {
+    "kategori": "Ekonomi",
+    "onemli": true,
+    "baslik": "Altın fiyatlarında 13 yılın en sert düşüşü",
+    "ozet": "Gram altın 5 bin 900 liranın altına gerileyerek son 13 yılın en keskin düşüşünü yaşadı; piyasalar Fed'in atacağı adımlara odaklandı.",
+    "kaynak": "Uzmanpara",
+    "zaman": "30 Aralık 07:45",
+    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPVnpfbjItRkdvRThyM2ZUYXV1UWVQRmV5UTNnczE2ejBHWUVYTHMzZ3p5UURDelluM0NJaEpqNGUyQ0F6UWZVNUlnS19lNGxXQXhnQ3ZGMXhXb2RMWHpRX1JIWGlaN0toa1lzZUhlUE5lWnZDdGJ3dk41VkxXVzZvZHQ3S191LXZvSHdOZmZLOU5PTjIxaFpUYzZZV2ItVjZHMV9WcXZ0TkJmdThOREFDVWJub3RUZks0c0tOQU9waGNHcTlJYmhJWXBxTDJsR2JKUkRReXhxSVJ3c3VDQnFvZTdR?oc=5"
    },
    {
     "kategori": "Dünya",
-    "baslik": "Yunanistan'da Maske Zorunluluğu Geri Döndü",
-    "ozet": "Yunanistan'da artan grip ve Covid-19 vakaları nedeniyle maske zorunluluğu yeniden yürürlüğe girdi.",
-    "kaynak": "Cumhuriyet",
-    "zaman": "29 Aralık 09:01",
-    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOV0l3aS13alNaRV9zekptZFd5SkNQbkswcV81NEpybjU3U1FRbDZ2dGRMZlJqUlVZQ3htcnJGVG15WGV2STktRHd0X2pxZmswckoyaGVpNmg0RGxkRE8xNklXc2Q3SF8yT3ZGaEM0Um9XT3pScHdnUGVVY1VsUkJMX1FKQnlqWEtUTDBSMWNPOE14N0czQTNNX2VDWnFaNDUtZVJja0dzbWRGRlpBRUgw?oc=5"
+    "onemli": true,
+    "baslik": "İran Cumhurbaşkanı Pezeşkiyan'dan ilaç temini eleştirisi",
+    "ozet": "İran Cumhurbaşkanı Pezeşkiyan, ilaçları Türkiye'den almak yerine Hindistan'dan 10 kat daha pahalıya temin ettiklerini belirterek duruma tepki gösterdi.",
+    "kaynak": "Son Dakika",
+    "zaman": "30 Aralık 09:23",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSFRWY2pnUnNuN21PT0NNTUpjZEJrZEdZUWRMQ09ZNWNzZzQyWlFFc19zTzIwam50QUhjYnRnaFlPMzQtdWRpbmU2M3Q5OFBvY2dLLWsyMkhTS3gxczN1VzhabW9uUXhyOEpLZmdrbklCMzhpWTRmemF0SEhBR1VMeGYwNlpZU2RpQWtCUlhHZFFHOFo4UFZaV211YW5IZ9IBmwFBVV95cUxOeFpaUkZXNUJXNlBFR3NkQmpDbTZSV2NrekFlOVUySVVTdFFSZkhZdlVwMnJiTWxRVXVSQ3pNMjRwNjlsZktrQ2FOZHByY3otaVgxZmN6a3NLXzNLWkxLMEFmTlE4LU82cE55ZmtKSlBabDczTGNsTkc5XzR3blhaZGpJVU4yZWNNRnd0bGhfN3RsLV9NZUhNMmtSYw?oc=5"
+   },
+   {
+    "kategori": "Türkiye",
+    "baslik": "Beyin cerrahlarına rüşvet operasyonu",
+    "ozet": "Yürütülen bir rüşvet soruşturması kapsamında sekiz beyin cerrahı tutuklanarak cezaevine gönderildi.",
+    "kaynak": "Diken",
+    "zaman": "30 Aralık 07:26",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBobXZxVlNlREJnMkVXVHJjZDI0c0dKUlQ0ZHFOQWFNVVBJai1tbTdaa2p2Rnl2U1poMnB3dERBQy13SURYRmsxVERQXzh2bkdZWXdPR1BxNmluOUUzWDMyM0xFV0stMnlVUWZhelVaQ0xoUzlNWkxRbnk3V0ZOM3M?oc=5"
+   },
+   {
+    "kategori": "Dünya",
+    "baslik": "ABD'de iki F-16 uçağı pistte çarpıştı",
+    "ozet": "ABD'de gerçekleşen olayda iki F-16 savaş uçağının pist üzerinde çarpıştığı bildirildi.",
+    "kaynak": "Sözcü Gazetesi",
+    "zaman": "30 Aralık 03:45",
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1udTZUaDEteDhWWW9ud1RPbzB2SklHSHJSbDhSa2VPc0lUTWFBSmhjcXduOE5KOG90MExHdkVhUEhVcjJrOGh6dG5KZUljT2VYejFIanNmTXREVWx4RHh4aTNoV2lSTXdiVlBfaWNPQWtHWkR0MnFJ?oc=5"
+   },
+   {
+    "kategori": "Ekonomi",
+    "baslik": "Akaryakıt fiyatlarında indirim beklentisi",
+    "ozet": "Piyasalardaki güncel veriler ışığında akaryakıt fiyatlarında yeni bir indirim beklentisi oluştu.",
+    "kaynak": "Haber 7",
+    "zaman": "30 Aralık 09:23",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTGNKQW40b3B6UVBJWEJWYjVoRzlZN0JNLThmejN5UGJCT0VFUG1CalZxVUk3eXJ6MU92aDVVVFFHQTkxUnE3c2haNXFuVlYtRlVTajZOZjhjRklyUWxWVnFnNFE3eXZ5aUt3VlJuMlg2aU9EcTNjQkZKdk1Sd1VHSVg4X0lEYXhXT1lTdXpvYzNxU0NwMnA40gGiAUFVX3lxTE1QVm5wcnVaT2NrVlNmY2c4d2VMSDN5bVJYelRKT3VqS043NHl2RlotelJWeExlY0hGSUFKWGVXS3BqLUxrV0U4c0xxTU5OU2FhVFFxLXBvMGg1NVpxX19icl9ZUEhmZkxIYm5mdmFaZEVrNUZkeFBLbVY4QWVxT0F6RFFiTmlUcy1BVFFEZVI3LTZ6WnBuTkhIUTlZNDducmtQUQ?oc=5"
    },
    {
     "kategori": "Spor",
-    "baslik": "Eyüpspor'da Sportif Direktörlüğe Zafer Turan Getirildi",
-    "ozet": "Eyüpspor kulübünden yapılan açıklamaya göre sportif direktörlük görevine Zafer Turan getirildi.",
+    "baslik": "Galatasaray'dan Osimhen hamlesi",
+    "ozet": "Galatasaray, Victor Osimhen'in yokluğunda kadrosunu güçlendirmek için yeni bir isimle görüşmelere başladı.",
     "kaynak": "NTVSpor",
-    "zaman": "29 Aralık 23:28",
-    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOelZzbDBFYmkzUDNiX1o3bzMyai0ySW9uMzlMallrV1JDSGRrOHVoUjBmRnRwdWFiYWo4ejdhYkZTSEl2WldpblhOQXVDRDhzUXE5bm5HTlk2YnU5NVg2T0hEeEFxOWVpS3Jxd3BGajJMY2I3bDhwTXkwNXMyaDlHYTY3cXhUajdoNlUza2JZVkduSkpudVHSAZsBQVVfeXFMUFltYjg5R2hHaExlQTRRQ3V0enhza3hnZzBjYzdjeENWUDU0VDVIdW5YUHR0VkNmOUJQQ0llNjlZYm8tNkUxc1BERFEzcW5adFBKV1RJRTdWTGlZZDM0UE55dXpuRUN1dnJlOXktWUR0bDVUX2trUi10czJIeS1NQkFiQm1kYkxfX204YmhUbm9iNDlHOVpEbTJMRzg?oc=5"
+    "zaman": "30 Aralık 07:30",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQT21POExTR2hwUUZqWDZQaG11U3d3aUJDQ3dmQ3VfekFjdWV0ZndkMTdaRDduT3VVa1pjTXVKMzBpanZZYm4xRVB3YmtiTmFhVEF5aGlEYlQ5cDE2eDJTY21YWEVqdTFiQWJzTGJjU2F4dTBqbjR1cE5LQXZwd2VmYmYtai0wbmZXeDJKeUFCZmFCRkJMT2NnWUhJdmdBSGlrU2hlN3diaUlhT004bGRDSm9GbzbSAboBQVVfeXFMTkM3SWRRdkpfcTN5QjktN1VrSUt1aDVwUnIxYkMwRXRCUGcyUXJDbElXdk1xZ1N3SkdjZ1dpaFh0Q29jeVh6OWpkTEFremVPZGR4enNaRW1WNWc5RFlFUWJaX3Z6X05Ybl9yTWNyZ01mVXJnQ0E1c09UNE4xbWZnTmh5QUwtdEhwdlpiZXFIWEJkdkViMnBNYlJTR3hQSkpCWFNDSDh4U0JaVjNudlpsZ0liM3ctUWRRRy13?oc=5"
    }
   ],
-  "ipucu": "Ekonomik verilerdeki değişimler ve teknolojik yenilikler hem iç piyasayı hem de uluslararası ilişkileri doğrudan etkiliyor. Bu gelişmeler önümüzdeki dönemin stratejik adımlarına ışık tutuyor.",
+  "ipucu": "Bilim ödülleri ülkenin akademik vizyonunu yansıtırken, altın fiyatlarındaki değişimler ve dış politika açıklamaları ekonomik istikrar ve bölgesel ilişkiler açısından kritik öneme sahiptir.",
   "kaynaklar": []
  }
 }

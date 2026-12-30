@@ -2,64 +2,64 @@
  "tarih": "2026-12-30",
  "modul": "m-my0xtq9n",
  "kaynak": "zamanlanmis",
- "olusturma": "2026-12-30T01:38:42.732Z",
+ "olusturma": "2026-12-30T07:50:30.785Z",
  "veri": {
-  "baslik": "30 Aralık 2026 Güvenlik ve Terör Olayları Bülteni",
-  "giris": "Son 24 saat içerisinde dünya genelinde ve yurt içinde meydana gelen güvenlik olayları ile silahlı saldırı gelişmeleri rapor edilmiştir. Batman'daki cinayet ve Pakistan'daki polis karakoluna yönelik saldırı girişimi bültenin öne çıkan başlıkları arasındadır.",
+  "baslik": "Dünya genelinde terör ve şiddet olayları tırmanıyor",
+  "giris": "30 Aralık 2026 itibarıyla Pakistan'daki güvenlik saldırıları ve uluslararası terör endişeleri öne çıkıyor. Bölgesel çatışmalar ve güvenlik tehditleri dünya gündemini meşgul etmeye devam ediyor.",
   "haberler": [
    {
     "kategori": "Güvenlik",
     "onemli": true,
-    "baslik": "Batman'da Silahlı Saldırı: 21 Yaşındaki Genç Hayatını Kaybetti",
-    "ozet": "Batman'da iki ayrı mahallede meydana gelen olayda silahlı saldırıya uğrayan 21 yaşındaki Bedirhan Özkoç yaşamını yitirdi.",
-    "kaynak": "Cumhuriyet",
-    "zaman": "29 Aralık 17:34",
-    "url": "https://www.cumhuriyet.com.tr/turkiye/batman-da-silahli-saldiri-21-yasindaki-genc-hayatini-kaybetti-2569125"
+    "baslik": "Pakistan'da polis karakoluna terör saldırısı",
+    "ozet": "Pakistan'ın Peşaver kenti yakınlarındaki Hassan Khel bölgesinde bulunan Spin Wala polis kontrol noktasına düzenlenen terör saldırısı güvenlik güçleri tarafından engellendi. Olayda iki polis memuru yaralandı.",
+    "kaynak": "Daily Times on MSN",
+    "zaman": "29 Aralık 23:09",
+    "url": "https://www.msn.com/en-xl/news/news/two-cops-injured-in-terror-attack-on-hassan-khel-postpublished-on-december-30-2026-3-39-am/ar-AA2kzA97"
    },
    {
     "kategori": "Dünya",
     "onemli": true,
-    "baslik": "Pakistan'da Polis Karakoluna Terör Saldırısı Girişimi",
-    "ozet": "Peşaver banliyölerindeki Hassan Khel bölgesinde bulunan polis kontrol noktasına düzenlenen terör saldırısı girişimi güvenlik güçlerince engellenirken, iki polis yaralandı.",
-    "kaynak": "Daily Times on MSN",
-    "zaman": "29 Aralık 17:58",
-    "url": "https://www.msn.com/en-xl/asia/pakistan/two-cops-injured-in-terror-attack-on-hassan-khel-postpublished-on-december-30-2026-339-am/ar-AA2kzA97"
-   },
-   {
-    "kategori": "Son Dakika",
-    "baslik": "Eski Menajerin Evine Silahlı Saldırı Soruşturmasında 5 Tutuklama",
-    "ozet": "Sarıyer Zekeriyaköy'de rapçi Sagopa Kajmer'in eski menajeri Alican Parlak'ın evine düzenlenen silahlı saldırıyla ilgili gözaltına alınan 5 şüpheli tutuklandı.",
-    "kaynak": "Son Dakika",
-    "zaman": "29 Aralık 11:09",
-    "url": "https://www.sondakika.com/3-sayfa/haber-sagopa-nin-eski-menajerinin-evine-saldiriyla-20572741/"
+    "baslik": "Kilise saldırısında 34 kişi hayatını kaybetti",
+    "ozet": "Noel ayini sırasında bir kiliseye düzenlenen terör saldırısında en az 34 Hristiyan ibadet eden kişi katledildi. Saldırganlar ayrıca bölgedeki yaklaşık 40 evi ateşe verdi.",
+    "kaynak": "Daily Star",
+    "zaman": "29 Aralık 07:30",
+    "url": "https://www.dailystar.co.uk/news/latest-news/34-beheaded-during-christmas-prayer-38020094"
    },
    {
     "kategori": "Dünya",
-    "baslik": "Fransız Siyasetçiden Yeni Terör Saldırısı Şartıyla Abaya Yasağı Önerisi",
-    "ozet": "Fransa'da cumhurbaşkanı adayı David Lisnard, ülkesinde yeni bir terör saldırısı düzenlenmesi durumunda abaya giyilmesini yasaklamak istediğini belirtti.",
+    "onemli": true,
+    "baslik": "Fransa'da cumhurbaşkanı adayından 'terör' şartlı yasak önerisi",
+    "ozet": "Cumhurbaşkanı adayı David Lisnard, seçilmesi ve ülkede yeni bir terör saldırısı yaşanması durumunda abaya giyilmesini yasaklayacağını açıkladı. Lisnard, abayanın siyasi bir sembol olarak kullanılabileceğini savundu.",
     "kaynak": "Son Dakika",
     "zaman": "29 Aralık 18:13",
     "url": "https://www.sondakika.com/guncel/haber-lisnard-abaya-yasagini-secilme-ve-yeni-teror-20573723/"
    },
    {
     "kategori": "Güvenlik",
-    "baslik": "Bakırköy'de Park Halindeki Otomobile Silahlı Saldırı",
-    "ozet": "Bakırköy'de park halindeki bir otomobile silahlı saldırı düzenlenirken, kaçan şüpheli Fatih'te yakalandı; olayda ölen ya da yaralanan olmadı.",
-    "kaynak": "Habertürk",
-    "zaman": "29 Aralık 15:49",
-    "url": "https://www.haberturk.com/gundem/bakirkoy-de-park-halindeki-otomobile-silahli-saldiri-3938772"
+    "baslik": "Batman'da silahlı saldırı sonucu bir genç hayatını kaybetti",
+    "ozet": "Batman Kültür Mahallesi'nde düzenlenen silahlı saldırıda 21 yaşındaki Bedirhan Özkoç ağır yaralandı; kaldırıldığı hastanede tüm müdahalelere rağmen kurtarılamadı.",
+    "kaynak": "Son Dakika",
+    "zaman": "29 Aralık 17:45",
+    "url": "https://www.sondakika.com/3-sayfa/haber-batman-da-silahli-saldiri-sonucu-21-yasindaki-genc-20573669/"
+   },
+   {
+    "kategori": "Son Dakika",
+    "baslik": "Alican Parlak'a yönelik saldırıda 5 şüpheli adliyede",
+    "ozet": "Rapçi Sagopa Kajmer'in eski menajeri Alican Parlak'ın evine düzenlenen silahlı saldırı soruşturmasında gözaltına alınan 5 şüpheli adliyeye sevk edildi.",
+    "kaynak": "Yeni Alanya Gazetesi",
+    "zaman": "29 Aralık 06:22",
+    "url": "https://www.yenialanya.com/sagopa-kajmerin-eski-menajerine-silahli-saldiri-unlu-rapciden-aciklama"
    },
    {
     "kategori": "Dünya",
-    "onemli": true,
-    "baslik": "ABD'den Küba'ya Yönelik Askeri Saldırı Tehditleri Sürüyor",
-    "ozet": "ABD Başkanı Donald Trump, Küba'ya yönelik askeri saldırıların ardından yaptığı açıklamada, gizli silah programı iddiasıyla saldırıların artabileceğini ifade etti.",
+    "baslik": "Trump'tan Küba'ya yönelik yeni saldırı tehdidi",
+    "ozet": "ABD Başkanı Donald Trump, Küba'nın gizli silah programı yürüttüğünü iddia ederek askeri saldırıların artabileceği yönünde açıklamalarda bulundu.",
     "kaynak": "Mynet",
     "zaman": "28 Aralık 13:37",
     "url": "https://www.mynet.com/haber/son-dakika-trump-tan-kuba-ya-yeni-saldiri-tehdidi-gizlice-silah-programi-yurutuyordu-110107326996"
    }
   ],
-  "ipucu": "Bu gelişmeler, yerel güvenlik tehditleri ile uluslararası alandaki askeri ve politik gerilimlerin yakından takip edilmesi gerektiğini göstermektedir. Sınır ötesi operasyon sinyalleri ve terörle mücadele önlemleri küresel istikrar açısından kritik önem taşımaktadır.",
+  "ipucu": "Pakistan ve kilise saldırıları, bölgesel istikrarsızlığın ve dini hedeflere yönelik şiddetin arttığını gösteriyor. Siyasi figürlerin terör olaylarını iç politika malzemesi yapması ise güvenlik tartışmalarını derinleştiriyor.",
   "kaynaklar": []
  }
 }

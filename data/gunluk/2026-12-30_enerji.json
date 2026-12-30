@@ -2,68 +2,76 @@
  "tarih": "2026-12-30",
  "modul": "enerji",
  "kaynak": "zamanlanmis",
- "olusturma": "2026-12-30T01:38:18.265Z",
+ "olusturma": "2026-12-30T07:50:03.653Z",
  "veri": {
-  "baslik": "Enerji Piyasalarında Yeni Yıl Öncesi Yoğun Gündem: Zam Beklentileri, Tavan Fiyat ve Yaptırımlar",
-  "giris": "30 Aralık 2026 itibarıyla enerji piyasaları, 2027 yılına girerken elektrik ve doğal gaz tarifelerinde konuşulan yeni zam senaryoları, tavan fiyat artışları ve küresel tedarik zinciri krizleriyle hareketli bir dönemden geçiyor. BOTAŞ'ın il bazında getireceği yeni tüketim limitleri ve Avrupa'nın Rus LNG'sine yönelik ambargo hazırlıkları piyasaların odağında yer alıyor.",
+  "baslik": "Enerji Piyasasında 2027 Hazırlığı: Zam Beklentileri ve Yeni Düzenlemeler",
+  "giris": "Türkiye enerji piyasası, 2027 yılı için planlanan tarife düzenlemeleri ve elektrik tavan fiyatı güncellemeleriyle hareketli bir döneme giriyor. Akaryakıt tarafında ise yılın son günlerinde beklenen indirimler sürücülerin gündeminde yer alıyor.",
   "haberler": [
+   {
+    "kategori": "Türkiye",
+    "onemli": true,
+    "baslik": "Elektrik piyasasında tavan fiyat revizyonu gündemde",
+    "ozet": "EPDK'nın yılın son toplantısında elektrik tavan fiyatının megavat saat başına 4 bin 500 TL'den 7 bin TL'ye yükseltilmesi bekleniyor.",
+    "kaynak": "Aydın Ses Gazetesi",
+    "zaman": "29 Aralık 17:00",
+    "url": "https://www.sesgazetesi.com.tr/elektrik-ve-dogalgaz-kullananlar-dikkat-2027-zam-senaryosu-belli-oldu"
+   },
+   {
+    "kategori": "Türkiye",
+    "onemli": true,
+    "baslik": "2027 yılı için elektrik ve doğal gazda zam beklentisi",
+    "ozet": "Sektör kaynaklarına göre, 2027 yılında elektrik ve doğal gaz tarifelerine yıl sonu enflasyon hedefi doğrultusunda en az yüzde 21 oranında zam yapılması öngörülüyor.",
+    "kaynak": "Afyon Türkeli Gazetesi",
+    "zaman": "29 Aralık 05:53",
+    "url": "https://www.afyonturkeligazetesi.com/elektrik-ve-dogal-gaza-zam-beklentisi-2027-icin-yuzde-21-orani-gundemde/155104"
+   },
    {
     "kategori": "Petrol",
     "onemli": true,
-    "baslik": "Hürmüz Boğazı'ndaki saldırılar petrol fiyatlarını yukarı taşıdı",
-    "ozet": "Hürmüz Boğazı çevresindeki gemi saldırıları ve ABD-İran müzakerelerinde ilerleme sağlanamaması, petrol fiyatlarında 2021'den bu yana en güçlü yıllık yükselişlerden birinin yaşanmasına neden oluyor.",
-    "kaynak": "Ekonomim.com",
-    "zaman": "29 Aralık 03:21",
-    "url": "https://www.ekonomim.com/sektorler/enerji/petrol-fiyatlarinda-hurmuz-etkisi-2021den-bu-yana-en-guclu-yillik-yukselisine-hazirlaniyor-haberi-940361"
-   },
-   {
-    "kategori": "Doğal gaz ve LNG",
-    "onemli": true,
-    "baslik": "Avrupa Birliği'nin Rus LNG yasağı 1 Ocak 2027'de yürürlüğe giriyor",
-    "ozet": "Rusya Başbakan Yardımcısı Aleksandr Novak, AB'nin Rus sıvılaştırılmış doğal gaz ithalatına yönelik yasağının yılbaşında yürürlüğe gireceğini belirterek Moskova'nın alternatif pazarlara yönleneceğini açıkladı.",
-    "kaynak": "Ekonomim.com",
-    "zaman": "28 Aralık 08:15",
-    "url": "https://www.ekonomim.com/sektorler/enerji/rus-lngsi-avrupa-pazarindan-cekiliyor-yeni-adresler-belli-oldu-haberi-940245"
-   },
-   {
-    "kategori": "Türkiye",
-    "onemli": true,
-    "baslik": "Elektrik ve doğal gazda yeni yıl zamleri ile limit mesaisi gündemde",
-    "ozet": "Enerji yönetiminin kritik toplantıları öncesinde, 2027 yılında tarifelere en az yüzde 21 zam yapılması, elektrikte tavan fiyatın 7 bin TL'ye yükseltilmesi ve BOTAŞ'ın il bazında yeni tüketim limitleri getirmesi bekleniyor.",
-    "kaynak": "Yeni Asya",
-    "zaman": "29 Aralık 05:21",
-    "url": "https://www.yeniasya.com.tr/ekonomi/elektrik-ve-dogal-gazda-zam-ve-yeni-limit-mesaisi_629831"
-   },
-   {
-    "kategori": "Yenilenebilir",
-    "baslik": "YEKA GES-2026 ve RES-2026 yarışmalarının sözleşmeleri imzalandı",
-    "ozet": "Yenilenebilir enerji yatırımları kapsamında YEKA GES-2026 ve YEKA RES-2026 yarışmalarının resmi sözleşmeleri imzalandı.",
-    "kaynak": "AA on MSN",
-    "zaman": "29 Aralık 11:38",
-    "url": "https://www.msn.com/tr-tr/finans/ekonomi/yeka-ges-2026-ve-res-2026-yar%C4%B1%C5%9Fmalar%C4%B1n%C4%B1n-s%C3%B6zle%C5%9Fmeleri-imzaland%C4%B1/ar-AA2kyreT"
-   },
-   {
-    "kategori": "Türkiye",
-    "baslik": "Güncel akaryakıt pompa fiyatları açıklandı",
-    "ozet": "29 Aralık 2026 itibarıyla benzin litre fiyatı 77,35 TL, motorin litre fiyatı ise 89,21 TL seviyelerinde işlem görüyor.",
-    "kaynak": "Mynet Finans",
-    "zaman": "29 Aralık 05:05",
-    "url": "https://finans.mynet.com/haber/detay/ekonomi/akaryakit-fiyatlari-29-aralik-sali-2026-bugunku-benzin-motorin-lpg-fiyatlari-ne-kadar/587759/"
+    "baslik": "Motorinde yılın son indirimi bekleniyor",
+    "ozet": "31 Aralık Perşembe gece yarısından itibaren motorinin litre fiyatında 3 lira 26 kuruşluk bir düşüş öngörülüyor.",
+    "kaynak": "Yeni Şafak",
+    "zaman": "29 Aralık 14:40",
+    "url": "https://www.yenisafak.com/galeri/ekonomi/akaryakitta-yilin-son-indirimi-gece-yarisi-tabelalar-degisecek-iste-il-il-guncel-benzin-motorin-ve-lpg-fiyatlari-4887154"
    },
    {
     "kategori": "Elektrik",
-    "baslik": "Türkiye'deki elektrikli araç şarj noktası sayısı yüzde 35 arttı",
-    "ozet": "EPDK Başkanı Mustafa Yılmaz, Kasım 2025-2026 dönemi kıyaslandığında Türkiye'deki elektrikli araç sayısının yüzde 48, şarj noktası sayısının ise yüzde 35 oranında arttığını bildirdi.",
+    "baslik": "2027 yılı serbest tüketici limiti belirlendi",
+    "ozet": "EPDK'nın 15162 sayılı kararı uyarınca, 2027 yılı için serbest tüketici limiti 300 kWh olarak açıklandı.",
+    "kaynak": "Fotomaç",
+    "zaman": "29 Aralık 14:55",
+    "url": "https://www.fotomac.com.tr/haber-ozel/2026/12/30/2027-elektrik-limiti-kac-kwh-300-kwh-siniri-ne-demek"
+   },
+   {
+    "kategori": "Doğal gaz ve LNG",
+    "baslik": "Rusya'dan LNG tankerleri için yerli üretim hamlesi",
+    "ozet": "Rusya, yaptırımlara karşı LNG tankerlerinde kullanılan membranlı depolama sistemlerinin seri üretimine başladığını duyurdu.",
+    "kaynak": "Ekonomist",
+    "zaman": "29 Aralık 11:45",
+    "url": "https://www.ekonomist.com.tr/enerji/yaptirimlara-karsi-lng-hamlesi-rusya-lng-tanker-ekipmaninda-seri-uretime-geciyor-82441"
+   },
+   {
+    "kategori": "Türkiye",
+    "baslik": "Elektrikli araç şarj noktalarında artış",
+    "ozet": "EPDK Başkanı Mustafa Yılmaz, Türkiye'deki elektrikli araç şarj noktası sayısının son bir yılda yüzde 35 oranında arttığını belirtti.",
     "kaynak": "DHA",
-    "zaman": "29 Aralık 07:08",
-    "url": "https://www.dha.com.tr/yerel-haberler/ankara/epdk-baskani-yilmaz-elektrikli-arac-sarj-nokta-3008935"
+    "zaman": "29 Aralık 07:09",
+    "url": "https://www.dha.com.tr/gundem/epdk-baskani-yilmaz-elektrikli-arac-sarj-noktasi-yuzde-35-artti-3008934"
+   },
+   {
+    "kategori": "Petrol",
+    "baslik": "Brent petrolde düşüş eğilimi sürüyor",
+    "ozet": "ABD ham petrol stoklarının artması ve küresel arz endişeleriyle Brent petrolün varil fiyatı yüzde 0,4 düşüşle 88,50 dolara geriledi.",
+    "kaynak": "KARAR",
+    "zaman": "29 Aralık 14:44",
+    "url": "https://www.karar.com/ekonomi-haberleri/brent-petrolun-varili-8850-dolara-geriledi-2093561"
    }
   ],
-  "ipucu": "Yıl sonu yaklaşırken açıklanan yeni tavan fiyatlar, tüketim limitleri ve enflasyon bazlı zam beklentileri vatandaşların enerji faturalarını doğrudan etkileyecektir. Küresel ölçekte ise Hürmüz Boğazı'ndaki güvenlik riskleri ve Avrupa'nın Rus LNG ambargosu arz güvenliği açısından kritik önem taşımaktadır.",
+  "ipucu": "2027 yılına girerken enerji maliyetlerindeki olası artışlar ve yeni düzenlemeler, hem sanayi hem de hane halkı bütçeleri üzerinde belirleyici olacak.",
   "kaynaklar": [],
   "gorsel": {
    "aciklama": "Haberlerde geçen güncel enerji göstergeleri",
-   "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 328' font-family='Segoe UI, Arial, sans-serif'><rect width='800' height='328' fill='#ffffff'/><rect width='800' height='8' fill='#c25e00'/><text x='30' y='48' font-size='22' font-weight='700' fill='#1d2b3a'>Günün enerji göstergeleri</text><rect x='30' y='72' width='360' height='108' rx='12' fill='#f6f4f1' stroke='#e2dcd3'/><text x='48' y='100' font-size='15' fill='#5a6470'>Brent petrol</text><text x='48' y='136' font-size='26' font-weight='700' fill='#c25e00'>90,88 $/varil</text><text x='48' y='164' font-size='13' fill='#5a6470'>28 Aralık 2026 tarihli son kapanış verisi</text><rect x='410' y='72' width='360' height='108' rx='12' fill='#f6f4f1' stroke='#e2dcd3'/><text x='428' y='100' font-size='15' fill='#5a6470'>Benzin fiyatı</text><text x='428' y='136' font-size='26' font-weight='700' fill='#c25e00'>77,35 TL/litre</text><text x='428' y='164' font-size='13' fill='#5a6470'>29 Aralık 2026 ortalama pompa fiyatı</text><rect x='30' y='196' width='360' height='108' rx='12' fill='#f6f4f1' stroke='#e2dcd3'/><text x='48' y='224' font-size='15' fill='#5a6470'>Motorin fiyatı</text><text x='48' y='260' font-size='26' font-weight='700' fill='#c25e00'>89,21 TL/litre</text><text x='48' y='288' font-size='13' fill='#5a6470'>29 Aralık 2026 ortalama pompa fiyatı</text></svg>"
+   "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 328' font-family='Segoe UI, Arial, sans-serif'><rect width='800' height='328' fill='#ffffff'/><rect width='800' height='8' fill='#c25e00'/><text x='30' y='48' font-size='22' font-weight='700' fill='#1d2b3a'>Günün enerji göstergeleri</text><rect x='30' y='72' width='360' height='108' rx='12' fill='#f6f4f1' stroke='#e2dcd3'/><text x='48' y='100' font-size='15' fill='#5a6470'>Brent petrol</text><text x='48' y='136' font-size='26' font-weight='700' fill='#c25e00'>88,50 $/varil</text><text x='48' y='164' font-size='13' fill='#5a6470'>Günlük yüzde 0,4 düşüş kaydedildi.</text><rect x='410' y='72' width='360' height='108' rx='12' fill='#f6f4f1' stroke='#e2dcd3'/><text x='428' y='100' font-size='15' fill='#5a6470'>Benzin (İstanbul)</text><text x='428' y='136' font-size='26' font-weight='700' fill='#c25e00'>77,36 TL/lt</text><text x='428' y='164' font-size='13' fill='#5a6470'>30 Aralık 2026 itibarıyla güncel pompa fiyatı.</text><rect x='30' y='196' width='360' height='108' rx='12' fill='#f6f4f1' stroke='#e2dcd3'/><text x='48' y='224' font-size='15' fill='#5a6470'>Motorin (İstanbul)</text><text x='48' y='260' font-size='26' font-weight='700' fill='#c25e00'>89,22 TL/lt</text><text x='48' y='288' font-size='13' fill='#5a6470'>30 Aralık 2026 itibarıyla güncel pompa fiyatı.</text><rect x='410' y='196' width='360' height='108' rx='12' fill='#f6f4f1' stroke='#e2dcd3'/><text x='428' y='224' font-size='15' fill='#5a6470'>İngiltere Doğal Gaz</text><text x='428' y='260' font-size='26' font-weight='700' fill='#c25e00'>163,10 peni/term</text><text x='428' y='288' font-size='13' fill='#5a6470'>Soğuk hava etkisiyle yükseliş gösterdi.</text></svg>"
   }
  }
 }
