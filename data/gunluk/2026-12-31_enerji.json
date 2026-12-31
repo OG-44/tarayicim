@@ -2,84 +2,76 @@
  "tarih": "2026-12-31",
  "modul": "enerji",
  "kaynak": "zamanlanmis",
- "olusturma": "2026-12-31T15:44:58.228Z",
+ "olusturma": "2026-12-31T19:29:12.732Z",
  "veri": {
-  "baslik": "Orta Doğu Gerilimi Petrol Fiyatlarını Fırlattı, Türkiye'de Akaryakıta ÖTV Freni Geldi",
-  "giris": "2026 yılının son gününde Orta Doğu'da tırmanan askeri gerilimler petrol fiyatlarını son beş yılın en yüksek seviyelerine taşırken, Avrupa kış krizine karşı rekor seviyede LNG ithal etmiştir. Türkiye'de ise yeni yıl öncesinde akaryakıtta 6 aylık ÖTV dondurma kararı alınmış ve EPDK 2027 yılı elektrik ile doğal gaz tarifelerini ilan etmiştir.",
+  "baslik": "Yılın Son Güngesinde Enerji Piyasalarında Yoğun Hareketlilik: Orta Doğu Gerilimi Petrolü Yükseltti, 2027 Tarifeleri Netleşti",
+  "giris": "31 Aralık 2026 itibarıyla Orta Doğu'daki arz endişeleri petrol fiyatlarını yukarı taşıdı; EPDK ise 2027 yılı elektrik, doğal gaz ve akaryakıt düzenlemelerini resmiyet kazandırdı. Avrupa ise rekor düzeyde LNG ithalatına rağmen yüksek enerji maliyetleriyle yılı kapatıyor.",
   "haberler": [
    {
     "kategori": "Petrol",
     "onemli": true,
-    "baslik": "Orta Doğu'daki Askeri Gerilim Petrol Fiyatlarını Yüzde 5 Yükseltti",
-    "ozet": "ABD'nin İran'a yönelik yeni askeri müdahale ihtimallerini değerlendirmesi ve Suudi Arabistan'ın enerji altyapısına yönelik saldırı haberleri küresel petrol fiyatlarını %5 artışla zirveye taşıdı.",
-    "kaynak": "Anadolu Ajansı on MSN",
-    "zaman": "31 Aralık 08:39",
-    "url": "https://www.msn.com/tr-tr/finans/ekonomi/petrol-fiyatlar%C4%B1-orta-do%C4%9Fuda-artan-arz-endi%C5%9Feleriyle-y%C3%BCzde-5-y%C3%BCkseldi/ar-AA2kGm2t"
+    "baslik": "Orta Doğu'daki Jeopolitik Riskler Petrol Fiyatlarını Yüzde 5 Artırdı",
+    "ozet": "ABD'nin İran'a yönelik yeni askeri hamleleri değerlendirdiği iddiaları ve Husilerin Suudi Arabistan altyapısını hedef almasıyla Brent petrol 89,24 dolara yükseldi. Bu gelişmelerle birlikte petrol fiyatları son beş yılın en büyük yıllık artışına yöneldi.",
+    "kaynak": "forbes",
+    "zaman": "31 Aralık 08:31",
+    "url": "https://www.forbes.com.tr/para-yatirim/petrol-fiyatlari-abd-nin-iran-a-yeni-saldiri-hazirligi-ve-riyad-gerilimiyle-yuzde-5-firladi"
    },
    {
     "kategori": "Türkiye",
     "onemli": true,
-    "baslik": "Akaryakıt Fiyatlarına 6 Aylık Otomatik ÖTV Artışı Engeli",
-    "ozet": "Resmî Gazete'de yayımlanan karara göre 2027 yılının ilk 6 ayında benzin, motorin ve LPG'deki maktu ÖTV tutarlarına Yİ-ÜFE kaynaklı otomatik zam yapılmayacak.",
+    "baslik": "Akaryakıtta ÖTV'ye 6 Aylık Otomatik Artış Freni",
+    "ozet": "Resmi Gazete'de yayımlanan düzenlemeye göre, 2027 yılının ilk 6 ayında benzin, motorin ve LPG'de Yİ-ÜFE kaynaklı otomatik ÖTV artışı yapılmayacak. Alınan karar akaryakıt fiyatlarında enflasyonla mücadele amacıyla devreye sokuldu.",
     "kaynak": "Sabah",
     "zaman": "31 Aralık 03:51",
     "url": "https://www.sabah.com.tr/ekonomi/akaryakit-fiyatlarina-6-aylik-otv-freni-benzin-ve-motorinde-yeni-fiyatlar-belli-oldu-7733319"
    },
    {
-    "kategori": "Doğal gaz ve LNG",
+    "kategori": "Elektrik",
     "onemli": true,
-    "baslik": "Avrupa'nın Sıvılaştırılmış Doğal Gaz İthalatında Tarihi Rekor",
-    "ozet": "Avrupa'nın LNG ithalatı aralık ayında 14,5 milyon tona ulaşarak aylık bazda tüm zamanların en yüksek seviyesini gördü.",
+    "baslik": "EPDK Elektrik Piyasasında Tavan Fiyatı Artırdı",
+    "ozet": "Enerji Piyasası Düzenleme Kurulu (EPDK), Gün Öncesi Piyasası'nda 4 bin 500 TL/MWh olan elektrik tavan fiyatını 7 bin 500 TL/MWh'e yükseltti. Dengeleme Güç Piyasası'nda ise yeni tavan fiyat 6 bin TL/MWh olarak belirlendi.",
+    "kaynak": "Bloomberg HT",
+    "zaman": "30 Aralık 11:57",
+    "url": "https://www.bloomberght.com/epdk-gun-oncesi-piyasasi-nda-elektrik-tavan-fiyatini-yuzde-66-7-artirdi-3799255"
+   },
+   {
+    "kategori": "Doğal gaz ve LNG",
+    "baslik": "Avrupa'nın LNG İthalatında Aralık Ayında Tarihi Rekor",
+    "ozet": "Avrupa'nın sıvılaştırılmış doğal gaz (LNG) ithalatı aralık ayında 14,5 milyon tona ulaşırak aylık bazda tüm zamanların en yüksek seviyesini gördü. Asya'da talebin düşük seyretmesi Avrupa'nın tedarikini güçlendirdi.",
     "kaynak": "Sabah",
     "zaman": "31 Aralık 09:53",
     "url": "https://www.sabah.com.tr/ekonomi/avrupanin-lng-ithalatinda-tarihi-rekor-aralik-ayinda-145-milyon-tona-ulasti-7733602"
    },
    {
     "kategori": "Türkiye",
-    "baslik": "EPDK 2027 Yılı Elektrik ve Doğal Gaz Abonelik Ücretlerini Belirledi",
-    "ozet": "1 Ocak 2027 itibarıyla uygulanacak tarifede doğal gaz abone bağlantı tavan ücreti 10.492 TL, mesken elektrik güvence bedeli ise kW başına 342 TL olarak açıklandı.",
+    "baslik": "2027 Elektrik ve Doğal Gaz Abonelik ile Güvence Bedelleri Açıklandı",
+    "ozet": "EPDK'nın kararına göre 1 Ocak 2027'den itibaren geçerli olmak üzere doğal gaz abone bağlantı tavanı 10.492 TL, mesken elektrik güvence bedeli ise 342 TL/kW oldu. Yeni tarifeler Resmi Gazete'de yayımlandı.",
     "kaynak": "Haber7 Ekonomi",
     "zaman": "31 Aralık 05:31",
     "url": "https://ekonomi.haber7.com/ekonomi/haber/3689399-elektrik-ve-dogalgazda-2027-tarifesi-aciklandi-iste-yeni-abonelik-ve-guvence-bedelleri"
    },
    {
-    "kategori": "Elektrik",
-    "baslik": "Avrupa Rekor Yenilenebilir Üretime Rağmen Yüksek Elektrik Fiyatlarıyla Yılı Kapatıyor",
-    "ozet": "Güneş ve rüzgar enerjisindeki rekor üretime rağmen doğal gaz bağımlılığı nedeniyle Avrupa'da elektrik fiyatları 2022 enerji krizinden bu yana en yüksek yıl sonu seviyesine ulaştı.",
-    "kaynak": "Doviz.com",
-    "zaman": "31 Aralık 07:07",
-    "url": "https://haber.doviz.com/dunya-haberleri/avrupa-enerji-krizini-asamiyor-elektrik-fiyatlarinda-rekor-artis/977009"
-   },
-   {
     "kategori": "Yenilenebilir",
-    "baslik": "Türkiye'de Lisanssız Elektrik Üretiminde 14 Bin Megavatı Aşan Yatırım Hedefi",
-    "ozet": "Tüketicilerin kendi elektriğini üretmesini sağlayan lisanssız elektrik alanında mevcut kapasitenin yarısından fazlasına denk gelen 14.576 megavatlık yeni yatırım hayata geçirilecek.",
-    "kaynak": "AA on MSN",
-    "zaman": "31 Aralık 06:02",
-    "url": "https://www.msn.com/tr-tr/finans/ekonomi/t%C3%BCrkiyede-lisanss%C4%B1z-elektrik-%C3%BCretiminde-14-bin-megavat%C4%B1-a%C5%9Fan-yat%C4%B1r%C4%B1m-yolda/ar-AA2kF3SP"
+    "baslik": "Avrupa'da Rekor Yenilenebilir Üretimine Rağmen Enerji Krizi Derinleşiyor",
+    "ozet": "Avrupa, güneş ve rüzgar enerjisinde rekor seviyelere ulaşmasına rağmen 2022 krizinden bu yana en yüksek elektrik fiyatlarıyla yılı kapatıyor. Bölgede doğal gaza bağımlılık ve kuraklık fiyatları yukarı itiyor.",
+    "kaynak": "Dünya Gazetesi",
+    "zaman": "31 Aralık 07:15",
+    "url": "https://www.dunya.com/ekonomi/avrupada-enerji-krizi-derinlesiyor-elektrik-fiyatlari-iki-katini-asti-haberi-852742"
    },
    {
-    "kategori": "Doğal gaz ve LNG",
-    "baslik": "Rusya'nın LNG İhracatı Yaptırımlar Öncesinde Rekor Kırdı",
-    "ozet": "AB yaptırımları yürürlüğe girmeden önce Rusya'nın LNG ihracatı 2026 genelinde %12,5 artış göstererek 34,1 milyon tona ulaştı.",
-    "kaynak": "Doviz.com",
-    "zaman": "30 Aralık 10:30",
-    "url": "https://haber.doviz.com/emtia-haberleri/rusya-nin-lng-ihracati-ab-yaptirimlari-oncesinde-rekor-kirdi/976564"
-   },
-   {
-    "kategori": "Elektrik",
-    "baslik": "EPDK Gün Öncesi Piyasası Elektrik Tavan Fiyatını Artırdı",
-    "ozet": "EPDK, Gün Öncesi Piyasası'nda 4.500 TL/MWh olan elektrik tavan fiyatını 7.500 TL/MWh'e, Dengeleme Güç Piyasası'nda ise 6.000 TL/MWh'e çıkardı.",
-    "kaynak": "Bloomberg HT",
-    "zaman": "30 Aralık 11:57",
-    "url": "https://www.bloomberght.com/epdk-gun-oncesi-piyasasi-nda-elektrik-tavan-fiyatini-yuzde-66-7-artirdi-3799255"
+    "kategori": "Türkiye",
+    "baslik": "Elektrik Dağıtımında Milli Akıllı Sayaç Sistemi Dönemi Başlıyor",
+    "ozet": "EPDK, elektrik dağıtım şirketlerinin Milli Akıllı Sayaç Sistemi (MASS) kapsamında gerçekleştireceği satın alma işlemlerine ilişkin usul ve esasları belirledi. Yeni ihale kuralları Resmi Gazete'de yayımlandı.",
+    "kaynak": "Yeni Akit",
+    "zaman": "31 Aralık 01:16",
+    "url": "https://www.yeniakit.com.tr/haber/epdkdan-milli-akilli-sayac-hamlesi-yeni-ihale-kurallari-resmi-gazetede-yayimlandi-2041934.html"
    }
   ],
-  "ipucu": "Orta Doğu'daki sıcak çatışma riskleri küresel petrol arzını tehdit ederek fiyatları tırmandırırken, Türkiye ÖTV artışını dondurarak iç piyasadaki enflasyonist baskıyı azaltmayı amaçlıyor. Avrupa tarafında ise fosil yakıt bağımlılığı rekor yenilenebilir kapasiteye rağmen elektrik maliyetlerini yüksek tutmaya devam ediyor.",
+  "ipucu": "Yılın son gününde açıklanan EPDK tarife limitleri ve ÖTV freni Türkiye'deki tüketici maliyetlerini doğrudan etkilerken, Orta Doğu'daki askeri gerilimler küresel petrol arzı ve fiyat istikrarı açısından 2027'ye yönelik riskleri artırıyor.",
   "kaynaklar": [],
   "gorsel": {
    "aciklama": "Haberlerde geçen güncel enerji göstergeleri",
-   "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 452' font-family='Segoe UI, Arial, sans-serif'><rect width='800' height='452' fill='#ffffff'/><rect width='800' height='8' fill='#c25e00'/><text x='30' y='48' font-size='22' font-weight='700' fill='#1d2b3a'>Günün enerji göstergeleri</text><rect x='30' y='72' width='360' height='108' rx='12' fill='#f6f4f1' stroke='#e2dcd3'/><text x='48' y='100' font-size='15' fill='#5a6470'>Brent petrol</text><text x='48' y='136' font-size='26' font-weight='700' fill='#c25e00'>87,68 $/varil</text><text x='48' y='164' font-size='13' fill='#5a6470'>%2,5 günlük artışla son 5 yılın zirvesi</text><rect x='410' y='72' width='360' height='108' rx='12' fill='#f6f4f1' stroke='#e2dcd3'/><text x='428' y='100' font-size='15' fill='#5a6470'>Avrupa Aralık LNG İthalatı</text><text x='428' y='136' font-size='26' font-weight='700' fill='#c25e00'>14,5 milyon ton</text><text x='428' y='164' font-size='13' fill='#5a6470'>Tüm zamanların aylık rekoru</text><rect x='30' y='196' width='360' height='108' rx='12' fill='#f6f4f1' stroke='#e2dcd3'/><text x='48' y='224' font-size='15' fill='#5a6470'>Rusya 2026 LNG İhracatı</text><text x='48' y='260' font-size='26' font-weight='700' fill='#c25e00'>34,1 milyon ton</text><text x='48' y='288' font-size='13' fill='#5a6470'>Yıllık %12,5 artış</text><rect x='410' y='196' width='360' height='108' rx='12' fill='#f6f4f1' stroke='#e2dcd3'/><text x='428' y='224' font-size='15' fill='#5a6470'>Lisanssız Elektrik Yatırımı</text><text x='428' y='260' font-size='26' font-weight='700' fill='#c25e00'>14.576 MW</text><text x='428' y='288' font-size='13' fill='#5a6470'>Planlanan yeni kapasite</text><rect x='30' y='320' width='360' height='108' rx='12' fill='#f6f4f1' stroke='#e2dcd3'/><text x='48' y='348' font-size='15' fill='#5a6470'>Elektrik GÖP Tavan Fiyatı</text><text x='48' y='384' font-size='26' font-weight='700' fill='#c25e00'>7.500 TL/MWh</text><text x='48' y='412' font-size='13' fill='#5a6470'>EPDK yeni azami limit</text><rect x='410' y='320' width='360' height='108' rx='12' fill='#f6f4f1' stroke='#e2dcd3'/><text x='428' y='348' font-size='15' fill='#5a6470'>Doğal Gaz Bağlantı Tavanı</text><text x='428' y='384' font-size='26' font-weight='700' fill='#c25e00'>10.492 TL</text><text x='428' y='412' font-size='13' fill='#5a6470'>2027 yılı EPDK tarifesi</text></svg>"
+   "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 452' font-family='Segoe UI, Arial, sans-serif'><rect width='800' height='452' fill='#ffffff'/><rect width='800' height='8' fill='#c25e00'/><text x='30' y='48' font-size='22' font-weight='700' fill='#1d2b3a'>Günün enerji göstergeleri</text><rect x='30' y='72' width='360' height='108' rx='12' fill='#f6f4f1' stroke='#e2dcd3'/><text x='48' y='100' font-size='15' fill='#5a6470'>Brent petrol</text><text x='48' y='136' font-size='26' font-weight='700' fill='#c25e00'>89,24 $/varil</text><text x='48' y='164' font-size='13' fill='#5a6470'>Orta Doğu gerilimiyle günlük yaklaşık %5 artış</text><rect x='410' y='72' width='360' height='108' rx='12' fill='#f6f4f1' stroke='#e2dcd3'/><text x='428' y='100' font-size='15' fill='#5a6470'>Benzin (litre)</text><text x='428' y='136' font-size='26' font-weight='700' fill='#c25e00'>77,41 TL</text><text x='428' y='164' font-size='13' fill='#5a6470'>31 Aralık 2026 ortalama pompa fiyatı</text><rect x='30' y='196' width='360' height='108' rx='12' fill='#f6f4f1' stroke='#e2dcd3'/><text x='48' y='224' font-size='15' fill='#5a6470'>Motorin (litre)</text><text x='48' y='260' font-size='26' font-weight='700' fill='#c25e00'>86,05 TL</text><text x='48' y='288' font-size='13' fill='#5a6470'>31 Aralık 2026 ortalama pompa fiyatı</text><rect x='410' y='196' width='360' height='108' rx='12' fill='#f6f4f1' stroke='#e2dcd3'/><text x='428' y='224' font-size='15' fill='#5a6470'>Doğalgaz bağlantı bedeli</text><text x='428' y='260' font-size='26' font-weight='700' fill='#c25e00'>10.492 TL</text><text x='428' y='288' font-size='13' fill='#5a6470'>1 Ocak 2027 itibarıyla geçerli tavan ücret</text><rect x='30' y='320' width='360' height='108' rx='12' fill='#f6f4f1' stroke='#e2dcd3'/><text x='48' y='348' font-size='15' fill='#5a6470'>Elektrik güvence bedeli</text><text x='48' y='384' font-size='26' font-weight='700' fill='#c25e00'>342 TL/kW</text><text x='48' y='412' font-size='13' fill='#5a6470'>1 Ocak 2027 mesken tarifesi</text></svg>"
   }
  }
 }

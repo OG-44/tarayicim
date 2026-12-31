@@ -2,72 +2,63 @@
  "tarih": "2026-12-31",
  "modul": "m-my0xtq9n",
  "kaynak": "zamanlanmis",
- "olusturma": "2026-12-31T15:54:23.892Z",
+ "olusturma": "2026-12-31T19:29:39.143Z",
  "veri": {
-  "baslik": "Dünya Genelinde Yılbaşı Öncesi Terör Alarmı ve Askeri Hareketlilik Tırmanıyor",
-  "giris": "31 Aralık 2026 itibarıyla New York başta olmak üzere birçok metropolde yılbaşı kutlamaları öncesi terör alarmı en üst seviyeye çıkarıldı. Orta Doğu, Sudan ve Güney Asya'da devam eden silahlı eylemler ile İHA saldırıları can kayıplarına yol açmayı sürdürüyor.",
+  "baslik": "Yılbaşı Arifesinde Küresel Güvenlik Alarmı ve Silahlı Saldırılar",
+  "giris": "31 Aralık 2026 itibarıyla Pakistan'daki kanlı terör eylemleri ve New York'taki yılbaşı kutlamaları öncesi alınan üst düzey alarm durumları öne çıkıyor. Dünyanın farklı bölgelerinden gelen çatışma ve silahlı saldırı haberleri güvenlik önlemlerini artırdı.",
   "haberler": [
+   {
+    "kategori": "Dünya",
+    "onemli": true,
+    "baslik": "Pakistan'da Güvenlik Noktasına Terör Saldırısı",
+    "ozet": "Pakistan'ın Belucistan eyaletindeki bir güvenlik noktasına teröristler tarafından düzenlenen saldırıda 18 asker hayatını kaybetti, çatışmada 13 terörist etkisiz hale getirildi.",
+    "kaynak": "Hürriyet on MSN",
+    "zaman": "31 Aralık 12:24",
+    "url": "https://www.msn.com/tr-tr/haber/other/pakistan-da-g%C3%BCvenlik-noktas%C4%B1na-ter%C3%B6r-sald%C4%B1r%C4%B1s%C4%B1-18-asker-%C3%B6ld%C3%BC/ar-AA2kHlGQ"
+   },
    {
     "kategori": "Son Dakika",
     "onemli": true,
-    "baslik": "New York'ta Yılbaşı Öncesi Yüksek Terör Saldırısı Alarmı",
-    "ozet": "New York Polisi, yüksek terör tehdidi uyarısında bulunarak Times Square'deki yılbaşı kutlamaları öncesinde güvenlik önlemlerini en üst seviyeye çıkardı.",
+    "baslik": "New York'ta Yılbaşı Kutlamaları Öncesi Terör Alarmı",
+    "ozet": "New York Polisi, artan tehditler ve yüksek terör riski nedeniyle Times Square'deki yılbaşı kutlamaları öncesinde sıkı güvenlik önlemleri alarak yüksek alarma geçti.",
     "kaynak": "TRT Haber",
     "zaman": "31 Aralık 03:23",
     "url": "https://www.trthaber.com/haber/dunya/new-yorkta-teror-saldirisi-endisesiyle-times-squarede-siki-guvenlik-onlemleri-968549.html"
    },
    {
-    "kategori": "Son Dakika",
-    "onemli": true,
-    "baslik": "Sudan'da İHA Saldırısı: Al Jazeera Kameramanı Hayatını Kaybetti",
-    "ozet": "Sudan'ın Etiyopya sınırına yakın Gedaref kentinde düzenlenen insansız hava aracı saldırısında bir Al Jazeera kameramanı yaşamını yitirdi, çok sayıda kişi yaralandı.",
-    "kaynak": "Facebook",
-    "zaman": "31 Aralık 09:58",
-    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQZ09JTWVWTWMxVGpodTFlRjRaYmV1RVlpUGJBaVV4dFNHZk56OHRnWTJuaFNZdW5CN2hORHJ1ckl4a0psN3NfZjFycmRXZi1QTVY4XzQ0TnRPMXp4Z2VSNTFaWW03ZEFieVBZbURfbU9Xd2l1ZnhIdEhjZFAyYjVqOC1LY2FRQXJRblNPWE9fTzVzSjhhU0d0bHk2YXZUVmdDM0lwZkFjVUFPQWV5LUU5UGVDN0loblZ3SGMyZXBIcmp4S0tJZ3dzdzVWSFVlalNEVElIRExiSE5SVTBMSHRj?oc=5"
-   },
-   {
     "kategori": "Dünya",
-    "onemli": true,
-    "baslik": "Pakistan'da Güvenlik Güçlerine Saldırı: 5 Polis Hayatını Kaybetti",
-    "ozet": "Pakistan'ın Hayber Pahtunhva eyaletinde güvenlik noktalarını hedef alan silahlı saldırıda beş polis memuru yaşamını yitirdi.",
+    "baslik": "Khyber Pakhtunkhwa'da Silahlı Saldırı",
+    "ozet": "Pakistan'ın Khyber Pakhtunkhwa bölgesinde düzenlenen silahlı saldırıda beş polis memuru yaşamını yitirdi.",
     "kaynak": "KabulNow",
     "zaman": "30 Aralık 19:26",
     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNF9ad3R1ZHZraHZNeUpLdV81QzNTdjBhSUVEa0Q0UnhEQmJBdTgtYTlzUWNPR0Fpemk0MlRYSjJBSER5NnJidGpncDlPVHpta2hnSl9DSS1jU1BNdVYxaGdad0thV1hEWm8zZzBlNFZXLU5CUUVPYmJaOUlUeWU2Z0I5RGpRbzdnM1lMb0N6Tnp5WkN2UkpyVUdTc2xyenh1cF9PajJ3?oc=5"
    },
    {
     "kategori": "Dünya",
-    "baslik": "Tel Aviv Uçuşundaki Pilot Hakkında Terör Saldırısı Suçlaması",
-    "ozet": "Flydubai hava yolu şirketinde görevli yardım pilotu, Tel Aviv seferi sırasında planlı terör saldırısı girişimi ve uçak kaçırma suçlamalarıyla yargıya sevk edildi.",
-    "kaynak": "Paddle Your Own Kanoo",
-    "zaman": "30 Aralık 07:46",
-    "url": "https://www.paddleyourownkanoo.com/2026/12/30/prosecutors-refer-flydubai-pilot-for-criminal-trial-over-alleged-premeditated-terror-attack-on-tel-aviv-bound-flight/"
+    "baslik": "Sudan Sınırında İHA Saldırısı",
+    "ozet": "Sudan'ın Gedaref bölgesinde gerçekleşen insansız hava aracı saldırısında bir kameraman hayatını kaybetti, çok sayıda kişi yaralandı.",
+    "kaynak": "Facebook",
+    "zaman": "31 Aralık 09:58",
+    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQZ09JTWVWTWMxVGpodTFlRjRaYmV1RVlpUGJBaVV4dFNHZk56OHRnWTJuaFNZdW5CN2hORHJ1ckl4a0psN3NfZjFycmRXZi1QTVY4XzQ0TnRPMXp4Z2VSNTFaWW03ZEFieVBZbURfbU9Xd2l1ZnhIdEhjZFAyYjVqOC1LY2FRQXJRblNPWE9fTzVzSjhhU0d0bHk2YXZUVmdDM0lwZkFjVUFPQWV5LUU5UGVDN0loblZ3SGMyZXBIcmp4S0tJZ3dzdzVWSFVlalNEVElIRExiSE5SVTBMSHRj?oc=5"
    },
    {
     "kategori": "Dünya",
-    "baslik": "Yemen ve Suudi Arabistan'da Hava Saldırıları Düzenlendi",
-    "ozet": "Bölgesel gerilimin tırmandığı Orta Doğu'da Yemen ve Suudi Arabistan genelinde yeni hava saldırılarının gerçekleştiği bildirildi.",
-    "kaynak": "WKMG",
-    "zaman": "30 Aralık 13:12",
-    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOTFkydG9pelF5QXFKOWZ0VFBreDBTLTE2RGg0U3IxSE5yeF9FaW9yeHNrSjZTdl9rMEIxZEtaRU1iRVRGVzRSdU1LMFNNTzdhMGtEeGJqSHRKR09fTk1nX05QcUt4c3ZxajVQMGZNNzJIZ1V4VWVOeXdaeDJMZ0UtUjRJUUQ1OHBpUUdMQi1KaEJreHNDalExbDBZRXVVNkVhMFRiVnhEUkNXbW9UZGpNRWs4MmhCeHVaUTlBdEZ4cEt1TjhmQnRfQjZRR0R1VlJvb1BV?oc=5"
-   },
-   {
-    "kategori": "Dünya",
-    "baslik": "Pakistan, Taliban'a Ait İHA'yı Düşürdüğünü Duyurdu",
-    "ozet": "Pakistan ordusu, sınır hattında Taliban'a ait bir insansız hava aracını imha ettiğini açıklayarak Afganistan tarafının iddialarını reddetti.",
-    "kaynak": "thekabultribune.com",
-    "zaman": "30 Aralık 20:31",
-    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE12NzlhWk9QYVMzOU5seU9LTkxBYXlCTlNvRDhuUF9tMlFEVlRPSXF6UkgzMWZzYVZkbTAyaFJXaXBKanhmbXdJQlVnUFdaYnc?oc=5"
+    "baslik": "Nijerya'da Siyasi Toplantıya Silahlı Baskın",
+    "ozet": "Nijerya'nın Edo eyaletinde bir siyasi toplantıyı basan silahlı kişiler iki kişinin yaralanmasına yol açtı.",
+    "kaynak": "LEADERSHIP Newspapers",
+    "zaman": "31 Aralık 12:39",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE16MTN4dVgtSzF2ZW9GWGs1UmR2MkV1V0dRVW1JYnNsTk5FNjlBRW4zRWNaVEtFVzdnZmdrZF9nZEdXZ2trOFdOREQ5alEtS1lncTBrbUF6T1YwcERaeVR6RDd1SVhWaXoxT3NYTmpKWVVwUQ?oc=5"
    },
    {
     "kategori": "Güvenlik",
-    "baslik": "Diyarbakır'da İş Yerine Silahlı Saldırı Düzenlendi",
-    "ozet": "Diyarbakır'ın Silvan ilçesinde bir iş yerine gerçekleştirilen silahlı saldırının ardından güvenlik kamerası kayıtlarını inceleyen polis ekipleri iki şüpheliyi gözaltına aldı.",
-    "kaynak": "Cumhuriyet",
-    "zaman": "30 Aralık 12:02",
-    "url": "https://www.cumhuriyet.com.tr/turkiye/diyarbakir-da-is-yerine-silahli-saldiri-o-anlar-kamerada-2569327"
+    "baslik": "Peşaver'de Polis Karakoluna Saldırı Girişimi Engellendi",
+    "ozet": "Peşaver banliyölerindeki bir polis kontrol noktasına şüpheli teröristler tarafından düzenlenmek istenen saldırı güvenlik güçlerince engellendi ve iki polis yaralandı.",
+    "kaynak": "Daily Times on MSN",
+    "zaman": "29 Aralık 23:09",
+    "url": "https://www.msn.com/en-xl/news/news/two-cops-injured-in-terror-attack-on-hassan-khel-postpublished-on-december-30-2026-3-39-am/ar-AA2kzA97"
    }
   ],
-  "ipucu": "Yılbaşı öncesinde büyükşehirlerde artan terör tehdidi uyarıları ile kriz bölgelerindeki İHA ve silahlı eylemler, küresel güvenlik tedbirlerinin en üst seviyede tutulmasını zorunlu kılıyor.",
+  "ipucu": "Bu gelişmeler, yılbaşı gibi kritik dönemlerde küresel terör tehdidinin ve yerel çatışmaların güvenlik birimlerini nasıl alarma geçirdiğini açıkça göstermektedir.",
   "kaynaklar": []
  }
 }

@@ -2,80 +2,72 @@
  "tarih": "2026-12-31",
  "modul": "gundem",
  "kaynak": "zamanlanmis",
- "olusturma": "2026-12-31T15:43:21.560Z",
+ "olusturma": "2026-12-31T19:28:51.838Z",
  "veri": {
-  "baslik": "31 Aralık 2026: Yılın Son Gününde Öne Çıkan Gelişmeler",
-  "giris": "2026 yılının son gününde Erzurum'daki otobüs kazası ve Hindistan'daki çığ faciası derin üzüntü yaratırken, küresel piyasalarda İran gerilimi petrol fiyatlarını tırmandırdı. Yılın son saatlerinde dünyada 2027 kutlamaları başlarken bilim ve spor alanlarında da önemli gelişmeler kaydedildi.",
+  "baslik": "31 Aralık 2026 Gündem Özel: Yılın Son Gününde Öne Çıkan Gelişmeler",
+  "giris": "Yılın son gününde Türkiye'den ve dünyadan siyaset, ekonomi ve spor alanındaki en önemli başlıklar Resmi Gazete kararları ve yılbaşı tedbirleriyle şekilleniyor. Vatandaşlar yeni yıla girerken güvenlik önlemleri ve ekonomik düzenlemeler gündemin merkezinde yer alıyor.",
   "haberler": [
    {
     "kategori": "Türkiye",
     "onemli": true,
-    "baslik": "Erzurum'da Tur Otobüsü Devrildi: 23 Ölü, 26 Yaralı",
-    "ozet": "Erzurum'da şarampole devrilen tur otobüsünde meydana gelen kazada 23 kişi hayatını kaybetti, 26 kişi yaralandı.",
+    "baslik": "Erzurum'da tur otobüsü devrildi",
+    "ozet": "Erzurum'da tur otobüsünün şarampole devrilmesi sonucu maalesef 23 kişi hayatını kaybetti, 26 kişi ise yaralandı.",
     "kaynak": "Anadolu Ajansı",
-    "zaman": "31 Aralık 16:04",
+    "zaman": "31 Aralık 20:20",
     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQR1E0OFBqbmxVR3RoSTk5SFlXRGRVMW5oX0dpQW12Rk9XeXZWOGtfVEs3SkpJOEU0VWhfcEV0eFVVb3p3eE5TUUNGd21IYUpzWktXN2FGZlBaZ1AtSDZVQU5YX0ZmNFdnSEJVRExoTm01bFc1bmI2dE1sMFdZako3dW9QTl9uREtoYW5NNUcxYXl5Q2FHM2pocDJCTE81b1hZMU5oZmNBWHdva3JqdG5fcFNETXI1SU9HYmlFNERsWXpLT2hRZGhNckttVGtCNEdsaVE?oc=5"
-   },
-   {
-    "kategori": "Dünya",
-    "onemli": true,
-    "baslik": "Hindistan'da Çığ Faciası: Can Kaybı 65'i Geçti",
-    "ozet": "Hindistan'da meydana gelen çığ felaketinde hayatını kaybedenlerin sayısının 65'i aştığı bildirildi.",
-    "kaynak": "Milliyet",
-    "zaman": "31 Aralık 11:59",
-    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQaGlfRUxkZDVtOGJLdFduYkZTRnM1eVQzU0ZFc21LNUQ1Z1EtTU56NWlFZmh3ekFLOG1XcDhuOTlFTTRnUTYyNTVDOGpIWFNjNEh2c3hVblMzMmJrVUg1aWVQbndMOWd5RkJjUENpQUFJTTVheWhEX2w3SU9rcTY2Z3pRb256NHRGczVGbmJKZXQwVEtlcVV3elBtcUpBMU9LY05neG5INVpWWkQtcndocnNYTDFCb1ZGNFZGRw?oc=5"
    },
    {
     "kategori": "Ekonomi",
     "onemli": true,
-    "baslik": "İran Gerilimi Petrol Fiyatlarını Yükseltti",
-    "ozet": "Bölgede tırmanan İran merkezli gerginliklerin ardından küresel piyasalarda petrol fiyatlarında artış yaşandı.",
-    "kaynak": "Bloomberght",
-    "zaman": "31 Aralık 09:01",
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE05MHB3ZFNqNGFJdEN0SHE1LTVMaURuMEZibUdoMXpwNUVleVd4VE1TSy1HZlN1ZUN1RVRMMXJMV3VmUEc0a0xnLWFQTmlTZ3B0ZlZfaU5sTUxJVUdTRV9sTi1WX2N5d1B2dHhXMHhiMUJGOWtlSVE?oc=5"
+    "baslik": "Resmi Gazete'de yayımlandı: Yeni harç ve vergi zamları",
+    "ozet": "Yurt dışı çıkış harcı, IMEI kayıt ücreti ve Özel İletişim Vergisi'ne yeni zamlar Resmi Gazete'de yayımlanarak yürürlüğe girdi.",
+    "kaynak": "Sözcü Gazetesi",
+    "zaman": "31 Aralık 19:16",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5ia2pPeDNWXzNfcjI1WXRycUdvaWZmOVVOUFZiRjRZNUItUFRjTGR4R0JPdFN5Y051MS15azBmc2c1ajZTMGhqLWVjdmVhV1JBMkdsR1Y3WVhsVkZMNnFwVURtMmtJamV0eTRxTlg2V09INDg?oc=5"
    },
    {
-    "kategori": "Dünya",
-    "baslik": "Ukrayna ve Rusya Arasında 700 Mahkum Takas Edildi",
-    "ozet": "Ukrayna ile Rusya arasında gerçekleştirilen son esir değişimi kapsamında toplam 700 mahkum karşılıklı serbest bırakıldı.",
-    "kaynak": "BBC",
-    "zaman": "31 Aralık 00:37",
-    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBfRVBRQXg5cjkyTHBtYWJONUxBSk5aRzFBcFRyOUNna01YZ1dyTU5LVFFubzhIYVA1TUJlbnBqY2FRWi11WV9JSU9KQU43V0ZqUXlpaHdxM0xXUnl3akHSAWNBVV95cUxPWEVfcTROS0lKTzZ0Z2c2NVRBZUhobVpvdEhhZlAteGMzclhRVHRya1kwdDU0RjU3M0RucWxWQUdhU2F6MklZS0RjT3Fyd3E3bUdUQTlaY1V0dGpDX0M2ZnFuODQ?oc=5"
+    "kategori": "Türkiye",
+    "baslik": "Yılbaşı tedbirleri kapsamında 310 bini aşkın personel görev yapacak",
+    "ozet": "Bakan Çiftçi, yılbaşı tedbirleri çerçevesinde ülke genelinde 310 binden fazla personelin görev başında olacağını açıkladı.",
+    "kaynak": "TRT Haber",
+    "zaman": "30 Aralık 10:47",
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQS3lFSWxEY2YwMkl6dEFLZzROc2dQbmMzcEk3enhNMmw2dVlqc0RLOTQzUmxTRU9lVlJhcEI5dlNLSWdGLWhQME1qWHpYU1l2a0xxLWdrZWhQYXV3VjRVXy0ySkU2a3EwcHdYa2t0Q3U3bzF1TnBYeVB2ak9CU0hreWNXOHZyaWVNR3FuQTJaWXNNcTJLLXY5MUlMSjNadDJHanVvRDE1dDM4SmlxOUJucGNia0FZZVNnSnFVS3ZfWTVhZmhWcW92WG5B?oc=5"
    },
    {
-    "kategori": "Bilim ve teknoloji",
-    "baslik": "2026 TÜBA ve TÜBİTAK Bilim Ödülleri Sahiplerini Buldu",
-    "ozet": "Beştepe'de düzenlenen törenle Türkiye'deki akademik üretimi teşvik amacıyla 72 bilim insanına ödülleri takdim edildi.",
-    "kaynak": "KARAR",
-    "zaman": "30 Aralık 05:10",
-    "url": "https://www.karar.com/teknoloji-haberleri/2026-bilim-odulleri-sahiplerini-buldu-72-bilim-insani-odullendirildi-2093572"
+    "kategori": "Türkiye",
+    "onemli": true,
+    "baslik": "Cumhurbaşkanı Erdoğan'dan yeni yıl mesajı",
+    "ozet": "Cumhurbaşkanı Erdoğan yeni yıl mesajında Türkiye'yi krizlerden koruduklarını belirterek Türk ekonomisinin güçlenmeye devam ettiğini vurguladı.",
+    "kaynak": "Hürriyet",
+    "zaman": "31 Aralık 12:01",
+    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOLU9wVENDNjNqYVlmZld5ZVh6NnBiWFlCMzVlQ2I5WUJSMzZaX0pDX2JhWVQ2RkM4cHozWk0wa0hUUF82Ym1KdTMydmotdm5ab2RtVzUzUXhGbkVaaUVmMmZrdjdBUWFBcjJaR1JXaldYTHVtbXNLTlBnTGdSVHZjdmtEQTZOeDJzRm5QNGtjMll0TDBJX1BwV01MekVWeURxRlB4R055WHVSN3lwajByVFY1MzBjYmtuQk9OQjctSFFtRXNUYjNRMmJDa0JlRHlSeVgyb1NhYldsUWU2anFHdHFEX3I?oc=5"
    },
    {
     "kategori": "Spor",
-    "baslik": "TFF Süper Lig Takım Harcama Limitlerini Açıkladı",
-    "ozet": "Türkiye Futbol Federasyonu, Süper Lig kulüpleri için güncellenen yeni dönem harcama limitlerini duyurdu.",
+    "baslik": "TFF Süper Lig takım harcama limitlerini güncelledi",
+    "ozet": "Türkiye Futbol Federasyonu, Süper Lig'de yer alan kulüplerin güncellenen takım harcama limitlerini resmi olarak açıkladı.",
     "kaynak": "Hürriyet",
     "zaman": "31 Aralık 17:37",
     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUkYyX2NIRmZROWFUYUIzVi1mc1FOdWZYblp4aFlFYlp5b3RUcFJlaVRUZkViSDY4V0JlVWdDSzA0Rno0M01hQUJ4YmM0VVhTN0tYRVpGc2U2MGJFQ2U3WE1ZVlFqQmM3Rnc5ejdWeW8wZHc3MUJoMWRyMjlrMHZuRFZjOG5vZ2RTQjJFb04yeTRtTkFMU0cyOTAyZVdWUGFPd1dQT3Fkbk5KSGlKWFE?oc=5"
    },
    {
-    "kategori": "Ekonomi",
-    "baslik": "Motorin Fiyatlarına İndirim Yansıtıldı",
-    "ozet": "Akaryakıt fiyatlarında yapılan son ayarlamayla birlikte motorin grubunda indirime gidildi.",
-    "kaynak": "Diken",
-    "zaman": "31 Aralık 07:30",
-    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPSXJ4eTVyNk5zclZIMEdCWGhXeF9qNHcwZmZLdjdlaUM1R01SUi1JVTJJTWloRWhaeTRTR0FyMWV0MlpLeE40SEdrM1NFX1hhNTFkUUMwalpnNUJGX2ZOdW11MVNXeGx4MVVtU0twQ2JueVRIeGNqbzd2cldZZWdpbC00aWs?oc=5"
+    "kategori": "Spor",
+    "baslik": "Alperen Şengün NBA'de yılın en iyisi seçildi",
+    "ozet": "Milli basketbolcu Alperen Şengün, NBA'deki üstün performansıyla yılın en iyisi unvanına layık görüldü.",
+    "kaynak": "NTVSpor",
+    "zaman": "31 Aralık 19:07",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMGFxZnFIRjVmaFhzTmVhQVBtcjhteXRpQS1zM1FZd2FPTEZLRUZWNzlfb0tsYWNuTkFRTHVHTTlKUUktN0FPOG0wQ0tNVVQ3dmE5UkhINE9DZEZNQkNvakNKemttQlI1NHpDY0FodU1nYnl6ZTBaMEFNZVJiSW1iTjNJei10ZE5EaFJBdHZ0Zml2RXgyZjV6UlBUQ01uN0ZaRUHSAacBQVVfeXFMTXVVaG1kODQ3X3NpZWJYMlhGNERSV2Q4VXZvRDk0Q1o2VGJNaXc5eTBBX0JBT3liYzJXbFVtVVNJeFFlLWtTc0czOXVZSFRIUGJSSUZheHFlUnU1TlpkZXZqbmpqLUJZLUViZllNeVdUX2kxbUtCNnhUZ0gzUWotYU5hYnE5eDEwSzNzdEF1OEtJNDlUenlXWGRCM1VBMV95OVZtbWI4M3M?oc=5"
    },
    {
-    "kategori": "Dünya",
-    "baslik": "Yeni Zelanda 2027 Yılına Giren İlk Ülkelerden Oldu",
-    "ozet": "Dünya genelinde yeni yıl karşılamaları başlarken Yeni Zelanda 2027 yılına resmen adım attı.",
-    "kaynak": "Hürriyet",
-    "zaman": "31 Aralık 16:42",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcXJ0Rk9QN0dCbFhVOTgyME9leE5ZN0RuRzFmSEFSZS1vZTRhOG9LWmZNdkw0U29GVVFzd2JjalBaV3U0WEFwVG5BR1FxV3lkaWZLZW5wTUs1SU1iVUt4TGs0cVkyZGJveFZEREZYSk5zMnlsbXQtWGo0QjRDV3dIWVo4UGtCQzQxanRRM2lRT04xSFEtT0liclJMWDkxVXM?oc=5"
+    "kategori": "Bilim ve teknoloji",
+    "baslik": "Ses analiziyle Alzheimer riski tespiti",
+    "ozet": "Geliştirilen yeni bir yöntem, sadece ses analizi yaparak Alzheimer riskini yıllar öncesinden tespit edebilme imkanı sunuyor.",
+    "kaynak": "Mynet",
+    "zaman": "31 Aralık 15:56",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQYWJqbDkyOUtzeFR3RFJwS1g2MTgxVTRNSVFCWFhicTJ4dEk5ZUM4OGJybnI1UzFaQ2lCUkF5RndlN0dJUzBqNG1KUlpaSmpYdGY0N3RuREtZeERKRlJDRHh5QXo2NkZwOTEySVhnc1ozU3ZNZ3Y0dWVKQ0FZcUd0Yi1uSG00a244MjFqSXZ4YzZ3WExVVlF4eVlBbjdTQnBGXzJhcnBBUldsR2xRNVJtNjdyY2bSAboBQVVfeXFMTkhlcGJyOVVJeGxpY1ZoV2w0ZkY2ZW5fMHE4OXo2bTZUeWxfZUpEeW5DVHA5SjlzeVQyaXJxb1ZvY2ZkbFFXRkRhYW1HNUNIcXdaSzF6MDBlbTV0aEJCTTJzWmNPMXFQaVNkRUNPSW1fQVQ4S1VEY2tkcFFpOHhiRTFFbDJoOTdkWjNqVlhsRzhJZF9CODFFQU9SVlIwMjVNVmJndHVndElLclJUZnpPU0xvcnZBV2hTSk1B?oc=5"
    }
   ],
-  "ipucu": "Yılın son gününde yaşanan üzücü kazalar ve doğal afetler güvenlik önlemlerinin önemini bir kez daha ortaya koyarken, jeopolitik gerilimler enerji piyasaları üzerindeki doğrudan etkisini sürdürüyor.",
+  "ipucu": "Bu gelişmeler, yılın son gününde hem ekonomik ve güvenlik odaklı ulusal kararları hem de uluslararası alanda ve sporda yaşanan gurur verici başarıları özetlemektedir.",
   "kaynaklar": []
  }
 }

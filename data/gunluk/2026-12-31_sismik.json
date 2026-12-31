@@ -2,16 +2,16 @@
  "tarih": "2026-12-31",
  "modul": "sismik",
  "kaynak": "zamanlanmis",
- "olusturma": "2026-12-31T15:51:23.549Z",
+ "olusturma": "2026-12-31T19:29:25.181Z",
  "veri": {
-  "baslik": "Deniz Sismiğinde Yeni OBN Anlaşması ve Türkiye'nin Enerji Adımları Öne Çıkıyor",
-  "giris": "31 Aralık 2026 itibarıyla deniz sismiği sektöründe TGS'nin Latin Amerika'daki yeni OBN sözleşmesi öne çıkarken, Türkiye Karadeniz'deki gaz üretimini artırma hedeflerini sürdürüyor. Yurt içinde ve Akdeniz'de ise Manisa, Muğla ve Girit açıklarında küçük ölçekli depremler kaydedildi.",
+  "baslik": "Sismik Sektöründe Yıl Sonu Sözleşmeleri ve Bölgesel Deprem Hareketliliği",
+  "giris": "Latin Amerika'da yeni OBN sismik sözleşmeleri imzalanırken, Türkiye ve Akdeniz bölgesinde çeşitli büyüklüklerde depremler kaydedildi. Enerji ve deniz sismitiği alanındaki gelişmeler saha çalışmalarına hız kazandırıyor.",
   "haberler": [
    {
     "kategori": "Deniz sismiği",
     "onemli": true,
-    "baslik": "TGS, Latin Amerika'da Yeni OBN Sismik Sözleşmesi Kazandı",
-    "ozet": "TGS, Latin Amerika'da bağımsız bir petrol şirketiyle okyanus tabanı düğümü (OBN) sismik veri toplama ve görüntüleme sözleşmesi imzaladı. Proje, saha geliştirmeyi desteklemek amacıyla tasarlanan yüksek çözünürlüklü bir 3D sismik sörvey çalışmasını kapsıyor.",
+    "baslik": "TGS'den Latin Amerika'da ObN Sismik ve Görüntüleme Sözleşmesi",
+    "ozet": "TGS, bağımsız bir enerji şirketi için Latin Amerika'da okyanus tabanı düğüm (OBN) toplama ve görüntüleme sözleşmesi imzaladı. Proje, saha geliştirmesini desteklemek amacıyla tasarlanan yüksek çözünürlüklü bir 3D sismik sörveyi kapsıyor.",
     "kaynak": "MarketScreener",
     "zaman": "30 Aralık 10:45",
     "url": "https://www.marketscreener.com/news/tgs-announces-award-of-ocean-bottom-node-acquisition-and-imaging-contract-with-independent-oil-compa-ce7959d8df89f020"
@@ -19,8 +19,8 @@
    {
     "kategori": "Deniz sismiği",
     "onemli": true,
-    "baslik": "Türkiye 2027 Enerji Hedefleri Kapsamında Karadeniz Gaz Üretimini Artırıyor",
-    "ozet": "Sakarya Gaz Sahası'nda günlük 9,5 milyon metreküpe ulaşan doğal gaz üretimi, Türkiye'nin ilk yüzer üretim platformu Osman Gazi'nin devreye girmesiyle artırılacak. Çalışmalar yerli petrol ve doğal gaz arama-üretim kapasitesini güçlendirmeyi hedefliyor.",
+    "baslik": "Türkiye'nin 2027 Enerji ve Üretim Hedefleri",
+    "ozet": "Sakarya Gaz Sahası'nda üretim artarken, Türkiye'nin ilk yüzer üretim platformu Osman Gazi'nin devreye alınmasıyla Karadeniz'deki üretim kapasitesinin artırılması hedefleniyor. Bu hamle, ülkenin yerli petrol ve doğal gaz üretimini artırma stratejisinin bir parçası.",
     "kaynak": "EKOTÜRK",
     "zaman": "31 Aralık 09:51",
     "url": "https://www.ekoturk.com/sektorler/turkiyenin-2027-enerji-hedefi-daha-fazla-yerli-petrol-ve-dogal-gaz"
@@ -50,7 +50,7 @@
     "url": "https://deprem.afad.gov.tr/last-earthquakes"
    }
   ],
-  "ipucu": "OBN teknolojisiyle yapılan yüksek çözünürlüklü sismik aramalar saha geliştirme maliyetlerini düşürürken, Türkiye'nin yüzer üretim platformu hamleleri deniz enerji arama ve üretim kapasitesinin kritik önemini gösteriyor.",
+  "ipucu": "Deniz sismiği alanındaki yeni OBN projeleri arama ve üretim faaliyetlerinin teknolojik altyapısını güçlendirirken, eş zamanlı deprem verileri sismolojik izleme çalışmalarının kesintisiz sürdüğünü göstermektedir.",
   "kaynaklar": [],
   "gorsel": {
    "aciklama": "Son 3 günde dünyada M6 ve üzeri, Türkiye çevresinde M4 ve üzeri depremler (USGS, AFAD)",
