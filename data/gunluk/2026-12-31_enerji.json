@@ -2,76 +2,84 @@
  "tarih": "2026-12-31",
  "modul": "enerji",
  "kaynak": "zamanlanmis",
- "olusturma": "2026-12-31T07:59:00.757Z",
+ "olusturma": "2026-12-31T11:29:24.124Z",
  "veri": {
-  "baslik": "2027 Enerji Tarifeleri ve ÖTV Düzenlemeleri Resmi Gazete'de Yayımlandı",
-  "giris": "31 Aralık 2026 itibarıyla enerji piyasasında 2027 yılına yönelik elektrik, doğal gaz ve akaryakıt kararları netleşti. EPDK tavan fiyatları ve güvence bedellerini güncellerken, akaryakıtta ÖTV artışına 6 aylık fren getirildi.",
+  "baslik": "Jeopolitik Gerilim Petrolü 5 Yılın Zirvesine Taşırken Akaryakıtta ÖTV Artışına Fren Geldi",
+  "giris": "Hürmüz Boğazı ve Orta Doğu'daki jeopolitik risklerle petrol fiyatları yılı beş yılın en yüksek seviyesinde kapatırken, uluslararası LNG tedarik zincirinde aksamalar baş gösterdi. Türkiye'de ise akaryakıtta yılın ilk yarısı için otomatik ÖTV artışı durdurulurken, EPDK elektrik ve doğal gazda 2027 yılı tarife ve tavan fiyatlarını ilan etti.",
   "haberler": [
    {
-    "kategori": "Elektrik",
+    "kategori": "Petrol",
     "onemli": true,
-    "baslik": "EPDK'dan Elektrikte Tavan Fiyat Artışı",
-    "ozet": "Enerji Piyasası Düzenleme Kurulu (EPDK), Gün Öncesi Piyasası'nda tavan fiyatı 4 bin 500 TL/MWh'den 7 bin 500 TL/MWh'e yükseltti. Yeni limitler 1 Ocak 2027 itibarıyla yürürlüğe girecek.",
+    "baslik": "Brent petrol Hürmüz ve Riyad gerilimiyle son 5 yılın en yüksek seviyesine ulaştı",
+    "ozet": "Brent petrolün varil fiyatı yüzde 2,5 artarak 87,68 dolara tırmandı ve arz endişeleriyle son beş yılın en güçlü yıllık yükselişini kaydetti.",
+    "kaynak": "TGRT Haber",
+    "zaman": "31 Aralık 04:54",
+    "url": "https://www.tgrthaber.com/ekonomi/brent-petrol-yili-5-yilin-zirvesinde-kapatiyor-hurmuz-ve-riyad-gerilimi-fiyati-ucur-3380310"
+   },
+   {
+    "kategori": "Türkiye",
+    "onemli": true,
+    "baslik": "Akaryakıtta 2027'nin ilk yarısı için otomatik ÖTV artışına fren getirildi",
+    "ozet": "Resmî Gazete'de yayımlanan karara göre, 2027 yılının ilk 6 ayında benzin, motorin ve LPG'de Yİ-ÜFE kaynaklı otomatik vergi artışı uygulanmayacak.",
+    "kaynak": "Sabah",
+    "zaman": "31 Aralık 03:51",
+    "url": "https://www.sabah.com.tr/ekonomi/akaryakit-fiyatlarina-6-aylik-otv-freni-benzin-ve-motorinde-yeni-fiyatlar-belli-oldu-7733319"
+   },
+   {
+    "kategori": "Doğal gaz ve LNG",
+    "onemli": true,
+    "baslik": "Petronet LNG Hürmüz Boğazı'ndaki abluka sebebiyle mücbir sebep ilan etti",
+    "ozet": "Petronet LNG, Hürmüz Boğazı'nda yaşanan geçiş engeli nedeniyle GAIL, IOCL ve BPCL gibi ana alıcılarına gaz tedarikinde mücbir sebep bildiriminde bulundu.",
+    "kaynak": "CNBCTV18",
+    "zaman": "31 Aralık 06:10",
+    "url": "https://www.cnbctv18.com/market/stocks/petronet-lng-share-price-declares-force-majeure-to-gail-iocl-bpcl-amid-strait-of-hormuz-blockage-20063590.htm"
+   },
+   {
+    "kategori": "Türkiye",
+    "baslik": "EPDK 2027 yılı elektrik ve doğal gaz abonelik tarifelerini belirledi",
+    "ozet": "1 Ocak 2027'den itibaren geçerli olacak yeni tarifeyle doğal gaz abone bağlantı tavan ücreti 10.492 TL, mesken elektrik güvence bedeli ise kilovat başına 342 TL olarak açıklandı.",
+    "kaynak": "Haber7 Ekonomi",
+    "zaman": "31 Aralık 05:31",
+    "url": "https://ekonomi.haber7.com/ekonomi/haber/3689399-elektrik-ve-dogalgazda-2027-tarifesi-aciklandi-iste-yeni-abonelik-ve-guvence-bedelleri"
+   },
+   {
+    "kategori": "Elektrik",
+    "baslik": "Elektrik piyasasında tavan fiyat 7 bin 500 TL'ye yükseltildi",
+    "ozet": "EPDK, Gün Öncesi Piyasası'nda azami elektrik fiyatını 4 bin 500 TL'den 7 bin 500 TL/MWh'e, Dengeleme Güç Piyasası'nda ise 6 bin TL/MWh'e çıkarma kararı aldı.",
     "kaynak": "Bloomberg HT",
     "zaman": "30 Aralık 11:57",
     "url": "https://www.bloomberght.com/epdk-gun-oncesi-piyasasi-nda-elektrik-tavan-fiyatini-yuzde-66-7-artirdi-3799255"
    },
    {
     "kategori": "Türkiye",
-    "onemli": true,
-    "baslik": "2027 Elektrik ve Doğal Gaz Tarifeleri Açıklandı",
-    "ozet": "EPDK'nın kararına göre 1 Ocak 2027'den itibaren doğal gaz abone bağlantı tavanı 10.492 TL, mesken elektrik güvence bedeli ise 342 TL/kW olarak belirlendi.",
-    "kaynak": "Haber7 Ekonomi",
-    "zaman": "30 Aralık 15:32",
-    "url": "https://ekonomi.haber7.com/ekonomi/haber/3689399-elektrik-ve-dogalgazda-2027-tarifesi-aciklandi-iste-yeni-abonelik-ve-guvence-bedelleri"
-   },
-   {
-    "kategori": "Petrol",
-    "baslik": "Motorine 3,10 TL İndirim",
-    "ozet": "Piyasa gelişmelerinin ardından motorinin litre fiyatına 3 lira 10 kuruş indirim yansıdı. Güncel akaryakıt pompa fiyatları sürücüler tarafından takip ediliyor.",
-    "kaynak": "hisse",
-    "zaman": "31 Aralık 02:58",
-    "url": "https://www.hisse.net/haber/motorine-3-10-tl-indirim-geldi-31-aralik-2026-akaryakit-fiyatlari-114673"
-   },
-   {
-    "kategori": "Petrol",
-    "onemli": true,
-    "baslik": "Akaryakıtta ÖTV'ye Yılın İlk Yarısında Otomatik Artış Freni",
-    "ozet": "Resmî Gazete'de yayımlanan düzenlemeye göre, 2027 yılının ilk 6 ayında akaryakıt vergilerine Yİ-ÜFE kaynaklı otomatik artış yapılmayacak. Karar pompa fiyatlarını doğrudan etkileyecek.",
-    "kaynak": "Sabah",
-    "zaman": "30 Aralık 13:51",
-    "url": "https://www.sabah.com.tr/ekonomi/akaryakit-fiyatlarina-6-aylik-otv-freni-benzin-ve-motorinde-yeni-fiyatlar-belli-oldu-7733319"
+    "baslik": "Bakan Bayraktar 2027 yılı Karadeniz gazı ve Gabar petrolü hedeflerini açıkladı",
+    "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, 2027'de Karadeniz'de günlük gaz üretiminin 20 milyon metreküpe, Gabar'da günlük petrol üretiminin ise 100 bin varilin üzerine çıkarılacağını belirtti.",
+    "kaynak": "Haber.com",
+    "zaman": "30 Aralık 17:02",
+    "url": "https://www.haber.com/ekonomi/bayraktar-2027-enerji-hedeflerini-acikladi-38626"
    },
    {
     "kategori": "Doğal gaz ve LNG",
-    "baslik": "Rusya'nın LNG İhracatında Rekor",
-    "ozet": "Rusya'nın sıvılaştırılmış doğal gaz (LNG) ihracatı, Avrupa Birliği yaptırımları öncesinde 2026 yılında yüzde 12,5 artarak 34,1 milyon tona ulaştı. Yılın son ayında sevkiyatlar hız kazandı.",
+    "baslik": "Rusya'nın LNG ihracatı AB yaptırımları öncesinde rekor kırdı",
+    "ozet": "Avrupa Birliği'nin yeni yaptırımları öncesinde hızlanan sevkiyatlarla Rusya'nın 2026 yılı LNG ihracatı yüzde 12,5 artarak 34,1 milyon tona yükseldi.",
     "kaynak": "Doviz.com",
     "zaman": "30 Aralık 10:30",
     "url": "https://haber.doviz.com/emtia-haberleri/rusya-nin-lng-ihracati-ab-yaptirimlari-oncesinde-rekor-kirdi/976564"
    },
    {
-    "kategori": "Yenilenebilir",
-    "baslik": "YEKA GES ve RES Sözleşmeleri İmzalandı",
-    "ozet": "Yenilenebilir enerji yatırımları kapsamında YEKA GES-2026 ve YEKA RES-2026 yarışmalarının sözleşmeleri resmi olarak imzalandı.",
-    "kaynak": "AA on MSN",
-    "zaman": "29 Aralık 11:38",
-    "url": "https://www.msn.com/tr-tr/finans/ekonomi/yeka-ges-2026-ve-res-2026-yar%C4%B1%C5%9Fmalar%C4%B1n%C4%B1n-s%C3%B6zle%C5%9Fmeleri-imzaland%C4%B1/ar-AA2kyreT"
-   },
-   {
-    "kategori": "Petrol",
-    "baslik": "Brent Petrolde Fiyat Hareketi",
-    "ozet": "Brent petrolün varil fiyatı, ABD ham petrol stoklarının artması ve arz dengesi endişeleriyle 88,50 dolar seviyelerine geriledi.",
-    "kaynak": "KARAR",
-    "zaman": "30 Aralık 04:45",
-    "url": "https://www.karar.com/ekonomi-haberleri/brent-petrolun-varili-8850-dolara-geriledi-2093561"
+    "kategori": "Elektrik",
+    "baslik": "Avrupa'da elektrik fiyatları enerji krizinden bu yana en yüksek seviyesine çıktı",
+    "ozet": "Avrupa, rekor seviyedeki rüzgar ve güneş enerjisi üretimine rağmen doğal gaza olan bağımlılık ve kuraklık nedeniyle yılı 2022'den bu yana görülen en yüksek elektrik fiyatlarıyla bitiriyor.",
+    "kaynak": "Dünya Gazetesi",
+    "zaman": "30 Aralık 17:15",
+    "url": "https://www.dunya.com/ekonomi/avrupada-enerji-krizi-derinlesiyor-elektrik-fiyatlari-iki-katini-asti-haberi-852742"
    }
   ],
-  "ipucu": "Yılın son gününde açıklanan 2027 tarifeleri ve ÖTV düzenlemeleri, yeni yılda hem sanayi hem de mesken abonelerinin maliyet yapısını doğrudan şekillendirecektir. Petrol fiyatlarındaki dalgalanmalar ve tavan fiyat güncellemeleri enerji piyasasında arz-talep dengesini yakından etkilemektedir.",
+  "ipucu": "Hürmüz Boğazı'ndaki jeopolitik gerilim küresel petrol ve LNG tedarikini doğrudan vururken, Türkiye iç piyasada enflasyonist baskıyı sınırlamak için akaryakıtta vergi artışını askıya aldı.",
   "kaynaklar": [],
   "gorsel": {
    "aciklama": "Haberlerde geçen güncel enerji göstergeleri",
-   "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 452' font-family='Segoe UI, Arial, sans-serif'><rect width='800' height='452' fill='#ffffff'/><rect width='800' height='8' fill='#c25e00'/><text x='30' y='48' font-size='22' font-weight='700' fill='#1d2b3a'>Günün enerji göstergeleri</text><rect x='30' y='72' width='360' height='108' rx='12' fill='#f6f4f1' stroke='#e2dcd3'/><text x='48' y='100' font-size='15' fill='#5a6470'>Brent petrol</text><text x='48' y='136' font-size='26' font-weight='700' fill='#c25e00'>87,68 $/varil</text><text x='48' y='164' font-size='13' fill='#5a6470'>Yıl sonu kapanış seviyesi</text><rect x='410' y='72' width='360' height='108' rx='12' fill='#f6f4f1' stroke='#e2dcd3'/><text x='428' y='100' font-size='15' fill='#5a6470'>Benzin litre fiyatı</text><text x='428' y='136' font-size='26' font-weight='700' fill='#c25e00'>77,41 TL</text><text x='428' y='164' font-size='13' fill='#5a6470'>İstanbul, Ankara ve İzmir ortalama güncel…</text><rect x='30' y='196' width='360' height='108' rx='12' fill='#f6f4f1' stroke='#e2dcd3'/><text x='48' y='224' font-size='15' fill='#5a6470'>Motorin litre fiyatı</text><text x='48' y='260' font-size='26' font-weight='700' fill='#c25e00'>86,05 TL</text><text x='48' y='288' font-size='13' fill='#5a6470'>İndirim sonrası güncel pompa fiyatı</text><rect x='410' y='196' width='360' height='108' rx='12' fill='#f6f4f1' stroke='#e2dcd3'/><text x='428' y='224' font-size='15' fill='#5a6470'>Elektrik tavan fiyatı</text><text x='428' y='260' font-size='26' font-weight='700' fill='#c25e00'>7.500 TL/MWh</text><text x='428' y='288' font-size='13' fill='#5a6470'>1 Ocak 2027&#39;den itibaren geçerli yeni azami…</text><rect x='30' y='320' width='360' height='108' rx='12' fill='#f6f4f1' stroke='#e2dcd3'/><text x='48' y='348' font-size='15' fill='#5a6470'>Doğal gaz bağlantı bedeli</text><text x='48' y='384' font-size='26' font-weight='700' fill='#c25e00'>10.492 TL</text><text x='48' y='412' font-size='13' fill='#5a6470'>2027 yılı tavan abone bağlantı bedeli</text></svg>"
+   "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 328' font-family='Segoe UI, Arial, sans-serif'><rect width='800' height='328' fill='#ffffff'/><rect width='800' height='8' fill='#c25e00'/><text x='30' y='48' font-size='22' font-weight='700' fill='#1d2b3a'>Günün enerji göstergeleri</text><rect x='30' y='72' width='360' height='108' rx='12' fill='#f6f4f1' stroke='#e2dcd3'/><text x='48' y='100' font-size='15' fill='#5a6470'>Brent petrol</text><text x='48' y='136' font-size='26' font-weight='700' fill='#c25e00'>87,68 $/varil</text><text x='48' y='164' font-size='13' fill='#5a6470'>Günü yüzde 2,5 artışla tamamlayarak 5 yılın…</text><rect x='410' y='72' width='360' height='108' rx='12' fill='#f6f4f1' stroke='#e2dcd3'/><text x='428' y='100' font-size='15' fill='#5a6470'>GÖP Elektrik Tavan Fiyatı</text><text x='428' y='136' font-size='26' font-weight='700' fill='#c25e00'>7.500 TL/MWh</text><text x='428' y='164' font-size='13' fill='#5a6470'>EPDK tarafından belirlenen yeni azami fiyat…</text><rect x='30' y='196' width='360' height='108' rx='12' fill='#f6f4f1' stroke='#e2dcd3'/><text x='48' y='224' font-size='15' fill='#5a6470'>Benzin litre fiyatı</text><text x='48' y='260' font-size='26' font-weight='700' fill='#c25e00'>77,41 TL</text><text x='48' y='288' font-size='13' fill='#5a6470'>31 Aralık 2026 güncel pompa satış fiyatı</text><rect x='410' y='196' width='360' height='108' rx='12' fill='#f6f4f1' stroke='#e2dcd3'/><text x='428' y='224' font-size='15' fill='#5a6470'>Motorin litre fiyatı</text><text x='428' y='260' font-size='26' font-weight='700' fill='#c25e00'>86,05 TL</text><text x='428' y='288' font-size='13' fill='#5a6470'>31 Aralık 2026 güncel pompa satış fiyatı</text></svg>"
   }
  }
 }

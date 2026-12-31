@@ -1,0 +1,89 @@
+{
+ "tarih": "2026-12-31",
+ "modul": "m-my9goxwy",
+ "kaynak": "zamanlanmis",
+ "olusturma": "2026-12-31T11:33:44.918Z",
+ "veri": {
+  "baslik": "Gün 2: Eklem Sağlığı ve Düşük Yoğunluklu Kardiyo (LISS)",
+  "giris": "114 kilo ağırlıkta eklemlere binen yükü azaltmak, sürdürülebilir yağ yakımı için hayati önem taşır. Bugün yüksek darbesiz, düşük yoğunluklu kardiyo (LISS) prensiplerini ve eklem koruma stratejilerini öğreniyoruz. Aslan gibi güçlü bir yapı inşa ederken sakatlanmadan ilerlemek temel hedefimizdir.",
+  "gorsel": {
+   "aciklama": "LISS Kardiyo ve Eklem Koruma Akışı",
+   "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 444' font-family='Segoe UI, Arial, sans-serif'><rect width='800' height='444' fill='#ffffff'/><rect width='800' height='8' fill='#1d2b3a'/><text x='40' y='50' font-size='22' font-weight='700' fill='#1d2b3a'>LISS Kardiyo ve Eklem Koruma Akışı</text><rect x='100' y='78' width='640' height='46' rx='12' fill='#f3f6f8' stroke='#1d2b3a' stroke-width='2'/><circle cx='62' cy='101' r='19' fill='#1d2b3a'/><text x='62' y='107' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>1</text><text x='120' y='107' font-size='16' fill='#1d2b3a'>5 dakika dinamik ısınma ve bilek mobilitesi yap.</text><line x1='420' y1='126' x2='420' y2='142' stroke='#1d2b3a' stroke-width='3'/><polygon points='412,140 428,140 420,150' fill='#1d2b3a'/><rect x='100' y='152' width='640' height='46' rx='12' fill='#ffffff' stroke='#1d2b3a' stroke-width='2'/><circle cx='62' cy='175' r='19' fill='#1d2b3a'/><text x='62' y='181' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>2</text><text x='120' y='181' font-size='16' fill='#1d2b3a'>Düz zeminde 20-30 dakika tempolu yürüyüşe başla.</text><line x1='420' y1='200' x2='420' y2='216' stroke='#1d2b3a' stroke-width='3'/><polygon points='412,214 428,214 420,224' fill='#1d2b3a'/><rect x='100' y='226' width='640' height='46' rx='12' fill='#f3f6f8' stroke='#1d2b3a' stroke-width='2'/><circle cx='62' cy='249' r='19' fill='#1d2b3a'/><text x='62' y='255' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>3</text><text x='120' y='255' font-size='16' fill='#1d2b3a'>Nabzını maksimum nabzının %60-70 aralığında tut.</text><line x1='420' y1='274' x2='420' y2='290' stroke='#1d2b3a' stroke-width='3'/><polygon points='412,288 428,288 420,298' fill='#1d2b3a'/><rect x='100' y='300' width='640' height='46' rx='12' fill='#ffffff' stroke='#1d2b3a' stroke-width='2'/><circle cx='62' cy='323' r='19' fill='#1d2b3a'/><text x='62' y='329' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>4</text><text x='120' y='329' font-size='16' fill='#1d2b3a'>Dizlerinde ağrı hissedersen eğimi veya hızı düşür.</text><line x1='420' y1='348' x2='420' y2='364' stroke='#1d2b3a' stroke-width='3'/><polygon points='412,362 428,362 420,372' fill='#1d2b3a'/><rect x='100' y='374' width='640' height='46' rx='12' fill='#f3f6f8' stroke='#1d2b3a' stroke-width='2'/><circle cx='62' cy='397' r='19' fill='#1d2b3a'/><text x='62' y='403' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>5</text><text x='120' y='403' font-size='16' fill='#1d2b3a'>Egzersiz sonrası 5 dakika statik esneme ile bitir.</text></svg>"
+  },
+  "bolumler": [
+   {
+    "baslik": "Neden LISS (Düşük Yoğunluklu Sürekli Kardiyo)?",
+    "maddeler": [
+     "114 kg vücut ağırlığında koşmak diz ve ayak bileği eklemlerine kendi ağırlığının 3-5 katı yük bindirir.",
+     "LISS (Low-Intensity Steady-State), yağ asitlerinin birincil enerji kaynağı olarak kullanılmasını kolaylaştırır.",
+     "Kalp ve dolaşım sisteminin gelişimi için merkezi sinir sistemini yormadan sağlam bir temel oluşturur.",
+     "Haftada 3-4 gün 30 dakikalık LISS yürüyüşleri, toparlanma sürecini bozmadan kalori açığı yaratmaya yardımcı olur."
+    ]
+   },
+   {
+    "baslik": "Eklem Sağlığını Korumak İçin 4 Temel Kural",
+    "maddeler": [
+     "Uygun taban desteği sağlayan ve darbe emici özelliği yüksek bir yürüyüş ayakkabısı tercih edilmelidir.",
+     "Sert beton zeminler yerine toprak, çim veya kauçuk yürüyüş parkurları seçilmelidir.",
+     "Günlük su tüketimi kg başına 35-40 ml seviyesinde tutularak eklem kıkırdaklarının hidrasyonu sağlanmalıdır.",
+     "Egzersiz sırasında keskin diz veya bel ağrısı hissedildiğinde durulmalı ve dinlenmeye geçilmelidir."
+    ]
+   }
+  ],
+  "tablo": {
+   "ad": "2. Gün Kardiyo Başlangıç Parametreleri",
+   "basliklar": [
+    "Parametre",
+    "Hedef Değer",
+    "Açıklama"
+   ],
+   "satirlar": [
+    [
+     "Süre",
+     "25 - 30 Dakika",
+     "Kesintisiz ve sabit tempo"
+    ],
+    [
+     "Hedef Nabız",
+     "110 - 130 BPM",
+     "Konuşma temposunu koruyacak seviye"
+    ],
+    [
+     "Sıklık",
+     "Haftada 4 Gün",
+     "Gün aşırı toparlanma ile"
+    ],
+    [
+     "Zemin Türü",
+     "Toprak / Kauçuk",
+     "Darbe emici esnek yüzeyler"
+    ]
+   ]
+  },
+  "vaka": {
+   "soru": "Yürüyüş yaparken 15. dakikada kaval kemiğimde veya dizlerimde hafif bir sızı hissediyorum, ne yapmalıyım?",
+   "cevap": "Bu durum yüksek kiloda sık görülen kaval kemiği stresi (shin splints) veya eklem baskısı belirtisidir. Yürüyüş temposunu hemen düşürün, esnek bir zemine geçin ve ayakkabı desteğinizi kontrol edin. Ağrı ısrar ederse egzersizi sonlandırıp soğuk kompres uygulayın."
+  },
+  "sorular": [
+   {
+    "soru": "114 kilo ağırlığındaki bir birey için başlangıç seviyesinde yağ yakımı ve eklem sağlığı adına en uygun kardiyo türü hangisidir?",
+    "secenekler": [
+     "Yüksek yoğunluklu deparlar (HIIT)",
+     "Düşük yoğunluklu tempolu yürüyüş (LISS)",
+     "Ağır kilolu drop-set squat egzersizleri",
+     "İleri seviye zıplamalı antrenmanlar"
+    ],
+    "dogru": 1,
+    "aciklama": "LISS kardiyo, yüksek kilolu bireylerde eklemlere aşırı yük bindirmeden sürdürülebilir yağ yakımı sağlar ve sakatlık riskini en aza indirir."
+   }
+  ],
+  "ipucu": "Yürürken 'Konuşma Testi' uygulayın: Yürürken nefes nefese kalmadan rahatça kısa cümleler kurabiliyorsanız ideal LISS nabız bölgesindesiniz demektir.",
+  "gorev": "Bugün en az 25 dakikalık kesintisiz LISS tempolu yürüyüş yap ve yürüyüş sonrası 3.5 litrelik günlük su hedefini tamamla.",
+  "kaynaklar": [
+   {
+    "ad": "ACSM's Guidelines for Exercise Testing and Prescription"
+   }
+  ],
+  "uyari": "Egzersiz esnasında göğüste sıkışma, baş dönmesi veya eklemlerde keskin ağrı hissederseniz antrenmanı derhal sonlandırın ve doktorunuza danışın."
+ }
+}
