@@ -1,0 +1,87 @@
+{
+ "tarih": "2026-12-31",
+ "modul": "kisisel",
+ "kaynak": "zamanlanmis",
+ "olusturma": "2026-12-31T07:58:51.451Z",
+ "veri": {
+  "baslik": "Kişisel gelişim: mülakatta kendini anlatma",
+  "giris": "Sismik araştırma gemisinde dar alanda uzun vardiyalarla çalışmak teknik yetkinlik kadar doğru ifade becerisi gerektirir. Mülakatta kendini anlatmak, gemideki ilk vardiyada ekibe uyum sağlamak gibidir; hazırlık ve netlik başarının anahtarıdır.",
+  "gorsel": {
+   "aciklama": "Etkili Kendini Anlatma Adımları",
+   "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 444' font-family='Segoe UI, Arial, sans-serif'><rect width='800' height='444' fill='#ffffff'/><rect width='800' height='8' fill='#2f8a4a'/><text x='40' y='50' font-size='22' font-weight='700' fill='#2f8a4a'>Etkili Kendini Anlatma Adımları</text><rect x='100' y='78' width='640' height='46' rx='12' fill='#f3f6f8' stroke='#2f8a4a' stroke-width='2'/><circle cx='62' cy='101' r='19' fill='#2f8a4a'/><text x='62' y='107' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>1</text><text x='120' y='107' font-size='16' fill='#1d2b3a'>Kimlik ve uzmanlığı net bir cümleyle özetle</text><line x1='420' y1='126' x2='420' y2='142' stroke='#2f8a4a' stroke-width='3'/><polygon points='412,140 428,140 420,150' fill='#2f8a4a'/><rect x='100' y='152' width='640' height='46' rx='12' fill='#ffffff' stroke='#2f8a4a' stroke-width='2'/><circle cx='62' cy='175' r='19' fill='#2f8a4a'/><text x='62' y='181' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>2</text><text x='120' y='181' font-size='16' fill='#1d2b3a'>Kritik başarıları somut verilerle destekle</text><line x1='420' y1='200' x2='420' y2='216' stroke='#2f8a4a' stroke-width='3'/><polygon points='412,214 428,214 420,224' fill='#2f8a4a'/><rect x='100' y='226' width='640' height='46' rx='12' fill='#f3f6f8' stroke='#2f8a4a' stroke-width='2'/><circle cx='62' cy='249' r='19' fill='#2f8a4a'/><text x='62' y='255' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>3</text><text x='120' y='255' font-size='16' fill='#1d2b3a'>Denizcilik tecrübesini avantaja dönüştür</text><line x1='420' y1='274' x2='420' y2='290' stroke='#2f8a4a' stroke-width='3'/><polygon points='412,288 428,288 420,298' fill='#2f8a4a'/><rect x='100' y='300' width='640' height='46' rx='12' fill='#ffffff' stroke='#2f8a4a' stroke-width='2'/><circle cx='62' cy='323' r='19' fill='#2f8a4a'/><text x='62' y='329' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>4</text><text x='120' y='329' font-size='16' fill='#1d2b3a'>Gelecek hedeflerini şirket vizyonuyla bağla</text><line x1='420' y1='348' x2='420' y2='364' stroke='#2f8a4a' stroke-width='3'/><polygon points='412,362 428,362 420,372' fill='#2f8a4a'/><rect x='100' y='374' width='640' height='46' rx='12' fill='#f3f6f8' stroke='#2f8a4a' stroke-width='2'/><circle cx='62' cy='397' r='19' fill='#2f8a4a'/><text x='62' y='403' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>5</text><text x='120' y='403' font-size='16' fill='#1d2b3a'>Soruları kısa ve yapılandırılmış yanıtla</text></svg>"
+  },
+  "bolumler": [
+   {
+    "baslik": "Bilimsel Temel ve Mitler",
+    "maddeler": [
+     "Adayların düştüğü en yaygın mit, mülakatı bir özgeçmiş özeti zannetmektir; oysa mülakat bir güven inşası sürecidir.",
+     "Harvard Business School araştırmalarına göre, ilk izlenim ve hikaye anlatımı (storytelling) kararları %70 oranında etkiler.",
+     "Online navigatör olarak karmaşık verileri nasıl yönettiğinizi 'Durum-Görev-Eylem-Sonuç' (STAR) yöntemiyle aktarmalısınız.",
+     "Mütevazılık ile pasiflik karıştırılmamalıdır; başarılarınızı sahiplenmek kibir değil profesyonelliktir."
+    ]
+   },
+   {
+    "baslik": "Gemi ve Mülakat Hayatından Örnekler",
+    "maddeler": [
+     "Mülakatta 'Kendinizden bahsedin' sorusuna saatlerce geçmişi anlatmak yerine, sismik veri akışındaki krizleri nasıl çözdüğünüzü anlatın.",
+     "Vardiya sisteminde disiplin ve kriz yönetimi yeteneğinizi, karadaki yöneticilerin anlayacağı somut örneklerle bağdaştırın.",
+     "Online navigasyon sistemlerindeki anlık hata ayıklama (troubleshooting) refleksinizi mülakat sorularına kalkan yapın."
+    ]
+   }
+  ],
+  "tablo": {
+   "ad": "Mülakat İletişimi: Yap / Yapma",
+   "basliklar": [
+    "Strateji",
+    "Yap",
+    "Yapma"
+   ],
+   "satirlar": [
+    [
+     "Cevap Süresi",
+     "1-2 dakikalık net hikayeler anlat",
+     "Detaylarda boğulup konuyu uzat"
+    ],
+    [
+     "Deneyim",
+     "Gemi şartlarındaki esnekliği vurgula",
+     "Sadece teorik bilgiden bahset"
+    ],
+    [
+     "Beden Dili",
+     "Dik otur, kameraya veya göze bak",
+     "Kolları kavuştur, öne arkaya sallan"
+    ]
+   ]
+  },
+  "vaka": {
+   "soru": "Sismik araştırma gemisinde çalıştığınızı belirttikten sonra mülakat veren kişi 'Deniz hayatı seni yoruyor, neden karaya yakın bir iş aramıyorsun?' diye soruyor. Nasıl yanıtlamalısınız?",
+   "cevap": "Bu soruyu bir dezavantaj gibi değil, yüksek stres altında odaklanma ve kriz yönetimi kanıtı olarak ele almalısınız. 'Denizde geçen vardiyalar bana belirsizlikler karşısında soğukkanlı kalma ve operasyonel disiplin kazandırdı. Bu yetkinlikleri şimdi karadaki projelere aktarmak istiyorum' şeklinde yanıtlamak profesyonel bir köprü kurar."
+  },
+  "sorular": [
+   {
+    "soru": "Mülakatta başarı hikayelerini anlatırken hangi modeli kullanmak en etkilidir?",
+    "secenekler": [
+     "STAR (Durum, Görev, Eylem, Sonuç)",
+     "Kronolojik özgeçmiş okuması",
+     "Sadece teknik terimler listesi",
+     "Kişisel hobiler sıralaması"
+    ],
+    "dogru": 0,
+    "aciklama": "STAR modeli, olayları yapılandırılmış, somut ve sonuç odaklı anlatmanızı sağlar."
+   }
+  ],
+  "ipucu": "Mülakata girmeden önce kendi 'navigasyon rotanızı' çizin: En güçlü 3 teknik yetkinliğinizi ve bunları kanıtlayan 2 gemi anınızı kağıda dökün.",
+  "gorev": "Bugün 2 dakikalık bir 'Kendini Anlat' sunumu hazırla ve telefona kaydedip ses tonunu ve dolgu kelimelerini (şey, yani) kontrol et.",
+  "kaynaklar": [
+   {
+    "ad": "Harvard Business Review Guide to a Successful Interview",
+    "url": "https://hbr.org/"
+   },
+   {
+    "ad": "Made to Stick - Chip Heath & Dan Heath"
+   }
+  ],
+  "uyari": null
+ }
+}

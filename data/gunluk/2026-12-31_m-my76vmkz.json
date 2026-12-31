@@ -1,0 +1,100 @@
+{
+ "tarih": "2026-12-31",
+ "modul": "m-my76vmkz",
+ "kaynak": "zamanlanmis",
+ "olusturma": "2026-12-31T07:59:55.694Z",
+ "veri": {
+  "baslik": "KPSS Tarih Günlük Modül: Türkiye Selçuklu Devleti ve Beylikler Dönemi",
+  "giris": "Bugünkü dersimizde Türkiye Selçuklu Devleti'nin siyasi tarihini, Haçlı Seferleri'ni ve Anadolu'da kurulan ilk Türk beyliklerini ele alıyoruz. ÖSYM'nin lisans sınavlarında sıkça soru getirdiği bu kritik dönemi eksiksiz öğrenerek hedefimize bir adım daha yaklaşıyoruz.",
+  "gorsel": {
+   "aciklama": "Türkiye Selçuklu Siyasi Gelişme Akışı",
+   "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 370' font-family='Segoe UI, Arial, sans-serif'><rect width='800' height='370' fill='#ffffff'/><rect width='800' height='8' fill='#1d2b3a'/><text x='40' y='50' font-size='22' font-weight='700' fill='#1d2b3a'>Türkiye Selçuklu Siyasi Gelişme Akışı</text><rect x='100' y='78' width='640' height='46' rx='12' fill='#f3f6f8' stroke='#1d2b3a' stroke-width='2'/><circle cx='62' cy='101' r='19' fill='#1d2b3a'/><text x='62' y='107' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>1</text><text x='120' y='107' font-size='16' fill='#1d2b3a'>1077&#39;de Devlete Merkez Kurulması</text><line x1='420' y1='126' x2='420' y2='142' stroke='#1d2b3a' stroke-width='3'/><polygon points='412,140 428,140 420,150' fill='#1d2b3a'/><rect x='100' y='152' width='640' height='46' rx='12' fill='#ffffff' stroke='#1d2b3a' stroke-width='2'/><circle cx='62' cy='175' r='19' fill='#1d2b3a'/><text x='62' y='181' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>2</text><text x='120' y='181' font-size='16' fill='#1d2b3a'>I. Kılıçarslan ve Haçlı Seferleri</text><line x1='420' y1='200' x2='420' y2='216' stroke='#1d2b3a' stroke-width='3'/><polygon points='412,214 428,214 420,224' fill='#1d2b3a'/><rect x='100' y='226' width='640' height='46' rx='12' fill='#f3f6f8' stroke='#1d2b3a' stroke-width='2'/><circle cx='62' cy='249' r='19' fill='#1d2b3a'/><text x='62' y='255' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>3</text><text x='120' y='255' font-size='16' fill='#1d2b3a'>Miryokefak Savaşı ile Anadolu&#39;nun Yurdu Olması</text><line x1='420' y1='274' x2='420' y2='290' stroke='#1d2b3a' stroke-width='3'/><polygon points='412,288 428,288 420,298' fill='#1d2b3a'/><rect x='100' y='300' width='640' height='46' rx='12' fill='#ffffff' stroke='#1d2b3a' stroke-width='2'/><circle cx='62' cy='323' r='19' fill='#1d2b3a'/><text x='62' y='329' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>4</text><text x='120' y='329' font-size='16' fill='#1d2b3a'>İkinci Gevher Nesibe ve Alaaddin Keykubat Dönemi</text></svg>"
+  },
+  "bolumler": [
+   {
+    "baslik": "Türkiye Selçuklu Devleti Siyasi Tarihi",
+    "maddeler": [
+     "Kutalmışoğlu Süleyman Şah tarafından İznik merkezli olarak kurulmuştur.",
+     "I. Kılıçarslan Haçlı Seferleri karşısında başkenti Konya'ya taşımak zorunda kalmıştır.",
+     "II. Kılıçarslan dönemi Miryokefak Savaşı (1176) ile Anadolu'nun kesin Türk yurdu olduğu tescillenmiştir.",
+     "I. Alaaddin Keykubat dönemi devletin siyasi, ekonomik ve askeri açıdan en parlak dönemi olmuştur."
+    ]
+   },
+   {
+    "baslik": "Anadolu'da Kurulan İlk Türk Beylikleri",
+    "maddeler": [
+     "Danişmentliler: Sivas merkezli, Anadolu'nun en güçlü ilk beyliğidir.",
+     "Saltuklular: Erzurum merkezli olup Anadolu'da kurulan ilk Türk beyliğidir.",
+     "Artuklular: Diyarbakır, Mardin çevresinde kurulmuş olup Malabadi Köprüsü'nü bırakmışlardır.",
+     "Mengücekliler: Erzincan merkezli olup Divriği Ulu Camii UNESCO listesindedir."
+    ]
+   }
+  ],
+  "tablo": {
+   "ad": "Anadolu İlk Türk Beylikleri ve Eserleri",
+   "basliklar": [
+    "Beylik",
+    "Merkez",
+    "Önemli Eseri"
+   ],
+   "satirlar": [
+    [
+     "Saltuklular",
+     "Erzurum",
+     "Tepsi Minare / Ulu Cami"
+    ],
+    [
+     "Danişmentliler",
+     "Sivas",
+     "Yağıbasan Medresesi"
+    ],
+    [
+     "Mengücekliler",
+     "Erzincan",
+     "Divriği Ulu Camii"
+    ],
+    [
+     "Artuklular",
+     "Mardin",
+     "Malabadi Köprüsü"
+    ]
+   ]
+  },
+  "vaka": {
+   "soru": "1176 Miryokefak Savaşı'nı Bizans İmparatoru Manuel Komnenos'a karşı kazanarak Anadolu'nun Türk yurdu tapusunu alan Türkiye Selçuklu hükümdarı kimdir?",
+   "cevap": "II. Kılıçarslan"
+  },
+  "sorular": [
+   {
+    "soru": "Aşağıdaki beylik-merkez eşleştirmelerinden hangisi yanlıştır?",
+    "secenekler": [
+     "Saltuklular - Erzurum",
+     "Danişmentliler - Sivas",
+     "Artuklular - İznik",
+     "Mengücekliler - Erzincan"
+    ],
+    "dogru": 2,
+    "aciklama": "Artuklular İznik'te değil, Diyarbakır, Mardin ve Harput civarında kurulmuştur. İznik, Türkiye Selçuklu Devleti'nin ilk başkentidir."
+   },
+   {
+    "soru": "Anadolu'nun kesin olarak Türk yurdu haline geldiğini kanıtlayan savaş aşağıdakilerden hangisidir?",
+    "secenekler": [
+     "Pasinler Savaşı",
+     "Malazgirt Savaşı",
+     "Miryokefak Savaşı",
+     "Yassıçemen Savaşı"
+    ],
+    "dogru": 2,
+    "aciklama": "1176 Miryokefak Savaşı ile Bizans'ın Anadolu'yu Türklerden geri alma umutları son bulmuş ve Anadolu'nun tapusu alınmıştır."
+   }
+  ],
+  "ipucu": "Miryokefak Savaşı ile 1148 II. Haçlı Seferi'ni karıştırma. Miryokefak 'Yurt tutan', Malazgirt ise 'Yurt açan' savaş olarak kodlanır.",
+  "gorev": "Bugün işlenen ilk beyliklerin eserlerini ve kurucularını içeren 1 sayfalık hızlı tekrar notu çıkar.",
+  "kaynaklar": [
+   {
+    "ad": "ÖSYM Çıkmış Sorular ve Ders Notları"
+   }
+  ],
+  "uyari": "Haçlı Seferleri sonucunda başkentin İznik'ten Konya'ya taşındığını unutma, ÖSYM bu detayları sever."
+ }
+}

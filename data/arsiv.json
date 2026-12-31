@@ -6,7 +6,8 @@
   "Trombositler ve koagülasyon testleri (PT, aPTT)",
   "Serum biyokimya paneline genel bakış",
   "Böbrek parametreleri: üre, kreatinin, SDMA, idrar dansitesi",
-  "Karaciğer enzimleri: ALT, AST, ALP, GGT"
+  "Karaciğer enzimleri: ALT, AST, ALP, GGT",
+  "Bilirubin, albümin, total protein ve globulin"
  ],
  "kisisel": [
   "Beden dili: ilk izlenimin ilk saniyeleri",
@@ -15,7 +16,8 @@
   "Kişisel gelişim: odaklanma ve derin çalışma",
   "Beden dili: eller ne söyler",
   "Kişisel gelişim: zaman yönetiminde önceliklendirme",
-  "Beden dili: duruş ve güven algısı"
+  "Beden dili: duruş ve güven algısı",
+  "Kişisel gelişim: mülakatta kendini anlatma"
  ],
  "ingilizce": [
   "İş başvurusu ve mülakat",
@@ -24,6 +26,7 @@
   "Veterinerlik Kliniğinde Acil Durum ve Hasta Takibi",
   "Kamu Hizmetlerinde İletişim ve Resmi İşlemler",
   "Belediye İşlemleri ve Vatandaşlık Hizmetleri",
+  "Belediye ve Resmi Kurumlarda İletişim",
   "Belediye ve Resmi Kurumlarda İletişim"
  ],
  "ingilizce_kelimeler": [
@@ -61,7 +64,12 @@
   "document",
   "process",
   "request",
-  "staff"
+  "staff",
+  "permission",
+  "guidance",
+  "approval",
+  "assist",
+  "local"
  ],
  "gundem": [
   "24 Aralık 2026: Savunma Sanayisinde Tarihi Adımlar ve Kritik Diplomatik Gelişmeler",
@@ -70,7 +78,8 @@
   "27 Aralık 2026 Gündem: Türkiye ve Dünyadan Öne Çıkan Gelişmeler",
   "28 Aralık 2026 Gündem Özeti: Ekonomi ve İç Gelişmeler Öne Çıkıyor",
   "29 Aralık 2026 Gündem: Savunma Sanayisinde Kritik Adım ve Siber Saldırı Şoku",
-  "Savunma ve Uluslararası Diplomaside Kritik Gelişmeler"
+  "Savunma ve Uluslararası Diplomaside Kritik Gelişmeler",
+  "31 Aralık 2026 Gündem Bülteni: Yılın Son Gününde Öne Çıkan Gelişmeler"
  ],
  "enerji": [
   "Küresel Enerjide Düşüş Eğilimi: Petrol ve Doğal Gaz Fiyatları Geriledi",
@@ -79,7 +88,8 @@
   "EPDK'den 2027 Enerji Piyasası Düzenlemeleri ve Akaryakıt Fiyatları",
   "Küresel Jeopolitik Riskler Petrol ve LNG Piyasalarını Şekillendiriyor",
   "EPDK Tarifeler İçin Toplanıyor, YEKA İmzaları Atıldı",
-  "EPDK Elektrikte Tavan Fiyatı 7.500 TL'ye Çıkardı, Küresel Enerji Piyasalarında Dalgalanma Sürüyor"
+  "EPDK Elektrikte Tavan Fiyatı 7.500 TL'ye Çıkardı, Küresel Enerji Piyasalarında Dalgalanma Sürüyor",
+  "2027 Enerji Tarifeleri ve ÖTV Düzenlemeleri Resmi Gazete'de Yayımlandı"
  ],
  "sismik": [
   "Deniz Sismiğinde Gemi Satışları ve Türkiye'nin Sondaj Hamleleri Öne Çıkıyor",
@@ -88,7 +98,8 @@
   "Deniz Sismiği Sektöründe Yeni SÖzleşmeler ve Hint Okyanusu'ndaki Hamleler Gündemde",
   "Batı Afrika'da OBN Sözleşmesi ve Ege ile Van'daki Deprem Hareketliliği Gündemde",
   "Küresel Deniz Sismiğinde Yeni OBN Sözleşmeleri ve Yurt İçinde Sismik Hareketlilik",
-  "TGS Latin Amerika'da OBN Sözleşmesi Kazandı, Akdeniz'de Deprem Kaydedildi"
+  "TGS Latin Amerika'da OBN Sözleşmesi Kazandı, Akdeniz'de Deprem Kaydedildi",
+  "Latin Amerika'da Yeni OBN Sözleşmesi ve Yurt İçindeki Deprem Aktivitesi"
  ],
  "malatya": [
   "Malatya'da İmar Çalışmaları, TOKİ Kurası ve Asayiş Gelişmeleri Öne Çıkıyor",
@@ -97,7 +108,8 @@
   "Malatya'da Altyapı Çalışmaları ve Sosyal Gelişmeler Gündemde",
   "Malatya'da Güncel Gelişmeler: Altyapı Çalışmaları ve Yeniden İnşa Protokolleri",
   "Malatya'da Günün Öne Çıkan Gelişmeleri",
-  "Malatya'da Kar Nedeniyle 53 Mahalle Yolu Kapandı, Yılbaşı İçin Güvenlik Önlemleri Artırıldı"
+  "Malatya'da Kar Nedeniyle 53 Mahalle Yolu Kapandı, Yılbaşı İçin Güvenlik Önlemleri Artırıldı",
+  "Malatya'da Yılbaşı Tedbirleri ve Kar Yağışı Gündemi"
  ],
  "m-my0xtq9n": [
   "Pakistan'da Cenaze Törenine İntihar Saldırısı ve Bölgesel Terör Tehditleri",
@@ -106,7 +118,8 @@
   "27 Aralık 2026 Terör ve Güvenlik Bülteni",
   "28 Aralık 2026 Terör ve Silahlı Eylem Bülteni",
   "29 Aralık 2026 Küresel ve Ulusal Terör ile Silahlı Eylem Bülteni",
-  "Dünyada ve Türkiye'de Silahlı Eylemler ile Terör Tehditleri Sürüyor"
+  "Dünyada ve Türkiye'de Silahlı Eylemler ile Terör Tehditleri Sürüyor",
+  "Küresel Çapta Güvenlik Operasyonları ve Silahlı Eylemler Gündemde"
  ],
  "m-my2c7dga": [
   "Sismik Navigasyona Giriş ve Temel Akustik Konumlandırma",
@@ -114,17 +127,20 @@
   "Nautilus Yazılımı ve Çok Iınlı (Multibeam) Batimetrik Haritalama",
   "Sismik Alıcı Kablo (Streamer) Konumlandırma ve Akustik Ağ QA/QC",
   "Jeofiziksel Veri Entegrasyonu ve Deniz Tabanı Karakterizasyonu",
-  "Deniz Jeolojisi ve Yanal Taramalı Sonar (Side Scan Sonar) Uygulamaları"
+  "Deniz Jeolojisi ve Yanal Taramalı Sonar (Side Scan Sonar) Uygulamaları",
+  "Sismik Navigasyonda Sonar ve Akustik Sinyal İşleme Teknolojileri"
  ],
  "m-my7682bh": [
   "Türkiye'nin Coğrafi Konumu: Matematiksel ve Özel Konum",
   "Türkiye'nin Yer Şekilleri: Dağlar ve Oluşum Kökenleri",
-  "Türkiye'nin Yer Şekilleri: Platolar"
+  "Türkiye'nin Yer Şekilleri: Platolar",
+  "Türkiye'nin Yer Şekilleri: Ovalar ve Havzalar"
  ],
  "m-my76vmkz": [
   "İslamiyet Öncesi Türk Tarihi ve Kültür - Medeniyet",
   "Türk-İslam Tarihi: İlk Türk-İslam Devletleri ve Siyasi Gelişmeler",
-  "KPSS Tarih Günlük Modül: Türk-İslam Devletlerinde Kültür ve Medeniyet"
+  "KPSS Tarih Günlük Modül: Türk-İslam Devletlerinde Kültür ve Medeniyet",
+  "KPSS Tarih Günlük Modül: Türkiye Selçuklu Devleti ve Beylikler Dönemi"
  ],
  "m-my9goxwy": [
   "1. Gün: Değişimin Başlangıcı ve Temel Adaptasyon"

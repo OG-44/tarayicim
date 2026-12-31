@@ -1,0 +1,86 @@
+{
+ "tarih": "2026-12-31",
+ "modul": "m-my2c7dga",
+ "kaynak": "zamanlanmis",
+ "olusturma": "2026-12-31T07:59:40.285Z",
+ "veri": {
+  "baslik": "Sismik Navigasyonda Sonar ve Akustik Sinyal İşleme Teknolojileri",
+  "giris": "Bugünkü modülde, sismik operasyonlarda kullanılan gelişmiş sonar sistemleri ve akustik sinyal işleme tekniklerini derinlemesine inceliyoruz. Deniz tabanı karakterizasyonu ve yüksek çözünürlüklü veri toplama süreçlerinde sinyal kalitesini artran yöntemleri ele alacağız.",
+  "gorsel": {
+   "aciklama": "Akustik Sinyal İşleme Akışı",
+   "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 444' font-family='Segoe UI, Arial, sans-serif'><rect width='800' height='444' fill='#ffffff'/><rect width='800' height='8' fill='#1d2b3a'/><text x='40' y='50' font-size='22' font-weight='700' fill='#1d2b3a'>Akustik Sinyal İşleme Akışı</text><rect x='100' y='78' width='640' height='46' rx='12' fill='#f3f6f8' stroke='#1d2b3a' stroke-width='2'/><circle cx='62' cy='101' r='19' fill='#1d2b3a'/><text x='62' y='107' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>1</text><text x='120' y='107' font-size='16' fill='#1d2b3a'>Sinyal iletimi ve su altı yayılımı</text><line x1='420' y1='126' x2='420' y2='142' stroke='#1d2b3a' stroke-width='3'/><polygon points='412,140 428,140 420,150' fill='#1d2b3a'/><rect x='100' y='152' width='640' height='46' rx='12' fill='#ffffff' stroke='#1d2b3a' stroke-width='2'/><circle cx='62' cy='175' r='19' fill='#1d2b3a'/><text x='62' y='181' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>2</text><text x='120' y='181' font-size='16' fill='#1d2b3a'>Hedef yansıma ve geri saçılım</text><line x1='420' y1='200' x2='420' y2='216' stroke='#1d2b3a' stroke-width='3'/><polygon points='412,214 428,214 420,224' fill='#1d2b3a'/><rect x='100' y='226' width='640' height='46' rx='12' fill='#f3f6f8' stroke='#1d2b3a' stroke-width='2'/><circle cx='62' cy='249' r='19' fill='#1d2b3a'/><text x='62' y='255' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>3</text><text x='120' y='255' font-size='16' fill='#1d2b3a'>Alıcı transdüsere varış ve kaydı</text><line x1='420' y1='274' x2='420' y2='290' stroke='#1d2b3a' stroke-width='3'/><polygon points='412,288 428,288 420,298' fill='#1d2b3a'/><rect x='100' y='300' width='640' height='46' rx='12' fill='#ffffff' stroke='#1d2b3a' stroke-width='2'/><circle cx='62' cy='323' r='19' fill='#1d2b3a'/><text x='62' y='329' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>4</text><text x='120' y='329' font-size='16' fill='#1d2b3a'>Gürültü filtreleme ve amplifikasyon</text><line x1='420' y1='348' x2='420' y2='364' stroke='#1d2b3a' stroke-width='3'/><polygon points='412,362 428,362 420,372' fill='#1d2b3a'/><rect x='100' y='374' width='640' height='46' rx='12' fill='#f3f6f8' stroke='#1d2b3a' stroke-width='2'/><circle cx='62' cy='397' r='19' fill='#1d2b3a'/><text x='62' y='403' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>5</text><text x='120' y='403' font-size='16' fill='#1d2b3a'>Veri yorumlama ve haritalama</text></svg>"
+  },
+  "bolumler": [
+   {
+    "baslik": "Sonar Sistemlerinde Sinyal İşleme Temelleri",
+    "maddeler": [
+     "Aktif ve pasif sonar sistemlerinin çalışma prensipleri ile sismik navigasyondaki tamamlayıcı rolleri.",
+     "Akustik empedans farklarının deniz tabanı yansıma katsayısına doğrudan etkisi.",
+     "Çoklu yansıma (multipath) ve gürültü kaynaklarının sinyal-gürültü oranına (SNR) etkileri."
+    ]
+   },
+   {
+    "baslik": "Gelişmiş Filtreleme ve Kalite Kontrol (QA/QC)",
+    "maddeler": [
+     "Zaman ve mesafe değişkenli kazanç (TVG) kontrolü ile sinyal sönümlenmesinin telafi edilmesi.",
+     "Bandpass filtreleme teknikleri ile çevresel gürültülerin akustik veriden arındırılması.",
+     "Qinsy ve benzeri yazılımlarda anlık sinyal kalitesi metriklerinin takibi."
+    ]
+   }
+  ],
+  "tablo": {
+   "ad": "Sonar Frekans Bantları ve Kullanım Alanları",
+   "basliklar": [
+    "Frekans Bandı",
+    "Frekans Aralığı",
+    "Tipik Kullanım Alanı",
+    "Çözünürlük"
+   ],
+   "satirlar": [
+    [
+     "Alçak Frekans",
+     "< 10 kHz",
+     "Derin su batimetrisi ve jeolojik yapı",
+     "Düşük"
+    ],
+    [
+     "Orta Frekans",
+     "10 - 50 kHz",
+     "Kıta sahanlığı haritalama ve kablo takibi",
+     "Orta"
+    ],
+    [
+     "Yüksek Frekans",
+     "> 50 kHz",
+     "Sığ su detaylı tarama ve enkaz tespiti",
+     "Yüksek"
+    ]
+   ]
+  },
+  "vaka": {
+   "soru": "Derin su sismik operasyonunda yüksek gürültü seviyesi nedeniyle akustik pozisyonlama doğruluğu düşmektedir. Bu durumda hangi sinyal işleme adımı öncelikli uygulanmalıdır?",
+   "cevap": "Öncelikle TVG (Zaman Değişkenli Kazanç) ayarları gözden geçirilmeli ve bant geçiren (bandpass) filtreler uygulanarak çevresel gürültü baskılanmalıdır."
+  },
+  "sorular": [
+   {
+    "soru": "Aşağıdakilerden hangisi akustik sinyal kalitesini (SNR) doğrudan düşüren faktörlerden biridir?",
+    "secenekler": [
+     "Yüksek frekanslı transdüser kullanımı",
+     "Çevresel gürültü ve çoklu yansımalar (multipath)",
+     "Doğru TVG (Zaman Değişkenli Kazanç) uygulaması",
+     "Kalibre edilmiş USBL sistemi"
+    ],
+    "dogru": 1,
+    "aciklama": "Çevresel gürültüler ve çoklu yansımalar, hedeften gelen asıl sinyali maskeleyerek sinyal-gürültü oranını (SNR) düşürür."
+   }
+  ],
+  "ipucu": "Sinyal işleme süreçlerinde filtreleme yaparken aşırı filtrelemenin gerçek jeolojik sinyalleri de yok edebileceğini unutmayın.",
+  "gorev": "Bugün kullandığınız sismik yazılımda aktif bir profil için gürültü filtreleme parametrelerini inceleyin ve raporlayın.",
+  "kaynaklar": [
+   {
+    "ad": "Principles of Underwater Sound"
+   }
+  ],
+  "uyari": "Yüksek güçlü akustik sinyaller deniz memelilerine zarar verebilir; operasyon öncesi pasif dinleme ve çevre kontrolü zorunludur."
+ }
+}

@@ -1,0 +1,126 @@
+{
+ "tarih": "2026-12-31",
+ "modul": "ingilizce",
+ "kaynak": "zamanlanmis",
+ "olusturma": "2026-12-31T07:58:42.502Z",
+ "veri": {
+  "baslik": "Belediye ve Resmi Kurumlarda İletişim",
+  "giris": "Belediye ofislerinde işlerinizi hızla çözmek için gerekli kalıpları öğreneceksiniz.",
+  "gorsel": {
+   "aciklama": "Resmi İşlem Adımları",
+   "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 370' font-family='Segoe UI, Arial, sans-serif'><rect width='800' height='370' fill='#ffffff'/><rect width='800' height='8' fill='#2a55cc'/><text x='40' y='50' font-size='22' font-weight='700' fill='#2a55cc'>Resmi İşlem Adımları</text><rect x='100' y='78' width='640' height='46' rx='12' fill='#f3f6f8' stroke='#2a55cc' stroke-width='2'/><circle cx='62' cy='101' r='19' fill='#2a55cc'/><text x='62' y='107' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>1</text><text x='120' y='107' font-size='16' fill='#1d2b3a'>Numara almak ve sırayı beklemek</text><line x1='420' y1='126' x2='420' y2='142' stroke='#2a55cc' stroke-width='3'/><polygon points='412,140 428,140 420,150' fill='#2a55cc'/><rect x='100' y='152' width='640' height='46' rx='12' fill='#ffffff' stroke='#2a55cc' stroke-width='2'/><circle cx='62' cy='175' r='19' fill='#2a55cc'/><text x='62' y='181' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>2</text><text x='120' y='181' font-size='16' fill='#1d2b3a'>Gerekli evrakları teslim etmek</text><line x1='420' y1='200' x2='420' y2='216' stroke='#2a55cc' stroke-width='3'/><polygon points='412,214 428,214 420,224' fill='#2a55cc'/><rect x='100' y='226' width='640' height='46' rx='12' fill='#f3f6f8' stroke='#2a55cc' stroke-width='2'/><circle cx='62' cy='249' r='19' fill='#2a55cc'/><text x='62' y='255' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>3</text><text x='120' y='255' font-size='16' fill='#1d2b3a'>Ücreti vezneye yatırmak</text><line x1='420' y1='274' x2='420' y2='290' stroke='#2a55cc' stroke-width='3'/><polygon points='412,288 428,288 420,298' fill='#2a55cc'/><rect x='100' y='300' width='640' height='46' rx='12' fill='#ffffff' stroke='#2a55cc' stroke-width='2'/><circle cx='62' cy='323' r='19' fill='#2a55cc'/><text x='62' y='329' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>4</text><text x='120' y='329' font-size='16' fill='#1d2b3a'>İşlem sonucunu takip etmek</text></svg>"
+  },
+  "kelimeler": [
+   {
+    "kelime": "permission",
+    "okunus": "/pəˈmɪʃən/",
+    "tur": "isim",
+    "anlam": "izin",
+    "ornek": "You need permission to build a balcony.",
+    "ornek_tr": "Balkon yapmak için izne ihtiyacınız var."
+   },
+   {
+    "kelime": "guidance",
+    "okunus": "/ˈɡaɪdəns/",
+    "tur": "isim",
+    "anlam": "rehberlik, yönlendirme",
+    "ornek": "I need guidance for local taxes.",
+    "ornek_tr": "Yerel vergiler için yönlendirmeye ihtiyacım var."
+   },
+   {
+    "kelime": "approval",
+    "okunus": "/əˈpruːvəl/",
+    "tur": "isim",
+    "anlam": "onay",
+    "ornek": "We are waiting for official approval.",
+    "ornek_tr": "Resmi onay bekliyoruz."
+   },
+   {
+    "kelime": "assist",
+    "okunus": "/əˈsɪst/",
+    "tur": "fiil",
+    "anlam": "yardım etmek",
+    "ornek": "Can you assist me with this paper?",
+    "ornek_tr": "Bu evrakta bana yardım edebilir misiniz?"
+   },
+   {
+    "kelime": "local",
+    "okunus": "/ˈləʊkəl/",
+    "tur": "sıfat",
+    "anlam": "yerel",
+    "ornek": "This is a local government service.",
+    "ornek_tr": "Bu yerel yönetim hizmetidir."
+   }
+  ],
+  "cumleler": [
+   {
+    "en": "Could you assist me with local taxes?",
+    "tr": "Yerel vergiler konusunda bana yardım edebilir misiniz?",
+    "not": "Yardım istemek için kibar bir soru kalıbıdır."
+   },
+   {
+    "en": "Where should I get permission for this?",
+    "tr": "Bunun için nereden izin almalıyım?",
+    "not": "Resmi kurumlarda yetkili yeri sormak için kullanılır."
+   },
+   {
+    "en": "I am waiting for official approval.",
+    "tr": "Resmi onay bekliyorum.",
+    "not": "Bekleyen bir işlemi açıklarken kullanılır."
+   },
+   {
+    "en": "Thank you for your guidance today.",
+    "tr": "Bugünkü rehberliğiniz için teşekkür ederim.",
+    "not": "Yardımcı olan memura teşekkür etme ifadesidir."
+   },
+   {
+    "en": "Is this a local municipal service?",
+    "tr": "Bu yerel bir belediye hizmeti mi?",
+    "not": "Hizmetin kapsamını öğrenmek için sorulur."
+   }
+  ],
+  "alistirma": [
+   {
+    "tip": "bosluk",
+    "soru": "Could you ___ me with this application?",
+    "cevap": "assist"
+   },
+   {
+    "tip": "bosluk",
+    "soru": "We are still waiting for official ___.",
+    "cevap": "approval"
+   },
+   {
+    "tip": "bosluk",
+    "soru": "Thank you for your valuable ___.",
+    "cevap": "guidance"
+   },
+   {
+    "tip": "ceviri",
+    "soru": "Çevir: Bu işlem için izne ihtiyacım var.",
+    "cevap": "I need permission for this process."
+   },
+   {
+    "tip": "ceviri",
+    "soru": "Çevir: Yerel hizmetler hakkında bilgi alabilir miyim?",
+    "cevap": "Can I get information about local services?"
+   },
+   {
+    "tip": "ceviri",
+    "soru": "Çevir: Resmi onay henüz çıkmadı.",
+    "ornek_tr": "Official approval has not come out yet.",
+    "cevap": "Official approval has not been given yet."
+   }
+  ],
+  "kaynaklar": [
+   {
+    "ad": "Cambridge Dictionary",
+    "url": "https://dictionary.cambridge.org/"
+   },
+   {
+    "ad": "Oxford Learner's Dictionaries",
+    "url": "https://www.oxfordlearnersdictionaries.com/"
+   }
+  ]
+ }
+}

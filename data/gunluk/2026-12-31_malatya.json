@@ -1,0 +1,80 @@
+{
+ "tarih": "2026-12-31",
+ "modul": "malatya",
+ "kaynak": "zamanlanmis",
+ "olusturma": "2026-12-31T07:59:21.262Z",
+ "veri": {
+  "baslik": "Malatya'da Yılbaşı Tedbirleri ve Kar Yağışı Gündemi",
+  "giris": "Malatya genelinde yılbaşı tatili için güvenlik önlemleri en üst seviyeye çıkarılırken, olumsuz hava koşulları ve kar nedeniyle kapanan yollar için çalışmalar sürüyor. Şehirde ayrıca yeni yıl projeleri ve altyapı düzenlemeleri dikkat çekiyor.",
+  "haberler": [
+   {
+    "kategori": "Gündem",
+    "onemli": true,
+    "baslik": "Malatya'da Yılbaşı İçin Binlerce Personel Görevlendirildi",
+    "ozet": "Malatya Valiliği, yılbaşı tatilinde can ve mal güvenliğini sağlamak amacıyla kent genelinde 6 bin 217 personel ve 1345 ekip görevlendirildiğini açıkladı. Trafik ve asayiş denetimlerine dronlar ile havadan da destek verilecek.",
+    "kaynak": "Son Dakika",
+    "zaman": "30 Aralık 13:56",
+    "url": "https://www.sondakika.com/guncel/haber-malatya-da-yilbasi-icin-6-bin-217-personel-ve-1345-20577481/"
+   },
+   {
+    "kategori": "Hava ve hizmetler",
+    "onemli": true,
+    "baslik": "Meteoroloji'den Malatya İçin Kar Uyarısı",
+    "ozet": "Meteoroloji Genel Müdürlüğü verilerine göre Malatya merkezde karla karışık yağmur beklenirken, 6 ilçede yoğun kar yağışının etkili olması öngörülüyor.",
+    "kaynak": "malatyanethaber",
+    "zaman": "30 Aralık 02:32",
+    "url": "https://www.malatyanethaber.com.tr/meteoroloji-den-pes-pese-uyari-yil-bitmeden-malatya-ya-kar-geliyor/119061/"
+   },
+   {
+    "kategori": "Hava ve hizmetler",
+    "baslik": "Kar Nedeniyle 53 Mahalle Yolu Kapandı",
+    "ozet": "Malatya Büyükşehir Belediyesi, etkili olan kar yağışı nedeniyle kent genelinde 53 mahalle yolunun ulaşıma kapandığını duyurdu. Kırsal kesimde ulaşımın yeniden sağlanması için karla mücadele ekipleri çalışmalarını sürdürüyor.",
+    "kaynak": "Haberler.com",
+    "zaman": "30 Aralık 07:28",
+    "url": "https://www.haberler.com/guncel/malatya-buyuksehir-belediyesi-kar-nedeniyle-53-20575209-haberi/"
+   },
+   {
+    "kategori": "Ekonomi ve kent",
+    "baslik": "31 Aralık'ta 6 İlçede Elektrik Kesintisi",
+    "ozet": "Fırat EDAŞ tarafından yapılan açıklamaya göre, Malatya'da 6 farklı ilçeye bağlı 35 mahallede planlı elektrik kesintisi uygulanacak.",
+    "kaynak": "Busabah Malatya",
+    "zaman": "30 Aralık 11:55",
+    "url": "https://www.busabahmalatya.com/malatyada-yarin-6-ilcede-35-mahallede-8-saate-varan-elektrik-kesintisi-tam-liste-belli-oldu"
+   },
+   {
+    "kategori": "Ekonomi ve kent",
+    "baslik": "MOTAŞ İçin Noter Huzurunda Şoför Kura Çekimi Yapıldı",
+    "ozet": "Malatya Büyükşehir Belediyesi bünyesindeki MOTAŞ'a alınacak 30 şoför için noter huzurunda kura çekimi gerçekleştirildi. Törenle birlikte işe başlayan toplam personel sayısı da paylaşıldı.",
+    "kaynak": "Son Dakika",
+    "zaman": "30 Aralık 15:27",
+    "url": "https://www.sondakika.com/malatya/haber-malatya-da-motas-a-30-sofor-alimi-icin-noter-20576815/"
+   },
+   {
+    "kategori": "Ekonomi ve kent",
+    "baslik": "Depremzedelerin Elektrik Bağlantısına Ek Süre",
+    "ozet": "Malatya'nın da aralarında bulunduğu deprem bölgesinde, geçici elektrik bağlantılarına ilişkin eksik belgelerin tamamlanması için tanınan süre 31 Aralık 2028 tarihine kadar uzatıldı.",
+    "kaynak": "Malatya Güncel",
+    "zaman": "30 Aralık 14:09",
+    "url": "https://www.malatyaguncel.com/malatya-da-depremzedelere-elektrik-baglantisi-icin-3131231h.htm"
+   },
+   {
+    "kategori": "Yaşam",
+    "baslik": "Battalgazi'de 2027 Projeleri Açıklandı",
+    "ozet": "Battalgazi ilçesinde sosyal yaşam, enerji, üretim ve yeşil alanlara yönelik hayata geçirilen çalışmaların ardından 2027 yılında tamamlanması hedeflenen projeler duyuruldu.",
+    "kaynak": "Malatya Sonsöz Haber",
+    "zaman": "30 Aralık 14:20",
+    "url": "https://malatyasonsoz.com.tr/haber/29427821/malatyada-2027ye-damga-vuracak-projeler-aciklandi"
+   },
+   {
+    "kategori": "Yaşam",
+    "baslik": "Malatya Yeşilyurtspor'da Devre Arası Kampı Sürüyor",
+    "ozet": "Malatya Yeşilyurtspor, ikinci yarı hazırlıkları kapsamında devre arası kamp çalışmalarını sürdürüyor. Teknik heyet hazırlık süreçleri ve transfer planlamaları hakkında değerlendirmelerde bulundu.",
+    "kaynak": "İhlas Haber Ajansı on MSN",
+    "zaman": "31 Aralık 01:21",
+    "url": "https://www.msn.com/tr-tr/spor/futbol/malatya-ye%C5%9Filyurtspor-da-devre-aras%C4%B1-kamp-%C3%A7al%C4%B1%C5%9Fmalar%C4%B1-s%C3%BCr%C3%BCyor/ar-AA2kEXtr"
+   }
+  ],
+  "ipucu": "Yılbaşı öncesi alınan geniş güvenlik tedbirleri ve olumsuz hava koşullarına karşı yürütülen karla mücadele çalışmaları, kentin günlük akışını doğrudan etkileyen en kritik gelişmeler arasında yer alıyor.",
+  "kaynaklar": []
+ }
+}

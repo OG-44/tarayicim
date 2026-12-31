@@ -1,0 +1,72 @@
+{
+ "tarih": "2026-12-31",
+ "modul": "gundem",
+ "kaynak": "zamanlanmis",
+ "olusturma": "2026-12-31T07:58:22.405Z",
+ "veri": {
+  "baslik": "31 Aralık 2026 Gündem Bülteni: Yılın Son Gününde Öne Çıkan Gelişmeler",
+  "giris": "Yılın son gününde Türkiye ve dünyadan öne çıkan siyasi, ekonomik ve teknolojik gelişmeleri tarafsız bir şekilde derledik. Küresel piyasalardan yurt içindeki güvenlik ve yargı atamalarına kadar son 24 saatin öne çıkan başlıkları bu bültende yer alıyor.",
+  "haberler": [
+   {
+    "kategori": "Türkiye",
+    "onemli": true,
+    "baslik": "Erzurum'da tur otobüsü devrildi: 23 can kaybı",
+    "ozet": "Erzurum'da bir tur otobüsünün şarampole devrilmesi sonucu maalesef 23 kişi hayatını kaybetti, 26 kişi ise yaralandı.",
+    "kaynak": "Anadolu Ajansı",
+    "zaman": "31 Aralık 09:37",
+    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQR1E0OFBqbmxVR3RoSTk5SFlXRGRVMW5oX0dpQW12Rk9XeXZWOGtfVEs3SkpJOEU0VWhfcEV0eFVVb3p3eE5TUUNGd21IYUpzWktXN2FGZlBaZ1AtSDZVQU5YX0ZmNFdnSEJVRExoTm01bFc1bmI2dE1sMFdZako3dW9QTl9uREtoYW5NNUcxYXl5Q2FHM2pocDJCTE81b1hZMU5oZmNBWHdva3JqdG5fcFNETXI1SU9HYmlFNERsWXpLT2hRZGhNckttVGtCNEdsaVE?oc=5"
+   },
+   {
+    "kategori": "Türkiye",
+    "onemli": true,
+    "baslik": "MSB duyurdu: S-400 sistemleri Türkiye'den ayrıldı",
+    "ozet": "Milli Savunma Bakanlığı, S-400 Uzun Menzilli Hava ve Füze Savunma Sistemleri'nin ülkemizden ayrıldığını açıkladı.",
+    "kaynak": "Anadolu Ajansı",
+    "zaman": "30 Aralık 23:15",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUFBSVGdWRnVWdWM2cFBOdTRpT21mREZRTzhwODJmNlZqQlVBMjl6ZS02UWlHZnVDRDBZekl2Qk11RE13LVZONnlHWERteEpqLVhaaHQ1dE9Ib2tXbnB1TFpsZkY5Ujg4MkJnOU9UWDlxd240aG1TRTB2TjRJY3Awb05PdzROZzVvbnpZTEFoTV9pb1d3RDFxNTh0THJwS3lLVmZwQ2ZuUkpRS1l2aUJnWlpVM0c?oc=5"
+   },
+   {
+    "kategori": "Ekonomi",
+    "baslik": "Motorine yeni indirim",
+    "ozet": "Motorin fiyatlarında yeni bir indirim gerçekleşti ve tabelalar bir kez daha değişti.",
+    "kaynak": "NTV Haber",
+    "zaman": "31 Aralık 08:36",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdzI3bmlqeGdkQ0VQUkdMdWRkZ0taZTZQbW5pT0Y1VGFNdENIZnEtMlhKRlFHeThlYVAtWm9MdFdONVJRaFFFUFo2NHY1OFZqaXU2RUVQaWxIQ3lqMy1rM1I5SUhGUTV4QkRJbnJWME84UFhOMFl0TllPRTVpUGQyei1PclFPTFcyTXM5NU93?oc=5"
+   },
+   {
+    "kategori": "Dünya",
+    "baslik": "ABD'den Çinli otomobillere 15 yıllık yasak",
+    "ozet": "ABD yönetimi, Çin menşeli otomobillere yönelik 15 yıllık yeni bir yasak kararını hayata geçirdi.",
+    "kaynak": "Bloomberght",
+    "zaman": "31 Aralık 10:14",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPYXRhMzdRWHU2STB4Tlo5UVNQRHdwLWgyMWVnMVhYTlJXeXRNSnkxMlVfeEVNR05YbzBQQ3JVb3AxODg1cXVpT2N2NHVCcHQ4bnBuMEQ3OHFtNWR0aVlkbWwwcWFMRGpHd2w4QTluVVZzaDEyNUtWaFhBLXNCWW9LN1NTRQ?oc=5"
+   },
+   {
+    "kategori": "Ekonomi",
+    "baslik": "Trump'ın bakır vergisi piyasaları sarstı",
+    "ozet": "ABD Başkanı Trump'ın getirdiği bakır vergisi kararı, uluslararası metal piyasalarında hareketliliğe ve sarsıntıya neden oldu.",
+    "kaynak": "Bloomberght",
+    "zaman": "31 Aralık 08:32",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNUU0zeFp0M1RubWt4YnhxWWJFeDlpLXVnM2tEVEVxSkNmRTVuSmdjVHNKQUw5dkJ6eWJXOVc4d19CcHlnOXFtVUR5M0VpeFctYVVESGxGYW1xbXdxU2xjWUVaTGVZZ0poY1RPT0x2WEREdTd0TzQ1UTlzMlJKckh1QW04Qm9yTjFRQ24yTg?oc=5"
+   },
+   {
+    "kategori": "Bilim ve teknoloji",
+    "baslik": "NASA'danmanyetik alan açıklaması",
+    "ozet": "NASA, Dünya'nın manyetik alanındaki anormalliğin büyümeye devam ettiğini açıkladı.",
+    "kaynak": "DonanımHaber",
+    "zaman": "30 Aralık 15:34",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSnc3Ym1fOFdFYTBpbkI2bWVYZFlCN0Vnc2xEajBVQ21veDlJdDc4WDBJVjJOdmg0TmRFZ1RfN1M1LU9ISkR3TWM3dGluNzRQWi1rTEN4SjB5UDkyMnBOWVhsUFlGX1lrMERhNmtTYWVCZzlEZ2MwYzdReWwwdDhyTWdnbzJPYTEtUjB5SFpBVWNDbWwwWi03Yg?oc=5"
+   },
+   {
+    "kategori": "Bilim ve teknoloji",
+    "baslik": "Annnelik beyinde kalıcı değişiklikler yaratıyor",
+    "ozet": "Bilim insanları, anne olunmasıyla birlikte beyinde başlayan ve 6 yıl boyunca devam eden kalıcı dönüşümleri ortaya koydu.",
+    "kaynak": "Milliyet",
+    "zaman": "31 Aralık 06:50",
+    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxObmN0ektUWU4ydmJYWFphVmhGbG5vMWlXUGc5SXhQM3VXektSOG41OUFiR2FCRGJBSTJmeXVNRmI5VEp5aUxHcjVic2FYVENzOFZiSUhySHRaR1FRY1VwTWFoQThHall1X1V6RXJORkxETnhobDN2M1FhV242bEtFRkJMUk9GVXpsZm05dGtpLXdkdGFYcklUV2EweUpRUnF5WC1GVW00d0lIYnhLLWVXaG5paFBuNHRkaGppbGJrWW5HNVJxMzZzWU5mSVJSLVNtSU1IT3FVazFBNkU?oc=5"
+   }
+  ],
+  "ipucu": "Bu gelişmeler, hem ulusal güvenlik ve ekonomi politikalarındaki değişimleri hem de küresel ticaret ve bilim dünyasındaki son yankıları anlamak açısından kritik öneme sahiptir.",
+  "kaynaklar": []
+ }
+}

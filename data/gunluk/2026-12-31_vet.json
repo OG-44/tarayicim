@@ -1,0 +1,115 @@
+{
+ "tarih": "2026-12-31",
+ "modul": "vet",
+ "kaynak": "zamanlanmis",
+ "olusturma": "2026-12-31T07:58:31.362Z",
+ "veri": {
+  "baslik": "Bilirubin, albümin, total protein ve globulin",
+  "giris": "Kedi ve köpeklerde biyokimya panelinin temel taşları olan bilirubin, albümin, total protein ve globulin; karaciğer fonksiyonu, hidrasyon durumu ve protein kaybı/sentezi hakkında kritik ipuçları sunar. Bu parametrelerin birlikte değerlendirilmesi, hepatobiliyer hastalıklar ile protein kaybettiren nefropati veya enteropatilerin ayırt edilmesinde hayati önem taşır.",
+  "gorsel": {
+   "aciklama": "Karaciğer ve Protein Değerlendirme Akışı",
+   "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 444' font-family='Segoe UI, Arial, sans-serif'><rect width='800' height='444' fill='#ffffff'/><rect width='800' height='8' fill='#0b7f82'/><text x='40' y='50' font-size='22' font-weight='700' fill='#0b7f82'>Karaciğer ve Protein Değerlendirme Akışı</text><rect x='100' y='78' width='640' height='46' rx='12' fill='#f3f6f8' stroke='#0b7f82' stroke-width='2'/><circle cx='62' cy='101' r='19' fill='#0b7f82'/><text x='62' y='107' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>1</text><text x='120' y='107' font-size='16' fill='#1d2b3a'>Total protein ve albümin düzeyini ölç</text><line x1='420' y1='126' x2='420' y2='142' stroke='#0b7f82' stroke-width='3'/><polygon points='412,140 428,140 420,150' fill='#0b7f82'/><rect x='100' y='152' width='640' height='46' rx='12' fill='#ffffff' stroke='#0b7f82' stroke-width='2'/><circle cx='62' cy='175' r='19' fill='#0b7f82'/><text x='62' y='181' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>2</text><text x='120' y='181' font-size='16' fill='#1d2b3a'>Globulin değerini (TP - Alb) hesapla</text><line x1='420' y1='200' x2='420' y2='216' stroke='#0b7f82' stroke-width='3'/><polygon points='412,214 428,214 420,224' fill='#0b7f82'/><rect x='100' y='226' width='640' height='46' rx='12' fill='#f3f6f8' stroke='#0b7f82' stroke-width='2'/><circle cx='62' cy='249' r='19' fill='#0b7f82'/><text x='62' y='255' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>3</text><text x='120' y='255' font-size='16' fill='#1d2b3a'>Anormal oranları hidrasyon ile ilişkilendir</text><line x1='420' y1='274' x2='420' y2='290' stroke='#0b7f82' stroke-width='3'/><polygon points='412,288 428,288 420,298' fill='#0b7f82'/><rect x='100' y='300' width='640' height='46' rx='12' fill='#ffffff' stroke='#0b7f82' stroke-width='2'/><circle cx='62' cy='323' r='19' fill='#0b7f82'/><text x='62' y='329' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>4</text><text x='120' y='329' font-size='16' fill='#1d2b3a'>Bilirubin yüksekliğinde pre/hepatik ayrımı yap</text><line x1='420' y1='348' x2='420' y2='364' stroke='#0b7f82' stroke-width='3'/><polygon points='412,362 428,362 420,372' fill='#0b7f82'/><rect x='100' y='374' width='640' height='46' rx='12' fill='#f3f6f8' stroke='#0b7f82' stroke-width='2'/><circle cx='62' cy='397' r='19' fill='#0b7f82'/><text x='62' y='403' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>5</text><text x='120' y='403' font-size='16' fill='#1d2b3a'>İdrar bilirubin ve sedimenti ile teyit et</text></svg>"
+  },
+  "bolumler": [
+   {
+    "baslik": "Bilirubin Fizyolojisi ve Artış Nedenleri",
+    "maddeler": [
+     "Konjuge (direkt) ve konjuge olmamış (indirekt) bilirubin fraksiyonları karaciğer ve safra yolları sağlığını gösterir.",
+     "Pre-hepatik artışlar hemolitik anemiye (örn. IMHA) bağlı şiddetli eritrosit yıkımını işaret eder.",
+     "Hepatik ve post-hepatik artışlar parankimal karaciğer hasarı veya safra kanalı tıkanıklığını (kolestaz) gösterir.",
+     "Kedilerde hafif bilirubinüri bile patolojiktir (düşük renal eşik nedeniyle idrarda normalde bulunmaz)."
+    ]
+   },
+   {
+    "baslik": "Albümin, Globulin ve Total Protein Değerlendirmesi",
+    "maddeler": [
+     "Albümin karaciğerde sentezlenen majör plazma proteinidir; ozmotik basıncı korur ve hipoalbüminemi ödeme yol açabilir.",
+     "Hipoalbüminemi nedenleri: Karaciğer yetmezliği (azalmış sentez), protein kaybettiren nefropati/enteropati ve üçüncü boşluğa kayıplardır.",
+     "Globulinler immünoglobulinler ve akut faz proteinlerini kapsar; artışları genellikle kronik antijen uyarımı (enflamasyon) veya enfeksiyonları gösterir.",
+     "A/G (Albümin/Globulin) oranının 0.8'in altına düşmesi FIP (kedi enfeksiyöz peritoniti) veya çoklu miyelom şüphesini artırır."
+    ]
+   }
+  ],
+  "tablo": {
+   "ad": "Kedi ve Köpek Biyokimya Referans Aralıkları",
+   "basliklar": [
+    "Parametre",
+    "Köpek Referans",
+    "Kedi Referans"
+   ],
+   "satirlar": [
+    [
+     "Total Bilirubin",
+     "0.0 - 0.3 mg/dL",
+     "0.0 - 0.2 mg/dL"
+    ],
+    [
+     "Albümin",
+     "2.6 - 4.0 g/dL",
+     "2.5 - 3.9 g/dL"
+    ],
+    [
+     "Total Protein",
+     "5.2 - 8.2 g/dL",
+     "5.7 - 7.6 g/dL"
+    ],
+    [
+     "Globulin",
+     "2.5 - 4.5 g/dL",
+     "2.3 - 5.2 g/dL"
+    ]
+   ]
+  },
+  "vaka": {
+   "soru": "7 yaşında, dişi kedi, iştahsızlık ve sarılık şikayetiyle getirildi. Biyokimyada Total Bilirubin: 4.2 mg/dL, Albümin: 2.1 g/dL, Total Protein: 7.5 g/dL, ALT ve ALP belirgin yüksek bulundu. En olası primer ayırıcı tanılar nelerdir?",
+   "cevap": "Hiperbilirubinemi ve yüksek karaciğer enzimleri kolestatik veya hepatosellüler bir sürece (örn. lipidozis, kolanjit veya triodit) işaret eder. Düşük albümin sentez bozukluğuna veya akut faz yanıtına bağlı olabilir; globulinlerin normal kalması kronik süreçten ziyade akut/aktif hepatobiliyer tabloyu destekler."
+  },
+  "sorular": [
+   {
+    "soru": "Aşağıdakilerden hangisi hipoalbüminemiye yol açan nedenlerden biri değildir?",
+    "secenekler": [
+     "Protein kaybettiren nefropati",
+     "Karaciğer yetmezliği",
+     "Akut dehidrasyon",
+     "Protein kaybettiren enteropati"
+    ],
+    "dogru": 2,
+    "aciklama": "Dehidrasyon plazma hacmini daraltarak hem albümin hem de total protein değerlerinde göreceli bir artışa (hemokonsantrasyon) neden olur."
+   },
+   {
+    "soru": "Kedilerde idrarda bilirubin tespiti için hangi ifade doğrudur?",
+    "secenekler": [
+     "Normal fizyolojik bir bulgudur",
+     "Düşük renal eşik nedeniyle kedilerde her zaman patolojiktir",
+     "Sadece erkek kedilerde görülür",
+     "Böbrek yetmezliğini gösteren tek testtir"
+    ],
+    "dogru": 1,
+    "aciklama": "Köpeklerin idrarında eser miktarda bilirubin normal kabul edilebilirken, kedilerin renal eşiği çok yüksek olduğundan idrarda bilirubin çıkışı daima patolojiktir."
+   },
+   {
+    "soru": "A/G (Albümin/Globulin) oranının belirgin şekilde tersine dönmesi (düşmesi) hangi hastalıkta en karakteristik bulgulardan biridir?",
+    "secenekler": [
+     "İdiyopatik sistit",
+     "Kedi enfeksiyöz peritoniti (FIP)",
+     "Akut gastroenterit",
+     "Basit kulak uyuzu"
+    ],
+    "dogru": 1,
+    "aciklama": "FIP vakalarında hiperglobulinemi (özellikle gama globulin artışı) ve hipoalbüminemi nedeniyle A/G oranı sıklıkla 0.6'nın altına düşer."
+   }
+  ],
+  "ipucu": "Bilirubin yüksekliği ile karşılaşındığınızda ilk olarak hemolizi dışlamak için hematokrit değerine ve idrar rengine mutlaka bakın.",
+  "gorev": null,
+  "kaynaklar": [
+   {
+    "ad": "Merck Veterinary Manual",
+    "url": "https://www.merckvetmanual.com/"
+   },
+   {
+    "ad": "BSAVA Small Animal Manual of Clinical Pathology"
+   }
+  ],
+  "uyari": "Referans aralıkları ve laboratuvar sonuçları, kullanılan cihazın metodolojisine ve laboratuvarın spesifik eşik değerlerine göre değişiklik gösterebilir; doz ve yorumlar klinik muayene ile birlikte değerlendirilmelidir."
+ }
+}

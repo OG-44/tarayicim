@@ -1,0 +1,117 @@
+{
+ "tarih": "2026-12-31",
+ "modul": "m-my7682bh",
+ "kaynak": "zamanlanmis",
+ "olusturma": "2026-12-31T07:59:49.349Z",
+ "veri": {
+  "baslik": "Türkiye'nin Yer Şekilleri: Ovalar ve Havzalar",
+  "giris": "Bugünkü dersimizde KPSS coğrafya sınavında sıkça soru gelen Türkiye'nin ovaları, oluşum kökenleri ve havza tiplerini inceliyoruz. Tektonik, karstik, delta ve göl tabanı ovalarını ayırt edebilmek full yapmak için kritik önem taşır.",
+  "gorsel": {
+   "aciklama": "Ova Oluşum Türleri",
+   "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 370' font-family='Segoe UI, Arial, sans-serif'><rect width='800' height='370' fill='#ffffff'/><rect width='800' height='8' fill='#1d2b3a'/><text x='40' y='50' font-size='22' font-weight='700' fill='#1d2b3a'>Ova Oluşum Türleri</text><rect x='100' y='78' width='640' height='46' rx='12' fill='#f3f6f8' stroke='#1d2b3a' stroke-width='2'/><circle cx='62' cy='101' r='19' fill='#1d2b3a'/><text x='62' y='107' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>1</text><text x='120' y='107' font-size='16' fill='#1d2b3a'>Tektonik ovaları belirle</text><line x1='420' y1='126' x2='420' y2='142' stroke='#1d2b3a' stroke-width='3'/><polygon points='412,140 428,140 420,150' fill='#1d2b3a'/><rect x='100' y='152' width='640' height='46' rx='12' fill='#ffffff' stroke='#1d2b3a' stroke-width='2'/><circle cx='62' cy='175' r='19' fill='#1d2b3a'/><text x='62' y='181' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>2</text><text x='120' y='181' font-size='16' fill='#1d2b3a'>Delta ovalarını sınıflandır</text><line x1='420' y1='200' x2='420' y2='216' stroke='#1d2b3a' stroke-width='3'/><polygon points='412,214 428,214 420,224' fill='#1d2b3a'/><rect x='100' y='226' width='640' height='46' rx='12' fill='#f3f6f8' stroke='#1d2b3a' stroke-width='2'/><circle cx='62' cy='249' r='19' fill='#1d2b3a'/><text x='62' y='255' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>3</text><text x='120' y='255' font-size='16' fill='#1d2b3a'>Karstik ovaları ayırt et</text><line x1='420' y1='274' x2='420' y2='290' stroke='#1d2b3a' stroke-width='3'/><polygon points='412,288 428,288 420,298' fill='#1d2b3a'/><rect x='100' y='300' width='640' height='46' rx='12' fill='#ffffff' stroke='#1d2b3a' stroke-width='2'/><circle cx='62' cy='323' r='19' fill='#1d2b3a'/><text x='62' y='329' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>4</text><text x='120' y='329' font-size='16' fill='#1d2b3a'>Göl tabanı ovalarını incele</text></svg>"
+  },
+  "bolumler": [
+   {
+    "baslik": "Tektonik Ovalar",
+    "maddeler": [
+     "Fay hatlarına paralel olarak gelişen çöküntü (graben) alanlarında oluşmuştur.",
+     "Türkiye'de en fazla yayılan ova türüdür ve deprem riski taşır.",
+     "Marmara, Ege ve Doğu Anadolu bölgelerinde geniş yer tutar."
+    ]
+   },
+   {
+    "baslik": "Delta Ovaları",
+    "maddeler": [
+     "Akarsuların taşıdığı alüvyonları denize indirdiği sığ kıyılarda biriktirmesiyle oluşur.",
+     "Ege kıyılarında dağların dik uzanmaması deltaların oluşumunu kolaylaştırır.",
+     "Bafra, Çarşamba, Çukurova ve Silifke önemli delta ovalarımızdır."
+    ]
+   },
+   {
+    "baslik": "Karstik Ovalar (Poljeler)",
+    "maddeler": [
+     "Kalkerli (kireç taşı) arazilerde erime sonucunda oluşur.",
+     "Göller Yöresi'nde (Teke ve Taşeli platoları çevresinde) yaygındır.",
+     "Korkuteli, Acıpayam, Tefenni ve Muğla başlıca poljelerdir."
+    ]
+   }
+  ],
+  "tablo": {
+   "ad": "Başlıca Delta Ovaları ve Oluşturan Akarsular",
+   "basliklar": [
+    "Delta Ovası",
+    "Oluşturan Akarsu",
+    "Bölgesi"
+   ],
+   "satirlar": [
+    [
+     "Bafra",
+     "Kızılırmak",
+     "Karadeniz"
+    ],
+    [
+     "Çarşamba",
+     "Yeşilırmak",
+     "Karadeniz"
+    ],
+    [
+     "Çukurova",
+     "Seyhan ve Ceyhan",
+     "Akdeniz"
+    ],
+    [
+     "Büyük Menderes",
+     "Büyük Menderes",
+     "Ege"
+    ]
+   ]
+  },
+  "vaka": {
+   "soru": "Akdeniz bölgesinde yer almasına rağmen karstik yapılı olmayan, tamamen alüvyon birikimiyle oluşan ova hangisidir?",
+   "cevap": "Çukurova, Seyhan ve Ceyhan nehirlerinin getirdiği alüvyonlarla oluşan bir delta ovasıdır; karstik polje değildir."
+  },
+  "sorular": [
+   {
+    "soru": "Aşağıdaki ovalardan hangisi oluşum kökeni bakımından diğerlerinden farklıdır?",
+    "secenekler": [
+     "A) Bursa Ovası",
+     "B) Amik Ovası",
+     "C) Çukurova",
+     "D) Erzurum Ovası"
+    ],
+    "dogru": 2,
+    "aciklama": "Çukurova bir delta ovasıdır. Bursa, Amik ve Erzurum ovaları ise tektonik kökenlidir."
+   },
+   {
+    "soru": "Türkiye'de delta ovalarının yaygın olduğu kıyılarda aşağıdakilerden hangisinin etkili olduğu söylenebilir?",
+    "secenekler": [
+     "A) Kıtayağanlığının (şelf) az olması",
+     "B) Gelgit genliğinin az olması",
+     "C) Kıyı derinliğinin çok fazla olması",
+     "D) Akarsuların akış hızının çok yüksek olması"
+    ],
+    "dogru": 1,
+    "aciklama": "Türkiye'nin denize dökülen akarsularında delta oluşmasında, denizlerdeki gelgit genliğinin az olması (akarsu birikintilerinin akıntılarla süpürülmemesi) temel etkenlerdendir."
+   },
+   {
+    "soru": "Aşağıdaki illerin hangisinde karstik ova (polje) örneğine rastlanmaz?",
+    "secenekler": [
+     "A) Burdur",
+     "B) Antalya",
+     "C) Muğla",
+     "D) Trabzon"
+    ],
+    "dogru": 3,
+    "aciklama": "Karstik araziler (kalker) Türkiye'de en çok Akdeniz ve İç Batı Anadolu'da yaygındır. Trabzon'da karstik arazi ve buna bağlı polje bulunmaz."
+   }
+  ],
+  "ipucu": "Delta ovalarını ezberlerken kıyı Ege'deki deltaları kuzeyden güneşe doğru sıralamayı unutma: Bakırçay, Gediz, Küçük Menderes, Büyük Menderes.",
+  "gorev": "Harita üzerinden Ege'deki horst (dağ) ve graben (ova) sistemlerini bularak defterine çiz.",
+  "kaynaklar": [
+   {
+    "ad": "ÖSYM Çıkmış Sorular Analizi"
+   }
+  ],
+  "uyari": "Delta ovalarının oluşabilmesi için akarsuyun bol alüvyon taşıması ve kıyının sığ olması şarttır; bu yüzden Karadeniz ve Akdeniz'in her yerinde delta oluşmaz."
+ }
+}
