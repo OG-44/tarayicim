@@ -2,80 +2,72 @@
  "tarih": "2026-12-31",
  "modul": "m-my0xtq9n",
  "kaynak": "zamanlanmis",
- "olusturma": "2026-12-31T11:32:40.016Z",
+ "olusturma": "2026-12-31T15:54:23.892Z",
  "veri": {
-  "baslik": "Yılbaşı Öncesi Küresel Terör Saldırıları ve Yüksek Güvenlik Alarmı",
-  "giris": "31 Aralık 2026 itibarıyla dünya genelinde tırmanan terör tehditleri ve silahlı eylemler nedeniyle güvenlik önlemleri en üst seviyeye çıkarıldı. Afrika'dan Amerika'ya kadar birçok bölgede yaşanan can kayıpları ve saldırı ihtimalleri uluslararası kamuoyunu teyakkuza geçirdi.",
+  "baslik": "Dünya Genelinde Yılbaşı Öncesi Terör Alarmı ve Askeri Hareketlilik Tırmanıyor",
+  "giris": "31 Aralık 2026 itibarıyla New York başta olmak üzere birçok metropolde yılbaşı kutlamaları öncesi terör alarmı en üst seviyeye çıkarıldı. Orta Doğu, Sudan ve Güney Asya'da devam eden silahlı eylemler ile İHA saldırıları can kayıplarına yol açmayı sürdürüyor.",
   "haberler": [
    {
     "kategori": "Son Dakika",
     "onemli": true,
-    "baslik": "New York'ta Yılbaşı Kutlamaları Öncesinde Terör Saldırısı Alarmı",
-    "ozet": "New York Polisi, İran'a karşı yürütülen savaş sebebiyle terör tehdidinin yüksek seviyede seyrettiğini bildirerek Times Square'deki yılbaşı kutlamaları öncesinde yüksek alarma geçti.",
+    "baslik": "New York'ta Yılbaşı Öncesi Yüksek Terör Saldırısı Alarmı",
+    "ozet": "New York Polisi, yüksek terör tehdidi uyarısında bulunarak Times Square'deki yılbaşı kutlamaları öncesinde güvenlik önlemlerini en üst seviyeye çıkardı.",
     "kaynak": "TRT Haber",
     "zaman": "31 Aralık 03:23",
     "url": "https://www.trthaber.com/haber/dunya/new-yorkta-teror-saldirisi-endisesiyle-times-squarede-siki-guvenlik-onlemleri-968549.html"
    },
    {
-    "kategori": "Dünya",
+    "kategori": "Son Dakika",
     "onemli": true,
-    "baslik": "Nijerya'da Silahlı Saldırı: 10 Kişi Hayatını Kaybetti",
-    "ozet": "Nijerya'nın Benue eyaletinde düzenlenen silahlı saldırıda 10 kişi yaşamını yitirdi, çok sayıda kişi yaralandı. Evlerin kundaklandığı bölgede halk güvenlik nedeniyle yerlerini terk etti.",
-    "kaynak": "Türkgün",
-    "zaman": "30 Aralık 19:15",
-    "url": "https://www.turkgun.com/dunya/nijeryada-silahli-saldiri-10-kisi-hayatini-kaybetti/431244"
+    "baslik": "Sudan'da İHA Saldırısı: Al Jazeera Kameramanı Hayatını Kaybetti",
+    "ozet": "Sudan'ın Etiyopya sınırına yakın Gedaref kentinde düzenlenen insansız hava aracı saldırısında bir Al Jazeera kameramanı yaşamını yitirdi, çok sayıda kişi yaralandı.",
+    "kaynak": "Facebook",
+    "zaman": "31 Aralık 09:58",
+    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQZ09JTWVWTWMxVGpodTFlRjRaYmV1RVlpUGJBaVV4dFNHZk56OHRnWTJuaFNZdW5CN2hORHJ1ckl4a0psN3NfZjFycmRXZi1QTVY4XzQ0TnRPMXp4Z2VSNTFaWW03ZEFieVBZbURfbU9Xd2l1ZnhIdEhjZFAyYjVqOC1LY2FRQXJRblNPWE9fTzVzSjhhU0d0bHk2YXZUVmdDM0lwZkFjVUFPQWV5LUU5UGVDN0loblZ3SGMyZXBIcmp4S0tJZ3dzdzVWSFVlalNEVElIRExiSE5SVTBMSHRj?oc=5"
    },
    {
     "kategori": "Dünya",
     "onemli": true,
-    "baslik": "Kiliseye Terör Saldırısı: 34 Hristiyan Hayatını Kaybetti",
-    "ozet": "Silahlı kişilerin bir kiliseye ve yaklaşık 40 eve düzenlediği terör saldırısında, ibadet esnasındaki en az 34 kişi katledildi.",
-    "kaynak": "Daily Star",
-    "zaman": "29 Aralık 07:30",
-    "url": "https://www.dailystar.co.uk/news/latest-news/34-beheaded-during-christmas-prayer-38020094"
+    "baslik": "Pakistan'da Güvenlik Güçlerine Saldırı: 5 Polis Hayatını Kaybetti",
+    "ozet": "Pakistan'ın Hayber Pahtunhva eyaletinde güvenlik noktalarını hedef alan silahlı saldırıda beş polis memuru yaşamını yitirdi.",
+    "kaynak": "KabulNow",
+    "zaman": "30 Aralık 19:26",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNF9ad3R1ZHZraHZNeUpLdV81QzNTdjBhSUVEa0Q0UnhEQmJBdTgtYTlzUWNPR0Fpemk0MlRYSjJBSER5NnJidGpncDlPVHpta2hnSl9DSS1jU1BNdVYxaGdad0thV1hEWm8zZzBlNFZXLU5CUUVPYmJaOUlUeWU2Z0I5RGpRbzdnM1lMb0N6Tnp5WkN2UkpyVUdTc2xyenh1cF9PajJ3?oc=5"
    },
    {
     "kategori": "Dünya",
-    "baslik": "Pakistan'da Polis Karakoluna Saldırı Girişimi Engellendi",
-    "ozet": "Peşaver yakınlarındaki Spin Wala polis kontrol noktasına teröristler tarafından düzenlenen saldırı engellenirken, çıkan çatışmada 2 polis memuru yaralandı.",
-    "kaynak": "Daily Times on MSN",
-    "zaman": "29 Aralık 23:09",
-    "url": "https://www.msn.com/en-xl/news/news/two-cops-injured-in-terror-attack-on-hassan-khel-postpublished-on-december-30-2026-3-39-am/ar-AA2kzA97"
+    "baslik": "Tel Aviv Uçuşundaki Pilot Hakkında Terör Saldırısı Suçlaması",
+    "ozet": "Flydubai hava yolu şirketinde görevli yardım pilotu, Tel Aviv seferi sırasında planlı terör saldırısı girişimi ve uçak kaçırma suçlamalarıyla yargıya sevk edildi.",
+    "kaynak": "Paddle Your Own Kanoo",
+    "zaman": "30 Aralık 07:46",
+    "url": "https://www.paddleyourownkanoo.com/2026/12/30/prosecutors-refer-flydubai-pilot-for-criminal-trial-over-alleged-premeditated-terror-attack-on-tel-aviv-bound-flight/"
+   },
+   {
+    "kategori": "Dünya",
+    "baslik": "Yemen ve Suudi Arabistan'da Hava Saldırıları Düzenlendi",
+    "ozet": "Bölgesel gerilimin tırmandığı Orta Doğu'da Yemen ve Suudi Arabistan genelinde yeni hava saldırılarının gerçekleştiği bildirildi.",
+    "kaynak": "WKMG",
+    "zaman": "30 Aralık 13:12",
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOTFkydG9pelF5QXFKOWZ0VFBreDBTLTE2RGg0U3IxSE5yeF9FaW9yeHNrSjZTdl9rMEIxZEtaRU1iRVRGVzRSdU1LMFNNTzdhMGtEeGJqSHRKR09fTk1nX05QcUt4c3ZxajVQMGZNNzJIZ1V4VWVOeXdaeDJMZ0UtUjRJUUQ1OHBpUUdMQi1KaEJreHNDalExbDBZRXVVNkVhMFRiVnhEUkNXbW9UZGpNRWs4MmhCeHVaUTlBdEZ4cEt1TjhmQnRfQjZRR0R1VlJvb1BV?oc=5"
+   },
+   {
+    "kategori": "Dünya",
+    "baslik": "Pakistan, Taliban'a Ait İHA'yı Düşürdüğünü Duyurdu",
+    "ozet": "Pakistan ordusu, sınır hattında Taliban'a ait bir insansız hava aracını imha ettiğini açıklayarak Afganistan tarafının iddialarını reddetti.",
+    "kaynak": "thekabultribune.com",
+    "zaman": "30 Aralık 20:31",
+    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE12NzlhWk9QYVMzOU5seU9LTkxBYXlCTlNvRDhuUF9tMlFEVlRPSXF6UkgzMWZzYVZkbTAyaFJXaXBKanhmbXdJQlVnUFdaYnc?oc=5"
    },
    {
     "kategori": "Güvenlik",
-    "baslik": "Diyarbakır'da İş Yerine Silahlı Saldırı Şüphelileri Yakalandı",
-    "ozet": "Diyarbakır'ın Silvan ilçesinde bir iş yerine düzenlenen silahlı saldırının ardından biri 18 yaşından küçük 2 şüpheli polis ekiplerince gözaltına alındı.",
+    "baslik": "Diyarbakır'da İş Yerine Silahlı Saldırı Düzenlendi",
+    "ozet": "Diyarbakır'ın Silvan ilçesinde bir iş yerine gerçekleştirilen silahlı saldırının ardından güvenlik kamerası kayıtlarını inceleyen polis ekipleri iki şüpheliyi gözaltına aldı.",
     "kaynak": "Cumhuriyet",
     "zaman": "30 Aralık 12:02",
     "url": "https://www.cumhuriyet.com.tr/turkiye/diyarbakir-da-is-yerine-silahli-saldiri-o-anlar-kamerada-2569327"
-   },
-   {
-    "kategori": "Güvenlik",
-    "baslik": "Batman'da Silahlı Saldırıya Uğrayan Genç Hayatını Kaybetti",
-    "ozet": "Batman'da akşam saatlerinde iki ayrı mahallede meydana gelen olaylarda, silahlı saldırıya uğrayan 21 yaşındaki Bedirhan Özkoç yaşamını yitirdi.",
-    "kaynak": "Cumhuriyet",
-    "zaman": "29 Aralık 17:34",
-    "url": "https://www.cumhuriyet.com.tr/turkiye/batman-da-silahli-saldiri-21-yasindaki-genc-hayatini-kaybetti-2569125"
-   },
-   {
-    "kategori": "Dünya",
-    "baslik": "Fransa'da Cumhurbaşkanı Adayından Saldırı Şartlı Abaya Yasağı Teklifi",
-    "ozet": "Fransa cumhurbaşkanı adayı David Lisnard, seçilmesi ve ülkede yeni bir terör saldırısı gerçekleşmesi durumunda abaya giyilmesini kanunla yasaklamak istediğini belirtti.",
-    "kaynak": "Son Dakika",
-    "zaman": "29 Aralık 18:13",
-    "url": "https://www.sondakika.com/guncel/haber-lisnard-abaya-yasagini-secilme-ve-yeni-teror-20573723/"
-   },
-   {
-    "kategori": "Son Dakika",
-    "baslik": "ABD Başkanı Trump'tan Küba'ya Yeni Saldırı Tehdidi",
-    "ozet": "ABD'nin Küba'daki askeri tesislere yönelik saldırısının ardından açıklama yapan Donald Trump, Küba'nın gizlice silah programı yürüttüğünü iddia ederek saldırıların artabileceğini ifade etti.",
-    "kaynak": "Mynet",
-    "zaman": "28 Aralık 13:37",
-    "url": "https://www.mynet.com/haber/son-dakika-trump-tan-kuba-ya-yeni-saldiri-tehdidi-gizlice-silah-programi-yurutuyordu-110107326996"
    }
   ],
-  "ipucu": "Yılbaşı döneminde artan terör tehditleri ve sıcak çatışma alanlarındaki eylemler, hem yerel güvenlik politikalarını hem de uluslararası diplomatik dengeleri doğrudan etkilemektedir.",
+  "ipucu": "Yılbaşı öncesinde büyükşehirlerde artan terör tehdidi uyarıları ile kriz bölgelerindeki İHA ve silahlı eylemler, küresel güvenlik tedbirlerinin en üst seviyede tutulmasını zorunlu kılıyor.",
   "kaynaklar": []
  }
 }

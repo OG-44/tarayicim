@@ -2,72 +2,72 @@
  "tarih": "2026-12-31",
  "modul": "malatya",
  "kaynak": "zamanlanmis",
- "olusturma": "2026-12-31T11:32:08.974Z",
+ "olusturma": "2026-12-31T15:53:20.030Z",
  "veri": {
-  "baslik": "Malatya'da Yılbaşı Öncesi Güvenlik Tedbirleri ve Hizmet Düzenlemeleri Öne Çıkıyor",
-  "giris": "Malatya'da yılbaşı tatili dolayısıyla güvenlik ve asayiş önlemleri en üst seviyeye çıkarılırken kent genelindeki altyapı çalışmaları ve yeni yıl tarifeleri duyuruldu. Meteorolojik uyarılar ile ulaşım alanındaki gelişmeler de yılın son gününde dikkat çeken başlıklar arasında yer alıyor.",
+  "baslik": "Malatya'da Yılın Son Gününde Hizmet Bilançoları ve Yeni Tedbirler Açıklandı",
+  "giris": "Malatya'da 2026 yılı geride bırakılırken yerel yönetimler yıllık yatırım bilançolarını kamuoyuyla paylaştı. Kentte yılbaşı emniyet tedbirleri devreye alınırken, altyapı ve elektrik hizmetlerine ilişkin önemli kararlar duyuruldu.",
   "haberler": [
+   {
+    "kategori": "Ekonomi ve kent",
+    "onemli": true,
+    "baslik": "Büyükşehir Belediyesi 2026 Yılı Hizmet Bilançosunu Açıkladı",
+    "ozet": "Malatya Büyükşehir Belediyesi, 2026 yılı boyunca altyapı, ulaşım, tarım ve çevre alanlarında yürütülen dev yatırımların bilançosunu duyurdu. Yapılan açıklamada yıl içerisinde kent genelinde 916 kilometreyi aşkın asfaltlama çalışması tamamlandı.",
+    "kaynak": "malatyamegahaber",
+    "zaman": "31 Aralık 10:24",
+    "url": "https://malatyamegahaber.com/haber/malatya-buyuksehir-belediyesi-nin-2026-hizmet-bilancosu"
+   },
    {
     "kategori": "Gündem",
     "onemli": true,
-    "baslik": "Yılbaşında Malatya'da 6 Binden Fazla Personel Görev Yapacak",
-    "ozet": "Malatya'da yılbaşı tedbirleri kapsamında vatandaşların huzur ve güvenliğini sağlamak için 6 bin 217 personel ve 1345 ekip görevlendirildi.",
-    "kaynak": "Hürriyet",
-    "zaman": "31 Aralık 04:10",
-    "url": "https://www.hurriyet.com.tr/yerel-haberler/malatya/malatyada-yilbasinda-6-bin-217-personel-gorev-43432667"
+    "baslik": "Valilik Yılbaşı Güvenlik Tedbirlerini Duyurdu",
+    "ozet": "Malatya Valiliği, yılbaşı tatil dönemi boyunca vatandaşların can ve mal güvenliğinin sağlanması amacıyla ilgili tüm kurumların gerekli tedbirleri aldığını bildirdi.",
+    "kaynak": "Malatya Sonsöz Haber",
+    "zaman": "31 Aralık 06:51",
+    "url": "https://malatyasonsoz.com.tr/haber/29429310/malatya-valiligi-yilbasi-tedbirlerini-acikladi"
    },
    {
     "kategori": "Hava ve hizmetler",
     "onemli": true,
-    "baslik": "1 Ocak'ta 4 İlçedeki 98 Mahallede Elektrik Kesintisi Yaşanacak",
-    "ozet": "TEİAŞ tarafından yürütülecek çalışmalar sebebiyle yeni yılın ilk gününde 4 ilçeye bağlı 98 mahallede üç saat süreyle elektrik kesintisi uygulanacak.",
-    "kaynak": "Busabah Malatya",
-    "zaman": "30 Aralık 16:57",
-    "url": "https://www.busabahmalatya.com/malatyada-yeni-yil-elektrik-kesintisiyle-baslayacak-iste-etkilenecek-98-mahalle"
+    "baslik": "Yeni Yılın İlk Gününde 98 Mahallede Elektrik Kesintisi Yapılacak",
+    "ozet": "TEİAŞ tarafından 1 Ocak tarihinde yürütülecek altyapı çalışmaları nedeniyle dört ilçedeki 98 mahallede üç saat sürecek elektrik kesintisi uygulanacağı bildirildi.",
+    "kaynak": "Malatya Güncel",
+    "zaman": "31 Aralık 06:39",
+    "url": "https://www.malatyaguncel.com/malatya-da-yeni-yilin-ilk-gununde-98-mahalleye-ele-3131267h.htm"
    },
    {
     "kategori": "Ekonomi ve kent",
-    "onemli": true,
-    "baslik": "2027 Yılı Elektrik ve Doğal Gaz Bağlantı Tarifeleri Belirlendi",
-    "ozet": "EPDK, Malatya dâhil 81 ilde 2027 yılından itibaren geçerli olacak elektrik ve doğal gaz bağlantı ve abonelik tarifelerini açıkladı.",
-    "kaynak": "Busabah Malatya",
-    "zaman": "30 Aralık 18:10",
-    "url": "https://www.busabahmalatya.com/malatyada-elektrik-ve-dogal-gaz-abonelik-ucretleri-degisiyor-2027-tarifeleri-belli-oldu"
+    "baslik": "Geçici Elektrik Bağlantılarında Evrak Tamamlama Süresi Uzatıldı",
+    "ozet": "Depremden etkilenen Malatya'da geçici elektrik bağlantılarına ait eksik belgelerin tamamlanabilmesi için abonelere tanınan süre iki yıl daha uzatıldı.",
+    "kaynak": "Malatya Sonsöz Haber",
+    "zaman": "30 Aralık 22:53",
+    "url": "https://malatyasonsoz.com.tr/haber/29432377/malatyada-binlerce-kisiyi-ilgilendiren-elektrik-karari"
    },
    {
-    "kategori": "Hava ve hizmetler",
-    "baslik": "31 Aralık'ta 35 Mahallede Planlı Elektrik Kesintisi",
-    "ozet": "Malatya'nın 6 ilçesinde 35 mahallede 31 Aralık tarihinde 8 saate varan planlı elektrik kesintileri yapılacağı duyuruldu.",
-    "kaynak": "Busabah Malatya",
-    "zaman": "30 Aralık 11:55",
-    "url": "https://www.busabahmalatya.com/malatyada-yarin-6-ilcede-35-mahallede-8-saate-varan-elektrik-kesintisi-tam-liste-belli-oldu"
+    "kategori": "Gündem",
+    "baslik": "Kentin Yeniden İnşa Süreci İçin Kurumlar Arası Temas",
+    "ozet": "Malatya Valisi, Yeşilyurt Belediye Başkanlığına ziyarette bulunarak deprem sonrası yeniden yapılanma ve ilçede devam eden yatırımlara dair ortak çalışmaları değerlendirdi.",
+    "kaynak": "Malatya Sonsöz Haber",
+    "zaman": "31 Aralık 09:58",
+    "url": "https://malatyasonsoz.com.tr/haber/29430925/malatya-valisi-erinden-yesilyurta-ziyaret"
    },
    {
-    "kategori": "Ekonomi ve kent",
-    "baslik": "MOTAŞ Şoför Alımı İçin Noter Huzurunda Kura Çekildi",
-    "ozet": "Malatya Büyükşehir Belediyesi bünyesindeki MOTAŞ'a alınacak 30 yeni otobüs şoförü için noter huzurunda kura çekimi gerçekleştirildi.",
+    "kategori": "Yaşam",
+    "baslik": "Şehir İçi Ulaşıma Alınacak Şoförler Kura İle Belirlendi",
+    "ozet": "Malatya Büyükşehir Belediyesi bünyesindeki MOTAŞ şirketine alınacak 30 şoför için noter huzurunda kura çekimi gerçekleştirildi.",
     "kaynak": "Son Dakika",
     "zaman": "30 Aralık 15:27",
     "url": "https://www.sondakika.com/malatya/haber-malatya-da-motas-a-30-sofor-alimi-icin-noter-20576815/"
    },
    {
-    "kategori": "Gündem",
-    "baslik": "Valilikten 2027 Yılı Yeni Yıl Mesajı",
-    "ozet": "Yayımlanan yeni yıl mesajında, deprem sonrası kentin yeniden yapılanma sürecinde önemli bir dönüm noktasının geride kaldığı ve Malatya ekonomisinin daha da güçleneceği vurgulandı.",
-    "kaynak": "malatyatime",
-    "zaman": "30 Aralık 18:32",
-    "url": "https://www.malatyatime.com/haber/vali-erinden-2027-mesaji-malatya-ekonomisi-ve-sosyal-hayatiyla-daha-guclu-olacak-120759"
-   },
-   {
-    "kategori": "Hava ve hizmetler",
-    "baslik": "Meteoroloji'den Kar Yağışı ve Don Uyarısı",
-    "ozet": "Malatya genelinde hava sıcaklıklarının düşmesiyle birlikte kar yağışı, buzlanma ve don riskine karşı uyarılarda bulunuldu.",
-    "kaynak": "Malatya Pencere",
-    "zaman": "30 Aralık 04:01",
-    "url": "https://malatyapencere.com/malatya-hava-durumu-30-aralik-2026/"
+    "kategori": "Yaşam",
+    "baslik": "2026 Yılı İtfaiye ve Müdahale İstatistikleri Paylaşıldı",
+    "ozet": "Kentte 2026 yılı süresince 2 bin 733 yangın ve olaya müdahale edildiği, ayrıca 407 trafik kazasında kurtarma çalışması yürütüldüğü açıklandı.",
+    "kaynak": "AKŞAM",
+    "zaman": "30 Aralık 22:06",
+    "url": "https://www.aksam.com.tr/guncel/2026-malatyada-hizmet-ve-yatirim-yili-oldu/haber-1726840"
    }
   ],
-  "ipucu": "Yılbaşı döneminde alınan yoğun güvenlik tedbirleri ile elektrik altyapısındaki planlı kesintiler ve yeni yıl abonelik tarifeleri kent sakinlerinin günlük yaşamını doğrudan ilgilendirmektedir.",
+  "ipucu": "Yerel yönetimlerin yıllık bilançoları kentin deprem sonrası recovery sürecini gösterirken, elektrik ve altyapı duyuruları vatandaşların günlük planlamaları açısından büyük önem taşımaktadır.",
   "kaynaklar": []
  }
 }

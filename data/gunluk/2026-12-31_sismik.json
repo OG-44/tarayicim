@@ -2,19 +2,28 @@
  "tarih": "2026-12-31",
  "modul": "sismik",
  "kaynak": "zamanlanmis",
- "olusturma": "2026-12-31T11:31:07.510Z",
+ "olusturma": "2026-12-31T15:51:23.549Z",
  "veri": {
-  "baslik": "Deniz Sismiğinde Latin Amerika Yatırımı ve Bölgesel Deprem Hareketliliği",
-  "giris": "TGS'nin Latin Amerika'da üstlendiği yeni OBN deniz sismiği projesi sektörde öne çıkarken, Ege ve Akdeniz çevresinde hafif şiddetli depremler kaydedildi. Manisa, Muğla ve Girit açıklarındaki sarsıntılar AFAD ve Kandilli Rasathanesi tarafından takip edildi.",
+  "baslik": "Deniz Sismiğinde Yeni OBN Anlaşması ve Türkiye'nin Enerji Adımları Öne Çıkıyor",
+  "giris": "31 Aralık 2026 itibarıyla deniz sismiği sektöründe TGS'nin Latin Amerika'daki yeni OBN sözleşmesi öne çıkarken, Türkiye Karadeniz'deki gaz üretimini artırma hedeflerini sürdürüyor. Yurt içinde ve Akdeniz'de ise Manisa, Muğla ve Girit açıklarında küçük ölçekli depremler kaydedildi.",
   "haberler": [
    {
     "kategori": "Deniz sismiği",
     "onemli": true,
-    "baslik": "TGS, Latin Amerika'da OBN Deniz Sismiği Sözleşmesi Kazandı",
-    "ozet": "TGS, Latin Amerika'da bir bağımsız petrol şirketiyle yüksek çözünürlüklü 3D deniz tabanı nodu (OBN) veri toplama ve görüntüleme sözleşmesi imzaladığını duyurdu. Proje, bölgedeki saha geliştirme çalışmalarını desteklemek amacıyla hayata geçirilecek.",
+    "baslik": "TGS, Latin Amerika'da Yeni OBN Sismik Sözleşmesi Kazandı",
+    "ozet": "TGS, Latin Amerika'da bağımsız bir petrol şirketiyle okyanus tabanı düğümü (OBN) sismik veri toplama ve görüntüleme sözleşmesi imzaladı. Proje, saha geliştirmeyi desteklemek amacıyla tasarlanan yüksek çözünürlüklü bir 3D sismik sörvey çalışmasını kapsıyor.",
     "kaynak": "MarketScreener",
     "zaman": "30 Aralık 10:45",
     "url": "https://www.marketscreener.com/news/tgs-announces-award-of-ocean-bottom-node-acquisition-and-imaging-contract-with-independent-oil-compa-ce7959d8df89f020"
+   },
+   {
+    "kategori": "Deniz sismiği",
+    "onemli": true,
+    "baslik": "Türkiye 2027 Enerji Hedefleri Kapsamında Karadeniz Gaz Üretimini Artırıyor",
+    "ozet": "Sakarya Gaz Sahası'nda günlük 9,5 milyon metreküpe ulaşan doğal gaz üretimi, Türkiye'nin ilk yüzer üretim platformu Osman Gazi'nin devreye girmesiyle artırılacak. Çalışmalar yerli petrol ve doğal gaz arama-üretim kapasitesini güçlendirmeyi hedefliyor.",
+    "kaynak": "EKOTÜRK",
+    "zaman": "31 Aralık 09:51",
+    "url": "https://www.ekoturk.com/sektorler/turkiyenin-2027-enerji-hedefi-daha-fazla-yerli-petrol-ve-dogal-gaz"
    },
    {
     "kategori": "Depremler",
@@ -34,14 +43,6 @@
    },
    {
     "kategori": "Depremler",
-    "baslik": "M4.8 deprem: Ege Denizi - [144.13 km] Datça (Muğla)",
-    "ozet": "11 km derinlikte, 28 Aralık 14:26 (TSİ). Veri: AFAD.",
-    "kaynak": "AFAD",
-    "zaman": "28 Aralık 14:26",
-    "url": "https://deprem.afad.gov.tr/last-earthquakes"
-   },
-   {
-    "kategori": "Depremler",
     "baslik": "M4.0 deprem: Ege Denizi - [135.92 km] Datça (Muğla)",
     "ozet": "5 km derinlikte, 30 Aralık 09:25 (TSİ). Veri: AFAD.",
     "kaynak": "AFAD",
@@ -49,11 +50,11 @@
     "url": "https://deprem.afad.gov.tr/last-earthquakes"
    }
   ],
-  "ipucu": "Deniz tabanı nodu (OBN) teknolojisine yapılan yatırımlar açık deniz enerji arama verimliliğini artırırken, Ege ve Akdeniz'deki sismik hareketlilik bölgesel fay hatlarının aktifliğini göstermektedir.",
+  "ipucu": "OBN teknolojisiyle yapılan yüksek çözünürlüklü sismik aramalar saha geliştirme maliyetlerini düşürürken, Türkiye'nin yüzer üretim platformu hamleleri deniz enerji arama ve üretim kapasitesinin kritik önemini gösteriyor.",
   "kaynaklar": [],
   "gorsel": {
    "aciklama": "Son 3 günde dünyada M6 ve üzeri, Türkiye çevresinde M4 ve üzeri depremler (USGS, AFAD)",
-   "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 300' font-family='Segoe UI, Arial, sans-serif'><rect width='800' height='300' fill='#ffffff'/><rect width='800' height='8' fill='#0e6e86'/><text x='30' y='48' font-size='22' font-weight='700' fill='#1d2b3a'>Son 3 günün önemli depremleri</text><text x='30' y='98' font-size='14' fill='#1d2b3a'>144 km S of Boyolangu, Indonesia</text><rect x='380' y='80' width='220' height='26' rx='6' fill='#c25e00'/><text x='608' y='99' font-size='15' font-weight='700' fill='#1d2b3a'>M6.0</text><text x='30' y='115' font-size='13' fill='#5a6470'>31 Aralık 05:17 · 67 km</text><text x='30' y='144' font-size='14' fill='#1d2b3a'>50 km WNW of San Antonio de los…</text><rect x='380' y='126' width='220' height='26' rx='6' fill='#c25e00'/><text x='608' y='145' font-size='15' font-weight='700' fill='#1d2b3a'>M6.0</text><text x='30' y='161' font-size='13' fill='#5a6470'>30 Aralık 16:08 · 187 km</text><text x='30' y='190' font-size='14' fill='#1d2b3a'>Ege Denizi - [144.13 km] Datça (Muğla)</text><rect x='380' y='172' width='176' height='26' rx='6' fill='#0e6e86'/><text x='564' y='191' font-size='15' font-weight='700' fill='#1d2b3a'>M4.8</text><text x='30' y='207' font-size='13' fill='#5a6470'>28 Aralık 14:26 · 11 km</text><text x='30' y='236' font-size='14' fill='#1d2b3a'>Ege Denizi - [135.92 km] Datça (Muğla)</text><rect x='380' y='218' width='147' height='26' rx='6' fill='#0e6e86'/><text x='535' y='237' font-size='15' font-weight='700' fill='#1d2b3a'>M4.0</text><text x='30' y='253' font-size='13' fill='#5a6470'>30 Aralık 09:25 · 5 km</text></svg>"
+   "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 300' font-family='Segoe UI, Arial, sans-serif'><rect width='800' height='300' fill='#ffffff'/><rect width='800' height='8' fill='#0e6e86'/><text x='30' y='48' font-size='22' font-weight='700' fill='#1d2b3a'>Son 3 günün önemli depremleri</text><text x='30' y='98' font-size='14' fill='#1d2b3a'>144 km S of Boyolangu, Indonesia</text><rect x='380' y='80' width='220' height='26' rx='6' fill='#c25e00'/><text x='608' y='99' font-size='15' font-weight='700' fill='#1d2b3a'>M6.0</text><text x='30' y='115' font-size='13' fill='#5a6470'>31 Aralık 05:17 · 67 km</text><text x='30' y='144' font-size='14' fill='#1d2b3a'>50 km WNW of San Antonio de los…</text><rect x='380' y='126' width='220' height='26' rx='6' fill='#c25e00'/><text x='608' y='145' font-size='15' font-weight='700' fill='#1d2b3a'>M6.0</text><text x='30' y='161' font-size='13' fill='#5a6470'>30 Aralık 16:08 · 187 km</text><text x='30' y='190' font-size='14' fill='#1d2b3a'>Ege Denizi - [135.92 km] Datça (Muğla)</text><rect x='380' y='172' width='147' height='26' rx='6' fill='#0e6e86'/><text x='535' y='191' font-size='15' font-weight='700' fill='#1d2b3a'>M4.0</text><text x='30' y='207' font-size='13' fill='#5a6470'>30 Aralık 09:25 · 5 km</text></svg>"
   }
  }
 }

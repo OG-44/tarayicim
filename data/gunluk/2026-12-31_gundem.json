@@ -2,47 +2,80 @@
  "tarih": "2026-12-31",
  "modul": "gundem",
  "kaynak": "zamanlanmis",
- "olusturma": "2026-12-31T11:28:23.933Z",
+ "olusturma": "2026-12-31T15:43:21.560Z",
  "veri": {
-  "baslik": "TÜBA ve TÜBİTAK Bilim Ödülleri Beştepe'de Sahiplerini Buldu",
-  "giris": "Türkiye'de bilimsel üretimi teşvik eden TÜBA ve TÜBİTAK ödülleri sahiplerine takdim edilirken, teknoloji dünyasında yapay zeka geliştirme süreçlerine dair yeni iddialar gündeme geldi. Spor alanında ise kupa finalleri ve lig maçlarındaki sonuçlar öne çıkıyor.",
+  "baslik": "31 Aralık 2026: Yılın Son Gününde Öne Çıkan Gelişmeler",
+  "giris": "2026 yılının son gününde Erzurum'daki otobüs kazası ve Hindistan'daki çığ faciası derin üzüntü yaratırken, küresel piyasalarda İran gerilimi petrol fiyatlarını tırmandırdı. Yılın son saatlerinde dünyada 2027 kutlamaları başlarken bilim ve spor alanlarında da önemli gelişmeler kaydedildi.",
   "haberler": [
    {
-    "kategori": "Bilim ve teknoloji",
+    "kategori": "Türkiye",
     "onemli": true,
-    "baslik": "2026 TÜBA ve TÜBİTAK Bilim Ödülleri 72 Bilim İnsanına Verildi",
-    "ozet": "Türkiye'de bilimsel araştırmaları ve akademik üretimi teşvik etmek amacıyla düzenlenen 2026 TÜBA ve TÜBİTAK Bilim Ödülleri, Beştepe'deki törenle sahiplerini buldu. Üç ayrı program kapsamında toplam 72 bilim insanı ödüllendirildi.",
+    "baslik": "Erzurum'da Tur Otobüsü Devrildi: 23 Ölü, 26 Yaralı",
+    "ozet": "Erzurum'da şarampole devrilen tur otobüsünde meydana gelen kazada 23 kişi hayatını kaybetti, 26 kişi yaralandı.",
+    "kaynak": "Anadolu Ajansı",
+    "zaman": "31 Aralık 16:04",
+    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQR1E0OFBqbmxVR3RoSTk5SFlXRGRVMW5oX0dpQW12Rk9XeXZWOGtfVEs3SkpJOEU0VWhfcEV0eFVVb3p3eE5TUUNGd21IYUpzWktXN2FGZlBaZ1AtSDZVQU5YX0ZmNFdnSEJVRExoTm01bFc1bmI2dE1sMFdZako3dW9QTl9uREtoYW5NNUcxYXl5Q2FHM2pocDJCTE81b1hZMU5oZmNBWHdva3JqdG5fcFNETXI1SU9HYmlFNERsWXpLT2hRZGhNckttVGtCNEdsaVE?oc=5"
+   },
+   {
+    "kategori": "Dünya",
+    "onemli": true,
+    "baslik": "Hindistan'da Çığ Faciası: Can Kaybı 65'i Geçti",
+    "ozet": "Hindistan'da meydana gelen çığ felaketinde hayatını kaybedenlerin sayısının 65'i aştığı bildirildi.",
+    "kaynak": "Milliyet",
+    "zaman": "31 Aralık 11:59",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQaGlfRUxkZDVtOGJLdFduYkZTRnM1eVQzU0ZFc21LNUQ1Z1EtTU56NWlFZmh3ekFLOG1XcDhuOTlFTTRnUTYyNTVDOGpIWFNjNEh2c3hVblMzMmJrVUg1aWVQbndMOWd5RkJjUENpQUFJTTVheWhEX2w3SU9rcTY2Z3pRb256NHRGczVGbmJKZXQwVEtlcVV3elBtcUpBMU9LY05neG5INVpWWkQtcndocnNYTDFCb1ZGNFZGRw?oc=5"
+   },
+   {
+    "kategori": "Ekonomi",
+    "onemli": true,
+    "baslik": "İran Gerilimi Petrol Fiyatlarını Yükseltti",
+    "ozet": "Bölgede tırmanan İran merkezli gerginliklerin ardından küresel piyasalarda petrol fiyatlarında artış yaşandı.",
+    "kaynak": "Bloomberght",
+    "zaman": "31 Aralık 09:01",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE05MHB3ZFNqNGFJdEN0SHE1LTVMaURuMEZibUdoMXpwNUVleVd4VE1TSy1HZlN1ZUN1RVRMMXJMV3VmUEc0a0xnLWFQTmlTZ3B0ZlZfaU5sTUxJVUdTRV9sTi1WX2N5d1B2dHhXMHhiMUJGOWtlSVE?oc=5"
+   },
+   {
+    "kategori": "Dünya",
+    "baslik": "Ukrayna ve Rusya Arasında 700 Mahkum Takas Edildi",
+    "ozet": "Ukrayna ile Rusya arasında gerçekleştirilen son esir değişimi kapsamında toplam 700 mahkum karşılıklı serbest bırakıldı.",
+    "kaynak": "BBC",
+    "zaman": "31 Aralık 00:37",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBfRVBRQXg5cjkyTHBtYWJONUxBSk5aRzFBcFRyOUNna01YZ1dyTU5LVFFubzhIYVA1TUJlbnBqY2FRWi11WV9JSU9KQU43V0ZqUXlpaHdxM0xXUnl3akHSAWNBVV95cUxPWEVfcTROS0lKTzZ0Z2c2NVRBZUhobVpvdEhhZlAteGMzclhRVHRya1kwdDU0RjU3M0RucWxWQUdhU2F6MklZS0RjT3Fyd3E3bUdUQTlaY1V0dGpDX0M2ZnFuODQ?oc=5"
+   },
+   {
+    "kategori": "Bilim ve teknoloji",
+    "baslik": "2026 TÜBA ve TÜBİTAK Bilim Ödülleri Sahiplerini Buldu",
+    "ozet": "Beştepe'de düzenlenen törenle Türkiye'deki akademik üretimi teşvik amacıyla 72 bilim insanına ödülleri takdim edildi.",
     "kaynak": "KARAR",
     "zaman": "30 Aralık 05:10",
     "url": "https://www.karar.com/teknoloji-haberleri/2026-bilim-odulleri-sahiplerini-buldu-72-bilim-insani-odullendirildi-2093572"
    },
    {
-    "kategori": "Bilim ve teknoloji",
-    "onemli": true,
-    "baslik": "SpaceX'in Grok'u Rakip Yapay Zeka ile Eğittiği İddia Edildi",
-    "ozet": "SpaceX mühendislerinin, yapay zeka sohbet robotu Grok'u geliştirmek amacıyla rakip teknoloji şirketi Anthropic'in yapay zekasından yararlandığı öne sürüldü.",
-    "kaynak": "CNN TÜRK",
-    "zaman": "30 Aralık 16:56",
-    "url": "https://www.cnnturk.com/teknoloji/teknoloji-dunyasini-sarsan-iddia-spacex-groku-rakibinin-yapay-zekasiyla-mi-egitti-3517631"
+    "kategori": "Spor",
+    "baslik": "TFF Süper Lig Takım Harcama Limitlerini Açıkladı",
+    "ozet": "Türkiye Futbol Federasyonu, Süper Lig kulüpleri için güncellenen yeni dönem harcama limitlerini duyurdu.",
+    "kaynak": "Hürriyet",
+    "zaman": "31 Aralık 17:37",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUkYyX2NIRmZROWFUYUIzVi1mc1FOdWZYblp4aFlFYlp5b3RUcFJlaVRUZkViSDY4V0JlVWdDSzA0Rno0M01hQUJ4YmM0VVhTN0tYRVpGc2U2MGJFQ2U3WE1ZVlFqQmM3Rnc5ejdWeW8wZHc3MUJoMWRyMjlrMHZuRFZjOG5vZ2RTQjJFb04yeTRtTkFMU0cyOTAyZVdWUGFPd1dQT3Fkbk5KSGlKWFE?oc=5"
    },
    {
-    "kategori": "Spor",
-    "baslik": "Yarıda Kalan Kadınlar Basketbol Finali Tamamlanıyor",
-    "ozet": "Halkbank Kadınlar Türkiye Kupası finalinde yarıda kalan Galatasaray Çağdaş Faktoring ile Fenerbahçe Tarfin arasındaki karşılaşmanın kalan bölümü oynanarak kupa sahibini bulacak.",
-    "kaynak": "Haberler.com",
-    "zaman": "28 Aralık 12:54",
-    "url": "https://www.haberler.com/haber/ht-spor-canli-izle-galatasaray-fenerbahce-tarfin-20569612-haberi/"
+    "kategori": "Ekonomi",
+    "baslik": "Motorin Fiyatlarına İndirim Yansıtıldı",
+    "ozet": "Akaryakıt fiyatlarında yapılan son ayarlamayla birlikte motorin grubunda indirime gidildi.",
+    "kaynak": "Diken",
+    "zaman": "31 Aralık 07:30",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPSXJ4eTVyNk5zclZIMEdCWGhXeF9qNHcwZmZLdjdlaUM1R01SUi1JVTJJTWloRWhaeTRTR0FyMWV0MlpLeE40SEdrM1NFX1hhNTFkUUMwalpnNUJGX2ZOdW11MVNXeGx4MVVtU0twQ2JueVRIeGNqbzd2cldZZWdpbC00aWs?oc=5"
    },
    {
-    "kategori": "Spor",
-    "baslik": "Hull City Sahasında Leeds United'a 5-0 Mağlup Oldu",
-    "ozet": "Premier Lig'in 18. haftasında Leeds United'ı konuk eden Hull City, sahadan 5-0 mağlup ayrılarak serisini noktaladı.",
-    "kaynak": "Hürriyet on MSN",
-    "zaman": "29 Aralık 20:06",
-    "url": "https://www.msn.com/tr-tr/spor/other/hull-city-evinde-5-golle-da%C4%9F%C4%B1ld%C4%B1-kusursuz-seri-sona-erdi/ar-AA2kzJR5"
+    "kategori": "Dünya",
+    "baslik": "Yeni Zelanda 2027 Yılına Giren İlk Ülkelerden Oldu",
+    "ozet": "Dünya genelinde yeni yıl karşılamaları başlarken Yeni Zelanda 2027 yılına resmen adım attı.",
+    "kaynak": "Hürriyet",
+    "zaman": "31 Aralık 16:42",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcXJ0Rk9QN0dCbFhVOTgyME9leE5ZN0RuRzFmSEFSZS1vZTRhOG9LWmZNdkw0U29GVVFzd2JjalBaV3U0WEFwVG5BR1FxV3lkaWZLZW5wTUs1SU1iVUt4TGs0cVkyZGJveFZEREZYSk5zMnlsbXQtWGo0QjRDV3dIWVo4UGtCQzQxanRRM2lRT04xSFEtT0liclJMWDkxVXM?oc=5"
    }
   ],
-  "ipucu": "Bilim dünyasında akademik teşvikler öne çıkarken, yapay zeka rekabetindeki telif ve model geliştirme tartışmaları küresel teknoloji gündemini etkilemeyi sürdürüyor.",
+  "ipucu": "Yılın son gününde yaşanan üzücü kazalar ve doğal afetler güvenlik önlemlerinin önemini bir kez daha ortaya koyarken, jeopolitik gerilimler enerji piyasaları üzerindeki doğrudan etkisini sürdürüyor.",
   "kaynaklar": []
  }
 }
