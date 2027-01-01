@@ -1,14 +1,14 @@
 {
- "sonTarama": "2027-01-01T07:55:27.060Z",
- "sonOzet": "Yeni iş ilanı yok, 0 yeni arsa ilanı, 0 başvuru sonucu; haberler güncellendi. Sorunlar: Spor içeriği yazılamadı",
+ "sonTarama": "2027-01-01T09:35:34.984Z",
+ "sonOzet": "Yeni iş ilanı yok, 0 yeni arsa ilanı, 0 başvuru sonucu; haberler güncellendi",
  "yapayZeka": {
-  "model": "gemini-3.5-flash-lite",
-  "cagri": 23
+  "model": "gemini-3.8-flash",
+  "cagri": 14
  },
  "arama": {
-  "bing": 630,
-  "google": 78,
-  "ddg": 30,
+  "bing": 601,
+  "google": 82,
+  "ddg": 40,
   "hata": 0
  }
 }

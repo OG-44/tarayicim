@@ -2,16 +2,16 @@
  "tarih": "2027-01-01",
  "modul": "sismik",
  "kaynak": "zamanlanmis",
- "olusturma": "2027-01-01T07:54:04.991Z",
+ "olusturma": "2027-01-01T09:31:10.440Z",
  "veri": {
-  "baslik": "Deniz Sismiği Sektöründe Yeni Yıl Sözleşmeleri ve OBN Projeleri Hız Kesmiyor",
-  "giris": "2027 yılının ilk gününde deniz sismiği sektöründe TGS ve Viridien gibi büyük oyuncuların yeni sözleşmeleri ve OBN projeleri öne çıkıyor. Bölgesel deprem hareketliliği ise AFAD ve Kandilli Rasathanesi tarafından takip ediliyor.",
+  "baslik": "Deniz Sismiğinde Küresel OBN Hamleleri ve Akdeniz'de Sismik Hareketlilik",
+  "giris": "Deniz sismiği sektöründe TGS ve Viridien, Batı Afrika, Latin Amerika ve Mısır'daki yeni OBN ve derin deniz projeleriyle 2027 yılına güçlü bir başlangıç yaptı. Diğer yandan Türkiye'nin farklı bölgelerinde ve Akdeniz'de Girit açıklarında çeşitli yer sarsıntıları kaydedildi.",
   "haberler": [
    {
     "kategori": "Deniz sismiği",
     "onemli": true,
-    "baslik": "TGS Batı Afrika'da Yeni Derin Deniz Sörvey Sözleşmesi Aldı",
-    "ozet": "Norveç merkezli TGS, Batı Afrika açıklarında 2027 programına yaklaşık dört aylık derin su sörvey çalışması ekleyen yeni bir sözleşme kazandı.",
+    "baslik": "TGS, Batı Afrika Açıklarında Yeni Derin Deniz Sismik Sözleşmesi İmzaladı",
+    "ozet": "Norveçli sismik şirketi TGS, Batı Afrika açıklarında 2027 programına yaklaşık dört aylık derin deniz sörvey çalışması ekleyen yeni bir sözleşme kazandı.",
     "kaynak": "Splash247",
     "zaman": "29 Aralık 19:00",
     "url": "https://splash247.com/tgs-bags-fresh-west-african-seismic-work/"
@@ -19,17 +19,17 @@
    {
     "kategori": "Teknoloji",
     "onemli": true,
-    "baslik": "Viridien Mısır Açıklarında İlk OBN Sismik Sörveyine Başladı",
-    "ozet": "Viridien, Mısır açıklarında Akdeniz'de EGAS anlaşması kapsamında 330 kilometrekarelik ilk çok müşterili OBN sismik sörvey çalışmalarına başladı.",
+    "baslik": "Viridien, Mısır Açıklarında İlk OBN Sismik Araştırmasına Başladı",
+    "ozet": "Viridien, EGAS ile yapılan uzun vadeli anlaşma kapsamında Akdeniz'de Mısır açıklarında 330 kilometrekarelik ilk çok müşterili OBN sismik veri toplama programını başlattı.",
     "kaynak": "oceannews",
     "zaman": "29 Aralık 09:40",
     "url": "https://oceannews.com/news/subsea-and-survey/viridien-launches-first-obn-seismic-survey-offshore-egypt-under-egas-agreement/"
    },
    {
-    "kategori": "Deniz sismiği",
+    "kategori": "Teknoloji",
     "onemli": true,
-    "baslik": "TGS Latin Amerika'da OBN ve Görüntüleme Sözleşmesi Kazandı",
-    "ozet": "TGS, Latin Amerika'da saha geliştirme çalışmalarını desteklemek amacıyla yüksek çözünürlüklü 3D sismik sörvey içeren bir OBN edinimi ve görüntüleme sözleşmesi imzaladı.",
+    "baslik": "TGS, Latin Amerika'da OBN Veri Toplama ve Görüntüleme İhalesi Kazandı",
+    "ozet": "TGS, bağımsız bir petrol şirketiyle Latin Amerika'da saha geliştirmeyi desteklemek amacıyla yüksek çözünürlüklü 3B OBN veri toplama ve görüntüleme projesi için sözleşme imzaladı.",
     "kaynak": "MarketScreener",
     "zaman": "30 Aralık 10:45",
     "url": "https://www.marketscreener.com/news/tgs-announces-award-of-ocean-bottom-node-acquisition-and-imaging-contract-with-independent-oil-compa-ce7959d8df89f020"
@@ -59,7 +59,7 @@
     "url": "https://deprem.afad.gov.tr/last-earthquakes"
    }
   ],
-  "ipucu": "Bu gelişmeler, deniz sismiği pazarında OBN teknolojisinin kullanım alanının genişlediğini ve şirketlerin 2027 yılı için yeni derin su projelerini güvence altına aldığını göstermektedir.",
+  "ipucu": "Mısır ve Latin Amerika'daki yeni OBN projeleri, derin deniz saha geliştirmelerinde ileri okyanus dibi teknolojilerine olan küresel talebin sürdüğünü gösteriyor.",
   "kaynaklar": [],
   "gorsel": {
    "aciklama": "Son 3 günde dünyada M6 ve üzeri, Türkiye çevresinde M4 ve üzeri depremler (USGS, AFAD)",

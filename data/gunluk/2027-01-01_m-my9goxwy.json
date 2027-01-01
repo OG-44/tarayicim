@@ -1,0 +1,94 @@
+{
+ "tarih": "2027-01-01",
+ "modul": "m-my9goxwy",
+ "kaynak": "zamanlanmis",
+ "olusturma": "2027-01-01T09:34:46.417Z",
+ "veri": {
+  "baslik": "Gün 3: Temel Kuvvet Mekaniği: Üst Vücut İtiş ve Çekiş Adaptasyonu",
+  "giris": "114 kiloda eklemlere binen aşırı stresi engelleyip metabolizmayı canlandırmak için doğru hareket kalıplarını oturtmalıyız. Bugün, kamburluğu engelleyecek ve kas kütlesi inşasını başlatacak temel itme ve çekme modellerine giriş yapıyoruz. Ağırlığı artırmadan önce mekaniği kusursuzlaştırarak eklemleri koruyacağız.",
+  "gorsel": {
+   "aciklama": "3. Gün Kuvvet Antrenmanı Akışı",
+   "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 444' font-family='Segoe UI, Arial, sans-serif'><rect width='800' height='444' fill='#ffffff'/><rect width='800' height='8' fill='#1d2b3a'/><text x='40' y='50' font-size='22' font-weight='700' fill='#1d2b3a'>3. Gün Kuvvet Antrenmanı Akışı</text><rect x='100' y='78' width='640' height='46' rx='12' fill='#f3f6f8' stroke='#1d2b3a' stroke-width='2'/><circle cx='62' cy='101' r='19' fill='#1d2b3a'/><text x='62' y='107' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>1</text><text x='120' y='107' font-size='16' fill='#1d2b3a'>Dinamik ısınma ve omuz mobilite hareketleri (5 dk)</text><line x1='420' y1='126' x2='420' y2='142' stroke='#1d2b3a' stroke-width='3'/><polygon points='412,140 428,140 420,150' fill='#1d2b3a'/><rect x='100' y='152' width='640' height='46' rx='12' fill='#ffffff' stroke='#1d2b3a' stroke-width='2'/><circle cx='62' cy='175' r='19' fill='#1d2b3a'/><text x='62' y='181' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>2</text><text x='120' y='181' font-size='16' fill='#1d2b3a'>Eğimli şınav ile temel itiş mekaniğini uygula</text><line x1='420' y1='200' x2='420' y2='216' stroke='#1d2b3a' stroke-width='3'/><polygon points='412,214 428,214 420,224' fill='#1d2b3a'/><rect x='100' y='226' width='640' height='46' rx='12' fill='#f3f6f8' stroke='#1d2b3a' stroke-width='2'/><circle cx='62' cy='249' r='19' fill='#1d2b3a'/><text x='62' y='255' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>3</text><text x='120' y='255' font-size='16' fill='#1d2b3a'>Dambıl veya bant ile kontrollü yatay çekiş yap</text><line x1='420' y1='274' x2='420' y2='290' stroke='#1d2b3a' stroke-width='3'/><polygon points='412,288 428,288 420,298' fill='#1d2b3a'/><rect x='100' y='300' width='640' height='46' rx='12' fill='#ffffff' stroke='#1d2b3a' stroke-width='2'/><circle cx='62' cy='323' r='19' fill='#1d2b3a'/><text x='62' y='329' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>4</text><text x='120' y='329' font-size='16' fill='#1d2b3a'>Dizler yerde modifiye plank ile merkez bölgeyi sık</text><line x1='420' y1='348' x2='420' y2='364' stroke='#1d2b3a' stroke-width='3'/><polygon points='412,362 428,362 420,372' fill='#1d2b3a'/><rect x='100' y='374' width='640' height='46' rx='12' fill='#f3f6f8' stroke='#1d2b3a' stroke-width='2'/><circle cx='62' cy='397' r='19' fill='#1d2b3a'/><text x='62' y='403' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>5</text><text x='120' y='403' font-size='16' fill='#1d2b3a'>Statik esneme ve derin nefes ile soğumayı tamamla</text></svg>"
+  },
+  "bolumler": [
+   {
+    "baslik": "Neden Yerden Değil Eğimli Şınav?",
+    "maddeler": [
+     "114 kg vücut ağırlığıyla standart şınav denemek, omuz ve el bileği eklemlerine aniden yaklaşık 75-80 kg yük bindirir.",
+     "Yüksek bir masa veya sağlam bir sehpa açısında yapılan eğimli şınav, eklem stresini güvenli sınırlara çeker.",
+     "Dirseklerin gövdeye 45 derecelik açıyla durması, omuz sıkışması (impingement) riskini ortadan kaldırır.",
+     "Tüm gövdeyi tek parça halinde tutarak karın kaslarını da izometrik olarak çalıştırmış olursun."
+    ]
+   },
+   {
+    "baslik": "Çekiş Mekaniği ve Duruş Düzeltme",
+    "maddeler": [
+     "Hareketsiz yaşamın getirdiği içe dönük omuz postürünü düzeltmek için sırt kaslarının uyarılması şarttır.",
+     "Dambıl row veya direnç bandı çekişinde hareket kollarla değil, kürek kemiklerinin arkada sıkışmasıyla başlamalıdır.",
+     "Ağırlığı hızlıca savurmak yerine, çekiş sonrası 1 saniye tepe noktada beklemek kas zihin bağlantısını kurar.",
+     "Ağırlığı bırakırken 2 saniyelik kontrollü negatif faz uygulamak lif uyarımını en üst düzeye çıkarır."
+    ]
+   }
+  ],
+  "tablo": {
+   "ad": "3. Gün Başlangıç Kuvvet Protokolü",
+   "basliklar": [
+    "Egzersiz",
+    "Set x Tekrar",
+    "Dinlenme",
+    "Teknik Odak"
+   ],
+   "satirlar": [
+    [
+     "Eğimli Şınav (Sehpa/Masa)",
+     "3 x 8-10",
+     "60-90 sn",
+     "Gövde düz, karın sıkı, dirsek 45°"
+    ],
+    [
+     "Tek Kol Destekli Dambıl Row",
+     "3 x 10-12",
+     "60 sn",
+     "Sırt düz, dirseği kalçaya doğru çek"
+    ],
+    [
+     "Yarım Plank (Dizler Yerde)",
+     "3 x 20-30 sn",
+     "45 sn",
+     "Beli çökertme, kalçayı sık"
+    ],
+    [
+     "Glute Bridge (Kalça Kaldırma)",
+     "3 x 12-15",
+     "45 sn",
+     "Topuklardan it, tepede kalçayı sık"
+    ]
+   ]
+  },
+  "vaka": {
+   "soru": "Eğimli şınav setinde bileklerimde gerilme ve batma hissediyorum, ne yapmalıyım?",
+   "cevap": "Hareketi kesinlikle zorlama. Açıyı daha dikleştirerek duvar şınavına geçebilir veya bileği nötr açıda tutmak için düz zemin yerine sağlam dambıl tutamaklarını kavrayarak hareketi yapabilirsin."
+  },
+  "sorular": [
+   {
+    "soru": "114 kg başlangıç seviyesindeki bir birey için yer şınavı yerine eğimli şınav önerilmesinin temel biyomekanik nedeni nedir?",
+    "secenekler": [
+     "Eklemlere binen göreceli yükü azaltıp doğru formu öğrenmek",
+     "Egzersiz süresini iki katına çıkarabilmek",
+     "Sadece kol kaslarını izole etmek",
+     "Daha az kalori yakarak yorgunluğu önlemek"
+    ],
+    "dogru": 0,
+    "aciklama": "Vücut kütlesi yüksekken eğim açısını artırmak, el bilekleri ve omuz eklemine binen yük yüzdesini düşürerek sakatlanmayı önler."
+   }
+  ],
+  "ipucu": "Efor anında (itiş veya çekişi yaparken) ağızdan güçlü nefes ver, başlangıç pozisyonuna dönerken burnundan derin nefes al. Nefesini asla tutma.",
+  "gorev": "Tablodaki 4 egzersizden oluşan ilk direnç seansını tamamla ve hareketler arasındaki dinlenme sürelerini kronometreyle takip et.",
+  "kaynaklar": [
+   {
+    "ad": "American College of Sports Medicine (ACSM) - Direnç Egzersizi İlkeleri"
+   }
+  ],
+  "uyari": "Herhangi bir itme veya çekme hareketinde omuz ekleminde keskin batma veya bel bölgesinde yük hissettiğin an hareketi durdur."
+ }
+}
