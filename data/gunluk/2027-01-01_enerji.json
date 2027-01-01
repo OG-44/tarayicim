@@ -2,25 +2,33 @@
  "tarih": "2027-01-01",
  "modul": "enerji",
  "kaynak": "zamanlanmis",
- "olusturma": "2027-01-01T09:51:30.330Z",
+ "olusturma": "2027-01-01T10:11:33.208Z",
  "veri": {
-  "baslik": "AB'nin Rus LNG Yasağı Yürürlüğe Girerken Küresel Petrol ve Gaz Piyasalarında Hareketlilik Artıyor",
-  "giris": "1 Ocak 2027 itibarıyla Avrupa Birliği'nin Rus LNG ithalatına getirdiği yasak resmen yürürlüğe girerken, Orta Doğu'daki jeopolitik gerilimler petrol fiyatlarını hızla tırmandırdı. Türkiye'de ise EPDK'nın 2027 yılı yeni elektrik, doğal gaz bedelleri ve güncellenen akaryakıt tarifeleri uygulanmaya başlandı.",
+  "baslik": "AB'nin Rus LNG Yasağı Yürürlüğe Girdi, Orta Doğu Gerilimiyle Petrol Fiyatları Sıçradı",
+  "giris": "Avrupa Birliği'nin Rus sıvılaştırılmış doğal gazına (LNG) yönelik ithalat yasağı 1 Ocak 2027 itibarıyla resmen yürürlüğe girerken, Orta Doğu'daki askeri gerilimler petrol fiyatlarını yüzde 5 artırdı. Türkiye'de ise EPDK 2027 yılına ait elektrik ve doğal gaz tarifelerini açıkladı, akaryakıt fiyatlarında yeni yıl güncellemeleri yapıldı.",
   "haberler": [
+   {
+    "kategori": "Türkiye",
+    "baslik": "Türkiye 2026 Yılında Enerji Diplomasisini Dört Kıtaya Yaydı",
+    "ozet": "Türkiye, 2026 yılı boyunca enerji ve madencilik alanlarında uluslararası işbirliklerini genişleterek arz güvenliğini artırmaya ve ülkeye yeni teknolojiler ile yatırımlar kazandırmaya yönelik anlaşmalar imzaladı.",
+    "kaynak": "AA on MSN",
+    "zaman": "1 Ocak 03:29",
+    "url": "https://www.msn.com/tr-tr/finans/ekonomi/t%C3%BCrkiyenin-enerji-diplomasisi-2026da-d%C3%B6rt-k%C4%B1taya-uzand%C4%B1/ar-AA2kJ24P"
+   },
    {
     "kategori": "Doğal gaz ve LNG",
     "onemli": true,
-    "baslik": "AB'nin Rus LNG İthalat Yasağı Resmen Yürürlüğe Girdi",
-    "ozet": "Avrupa Birliği'nin Rus sıvılaştırılmış doğal gazı (LNG) ithalatını yasaklayan düzenlemesi 1 Ocak 2027 itibarıyla yürürlüğe girdi. Bu adımla Rusya en büyük tekil LNG pazarını kaybederken küresel gaz ticaretinde rotalar yeniden şekilleniyor.",
-    "kaynak": "The Kyiv Independent on MSN",
-    "zaman": "1 Ocak 03:47",
-    "url": "https://www.msn.com/en-ca/news/other/russia-loses-largest-lng-market-as-eu-ban-takes-effect/ar-AA2kJ4qA"
+    "baslik": "AB'nin Rus LNG'si İthalat Yasağı Yürürlüğe Girdi",
+    "ozet": "Avrupa Birliği'nin uzun vadeli sözleşmeler kapsamındaki Rus LNG'si ithalatına getirdiği yasak 1 Ocak'ta yürürlüğe girdi. Düzenlemeyle Avrupa alternatif tedarikçilere yönelirken, Rusya'nın üretimi sınırlama riskiyle karşı karşıya kalabileceği belirtiliyor.",
+    "kaynak": "AA on MSN",
+    "zaman": "1 Ocak 03:08",
+    "url": "https://www.msn.com/tr-tr/haber/dunya/abnin-rus-lngsi-yasa%C4%9F%C4%B1-k%C3%BCresel-gaz-ticaretinde-rotalar%C4%B1-de%C4%9Fi%C5%9Ftiriyor/ar-AA2kIZxX"
    },
    {
     "kategori": "Petrol",
     "onemli": true,
-    "baslik": "Orta Doğu Gerilimile Petrol Fiyatları Yüzde 5 Yükseldi",
-    "ozet": "ABD'nin İran'a yönelik yeni askeri değerlendirmeleri ve Husilerin Riyad'ı hedef alması üzerine Brent petrol fiyatı %5 artarak 89,24 dolara yükseldi. Bölgedeki tırmanış küresel enerji arzı üzerindeki endişeleri artırdı.",
+    "baslik": "Orta Doğu'daki Gerilim Petrol Fiyatlarını Yüzde 5 Yükseltti",
+    "ozet": "ABD'nin İran'a olası yeni saldırı değerlendirmeleri ve Husilerin Riyad'ı hedef almasıyla Brent petrolün varil fiyatı yüzde 5 artarak 89,24 dolara yükseldi.",
     "kaynak": "forbes",
     "zaman": "31 Aralık 08:31",
     "url": "https://www.forbes.com.tr/para-yatirim/petrol-fiyatlari-abd-nin-iran-a-yeni-saldiri-hazirligi-ve-riyad-gerilimiyle-yuzde-5-firladi"
@@ -28,58 +36,50 @@
    {
     "kategori": "Türkiye",
     "onemli": true,
-    "baslik": "EPDK 2027 Fiyat Limitleri ve Tarife Bedellerini Yayımladı",
-    "ozet": "EPDK'nın 1 Ocak 2027'den itibaren geçerli elektrik ve doğal gaz abonelik bedelleri ile piyasa fiyat limitleri Resmi Gazete'de yayımlandı. Gün Öncesi Piyasası'nda azami megavatsaat fiyatı 7 bin 500 TL olarak belirlendi.",
-    "kaynak": "Yurt Gazetesi",
-    "zaman": "31 Aralık 04:40",
-    "url": "https://www.yurtgazetesi.com.tr/ekonomi/elektrik-ve-dogalgaz-abonelik-ucretleri-degisti-2027-tarifeleri-belli-oldu-h271996.html"
+    "baslik": "EPDK 2027 Yılı Elektrik ve Doğal Gaz Tarifelerini Açıklandı",
+    "ozet": "1 Ocak 2027 itibarıyla yürürlüğe giren kararlara göre doğal gaz abone bağlantı tavan ücreti 10.492 TL, mesken elektrik güvence bedeli ise kW başına 342 TL olarak belirlendi.",
+    "kaynak": "Haber7 Ekonomi",
+    "zaman": "31 Aralık 05:31",
+    "url": "https://ekonomi.haber7.com/ekonomi/haber/3689399-elektrik-ve-dogalgazda-2027-tarifesi-aciklandi-iste-yeni-abonelik-ve-guvence-bedelleri"
    },
    {
-    "kategori": "Petrol",
-    "baslik": "Yeni Yılın İlk Gününde Akaryakıt Fiyatları Değişti",
-    "ozet": "1 Ocak 2027 itibarıyla akaryakıt tabelalarında güncellemeye gidildi. Motorin fiyatlarında indirim yapılırken benzinde küçük bir artış yaşandı ve LPG'de de indirim beklentisi öne çıktı.",
+    "kategori": "Türkiye",
+    "baslik": "Yeni Yılın İlk Gününde Akaryakıt Fiyatları Güncellendi",
+    "ozet": "1 Ocak itibarıyla motorin fiyatlarında yaşanan indirimin ardından LPG otogaz tarafında da fiyat düşüşü beklentisi öne çıktı.",
     "kaynak": "Yeni Asır",
     "zaman": "1 Ocak 03:44",
     "url": "https://www.yeniasir.com.tr/ekonomi/2027/01/01/akaryakitta-indirim-pes-pese-1-ocak-benzin-motorin-fiyatlari"
    },
    {
-    "kategori": "Türkiye",
-    "baslik": "Türkiye 2026 Yılında Enerji Diplomasisini 4 Kıtaya Yaydı",
-    "ozet": "Türkiye, 2026 yılı boyunca uluslararası enerji ve madencilik alanında işbirliklerini genişleterek birçok anlaşmaya imza attı. Yürütülen diplomasinin arz güvenliğini pekiştirmesi ve ülkeye yeni yatırımlar kazandırması hedeflendi.",
-    "kaynak": "AA on MSN",
-    "zaman": "1 Ocak 03:29",
-    "url": "https://www.msn.com/tr-tr/finans/ekonomi/t%C3%BCrkiyenin-enerji-diplomasisi-2026da-d%C3%B6rt-k%C4%B1taya-uzand%C4%B1/ar-AA2kJ24P"
-   },
-   {
     "kategori": "Elektrik",
-    "baslik": "Avrupa'da Elektrik Fiyatları Rekor Düzeye Ulaştı",
-    "ozet": "Avrupa bölgesi, rekor düzeydeki rüzgar ve güneş enerjisi üretimine rağmen doğal gaza olan bağımlılığı nedeniyle yılı 2022'deki krizden bu yana görülen en yüksek elektrik fiyatlarıyla kapattı.",
+    "baslik": "Avrupa Yılı 2022'den Bu Yana En Yüksek Elektrik Fiyatlarıyla Kapattı",
+    "ozet": "Rüzgar ve güneş enerjisi üretimindeki rekor seviyelere rağmen doğal gaza olan bağımlılık nedeniyle Avrupa'da elektrik fiyatları kriz döneminden bu yana en yüksek seviyeye ulaştı.",
     "kaynak": "Doviz.com",
     "zaman": "31 Aralık 07:07",
     "url": "https://haber.doviz.com/dunya-haberleri/avrupa-enerji-krizini-asamiyor-elektrik-fiyatlarinda-rekor-artis/977009"
    },
    {
     "kategori": "Doğal gaz ve LNG",
-    "baslik": "Avrupa'nın Sıvılaştırılmış Doğal Gaz İthalatında Tarihi Rekor",
-    "ozet": "Avrupa'nın LNG ithalatı Aralık ayında 14,5 milyon tona ulaşarak aylık bazda tüm zamanların en yüksek seviyesini gördü. Asya'daki düşük talep kargoların Avrupa'ya yönelmesini sağladı.",
-    "kaynak": "Sabah",
-    "zaman": "31 Aralık 09:53",
-    "url": "https://www.sabah.com.tr/ekonomi/avrupanin-lng-ithalatinda-tarihi-rekor-aralik-ayinda-145-milyon-tona-ulasti-7733602"
+    "baslik": "Avrupa'nın Sıvılaştırılmış Doğal Gaz İthalatı Rekor Kırdı",
+    "ozet": "Avrupa'nın sıvılaştırılmış doğal gaz (LNG) ithalatı Aralık ayında 14,5 milyon tona ulaşarak tüm zamanların en yüksek seviyesini gördü; Türkiye de bu sevkiyat pazarında yer aldı.",
+    "kaynak": "Dünya Gazetesi",
+    "zaman": "31 Aralık 11:21",
+    "url": "https://www.dunya.com/enerji/avrupanin-lng-ithalatinda-tarihi-rekor-turkiye-de-listede-haberi-852767"
    },
    {
-    "kategori": "Doğal gaz ve LNG",
-    "baslik": "Novatek Ocak Ayında Türkiye'ye LNG Sevkiyatına Başlıyor",
-    "ozet": "Rus enerji şirketi Novatek'in Başkanı Leonid Mihelson, kasım ortasında imzalanan sözleşme kapsamında şirketinin Ocak 2027 itibarıyla Türkiye'ye LNG sevkiyatına başlayacağını duyurdu.",
-    "kaynak": "gazetemru",
-    "zaman": "1 Ocak 01:58",
-    "url": "https://www.gazetemru.com/gundem/novatek-ocak-ayinda-turkiyeye-lng-sevkiyatina-baslayacak/"
+    "kategori": "Türkiye",
+    "baslik": "Bangladeş Türkiye'den Doğal Gaz ve LNG Talebinde Bulundu",
+    "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Bangladeş'in Türkiye'den doğal gaz ve LNG tedariki istediğini ve deniz sahalarında ortak çalışma imkanlarının gündemde olduğunu açıkladı.",
+    "kaynak": "heyhaber.com",
+    "zaman": "1 Ocak 00:36",
+    "url": "https://heyhaber.com/banglades-turkiye-den-dogal-gaz-ve-lng-istedi-gozler-2027-projelerinde"
    }
   ],
-  "ipucu": "AB'nin Rus LNG'sine getirdiği yasak küresel gaz akışını ve rotaları değiştirirken, Orta Doğu'daki askeri gerilimler petrol arzı risklerini artırmaktadır. Türkiye ise hem bölgesel enerji diplomasisini sürdürmekte hem de 2027 itibarıyla iç piyasada yeni EPDK tarifelerini devreye almaktadır.",
+  "ipucu": "AB'nin Rus LNG yasağı küresel doğal gaz ticaret rotalarını doğrudan değiştirirken, Orta Doğu'da tırmanan askeri gerilimler petrol fiyatları üzerindeki arz baskısını artırıyor. Türkiye iç piyasasında ise EPDK'nın yeni yıl tarifeleri tüketici ve sanayi maliyet yapılarını yeniden belirliyor.",
   "kaynaklar": [],
   "gorsel": {
    "aciklama": "Haberlerde geçen güncel enerji göstergeleri",
-   "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 452' font-family='Segoe UI, Arial, sans-serif'><rect width='800' height='452' fill='#ffffff'/><rect width='800' height='8' fill='#c25e00'/><text x='30' y='48' font-size='22' font-weight='700' fill='#1d2b3a'>Günün enerji göstergeleri</text><rect x='30' y='72' width='360' height='108' rx='12' fill='#f6f4f1' stroke='#e2dcd3'/><text x='48' y='100' font-size='15' fill='#5a6470'>Brent petrol</text><text x='48' y='136' font-size='26' font-weight='700' fill='#c25e00'>89,24 $/varil</text><text x='48' y='164' font-size='13' fill='#5a6470'>İran ve Suudi Arabistan gerilimi sonrası</text><rect x='410' y='72' width='360' height='108' rx='12' fill='#f6f4f1' stroke='#e2dcd3'/><text x='428' y='100' font-size='15' fill='#5a6470'>Doğal gaz abonelik tavanı</text><text x='428' y='136' font-size='26' font-weight='700' fill='#c25e00'>10.492 TL</text><text x='428' y='164' font-size='13' fill='#5a6470'>EPDK 2027 kararı</text><rect x='30' y='196' width='360' height='108' rx='12' fill='#f6f4f1' stroke='#e2dcd3'/><text x='48' y='224' font-size='15' fill='#5a6470'>Mesken elektrik güvence bedeli</text><text x='48' y='260' font-size='26' font-weight='700' fill='#c25e00'>342 TL/kW</text><text x='48' y='288' font-size='13' fill='#5a6470'>EPDK 2027 kararı</text><rect x='410' y='196' width='360' height='108' rx='12' fill='#f6f4f1' stroke='#e2dcd3'/><text x='428' y='224' font-size='15' fill='#5a6470'>GÖP azami elektrik fiyatı</text><text x='428' y='260' font-size='26' font-weight='700' fill='#c25e00'>7.500 TL/MWh</text><text x='428' y='288' font-size='13' fill='#5a6470'>EPDK 2027 tavan fiyatı</text><rect x='30' y='320' width='360' height='108' rx='12' fill='#f6f4f1' stroke='#e2dcd3'/><text x='48' y='348' font-size='15' fill='#5a6470'>Avrupa Aralık LNG ithalatı</text><text x='48' y='384' font-size='26' font-weight='700' fill='#c25e00'>14,5 milyon ton</text><text x='48' y='412' font-size='13' fill='#5a6470'>Aylık tarihi rekor</text></svg>"
+   "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 328' font-family='Segoe UI, Arial, sans-serif'><rect width='800' height='328' fill='#ffffff'/><rect width='800' height='8' fill='#c25e00'/><text x='30' y='48' font-size='22' font-weight='700' fill='#1d2b3a'>Günün enerji göstergeleri</text><rect x='30' y='72' width='360' height='108' rx='12' fill='#f6f4f1' stroke='#e2dcd3'/><text x='48' y='100' font-size='15' fill='#5a6470'>Brent petrol</text><text x='48' y='136' font-size='26' font-weight='700' fill='#c25e00'>89,24 $/varil</text><text x='48' y='164' font-size='13' fill='#5a6470'>ABD-İran gerilimi ve Riyad saldırıları sonrası…</text><rect x='410' y='72' width='360' height='108' rx='12' fill='#f6f4f1' stroke='#e2dcd3'/><text x='428' y='100' font-size='15' fill='#5a6470'>Doğal gaz abone bağlantı tavanı</text><text x='428' y='136' font-size='26' font-weight='700' fill='#c25e00'>10.492 TL</text><text x='428' y='164' font-size='13' fill='#5a6470'>EPDK 2027 tarifesi kapsamında belirlenen tutar</text><rect x='30' y='196' width='360' height='108' rx='12' fill='#f6f4f1' stroke='#e2dcd3'/><text x='48' y='224' font-size='15' fill='#5a6470'>Mesken elektrik güvence bedeli</text><text x='48' y='260' font-size='26' font-weight='700' fill='#c25e00'>342 TL/kW</text><text x='48' y='288' font-size='13' fill='#5a6470'>1 Ocak 2027 itibarıyla geçerli yeni tavan</text><rect x='410' y='196' width='360' height='108' rx='12' fill='#f6f4f1' stroke='#e2dcd3'/><text x='428' y='224' font-size='15' fill='#5a6470'>Avrupa Aralık LNG İthalatı</text><text x='428' y='260' font-size='26' font-weight='700' fill='#c25e00'>14,5 milyon ton</text><text x='428' y='288' font-size='13' fill='#5a6470'>Aylık bazda tüm zamanların rekor seviyesi</text></svg>"
   }
  }
 }
