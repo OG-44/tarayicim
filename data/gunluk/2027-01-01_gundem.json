@@ -2,39 +2,64 @@
  "tarih": "2027-01-01",
  "modul": "gundem",
  "kaynak": "zamanlanmis",
- "olusturma": "2027-01-01T15:31:16.200Z",
+ "olusturma": "2027-01-01T19:30:34.553Z",
  "veri": {
-  "baslik": "1 Ocak 2027 Gündem Bülteni: Enerji Cezaları ve Bilim Ödülleri Sahiplerini Buldu",
-  "giris": "Bugünkü bültenimizde enerji piyasalarındaki idari para cezası artışları ve Beştepe'de gerçekleştirilen 2026 Bilim Ödülleri töreni öne çıkıyor. Ayrıca spor alanından güncel karşılaşma sonuçları da bültenimizde yer almaktadır.",
+  "baslik": "1 Ocak 2027 Gündem Özeti: Ekonomi, Sağlık ve Dış Politika Gelişmeleri",
+  "giris": "Yeni yılın ilk gününde akaryakıt fiyatlarındaki değişimler, emekli maaşı düzenlemeleri ve uluslararası alandaki gelişmeler öne çıkıyor. Bilim ve teknoloji alanında ise 2026 yılındaki önemli keşifler ve sağlık alanındaki yenilikler dikkat çekiyor.",
   "haberler": [
    {
     "kategori": "Ekonomi",
     "onemli": true,
-    "baslik": "EPDK İdari Para Cezalarını Artırdı",
-    "ozet": "Enerji Piyasası Düzenleme Kurumu, doğalgaz, petrol, LPG ve elektrik piyasalarında gelecek yıl uygulanacak idari para cezalarını yüzde 27,83 oranında artırdı.",
-    "kaynak": "Bloomberg HT",
-    "zaman": "29 Aralık 19:00",
-    "url": "https://www.bloomberght.com/tum-ekonomi-haberleri"
+    "baslik": "Yeni yılın ilk gününde akaryakıtta fiyat değişimi",
+    "ozet": "Yeni yılın ilk gününde motorine indirim yapılırken benzinin fiyatına zam geldi.",
+    "kaynak": "Habertürk",
+    "zaman": "1 Ocak 11:16",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTWlLc2FyQnk5aWhYbFZBVWhFZGpLcktCQmlkUGo3T3N3VENYSVhQZ2ZzRUUtSVZoMnNRRjRXTGdMWVdjeWlSRGQzNVFXRE9aamh2NjM4dnJBZmlpQlNyTEI3ZF92MWlSNHlLUGJoVjVpSDJmYzdMeElSWjBtT0pTTzhRSXEyNzlmd21VSzYwNEFEVjNTTExCdURWeDJvRG5lZEtVektlQmN5RUE?oc=5"
+   },
+   {
+    "kategori": "Ekonomi",
+    "baslik": "İstanbul'da aralık ayı enflasyonu açıklandı",
+    "ozet": "İstanbul Ticaret Odası (İTO), aralık ayı enflasyon rakamlarını kamuoyuyla paylaştı.",
+    "kaynak": "Gazete Oksijen",
+    "zaman": "1 Ocak 14:20",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVTNobXN2TF9MekUyOTFBQy1QemhqTkVtQnQ4Q3dXeng3RmE4ZUd2WlQ3RWhMWFJBVE9lSFV6ZTJ3QkMwRFhkVlA5VDY5NC1MaEQ3aFFQMlhNTUJRTU1ya2VSell3Vjd5bTZRQUxHRXpfb0JtZ1dEU3NCdG52UHJnOWI0dGtXMlEwNUFWaEU0ajBLMFE4NmpPejJZYjZUZw?oc=5"
+   },
+   {
+    "kategori": "Ekonomi",
+    "onemli": true,
+    "baslik": "Mehmet Şimşek'ten emeklilere yönelik açıklama",
+    "ozet": "Hazine ve Maliye Bakanı Mehmet Şimşek, emekli maaşları ve düzenlemeleri hakkında dikkat çeken açıklamalarda bulundu.",
+    "kaynak": "BirGün Gazetesi",
+    "zaman": "1 Ocak 14:05",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMzdEZGl6RGZ3ZnI2akVFdFZZYjNRQ1BYZzdnc0NYV093RXRWaFZTVThsOGltd0pqYVdEQU1oWGFMUG96YWt3SThENGl4NVdYVFlkbFdVcTc1YWE2Sm5Hc3hsNXI2MHYxNjZiazR1a0d2SzZIdGsxSXNhZzh1akFiRUU2Y1RzVlNtRHhuOFBGdXdrUWZDbVVKb3Zib0JXS1VBTk04?oc=5"
+   },
+   {
+    "kategori": "Dünya",
+    "onemli": true,
+    "baslik": "ABD saldırısı sonrasında Çin'den Küba kararı",
+    "ozet": "ABD'nin hamlesinin ardından Çin, Washington'ı rahatsız edecek yeni bir Küba kararı aldı.",
+    "kaynak": "Sözcü Gazetesi",
+    "zaman": "1 Ocak 17:11",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUDFmRXR0RTFSaXM3OEQtVUtCZXJ3WUtsVmljdks2QjYzWXVtOWdTLTJYMFBUcEFzMGYyOE15SlI5eUZjd3lVaGl4aVZFa3R0U19nc3pJSDdIdGhWWXdKYnQwY25QS2F6S3AyZ3JJNGh6eWFHcm5tMC1LekFDTnpVczgwTHBWRXBkWW1ybVpnLXI0dVJtSlZMSFZqbVU5cjhvZjRxNmU4Uko?oc=5"
    },
    {
     "kategori": "Bilim ve teknoloji",
-    "onemli": true,
-    "baslik": "2026 Yılı TÜBA ve TÜBİTAK Bilim Ödülleri Dağıtıldı",
-    "ozet": "Türkiye'de bilimsel araştırmaları teşvik etmek amacıyla düzenlenen 2026 TÜBA ve TÜBİTAK Bilim Ödülleri, Beştepe'deki törenle 72 bilim insanına verildi.",
-    "kaynak": "KARAR",
-    "zaman": "30 Aralık 05:10",
-    "url": "https://www.karar.com/teknoloji-haberleri/2026-bilim-odulleri-sahiplerini-buldu-72-bilim-insani-odullendirildi-2093572"
+    "baslik": "2026 yılında bilim dünyasında çığır açan gelişmeler",
+    "ozet": "Geçtiğimiz yıl insanlığın yeniden Ay'a yolculuk yapmasının yanı sıra kanser tedavisi ve genetik alanında önemli adımlar atıldı.",
+    "kaynak": "Cumhuriyet",
+    "zaman": "1 Ocak 02:29",
+    "url": "https://www.cumhuriyet.com.tr/bilim-teknoloji/2026-yilinda-bilim-dunyasinda-onemli-gelismeler-yasandi-2569928"
    },
    {
-    "kategori": "Spor",
-    "baslik": "Hull City Kendi Sahasında Mağlup Oldu",
-    "ozet": "Premier Lig'in 18. haftasında Hull City, evinde Leeds United'a 5-0 mağlup olarak serisini sonlandırdı.",
-    "kaynak": "Hürriyet on MSN",
-    "zaman": "29 Aralık 20:06",
-    "url": "https://www.msn.com/tr-tr/spor/other/hull-city-evinde-5-golle-da%C4%9F%C4%B1ld%C4%B1-kusursuz-seri-sona-erdi/ar-AA2kzJR5"
+    "kategori": "Türkiye",
+    "baslik": "Uzmanlardan grip vakalarında artış uyarısı",
+    "ozet": "Grip vakalarının zirveye ulaştığı belirtilirken, hastanelerdeki yoğunluğun arttığına dikkat çekildi.",
+    "kaynak": "Gazete Oksijen",
+    "zaman": "1 Ocak 12:10",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNazdRbTdjUEIwdHZsOVhnMHdESFdWMm5QTm1hc0lqcTR1Sk9tZWdyRG9NdzdfVXo4ODRuR2xHMjFOenFPejNTNGRULTdkVG9oekQtaEprUWVZLVZfQ0drb2hyYjJQRmNUNmR6a09BSkF1dU1qS0J4MTRsSHpyTWFINkVSYTFtdGtReGJhY3NzcHBJQzdCWWJxUHJLZXRQMm5iUmxzR2xpY3JiM0Y3VXIxVEktY0lwQQ?oc=5"
    }
   ],
-  "ipucu": "Bu gelişmeler, enerji piyasasındaki denetim ve yaptırımların güncellenmesi ile ülkedeki bilimsel çalışmaların teşvik edilmesi açısından önem taşımaktadır.",
+  "ipucu": "Ekonomideki fiyat hareketleri ve emekli maaşı düzenlemeleri yurttaşların günlük yaşamını doğrudan etkiliyor. Uluslararası gelişmeler ve sağlık alanındaki uyarılar ise bölgesel ve genel kamu sağlığı açısından yakından takip ediliyor.",
   "kaynaklar": []
  }
 }

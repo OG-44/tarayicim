@@ -2,64 +2,64 @@
  "tarih": "2027-01-01",
  "modul": "m-my0xtq9n",
  "kaynak": "zamanlanmis",
- "olusturma": "2027-01-01T15:32:07.083Z",
+ "olusturma": "2027-01-01T19:31:09.140Z",
  "veri": {
-  "baslik": "1 Ocak 2027 Güvenlik ve Terör Gündemi",
-  "giris": "Bugün dünya genelinde terör davaları, güvenlik operasyonları ve silahlı saldırılar ön planda yer alıyor. Yargıtay kararları ve uluslararası soruşturmalar bültenimizin ana başlıklarını oluşturuyor.",
+  "baslik": "1 Ocak 2027 Küresel Güvenlik ve Terör Olayları Bülteni",
+  "giris": "Bugün Pakistan, Suriye ve Nijerya gibi farklı bölgelerden gelen terör ve güvenlik haberleri ön plana çıkmaktadır. Uluslararası alanda ise geçmişteki saldırılara dair yargı süreçleri ve güvenlik önlemleri tartışılmaktadır.",
   "haberler": [
    {
+    "kategori": "Dünya",
+    "onemli": true,
+    "baslik": "Pakistan'da Güvenlik Noktasına Terör Saldırısı",
+    "ozet": "Pakistan ordusu, Belucistan eyaletindeki Noshki bölgesinde bir güvenlik noktasına düzenlenen saldırıda 18 askerin hayatını kaybettiğini açıkladı. Çıkan çatışmada 13 terörist etkisiz hale getirildi.",
+    "kaynak": "AKŞAM",
+    "zaman": "31 Aralık 15:47",
+    "url": "https://www.aksam.com.tr/dunya/pakistanda-guvenlik-noktasina-saldiri-18-asker-hayatini-kaybetti/haber-1726870"
+   },
+   {
     "kategori": "Güvenlik",
     "onemli": true,
-    "baslik": "Reina saldırganının cezası onandı",
-    "ozet": "Yargıtay 3. Ceza Dairesi, Reina saldırısının faili Abdulkadir Masharipov'a verilen 40 kez ağırlaştırılmış müebbet ve 1368 yıl hapis cezasını onadı.",
+    "baslik": "Suriye'de Yılbaşı Saldırı Girişimi Engellendi",
+    "ozet": "Suriye İç Güvenlik Güçleri, terörle mücadele ekipleriyle birlikte Tartus'ta yılbaşı kutlamalarını hedef alan devrik rejim bağlantılı hücrenin saldırı planını ortaya çıkardı.",
     "kaynak": "Haberler.com",
-    "zaman": "1 Ocak 06:16",
-    "url": "https://www.haberler.com/guncel/reina-saldirisi-faili-masharipov-un-40-kez-20582153-haberi/"
+    "zaman": "1 Ocak 11:23",
+    "url": "https://www.haberler.com/guncel/suriye-de-devrik-rejim-baglantili-hucrenin-yilbasi-20583067-haberi/"
    },
    {
     "kategori": "Dünya",
     "onemli": true,
-    "baslik": "Pahalgam terör saldırısı davası başladı",
-    "ozet": "Ulusal Soruşturma Ajansı (NIA), 2025 yılındaki Pahalgam saldırısının davasının, Lashkar-e-Taiba lideri Hafiz Saeed'in gıyabında başladığını açıkladı.",
-    "kaynak": "News9Live on MSN",
-    "zaman": "1 Ocak 08:37",
-    "url": "https://www.msn.com/en-in/news/other/hafiz-saeed-s-trial-in-absentia-begins-in-pahalgam-terror-attack-case-says-nia/ar-AA2kKhf0"
-   },
-   {
-    "kategori": "Güvenlik",
-    "onemli": true,
-    "baslik": "Pakistan'da güvenlik noktasına saldırı",
-    "ozet": "Pakistan'ın Belucistan eyaletindeki Noshki bölgesinde bir güvenlik noktasına düzenlenen terör saldırısında 18 asker hayatını kaybetti, 23 terörist etkisiz hale getirildi.",
-    "kaynak": "Türkiye Gazetesi",
-    "zaman": "31 Aralık 18:00",
-    "url": "https://www.turkiyegazetesi.com.tr/dunya/belucistanda-kanli-saldiri-18-asker-oldu-23-terorist-etkisiz-hale-getirildi-1839705"
+    "baslik": "Kilisedeki Noel Ayinine Saldırı: 34 Kişi Hayatını Kaybetti",
+    "ozet": "Düzenlenen terör saldırısında, Noel ayini sırasında bir kilise ve yaklaşık 40 ev ateşe verildi; en az 34 Hristiyan ibadethane katılımcısı katledildi.",
+    "kaynak": "Daily Star",
+    "zaman": "29 Aralık 07:30",
+    "url": "https://www.dailystar.co.uk/news/latest-news/34-beheaded-during-christmas-prayer-38020094"
    },
    {
     "kategori": "Dünya",
-    "baslik": "Polonya'da pazar yerinde silahlı saldırı",
-    "ozet": "Polonya'da bir pazar yerinde gerçekleşen silahlı saldırı sonucunda en az 6 kişi yaşamını yitirdi, çok sayıda kişi yaralandı.",
-    "kaynak": "ABC News - Breaking News, Latest News and Videos",
-    "zaman": "1 Ocak 11:22",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNTRKanQ2WnJGUDc4cWc3bjM5TU9CX1AybDFYNHVQMUhIV1dOamIxZ3pwc3k0aWt6MW5LWll6dmJRWUdNalFob19CWkJhLUpOejhyQnQxWmZfaFpubGVJOWh5RnlXLTVDbmVqOXhRZmNKcGVza096OWs3MmpabTRfMWdQN2RIcTM4eU4wMnVJMVRQVkl5SVZzODg2cXc5YkY40gGmAUFVX3lxTE5SckpHX3FqLVpRSFBUeU56SFFGbm00aG1pbXltRExOaHhyWHo4Y3BScHJsQ0ZsMU9WLW5PQmdmVElva1dvRnJmblY4bFZmbUIycVBNWFFoS0VRSUlCdTVsU1hJZVE3S2xoQ3dsM1hMWC1pckJCb0pRYTRhUFFQb2tOX0Q5WjZkMTB1TTd5NVROcTdudkFYdXlCX2twM2FjNE5sVENXVlE?oc=5"
+    "baslik": "Pahalgam Terör Saldırısı Davası Başladı",
+    "ozet": "NIA, 26 kişinin ölümüne yol açan 2025 Pahalgam terör saldırısı davasında, LeT kurucusu Hafiz Saeed ve Pakistanlı yönlendirici Sajid Jatt hakkında gıyaben yargı sürecini başlattı.",
+    "kaynak": "Oneindia",
+    "zaman": "1 Ocak 11:25",
+    "url": "https://www.oneindia.com/india/nia-begins-trial-against-hafiz-saeed-in-pahalgam-terror-attack-case-heres-what-section-356-says-8305845.html"
    },
    {
     "kategori": "Güvenlik",
-    "baslik": "Iğdır'daki soruşturmada okul saldırısı riski",
-    "ozet": "Iğdır'da nihilizm kapsamında yürütülen soruşturmada tutuklanan çocuğa ilişkin emniyetin hazırladığı raporda okul saldırısı riskine dikkat çekildi.",
-    "kaynak": "abcgazetesi",
-    "zaman": "31 Aralık 08:22",
-    "url": "https://abcgazetesi.com.tr/gundem/igdirdaki-nihilizm-sorusturmasinin-ayrintilari-ortaya-cikti-okul-saldirisi-riski-881968"
+    "baslik": "Samsun'da Silahlı Çatışma Görüntüleri Ortaya Çıktı",
+    "ozet": "Samsun'un Vezirköprü ilçesinde 27 Aralık'ta meydana gelen ve 1 kişinin öldüğü, 5 kişinin yaralandığı silahlı çatışmanın güvenlik kamerası görüntüleri yayımlandı.",
+    "kaynak": "Son Dakika",
+    "zaman": "1 Ocak 13:21",
+    "url": "https://www.sondakika.com/guncel/haber-samsun-vezirkopru-de-silahli-catisma-goruntulendi-20583340/"
    },
    {
     "kategori": "Dünya",
-    "baslik": "Mozambik'teki kilise saldırısına kınama",
-    "ozet": "Güney Afrika Hristiyan Konseyleri Birliği, Mozambik'teki bir Katolik kilisesine düzenlenen terör saldırısından duyduğu endişeyi dile getirdi.",
-    "kaynak": "The Citizen",
-    "zaman": "31 Aralık 06:15",
-    "url": "https://www.citizen.co.za/news/south-africa/christian-group-condemns-terror-attack-on-mozambiquan-catholic-church/"
+    "baslik": "Fransız Adaydan Yeni Terör Saldırısı Şartıyla Yasak Önerisi",
+    "ozet": "Fransa'da cumhurbaşkanı adayı David Lisnard, ülkesinde yeni bir terör saldırısı düzenlenmesi durumunda abaya giyilmesine yasak getirmek istediğini belirtti.",
+    "kaynak": "Haberler.com",
+    "zaman": "29 Aralık 18:13",
+    "url": "https://www.haberler.com/guncel/cumhurbaskani-adayi-lisnard-yeni-teror-saldirisi-20573722-haberi/"
    }
   ],
-  "ipucu": "Bu gelişmeler, uluslararası terör örgütlerine yönelik yargı süreçlerinin hız kazandığını ve sınır ötesi güvenlik tehditlerinin devam ettiğini göstermektedir.",
+  "ipucu": "Bu gelişmeler, sınır ötesi güvenlik tehditlerinin ve terörle mücadele operasyonlarının hâlâ küresel istikrar açısından öncelikli başlıklar olduğunu göstermektedir. Yargı süreçleri ve önlenen saldırılar, istihbarat ve güvenlik tedbirlerinin önemini koruduğunu doğrulamaktadır.",
   "kaynaklar": []
  }
 }

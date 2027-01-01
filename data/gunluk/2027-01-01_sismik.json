@@ -2,45 +2,37 @@
  "tarih": "2027-01-01",
  "modul": "sismik",
  "kaynak": "zamanlanmis",
- "olusturma": "2027-01-01T15:31:50.076Z",
+ "olusturma": "2027-01-01T19:30:54.951Z",
  "veri": {
-  "baslik": "Yeni Yılın İlk Gününde Deniz Sismiği ve Arama Faaliyetleri Hız Kesmiyor",
-  "giris": "2027 yılının ilk gününde küresel deniz sismiği sektörü yeni sözleşmeler ve OBN projeleriyle başlarken, Türk araştırma gemisi Oruç Reis Pakistan açıklarında görevine başladı. Sektördeki teknolojik yatırımlar ve bölgesel sörvey çalışmaları deniz arama faaliyetlerinin ivme kazandığını gösteriyor.",
+  "baslik": "Türk Araştırma Gemileri Pakistan ve Somali Açıklarında Kritik Sismik Görevlerini Sürdürüyor",
+  "giris": "1 Ocak 2027 itibarıyla dünya deniz sismiği sektöründe Türk araştırma ve sondaj gemilerinin uluslararası faaliyetleri hız kesmeden devam ediyor. Küresel ölçekte ise yeni offshore sörvey anlaşmaları ve operasyonları dikkat çekiyor.",
   "haberler": [
    {
     "kategori": "Deniz sismiği",
     "onemli": true,
-    "baslik": "Oruç Reis Pakistan Açıklarında Göreve Başladı",
-    "ozet": "Enerji Bakanı Alparslan Bayraktar'ın Karaçi Limanı'nda karşıladığı Oruç Reis, Pakistan açıklarında 670 km² 3B ve 2.353 km 2B sismik veri toplamak üzere iki aşamalı görevine başladı.",
+    "baslik": "Türkiye'den Somali Açıklarında Sondaj ve Koruma Faaliyeti",
+    "ozet": "Türkiye, Somali açıklarındaki sondaj gemisi Çağrı Bey'e deniz kuvvetleri unsurlarıyla refakat ve koruma sağlamaya devam ediyor. Bölgeye lojistik destek amacıyla iki ek Türk deniz gemisi Aksaz'dan hareket etti.",
+    "kaynak": "Facebook",
+    "zaman": "1 Ocak 12:36",
+    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNMUVlU0J1RTBtRWNQeG5zYmVLVGdBZkZkWWM0X014Yl9JOGZYTlpQUGlmUy1yVEVtaWVpRDdRXzFWMHJzVW5wWkdaNmVDMzRQVXlNZTZDMXZpMFRsOUdqNzBRU1pyZ2V2LVRtN1pDb0ZVWUpqS0lxaG5VTm9sYUNDNV9GWGU0YVBZekcycXpDTndJVWc5aW5WNTdta3R5VWVOei14UXI3VDZCdi15SG1BcVlINkJTQzNLc3ZHamtZeUgzMUJCcXJLbWUwc3pCclJyUm9UemFaa3hVWmc5OVpZbw?oc=5"
+   },
+   {
+    "kategori": "Deniz sismiği",
+    "onemli": true,
+    "baslik": "Oruç Reis Pakistan'da Törenle Karşılandı",
+    "ozet": "Enerji Bakanı Alparslan Bayraktar'ın Karaçi Limanı'nda karşıladığı Oruç Reis, Pakistan açıklarında iki aşamalı sismik görev kapsamında 670 km² 3B ve 2.353 km 2B veri toplayacak.",
     "kaynak": "habergo.com.tr",
     "zaman": "1 Ocak 04:54",
     "url": "https://www.habergo.com.tr/haber/oruc-reis-karaci-de-torenle-karsilandi-pakistan-aciklarinda-iki-asamali-sismik-gorev"
    },
    {
-    "kategori": "Teknoloji",
-    "onemli": true,
-    "baslik": "TGS'ye Latin America'da OBN ve Görüntüleme Sözleşmesi",
-    "ozet": "TGS, Latin Amerika'da saha geliştirme çalışmalarını desteklemek amacıyla yüksek çözünürlüklü 3D sismik sörvey içeren bir okyanus tabanı düğümü (OBN) toplama ve görüntüleme sözleşmesi kazandı.",
-    "kaynak": "MarketScreener",
-    "zaman": "30 Aralık 10:45",
-    "url": "https://www.marketscreener.com/news/tgs-announces-award-of-ocean-bottom-node-acquisition-and-imaging-contract-with-independent-oil-compa-ce7959d8df89f020"
-   },
-   {
-    "kategori": "Teknoloji",
-    "onemli": true,
-    "baslik": "Viridien Mısır Açıklarında İlk OBN Sörveyine Başladı",
-    "ozet": "Viridien, EGAS ile yapılan uzun vadeli anlaşma kapsamında Akdeniz'de Mısır açıklarında 330 km²'lik ilk çok müşterili OBN sismik sörvey çalışmalarına başladı.",
-    "kaynak": "oceannews",
-    "zaman": "29 Aralık 09:40",
-    "url": "https://oceannews.com/news/subsea-and-survey/viridien-launches-first-obn-seismic-survey-offshore-egypt-under-egas-agreement/"
-   },
-   {
     "kategori": "Deniz sismiği",
-    "baslik": "TGS Batı Afrika'da Yeni Sismik Çalışma Aldı",
-    "ozet": "Norveçli sismik uzmanı TGS, Batı Afrika açıklarında 2027 programına yaklaşık dört aylık derin su sörvey çalışması ekleyen yeni bir sözleşme imzaladı.",
-    "kaynak": "Splash247",
-    "zaman": "29 Aralık 19:00",
-    "url": "https://splash247.com/tgs-bags-fresh-west-african-seismic-work/"
+    "onemli": true,
+    "baslik": "TGS Nijerya Açıklarında Offshore Sörveye Başladı",
+    "ozet": "Norveç merkezli TGS, Nijerya açıklarında petrol arama fırsatlarını değerlendirmek üzere yeni bir deniz sörvey çalışmasına başladığını duyurdu.",
+    "kaynak": "LEADERSHIP Newspapers",
+    "zaman": "31 Aralık 09:23",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdE5wMVhXZVltQmJNaFZqXzBMZlJxYm80bmptQnpxcUZHX0RKelZHZV9MMThtOHdsV0hRR3FWRkdaQnRaVGtHY05lV2owME50UnR0b1RqNTdtNVJScWIxLTRGZWdHNzhtNGthUVZkSTFrc3ZaMXRpVlA2M0gzTDRWcmpSMTdOQUNzWmZLTV85ZlFuM3VxdGd2Z0s3RkpUUzZXMXRiMzJNWlhCck5vS1VV?oc=5"
    },
    {
     "kategori": "Depremler",
@@ -67,7 +59,7 @@
     "url": "https://deprem.afad.gov.tr/last-earthquakes"
    }
   ],
-  "ipucu": "Deniz sismiği pazarındaki yeni OBN sözleşmeleri ve Türk araştırma gemilerinin uluslararası sahadaki operasyonları, 2027 yılında arama ve veri toplama faaliyetlerinin küresel ölçekte yoğunlaşacağını göstermektedir.",
+  "ipucu": "Deniz sismiği sektöründeki bu gelişmeler, Türk araştırma gemilerinin küresel ölçekteki operasyonel kabiliyetlerini artırırken, uluslararası enerji şirketlerinin yeni sörvey hamleleri pazarın hareketliliğini koruduğunu gösteriyor.",
   "kaynaklar": [],
   "gorsel": {
    "aciklama": "Son 3 günde dünyada M6 ve üzeri, Türkiye çevresinde M4 ve üzeri depremler (USGS, AFAD)",
