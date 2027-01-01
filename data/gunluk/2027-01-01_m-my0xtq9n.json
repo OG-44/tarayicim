@@ -2,15 +2,15 @@
  "tarih": "2027-01-01",
  "modul": "m-my0xtq9n",
  "kaynak": "zamanlanmis",
- "olusturma": "2027-01-01T11:30:32.144Z",
+ "olusturma": "2027-01-01T15:32:07.083Z",
  "veri": {
-  "baslik": "1 Ocak 2027 Küresel Güvenlik ve Terör Bülteni",
-  "giris": "Bugün dünya genelinde terör ve silahlı saldırılarla ilgili önemli hukuki gelişmeler ve güvenlik operasyonları öne çıkmaktadır. Pakistan'daki güvenlik noktası saldırısı ve Reina davasındaki karar günün en dikkat çeken başlıkları arasında yer alıyor.",
+  "baslik": "1 Ocak 2027 Güvenlik ve Terör Gündemi",
+  "giris": "Bugün dünya genelinde terör davaları, güvenlik operasyonları ve silahlı saldırılar ön planda yer alıyor. Yargıtay kararları ve uluslararası soruşturmalar bültenimizin ana başlıklarını oluşturuyor.",
   "haberler": [
    {
     "kategori": "Güvenlik",
     "onemli": true,
-    "baslik": "Reina Saldırısı Failine Verilen Cezalar Onandı",
+    "baslik": "Reina saldırganının cezası onandı",
     "ozet": "Yargıtay 3. Ceza Dairesi, Reina saldırısının faili Abdulkadir Masharipov'a verilen 40 kez ağırlaştırılmış müebbet ve 1368 yıl hapis cezasını onadı.",
     "kaynak": "Haberler.com",
     "zaman": "1 Ocak 06:16",
@@ -19,47 +19,47 @@
    {
     "kategori": "Dünya",
     "onemli": true,
-    "baslik": "Pakistan'da Güvenlik Noktasına Terör Saldırısı",
-    "ozet": "Pakistan'ın Belucistan eyaletindeki Noshki bölgesinde bir güvenlik noktasına düzenlenen terör saldırısında 18 asker hayatını kaybetti, çatışmada 13 terörist etkisiz hale getirildi.",
-    "kaynak": "Hürriyet on MSN",
-    "zaman": "31 Aralık 15:53",
-    "url": "https://www.msn.com/tr-tr/haber/other/pakistan-da-g%C3%BCvenlik-noktas%C4%B1na-ter%C3%B6r-sald%C4%B1r%C4%B1s%C4%B1-18-asker-%C3%B6ld%C3%BC/ar-AA2kHlGQ"
+    "baslik": "Pahalgam terör saldırısı davası başladı",
+    "ozet": "Ulusal Soruşturma Ajansı (NIA), 2025 yılındaki Pahalgam saldırısının davasının, Lashkar-e-Taiba lideri Hafiz Saeed'in gıyabında başladığını açıkladı.",
+    "kaynak": "News9Live on MSN",
+    "zaman": "1 Ocak 08:37",
+    "url": "https://www.msn.com/en-in/news/other/hafiz-saeed-s-trial-in-absentia-begins-in-pahalgam-terror-attack-case-says-nia/ar-AA2kKhf0"
    },
    {
-    "kategori": "Dünya",
+    "kategori": "Güvenlik",
     "onemli": true,
-    "baslik": "Pahalgam Terör Saldırısı Davası Başladı",
-    "ozet": "Ulusal Soruşturma Ajansı (NIA), 26 kişinin ölümüne yol açan 2025 Pahalgam terör saldırısıyla ilgili olarak Lashkar-e-Taiba lideri Hafız Said ve diğer sanıklar hakkında gıyabi yargılamanın başladığını açıkladı.",
-    "kaynak": "India Today on MSN",
-    "zaman": "1 Ocak 05:30",
-    "url": "https://www.msn.com/en-in/news/other/hafiz-saeeds-trial-in-pahalgam-terror-attack-case-has-begun-says-nia/ar-AA2kIFLv"
-   },
-   {
-    "kategori": "Son Dakika",
-    "baslik": "New York'ta Yılbaşı Kutlamaları Öncesi Yüksek Alarm",
-    "ozet": "New York Polisi, artan terör tehdidi ve güvenlik endişeleri nedeniyle Times Square'deki yılbaşı kutlamaları öncesinde sıkı güvenlik önlemleri alarak yüksek alarma geçti.",
-    "kaynak": "TRT Haber",
-    "zaman": "31 Aralık 03:23",
-    "url": "https://www.trthaber.com/haber/dunya/new-yorkta-teror-saldirisi-endisesiyle-times-squarede-siki-guvenlik-onlemleri-968549.html"
+    "baslik": "Pakistan'da güvenlik noktasına saldırı",
+    "ozet": "Pakistan'ın Belucistan eyaletindeki Noshki bölgesinde bir güvenlik noktasına düzenlenen terör saldırısında 18 asker hayatını kaybetti, 23 terörist etkisiz hale getirildi.",
+    "kaynak": "Türkiye Gazetesi",
+    "zaman": "31 Aralık 18:00",
+    "url": "https://www.turkiyegazetesi.com.tr/dunya/belucistanda-kanli-saldiri-18-asker-oldu-23-terorist-etkisiz-hale-getirildi-1839705"
    },
    {
     "kategori": "Dünya",
-    "baslik": "Kayber Pahtunhva'da Silahlı Saldırı",
-    "ozet": "Kayber Pahtunhva bölgesinde düzenien silahlı saldırıda beş Pakistanlı polis memuru yaşamını yitirdi.",
-    "kaynak": "KabulNow",
-    "zaman": "30 Aralık 19:26",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNF9ad3R1ZHZraHZNeUpLdV81QzNTdjBhSUVEa0Q0UnhEQmJBdTgtYTlzUWNPR0Fpemk0MlRYSjJBSER5NnJidGpncDlPVHpta2hnSl9DSS1jU1BNdVYxaGdad0thV1hEWm8zZzBlNFZXLU5CUUVPYmJaOUlUeWU2Z0I5RGpRbzdnM1lMb0N6Tnp5WkN2UkpyVUdTc2xyenh1cF9PajJ3?oc=5"
+    "baslik": "Polonya'da pazar yerinde silahlı saldırı",
+    "ozet": "Polonya'da bir pazar yerinde gerçekleşen silahlı saldırı sonucunda en az 6 kişi yaşamını yitirdi, çok sayıda kişi yaralandı.",
+    "kaynak": "ABC News - Breaking News, Latest News and Videos",
+    "zaman": "1 Ocak 11:22",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNTRKanQ2WnJGUDc4cWc3bjM5TU9CX1AybDFYNHVQMUhIV1dOamIxZ3pwc3k0aWt6MW5LWll6dmJRWUdNalFob19CWkJhLUpOejhyQnQxWmZfaFpubGVJOWh5RnlXLTVDbmVqOXhRZmNKcGVza096OWs3MmpabTRfMWdQN2RIcTM4eU4wMnVJMVRQVkl5SVZzODg2cXc5YkY40gGmAUFVX3lxTE5SckpHX3FqLVpRSFBUeU56SFFGbm00aG1pbXltRExOaHhyWHo4Y3BScHJsQ0ZsMU9WLW5PQmdmVElva1dvRnJmblY4bFZmbUIycVBNWFFoS0VRSUlCdTVsU1hJZVE3S2xoQ3dsM1hMWC1pckJCb0pRYTRhUFFQb2tOX0Q5WjZkMTB1TTd5NVROcTdudkFYdXlCX2twM2FjNE5sVENXVlE?oc=5"
+   },
+   {
+    "kategori": "Güvenlik",
+    "baslik": "Iğdır'daki soruşturmada okul saldırısı riski",
+    "ozet": "Iğdır'da nihilizm kapsamında yürütülen soruşturmada tutuklanan çocuğa ilişkin emniyetin hazırladığı raporda okul saldırısı riskine dikkat çekildi.",
+    "kaynak": "abcgazetesi",
+    "zaman": "31 Aralık 08:22",
+    "url": "https://abcgazetesi.com.tr/gundem/igdirdaki-nihilizm-sorusturmasinin-ayrintilari-ortaya-cikti-okul-saldirisi-riski-881968"
    },
    {
     "kategori": "Dünya",
-    "baslik": "Sudan Sınırında İHA Saldırısı",
-    "ozet": "Sudan'ın Gedaref bölgesinde gerçekleşen insansız hava aracı saldırısında bir Al Jazeera kameramanı hayatını kaybetti, çok sayıda kişi yaralandı.",
-    "kaynak": "Facebook",
-    "zaman": "31 Aralık 09:58",
-    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQZ09JTWVWTWMxVGpodTFlRjRaYmV1RVlpUGJBaVV4dFNHZk56OHRnWTJuaFNZdW5CN2hORHJ1ckl4a0psN3NfZjFycmRXZi1QTVY4XzQ0TnRPMXp4Z2VSNTFaWW03ZEFieVBZbURfbU9Xd2l1ZnhIdEhjZFAyYjVqOC1LY2FRQXJRblNPWE9fTzVzSjhhU0d0bHk2YXZUVmdDM0lwZkFjVUFPQWV5LUU5UGVDN0loblZ3SGMyZXBIcmp4S0tJZ3dzdzVWSFVlalNEVElIRExiSE5SVTBMSHRj?oc=5"
+    "baslik": "Mozambik'teki kilise saldırısına kınama",
+    "ozet": "Güney Afrika Hristiyan Konseyleri Birliği, Mozambik'teki bir Katolik kilisesine düzenlenen terör saldırısından duyduğu endişeyi dile getirdi.",
+    "kaynak": "The Citizen",
+    "zaman": "31 Aralık 06:15",
+    "url": "https://www.citizen.co.za/news/south-africa/christian-group-condemns-terror-attack-on-mozambiquan-catholic-church/"
    }
   ],
-  "ipucu": "Bu gelişmeler, sınır ötesi terörle mücadele operasyonlarının ve uluslararası yargı süreçlerinin küresel güvenlik açısından hâlâ merkezi bir öneme sahip olduğunu göstermektedir. Ayrıca yılbaşı kutlamaları gibi toplu etkinlikler öncesindeki güvenlik önlemleri en üst seviyededir.",
+  "ipucu": "Bu gelişmeler, uluslararası terör örgütlerine yönelik yargı süreçlerinin hız kazandığını ve sınır ötesi güvenlik tehditlerinin devam ettiğini göstermektedir.",
   "kaynaklar": []
  }
 }
