@@ -2,33 +2,15 @@
  "tarih": "2027-01-01",
  "modul": "sismik",
  "kaynak": "zamanlanmis",
- "olusturma": "2027-01-01T10:16:06.191Z",
+ "olusturma": "2027-01-01T10:38:20.121Z",
  "veri": {
-  "baslik": "Oruç Reis Pakistan Açıklarında Göreve Başladı, Deniz Sismik Sektöründe Yeni Sözleşmeler İmzalandı",
-  "giris": "1 Ocak 2027 itibarıyla Türk araştırma gemisi Oruç Reis Pakistan'da törenle karşılanırken, küresel ölçekte deniz sismik ve OBN projeleri hız kesmeden devam ediyor. Akdeniz ve Latin Amerika'da yeni sismik sörvey sözleşmeleri hayata geçiriliyor.",
+  "baslik": "Deniz Sismiği Sektöründe Yeni Yıl Sözleşmeleri ve Oruç Reis'in Pakistan Görevi Başlıyor",
+  "giris": "2027 yılının ilk gününde deniz sismiği sektöründe Batı Afrika, Mısır ve Latin America'da yeni OBN sözleşmeleri duyuruldu. Türk araştırma gemisi Oruç Reis ise Pakistan açıklarındaki iki aşamalı sismik görevi için Karaçi'de törenle karşılandı.",
   "haberler": [
    {
     "kategori": "Deniz sismiği",
-    "onemli": true,
-    "baslik": "Oruç Reis Karaçi'de Törenle Karşılandı",
-    "ozet": "Enerji Bakanı Alparslan Bayraktar'ın Karaçi Limanı'nda karşıladığı Oruç Reis, Pakistan açıklarında 670 km² 3B ve 2.353 km 2B sismik veri toplayacak.",
-    "kaynak": "habergo.com.tr",
-    "zaman": "1 Ocak 04:54",
-    "url": "https://www.habergo.com.tr/haber/oruc-reis-karaci-de-torenle-karsilandi-pakistan-aciklarinda-iki-asamali-sismik-gorev"
-   },
-   {
-    "kategori": "Teknoloji",
-    "onemli": true,
-    "baslik": "Mısır Açıklarında İlk OBN Sismik Sörveyi Başladı",
-    "ozet": "Viridien, EGAS anlaşması kapsamında Akdeniz'de Mısır açıklarında ilk çok müşterili OBN sismik sörvey projesine 330 km²'lik alanla başladı.",
-    "kaynak": "oceannews",
-    "zaman": "29 Aralık 09:40",
-    "url": "https://oceannews.com/news/subsea-and-survey/viridien-launches-first-obn-seismic-survey-offshore-egypt-under-egas-agreement/"
-   },
-   {
-    "kategori": "Deniz sismiği",
-    "baslik": "TGS'ye Batı Afrika'dan Yeni Sismik İş",
-    "ozet": "Norveçli sismik uzmanı TGS, Batı Afrika açıklarında 2027 programına yaklaşık dört aylık derin su sörvey çalışması ekleyen yeni bir sözleşme kazandı.",
+    "baslik": "TGS Batı Afrika'da Yeni Sismik Çalışma Kazandı",
+    "ozet": "Norveç merkezli sismik uzmanı TGS, Batı Afrika açıklarında 2027 programına yaklaşık dört aylık derin su sörvey çalışması ekleyen yeni bir sözleşme imzaladı.",
     "kaynak": "Splash247",
     "zaman": "29 Aralık 19:00",
     "url": "https://splash247.com/tgs-bags-fresh-west-african-seismic-work/"
@@ -36,8 +18,26 @@
    {
     "kategori": "Teknoloji",
     "onemli": true,
-    "baslik": "Latin Amerika'da OBN ve Görüntüleme Sözleşmesi",
-    "ozet": "TGS, Latin Amerika'daki bağımsız bir petrol şirketi için okyanus tabanlı düğüm (OBN) edinimi ve görüntüleme sözleşmesi kazandığını duyurdu.",
+    "baslik": "Viridien Mısır Açıklarında İlk OBN Sismik Sörveyini Başlattı",
+    "ozet": "Viridien, Mısır açıklarında Akdeniz'de EGAS anlaşması kapsamında 330 kilometrekarelik ilk çok müşterili OBN sismik sörvey çalışmalarına başladı.",
+    "kaynak": "oceannews",
+    "zaman": "29 Aralık 09:40",
+    "url": "https://oceannews.com/news/subsea-and-survey/viridien-launches-first-obn-seismic-survey-offshore-egypt-under-egas-agreement/"
+   },
+   {
+    "kategori": "Deniz sismiği",
+    "onemli": true,
+    "baslik": "Oruç Reis Karaçi'de Karşılandı: Pakistan Açıklarında Sismik Görev",
+    "ozet": "Enerji Bakanı Alparslan Bayraktar'ın Karaçi Limanı'nda karşıladığı Oruç Reis, Pakistan açıklarında 670 km² 3B ve 2.353 km 2B sismik veri toplama görevine başlayacak.",
+    "kaynak": "habergo.com.tr",
+    "zaman": "1 Ocak 04:54",
+    "url": "https://www.habergo.com.tr/haber/oruc-reis-karaci-de-torenle-karsilandi-pakistan-aciklarinda-iki-asamali-sismik-gorev"
+   },
+   {
+    "kategori": "Teknoloji",
+    "onemli": true,
+    "baslik": "TGS Latin Amerika İçin OBN Sözleşmesi İmzaladı",
+    "ozet": "TGS, Latin Amerika'da saha geliştirme çalışmalarını desteklemek amacıyla yüksek çözünürlüklü 3B sismik sörvey içeren bir OBN veri toplama ve görüntüleme sözleşmesi kazandı.",
     "kaynak": "MarketScreener",
     "zaman": "30 Aralık 10:45",
     "url": "https://www.marketscreener.com/news/tgs-announces-award-of-ocean-bottom-node-acquisition-and-imaging-contract-with-independent-oil-compa-ce7959d8df89f020"
@@ -67,7 +67,7 @@
     "url": "https://deprem.afad.gov.tr/last-earthquakes"
    }
   ],
-  "ipucu": "Bu gelişmeler, deniz sismik sektöründe OBN teknolojisinin kullanımının genişlediğini ve uluslararası arama faaliyetlerinin 2027 programlarıyla hız kazandığını göstermektedir. Türkiye'nin araştırma gemilerinin küresel varlığı da stratejik önem taşımaktadır.",
+  "ipucu": "Deniz sismiği sektöründeki yeni OBN anlaşmaları ve araştırma gemilerinin operasyonları, arama ve geliştirme faaliyetlerinin küresel çapta hız kazandığını göstermektedir. Bu gelişmeler, enerji aramacılığında yüksek teknolojili veri toplama yöntemlerinin önemini artırmaktadır.",
   "kaynaklar": [],
   "gorsel": {
    "aciklama": "Son 3 günde dünyada M6 ve üzeri, Türkiye çevresinde M4 ve üzeri depremler (USGS, AFAD)",

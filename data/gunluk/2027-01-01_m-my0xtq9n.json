@@ -2,56 +2,56 @@
  "tarih": "2027-01-01",
  "modul": "m-my0xtq9n",
  "kaynak": "zamanlanmis",
- "olusturma": "2027-01-01T10:16:29.275Z",
+ "olusturma": "2027-01-01T10:38:33.939Z",
  "veri": {
-  "baslik": "1 Ocak 2027 Güvenlik ve Terör Gündemi",
-  "giris": "Bugün Pakistan'daki askeri üsse düzenlenen saldırı ve Hindistan'daki terör davası gelişmeleri ön plana çıkıyor. Küresel çapta güvenlik önlemleri artırılmış durumda.",
+  "baslik": "1 Ocak 2027 Küresel Güvenlik ve Terör Olayları Bülteni",
+  "giris": "Bugün dünya genelinde düzenlenen silahlı saldırılar ve terör davalarındaki son gelişmeler güvenlik gündemini belirlemektedir. Nijerya, Pakistan ve Hindistan'daki olaylar uluslararası raporlara yansımıştır.",
   "haberler": [
-   {
-    "kategori": "Güvenlik",
-    "onemli": true,
-    "baslik": "Pakistan'da Güvenlik Noktasına Saldırı",
-    "ozet": "Pakistan ordusu, Belucistan eyaletindeki Noshki bölgesinde bir güvenlik noktasına düzenlenen saldırıda 18 askerin hayatını kaybettiğini, çıkan çatışmada 13 teröristin etkisiz hale getirildiğini açıkladı.",
-    "kaynak": "AKŞAM",
-    "zaman": "31 Aralık 15:47",
-    "url": "https://www.aksam.com.tr/dunya/pakistanda-guvenlik-noktasina-saldiri-18-asker-hayatini-kaybetti/haber-1726870"
-   },
    {
     "kategori": "Dünya",
     "onemli": true,
     "baslik": "Pahalgam Terör Saldırısı Davası Başladı",
-    "ozet": "Hindistan Ulusal Soruşturma Ajansı (NIA), 26 kişinin ölümüne yol açan 2025 Pahalgam saldırısıyla ilgili olarak LeT lideri Hafiz Saeed ve Pakistan merkezli sorumlular hakkında gıyabi yargılamayı başlattı.",
+    "ozet": "Hindistan Ulusal Soruşturma Ajansı (NIA), 26 kişinin ölümüne yol açan 2025 Pahalgam saldırısıyla ilgili olarak LeT lideri Hafiz Said ve Pakistan merkezli diğer sorumlular hakkında gıyaben yargılama sürecini başlattı.",
     "kaynak": "Times Now on MSN",
     "zaman": "1 Ocak 03:09",
     "url": "https://www.msn.com/en-in/news/other/pahalgam-terror-attack-let-chief-hafiz-saeed-pakistan-based-terrorists-face-trial-in-absentia-by-nia/ar-AA2kIp06"
    },
    {
+    "kategori": "Güvenlik",
+    "onemli": true,
+    "baslik": "Belucistan'da Askeri Noktaya Saldırı",
+    "ozet": "Pakistan'ın Belucistan eyaletindeki Noshki bölgesinde bir güvenlik noktasına düzenlenen terör saldırısında 18 asker hayatını kaybetti. Ordu, düzenlenen operasyonlarda 23 teröristin etkisiz hale getirildiğini bildirdi.",
+    "kaynak": "Türkiye Gazetesi",
+    "zaman": "31 Aralık 18:00",
+    "url": "https://www.turkiyegazetesi.com.tr/dunya/belucistanda-kanli-saldiri-18-asker-oldu-23-terorist-etkisiz-hale-getirildi-1839705"
+   },
+   {
+    "kategori": "Dünya",
+    "baslik": "Nijerya'da Silahlı Saldırı",
+    "ozet": "Nijerya'nın Benue eyaletinde gerçekleştirilen silahlı saldırıda 10 kişi yaşamını yitirirken çok sayıda kişi yaralandı. Evlerin kundaklandığı bölgede halk güvenlik endişesiyle yerlerini terk etti.",
+    "kaynak": "Türkgün",
+    "zaman": "31 Aralık 09:15",
+    "url": "https://www.turkgun.com/dunya/nijeryada-silahli-saldiri-10-kisi-hayatini-kaybetti/431244"
+   },
+   {
     "kategori": "Son Dakika",
     "onemli": true,
-    "baslik": "New York Times Square'de Yılbaşı Güvenlik Alarmı",
-    "ozet": "New York Polisi, artan terör tehdidi ve İran'a yönelik savaş durumu nedeniyle Times Square'deki yılbaşı kutlamaları öncesinde en üst düzey güvenlik önlemlerini devreye soktu.",
+    "baslik": "New York'ta Yılbaşı Öncesi Yüksek Alarm",
+    "ozet": "New York Polisi, artan terör tehdidi uyarıları ve yürütülen gerilimler nedeniyle Times Square'deki yılbaşı kutlamaları öncesinde güvenlik önlemlerini en üst düzeye çıkardı.",
     "kaynak": "TRT Haber",
     "zaman": "31 Aralık 03:23",
     "url": "https://www.trthaber.com/haber/dunya/new-yorkta-teror-saldirisi-endisesiyle-times-squarede-siki-guvenlik-onlemleri-968549.html"
    },
    {
     "kategori": "Güvenlik",
-    "baslik": "Iğdır'daki 'Nihilizm' Soruşturmasında Okul Riski",
-    "ozet": "Iğdır'da yürütülen bir nihilizm soruşturmasında tutuklanan şüpheliye ilişkin hazırlanan emniyet raporunun detayları ve olası okul saldırısı riski ortaya çıktı.",
+    "baslik": "Iğdır'da Soruşturma ve Okul Risk Raporu",
+    "ozet": "Iğdır'da yürütülen bir soruşturma kapsamında hazırlanan emniyet raporunda okul saldırısı riskine dikkat çekildi.",
     "kaynak": "abcgazetesi",
     "zaman": "31 Aralık 08:22",
     "url": "https://abcgazetesi.com.tr/gundem/igdirdaki-nihilizm-sorusturmasinin-ayrintilari-ortaya-cikti-okul-saldirisi-riski-881968"
-   },
-   {
-    "kategori": "Dünya",
-    "baslik": "New Orleans'ta Bourbon Caddesi Saldırısı Anması",
-    "ozet": "New Orleans kenti, geçmişte yaşanan Bourbon Caddesi terör saldırısında hayatını kaybedenleri anarken, Fransız Mahallesi'nde alınan güvenlik önlemleri hatırlatıldı.",
-    "kaynak": "WDSU on MSN",
-    "zaman": "31 Aralık 18:50",
-    "url": "https://www.msn.com/en-us/news/other/two-years-later-new-orleans-continues-to-mourn-lives-lost-after-bourbon-street-terror-attack/ar-AA2kI5ME"
    }
   ],
-  "ipucu": "Bu gelişmeler, bölgesel çatışmaların ve geçmişteki büyük saldırılara ilişkin hukuki süreçlerin uluslararası güvenlik dengelerini nasıl etkilediğini göstermektedir. Sınır ötesi tehditler ve artırılmış alarm durumları dikkat çekmektedir.",
+  "ipucu": "Bu gelişmeler, bölgesel çatışmaların ve uluslararası terör davalarının sınır ötesi güvenlik risklerini canlı tuttuğunu göstermektedir.",
   "kaynaklar": []
  }
 }

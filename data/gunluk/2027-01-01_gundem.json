@@ -2,64 +2,64 @@
  "tarih": "2027-01-01",
  "modul": "gundem",
  "kaynak": "zamanlanmis",
- "olusturma": "2027-01-01T10:08:58.484Z",
+ "olusturma": "2027-01-01T10:38:00.477Z",
  "veri": {
-  "baslik": "1 Ocak 2027 Gündemi: Bilim Ödülleri Sahiplerini Buldu, Enerji Cezaları Güncellendi",
-  "giris": "Yeni yılın ilk gününde bilim, ekonomi ve spor dünyasında yaşanan gelişmeler öne çıkıyor. TÜBA ve TÜBİTAK ödülleri Beştepe'de takdim edilirken, EPDK piyasalarda uygulanacak yeni idari para cezalarını açıkladı.",
+  "baslik": "1 Ocak 2027 Gündem Özeti: Yeni Yılın İlk Gününde Öne Çıkan Gelişmeler",
+  "giris": "Türkiye ve dünya yeni yıla girerken ekonomi, sağlık ve güvenlik başlıklarındaki önemli gelişmelerle uyandı. Yılın ilk gününde vergi dilimleri, ulaşım zamları ve sağlık alanındaki yeni düzenlemeler dikkat çekti.",
   "haberler": [
    {
+    "kategori": "Ekonomi",
+    "onemli": true,
+    "baslik": "2027 Gelir Vergisi Dilimleri Belli Oldu",
+    "ozet": "Yeni yılla birlikte 2027 yılı gelir vergisi dilimleri resmiyet kazandı. Yapılan düzenlemeler çalışanların gelir vergisi kesintilerini doğrudan etkileyecek.",
+    "kaynak": "Bloomberght",
+    "zaman": "31 Aralık 19:37",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNEY1Zk1HNEJBcENZUGhaWDVVN2dESEpoclhiWWJucEkxYjF0cF8xS2ZGSm1YbGY5dVB4NUJOZEhhTDZUMC1QZVcxWTZ0YXdveVJOTUVBN3VNbDlPZmZITXBwbW5DVkNQQlZYVTNmWmtHbjl5aFR3Nm05dnpXSkdGTw?oc=5"
+   },
+   {
+    "kategori": "Ekonomi",
+    "baslik": "Otoyol ve Köprü Geçiş Ücretlerine Zam Yapıldı",
+    "ozet": "1 Ocak 2027 tarihi itibarıyla otoyol ve köprü geçiş ücretlerinde artışa gidildi. Yeni tarifeler bugünden itibaren sürücülere yansıtılmaya başlandı.",
+    "kaynak": "Bloomberght",
+    "zaman": "1 Ocak 10:02",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1HR2cydlZMSzlfdTZIdExMbjRqYXhxMExRX2pYSXpXNTcwNkNWR2dOU05KMHRwRjVYaWhJbVBsRDZZLXZ2cGZCTXE5VXJDUl96U01mYWg0RzN3LVVObzBSaW53MG1hLXFYWlhZS3FIT04xX2ltRDNSb0paNVpldw?oc=5"
+   },
+   {
     "kategori": "Türkiye",
-    "baslik": "O Ses Türkiye Yılbaşı Özel Programı Yayında",
-    "ozet": "2027 yılını karşılamak için hazırlanan O Ses Türkiye Yılbaşı Özel programının TV8 ekranlarında canlı olarak yayınlanacağı duyuruldu.",
-    "kaynak": "Haberler.com",
-    "zaman": "31 Aralık 14:41",
-    "url": "https://www.haberler.com/haber/o-ses-turkiye-canli-izle-2027-o-ses-turkiye-20580562-haberi/"
+    "baslik": "Elektrikli Bisikletlere Trafik Sigortası Zorunluluğu",
+    "ozet": "Motorlu bisiklet ve elektrikli bisikletler için trafik sigortası yaptırma zorunluluğu bugün itibarıyla yürürlüğe girdi. Bu adım trafikteki denetimleri ve güvenceyi artırmayı amaçlıyor.",
+    "kaynak": "NTV Haber",
+    "zaman": "1 Ocak 08:09",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNeW1PWGFNVnhZT2xvdndMVjlPZnUyb1RGS2VhSzd3dHRyM1YtNFlkLV9acUFRd2Z4dURfaG05NGY3aVVZU2F5Tl90blZ3amVNdWdZUXZ2U243RFRaUWpGVnNNcjFzcllvM0MzUzJyaWdWczhPSTFCb1ltc0lfUUF0cGhpMGZlQUNNa3lDT19ycnZMaHJBdmtUTnJldGZnNkQyaXFJU3Q3ZlotbG5rellCaWtxRFpWdw?oc=5"
    },
    {
-    "kategori": "Ekonomi",
+    "kategori": "Türkiye",
     "onemli": true,
-    "baslik": "YENİ Parti'den Fon Vurgununa İlişkin Rapor",
-    "ozet": "YENİ Parti'nin fon vurgununa ilişkin hazırladığı rapor kamuoyunda ele alınırken, yürütülen soruşturmanın kapsamı değerlendirildi.",
+    "baslik": "Acil Servislerde İnfluenza Yoğunluğu",
+    "ozet": "Kış mevsiminin etkisiyle acil servislerde yoğunluk artarken, uzmanlar her 10 hastadan yaklaşık 3'ünün influenza pozitif olduğuna dikkat çekti. Vatandaşlara tedbir çağrısı yinelendi.",
     "kaynak": "Cumhuriyet",
-    "zaman": "29 Aralık 10:36",
-    "url": "https://www.cumhuriyet.com.tr/ekonomi/yeni-parti-den-fon-vurgunu-raporu-ekonomi-yazari-ibrahim-kahveci-cumhuriyet-tv-de-anlatti-kimler-korunuyor-kimler-hesap-verecek-2568994"
-   },
-   {
-    "kategori": "Spor",
-    "baslik": "Kadınlar Türkiye Kupası Finali HT Spor'da",
-    "ozet": "Halkbank Kadınlar Türkiye Kupası final mücadelesinin kalan bölümünün HT Spor ekranlarından yayınlanacağı açıklandı.",
-    "kaynak": "Milli Gazete",
-    "zaman": "28 Aralık 13:43",
-    "url": "https://www.milligazete.com.tr/ht-spor-d-smartta-kacinci-kanal-tivibuda-var-mi-kablo-tv-kanal-numarasi-kac-tv-uzerinden-izlenir-mi"
-   },
-   {
-    "kategori": "Ekonomi",
-    "onemli": true,
-    "baslik": "EPDK Enerji Piyasası Para Cezalarını Artırdı",
-    "ozet": "Enerji Piyasası Düzenleme Kurumu; doğalgaz, petrol, LPG ve elektrik piyasalarında uygulanacak idari para cezalarını yüzde 27,83 artırdı.",
-    "kaynak": "Bloomberg HT",
-    "zaman": "29 Aralık 19:00",
-    "url": "https://www.bloomberght.com/tum-ekonomi-haberleri"
-   },
-   {
-    "kategori": "Spor",
-    "baslik": "Karşıyaka Basketbol Takımı'na Yeni Destek",
-    "ozet": "Vitafenix, Karşıyaka Spor Kulübü Basketbol Takımı'nın resmi gıda takviyesi partneri olarak sporculara ürün desteği ve dijital iş birliği sağlayacak.",
-    "kaynak": "Ekonomim.com",
-    "zaman": "30 Aralık 11:01",
-    "url": "https://www.ekonomim.com/sirketler/vitafenix-karsiyaka-spor-kulubunun-resmi-gida-takviyesi-partneri-oldu-haberi-940769"
+    "zaman": "1 Ocak 10:03",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMzg3SVBrMXNZQi0wMHkzcHNQVDk4V3RGV0hGNDAySHdIb1hvODM5ME83UUJ5Q1llYnRCRWlWdEtDVjFQcUlzY3dGeVBvVlVleDRBQjE5Ql9mcnJ6VUx5WnFUdkhKdGx0MFRDNkJhaXB2OTBXUmJlTWdUbU9MQXN0QjB6cUEtVWZiR0E4MHphMzkwSExpalhVaXhEZ3d2SWJieXpDajRrSGszaUxBekp4YWlQb3l0LWpFT2hPbWtfa0k?oc=5"
    },
    {
     "kategori": "Bilim ve teknoloji",
+    "baslik": "Honor'dan Dayanıklılıkta Guinness Rekoru",
+    "ozet": "Teknoloji firması Honor, yeni akıllı telefonunu 300 kez düşürerek test etti ve Guinness Dünya Rekoru'nu kırdı. Deneme cihazın dayanıklılığını gözler önüne serdi.",
+    "kaynak": "Webtekno",
+    "zaman": "31 Aralık 15:29",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOOVVLUThaLWE2Z2FzZHY0UXJiaE91dkFMMlRNNEdMQlkxQlRvSF9FNFJyVzNHZzNVb05SME4yOVpxWHB6eWI4dGROejBNVE5rdS1jbEFNM1I4ajVFOF93a0IxZHYzSU53Z3RHb21na1N1aGpadkVIS0Z5Vy1RQ3JacjZxMGphbnRJSVg3Z1pR?oc=5"
+   },
+   {
+    "kategori": "Dünya",
     "onemli": true,
-    "baslik": "2026 TÜBA ve TÜBİTAK Bilim Ödülleri Törenle Verildi",
-    "ozet": "Beştepe'de düzenlenen törenle bilimsel araştırmaları teşvik amacıyla üç ayrı program kapsamında 72 bilim insanına ödülleri takdim edildi.",
-    "kaynak": "KARAR",
-    "zaman": "30 Aralık 05:10",
-    "url": "https://www.karar.com/teknoloji-haberleri/2026-bilim-odulleri-sahiplerini-buldu-72-bilim-insani-odullendirildi-2093572"
+    "baslik": "Gazze Yeni Yıla Bombalarla Girdi",
+    "ozet": "Gazze yeni yılın ilk gününe de saldırılarla uyandı. Gerçekleşen bombalamalarda ilk belirlemelere göre 6 kişi hayatını kaybetti.",
+    "kaynak": "Sözcü Gazetesi",
+    "zaman": "1 Ocak 09:06",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQOUt2ZzZrcjUwR1cxeTBad2NmYVNGeTB6MTJ3RnFQUFJ1XzB3MnRxWWszSGJoM29GMXY3RU0xUmlOZDJ6VVJDMmpLVlNUMkRrTnlaRHVkeWkwSzJuQ1NKTkl3cXNCYkp0UE81bk5JaWlXdVdrb19qSEZ4UmtjVmJFbGo2Tk8?oc=5"
    }
   ],
-  "ipucu": "Enerji piyasasında güncellenen idari para cezaları ile bilim dünyasına yönelik teşvik ve ödüller, yeni yılda hem ekonomik dengeler hem de akademik üretkenlik açısından belirleyici bir rol oynamaktadır.",
+  "ipucu": "Bu gelişmeler, yeni yılın ilk gününde vatandaşların günlük yaşamını, bütçesini ve kamusal yükümlülüklerini doğrudan etkileyen ekonomik ve sağlık odaklı kararların devreye girdiğini gösteriyor.",
   "kaynaklar": []
  }
 }
