@@ -2,24 +2,33 @@
  "tarih": "2027-01-01",
  "modul": "malatya",
  "kaynak": "zamanlanmis",
- "olusturma": "2027-01-01T10:38:27.308Z",
+ "olusturma": "2027-01-01T11:30:24.936Z",
  "veri": {
-  "baslik": "Malatya'da 2027 Yılı Yatırımlar, Hizmetler ve Güvenlik Tedbirleriyle Başladı",
-  "giris": "Malatya, 2027 yılına altyapı projeleri, spor başarıları ve alınan güvenlik önlemleriyle girerken; yerel yönetimler geride kalan yılın bilanço raporlarını kamuoyuyla paylaştı. Kent genelinde yeni yıl coşkusu ve kurumlar arası iş birliği ziyaretleri ön plana çıktı.",
+  "baslik": "Malatya'da 2027 Yılı Hizmet ve Yatırım Hamleleriyle Başladı",
+  "giris": "Malatya genelinde yeni yılın ilk gününde belediye çalışmaları ve altyapı hizmetleri hız kesmeden sürerken, kentte güvenlik ve spor alanındaki gelişmeler öne çıktı. Yerel yönetimler 2026 yılı hizmet bilançosunu kamuoyuyla paylaştı.",
   "haberler": [
    {
     "kategori": "Hava ve hizmetler",
     "onemli": true,
-    "baslik": "Malatya'da Dört İlçede Geniş Kapsamlı Elektrik Kesintisi",
-    "ozet": "2027 yılının ilk gününde Malatya'nın Darende, Kuluncak, Akçadağ ve diğer bazı ilçelerinde 98 mahallede elektrik kesintisi programı uygulanıyor. Kesintilerin sabah saatlerinden itibaren başladığı bildirildi.",
+    "baslik": "Kırsalda Kar Küreme Çalışmaları Sürüyor",
+    "ozet": "Malatya Büyükşehir Belediyesi, yeni yılın ilk gününde kırsal mahallelerde kar küreme çalışmalarının aralıksız sürdürüldüğünü duyurdu.",
+    "kaynak": "habergo.com.tr",
+    "zaman": "1 Ocak 05:48",
+    "url": "https://www.habergo.com.tr/haber/malatya-buyuksehir-belediyesi-yeni-yilin-ilk-gununde-kar-kureme-mesaisinde"
+   },
+   {
+    "kategori": "Hava ve hizmetler",
+    "baslik": "Dört İlçede Planlı Elektrik Kesintisi",
+    "ozet": "Malatya'da yılın ilk gününde dört ilçeyi kapsayan geniş kapsamlı bir elektrik kesintisi programı uygulanıyor.",
     "kaynak": "Busabah Malatya",
     "zaman": "1 Ocak 04:23",
     "url": "https://www.busabahmalatya.com/malatyada-bugun-4-ilcede-98-mahallede-elektrik-kesintisi-saat-1000da-basliyor"
    },
    {
     "kategori": "Yaşam",
-    "baslik": "Malatya Yeşilyurtspor'dan Başarılı Grafik",
-    "ozet": "Küme düşme hattından zirveye tırmanan Malatya Yeşilyurtspor, yıl içerisinde oynadığı 40 maçta 100 gole ulaştı. Takım, ligdeki başarılı mücadelesini sürdürüyor.",
+    "onemli": true,
+    "baslik": "Malatya Yeşilyurtspor Zirveye Yerleşti",
+    "ozet": "Geçtiğimiz yıla küme düşme hattında giren Malatya Yeşilyurtspor, yıl içerisinde gösterdiği performansla aralık ayında liderlik koltuğuna oturdu.",
     "kaynak": "İhlas Haber Ajansı on MSN",
     "zaman": "1 Ocak 04:32",
     "url": "https://www.msn.com/tr-tr/spor/futbol/malatya-ye%C5%9Filyurtspor-da-d%C3%BC%C5%9Fme-hatt%C4%B1ndan-zirveye-40-ma%C3%A7ta-100-gol/ar-AA2kIv7w"
@@ -27,39 +36,30 @@
    {
     "kategori": "Ekonomi ve kent",
     "onemli": true,
-    "baslik": "Büyükşehir Belediyesi 2026 Yılı Yatırım Bilançosunu Açıkladı",
-    "ozet": "Malatya Büyükşehir Belediyesi, 2026 yılında yüzlerce kilometre asfaltlama ve içme suyu hattı çalışması gerçekleştirerek altyapı yatırımlarını tamamladı. Açıklanan raporda 2027 ulaşım ve altyapı hedefleri de paylaşıldı.",
+    "baslik": "Büyükşehir Belediyesi 2026 Yılı Bilançosunu Açıkladı",
+    "ozet": "Malatya Büyükşehir Belediyesi, 2026 yılında gerçekleştirilen asfaltlama, altyapı ve içme suyu hattı çalışmalarına dair yıllık bilanço verilerini paylaştı.",
     "kaynak": "habergo.com.tr",
     "zaman": "31 Aralık 04:12",
     "url": "https://www.habergo.com.tr/haber/malatya-buyuksehir-belediyesi-2026-hizmet-bilancosunu-acikladi-binlerce-kilometre-yol-yenilendi"
    },
    {
-    "kategori": "Gündem",
-    "onemli": true,
-    "baslik": "Malatya'da Ruhsatsız Silah Operasyonu",
-    "ozet": "Malatya'da ruhsatsız silah bulundurduğu ve para karşılığı sattığı değerlendirilen şüphelilere yönelik operasyon düzenlendi. Gerçekleştirilen baskınlarda çok sayıda ruhsatsız silah ele geçirildi.",
-    "kaynak": "İhlas Haber Ajansı on MSN",
-    "zaman": "1 Ocak 04:41",
-    "url": "https://www.msn.com/tr-tr/haber/other/malatya-da-ruhsats%C4%B1z-silah-operasyonu/ar-AA2kJ9VQ"
-   },
-   {
     "kategori": "Yaşam",
-    "baslik": "Malatya'da 2027 Yılının İlk Bebegi Dünyaya Geldi",
-    "ozet": "Malatya'da yeni yılın ilk bebeği gece yarısından hemen sonra hayata gözlerini açtı. Aile, yeni yılın ilk dakikalarında bebek sevinci yaşadı.",
+    "baslik": "Malatya'da 2027'nin İlk Bebeği Dünyaya Geldi",
+    "ozet": "Malatya'da yeni yılın ilk dakikalarında dünyaya gelen bebek, kentte sevinçle karşılandı.",
     "kaynak": "Gazete Pencere",
     "zaman": "1 Ocak 03:37",
     "url": "https://www.gazetepencere.com/gundem/malatyada-2027nin-ilk-bebegi-umay-bige-oldu-728596h"
    },
    {
-    "kategori": "Ekonomi ve kent",
-    "baslik": "Gençlik ve Spor Yatırımlarında Yoğun Yıl",
-    "ozet": "Malatya Büyükşehir Belediyesi, 2026 yılı spor ve gençlik karnesini duyurarak çok sayıda sportif etkinliğe ve tesis kullanımına ev sahipliği yaptıklarını açıkladı. Gençliğe yönelik faaliyetlerin 2027'de de sürmesi planlanıyor.",
-    "kaynak": "habergo.com.tr",
-    "zaman": "31 Aralık 03:38",
-    "url": "https://www.habergo.com.tr/haber/malatya-buyuksehir-belediyesi-2026-spor-ve-genclik-karnesini-acikladi"
+    "kategori": "Gündem",
+    "baslik": "Ruhsatsız Silah Ticareti Operasyonunda Şüpheliler Yakalandı",
+    "ozet": "Malatya'da ruhsatsız silah bulundurduğu ve sattığı değerlendirilen şüphelilere yönelik düzenlenen operasyonda çok sayıda silah ele geçirildi.",
+    "kaynak": "İhlas Haber Ajansı on MSN",
+    "zaman": "1 Ocak 04:41",
+    "url": "https://www.msn.com/tr-tr/haber/other/malatya-da-ruhsats%C4%B1z-silah-operasyonu/ar-AA2kJ9VQ"
    }
   ],
-  "ipucu": "Bu gelişmeler, Malatya'nın hem altyapı ve idari alanlardaki yıllık gelişimini hem de yılın ilk günündeki operasyonel ve günlük yaşam akışını yansıtması açısından önemlidir.",
+  "ipucu": "Bu gelişmeler, Malatya'nın hem kış şartlarında ve altyapıda kesintisiz hizmet sunma çabalarını hem de güvenlik ve sosyal alanlardaki güncel durumu yansıtması açısından önemlidir.",
   "kaynaklar": []
  }
 }

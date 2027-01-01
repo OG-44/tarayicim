@@ -2,64 +2,80 @@
  "tarih": "2027-01-01",
  "modul": "gundem",
  "kaynak": "zamanlanmis",
- "olusturma": "2027-01-01T10:38:00.477Z",
+ "olusturma": "2027-01-01T11:28:37.973Z",
  "veri": {
-  "baslik": "1 Ocak 2027 Gündem Özeti: Yeni Yılın İlk Gününde Öne Çıkan Gelişmeler",
-  "giris": "Türkiye ve dünya yeni yıla girerken ekonomi, sağlık ve güvenlik başlıklarındaki önemli gelişmelerle uyandı. Yılın ilk gününde vergi dilimleri, ulaşım zamları ve sağlık alanındaki yeni düzenlemeler dikkat çekti.",
+  "baslik": "1 Ocak 2027 Gündemi: Yeni Yılın İlk Gününde Öne Çıkan Gelişmeler",
+  "giris": "1 Ocak 2027 itibarıyla ekonomi, sağlık ve uluslararası alanda önemli gelişmeler yaşanmaktadır. Üretim kararlarından sosyal medya düzenlemelerine kadar pek çok konu yeni yılın ilk gününde öne çıkmaktadır.",
   "haberler": [
    {
     "kategori": "Ekonomi",
     "onemli": true,
-    "baslik": "2027 Gelir Vergisi Dilimleri Belli Oldu",
-    "ozet": "Yeni yılla birlikte 2027 yılı gelir vergisi dilimleri resmiyet kazandı. Yapılan düzenlemeler çalışanların gelir vergisi kesintilerini doğrudan etkileyecek.",
-    "kaynak": "Bloomberght",
-    "zaman": "31 Aralık 19:37",
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNEY1Zk1HNEJBcENZUGhaWDVVN2dESEpoclhiWWJucEkxYjF0cF8xS2ZGSm1YbGY5dVB4NUJOZEhhTDZUMC1QZVcxWTZ0YXdveVJOTUVBN3VNbDlPZmZITXBwbW5DVkNQQlZYVTNmWmtHbjl5aFR3Nm05dnpXSkdGTw?oc=5"
-   },
-   {
-    "kategori": "Ekonomi",
-    "baslik": "Otoyol ve Köprü Geçiş Ücretlerine Zam Yapıldı",
-    "ozet": "1 Ocak 2027 tarihi itibarıyla otoyol ve köprü geçiş ücretlerinde artışa gidildi. Yeni tarifeler bugünden itibaren sürücülere yansıtılmaya başlandı.",
-    "kaynak": "Bloomberght",
-    "zaman": "1 Ocak 10:02",
-    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1HR2cydlZMSzlfdTZIdExMbjRqYXhxMExRX2pYSXpXNTcwNkNWR2dOU05KMHRwRjVYaWhJbVBsRDZZLXZ2cGZCTXE5VXJDUl96U01mYWg0RzN3LVVObzBSaW53MG1hLXFYWlhZS3FIT04xX2ltRDNSb0paNVpldw?oc=5"
-   },
-   {
-    "kategori": "Türkiye",
-    "baslik": "Elektrikli Bisikletlere Trafik Sigortası Zorunluluğu",
-    "ozet": "Motorlu bisiklet ve elektrikli bisikletler için trafik sigortası yaptırma zorunluluğu bugün itibarıyla yürürlüğe girdi. Bu adım trafikteki denetimleri ve güvenceyi artırmayı amaçlıyor.",
-    "kaynak": "NTV Haber",
-    "zaman": "1 Ocak 08:09",
-    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNeW1PWGFNVnhZT2xvdndMVjlPZnUyb1RGS2VhSzd3dHRyM1YtNFlkLV9acUFRd2Z4dURfaG05NGY3aVVZU2F5Tl90blZ3amVNdWdZUXZ2U243RFRaUWpGVnNNcjFzcllvM0MzUzJyaWdWczhPSTFCb1ltc0lfUUF0cGhpMGZlQUNNa3lDT19ycnZMaHJBdmtUTnJldGZnNkQyaXFJU3Q3ZlotbG5rellCaWtxRFpWdw?oc=5"
-   },
-   {
-    "kategori": "Türkiye",
-    "onemli": true,
-    "baslik": "Acil Servislerde İnfluenza Yoğunluğu",
-    "ozet": "Kış mevsiminin etkisiyle acil servislerde yoğunluk artarken, uzmanlar her 10 hastadan yaklaşık 3'ünün influenza pozitif olduğuna dikkat çekti. Vatandaşlara tedbir çağrısı yinelendi.",
+    "baslik": "Tavuk Eti Üreticileri Türkiye Genelinde Üretimi Durdurdu",
+    "ozet": "1 Ocak itibarıyla tavuk eti üreticileri Türkiye genelinde üretimi durdurma kararı aldı.",
     "kaynak": "Cumhuriyet",
-    "zaman": "1 Ocak 10:03",
-    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMzg3SVBrMXNZQi0wMHkzcHNQVDk4V3RGV0hGNDAySHdIb1hvODM5ME83UUJ5Q1llYnRCRWlWdEtDVjFQcUlzY3dGeVBvVlVleDRBQjE5Ql9mcnJ6VUx5WnFUdkhKdGx0MFRDNkJhaXB2OTBXUmJlTWdUbU9MQXN0QjB6cUEtVWZiR0E4MHphMzkwSExpalhVaXhEZ3d2SWJieXpDajRrSGszaUxBekp4YWlQb3l0LWpFT2hPbWtfa0k?oc=5"
-   },
-   {
-    "kategori": "Bilim ve teknoloji",
-    "baslik": "Honor'dan Dayanıklılıkta Guinness Rekoru",
-    "ozet": "Teknoloji firması Honor, yeni akıllı telefonunu 300 kez düşürerek test etti ve Guinness Dünya Rekoru'nu kırdı. Deneme cihazın dayanıklılığını gözler önüne serdi.",
-    "kaynak": "Webtekno",
-    "zaman": "31 Aralık 15:29",
-    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOOVVLUThaLWE2Z2FzZHY0UXJiaE91dkFMMlRNNEdMQlkxQlRvSF9FNFJyVzNHZzNVb05SME4yOVpxWHB6eWI4dGROejBNVE5rdS1jbEFNM1I4ajVFOF93a0IxZHYzSU53Z3RHb21na1N1aGpadkVIS0Z5Vy1RQ3JacjZxMGphbnRJSVg3Z1pR?oc=5"
+    "zaman": "1 Ocak 12:04",
+    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOcTVLOXlnVEE5WTdOVTZzV0xKWTlfVXdaMzAxd2NvUnV4Qlh2cU9QYmNrZXRUNkJhTTRyLVB6R3RTYTJkTXZwcjcwTWducmRLN1V2clFpUHJpYkxTbEN1ajFWWkZmeFlzZGJkNGdRLXhqZjdlNnZMWWJXd0dwem05NjRTaENvemhZLUYwMUdWUmpEYlJXbFJyN09YQlE5NVdzTmJsMHlJMk1JTjFIZ3N3anQ3ZVFxUmw2d1JCZWV4ZGpkT2N5NUlIWTB0RjBMWlY4OXZDQWZR?oc=5"
    },
    {
     "kategori": "Dünya",
     "onemli": true,
-    "baslik": "Gazze Yeni Yıla Bombalarla Girdi",
-    "ozet": "Gazze yeni yılın ilk gününe de saldırılarla uyandı. Gerçekleşen bombalamalarda ilk belirlemelere göre 6 kişi hayatını kaybetti.",
-    "kaynak": "Sözcü Gazetesi",
-    "zaman": "1 Ocak 09:06",
-    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQOUt2ZzZrcjUwR1cxeTBad2NmYVNGeTB6MTJ3RnFQUFJ1XzB3MnRxWWszSGJoM29GMXY3RU0xUmlOZDJ6VVJDMmpLVlNUMkRrTnlaRHVkeWkwSzJuQ1NKTkl3cXNCYkp0UE81bk5JaWlXdVdrb19qSEZ4UmtjVmJFbGo2Tk8?oc=5"
+    "baslik": "Gazze'de Yeni Yılın İlk Saatlerinde Saldırı",
+    "ozet": "Gazze'de yeni yılın ilk saatlerinde gerçekleştirilen saldırıda 13 Filistinli yaşamını yitirdi.",
+    "kaynak": "Cumhuriyet",
+    "zaman": "1 Ocak 12:03",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbVNOaXhTYzJYWjJFS2k3MWZJLUx3Ql8tUGNfWGJOeVR0OGVSUGpfeUxGQzluNWpDWTd3dkhPa2hiMFlCZjZUa1M1NVZWbVJ5ek5QNDl5Mk1Sckpkc0pWalRSS21DdUdCVzRsZjlwOU1CUG1HZEd5UlNxNHAyV3d1UGVWVEdseVRMakVzNk9NaU1WbVB1YVlTeTdpUHM0cEU5bXh3dHhJZmx1YWdxQ1BYTlhyRTlRd2gzTC00?oc=5"
+   },
+   {
+    "kategori": "Dünya",
+    "onemli": true,
+    "baslik": "Yunanistan'da 15 Yaş Altına Sosyal Medya Yasağı Resmen Başladı",
+    "ozet": "Yunanistan, 15 yaş altı için sosyal medya yasağını uygulamaya koyan ilk Avrupa Birliği ülkesi oldu.",
+    "kaynak": "Habertürk",
+    "zaman": "1 Ocak 13:56",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQcUhuRkJhNzdoZkpXeGhDRXZpU1ppNC1rOWZZRG9OYmZkNjBmQ01uaUJjRHZfS0VTeDBfV280M1U2eXpGTnZ4YmltSW92a1R6bE1oNDJ5LU1DV3ZXS3FYUVpYaFIxdTllNTBNYmQ3T3VMbC1LTVV6Z29FUGw5RHhUQlBQS3dKWVRKZEZDZXRzYnJOWXFEaWdvX0gwNVo1QWpuOWdlVE1lbzBnX08xTGFjSms2bWFsc1AyZXptdngtbms?oc=5"
+   },
+   {
+    "kategori": "Ekonomi",
+    "baslik": "Yeni Yılın İlk Gününde Akaryakıt Fiyatları Değişti",
+    "ozet": "Yeni yılın ilk gününde motorin fiyatlarında indirime gidilirken benzin fiyatlarına zam uygulandı.",
+    "kaynak": "Habertürk",
+    "zaman": "1 Ocak 11:16",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTWlLc2FyQnk5aWhYbFZBVWhFZGpLcktCQmlkUGo3T3N3VENYSVhQZ2ZzRUUtSVZoMnNRRjRXTGdMWVdjeWlSRGQzNVFXRE9aamh2NjM4dnJBZmlpQlNyTEI3ZF92MWlSNHlLUGJoVjVpSDJmYzdMeElSWjBtT0pTTzhRSXEyNzlmd21VSzYwNEFEVjNTTExCdURWeDJvRG5lZEtVektlQmN5RUE?oc=5"
+   },
+   {
+    "kategori": "Ekonomi",
+    "baslik": "İstanbul Enflasyonu Aralık Ayında Yüzde 1,73 Arttı",
+    "ozet": "Aralık ayına ilişkin İstanbul enflasyon verileri açıklanarak aylık artış oranı yüzde 1,73 olarak kaydedildi.",
+    "kaynak": "Bloomberght",
+    "zaman": "1 Ocak 12:31",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxObE9PS2swMmJjbENGeFA1bTI0WExQSm9yWlNZUklBWnpmQk51d25lb0c1aC05VnJuSU0wOHRJT1hUMWZRVU16TFpjWTlhS2lneS1pa3ZqNi1EektndHpNYVd5UmN5dWtKN2tpS2hlMk92Y1FtbUhVLU9tLVFob0ZlLXAyaFc?oc=5"
+   },
+   {
+    "kategori": "Spor",
+    "baslik": "Richarlison Transferinde İlk Fotoğraf Paylaşıldı",
+    "ozet": "Richarlison'un uçaktan ilk fotoğrafı gelirken oyuncunun varış saati ve giyeceği forma numarası belli oldu.",
+    "kaynak": "NTVSpor",
+    "zaman": "1 Ocak 11:52",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQX21ZLVFrVVdvazdGS19NaVMtaVY2M0RoRHlnRE1Hak5GYURXdmxJenNJSkNyUnVkRkxzbG9kWHlCYklHRE1ILTZjMVdPTldDb19aUkFEd1FuTnZqTTUxSzl1d1JJb0RMa3NfZEpRQXJDZXBHZHpKUGYtZWVTWGFmcFRua0o2MjZCaXhxTUJ2cFRXbzROTm40b21VR0dLMUh6aGJKajdrbUpHT3pUYVMyQlNXWkU4d3FBX3pfYVNOamrSAcYBQVVfeXFMTzRQakZlTW9vNWxoZG5RWDVVeGljLUs5dUlZc3FDMGhfMzlRZVpKZGVZYWlSb0lyaVQ2R1M2ZndrOHhUb2NLQlBQZUdMUVhSSF95ZWZNekhkallMM3FqRmFnYmxSNnFma3g5d1piRzB6TFFMZ01HMmpyTEY1dnVCVFdBZzFjVkt3Rm9ZSnJoTDZGT25DcmxzRXNOSU90SjZTeWF2NDVGb2tMSEozeTJsbTI0RVJEcXpzR0ZWR3VlSXhfcm52d2hR?oc=5"
+   },
+   {
+    "kategori": "Bilim ve teknoloji",
+    "baslik": "Tek İğne Deliğinden Tümör Tedavisi Yöntemi Uygulandı",
+    "ozet": "Tek iğne deliğinden yapılan tümör tedavisiyle 8 hasta aynı gün içerisinde taburcu edildi.",
+    "kaynak": "Hürriyet",
+    "zaman": "1 Ocak 09:48",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZ1lXS3hVVjdrdDFGbFluUHVocHA3Uno0VmtXSUJILVpFcEdOVElsRmFiVVYzQ0lfczZqZWdwY0dOZnhTMlU5LV9JUEI1VXB1NURHRU1VRE80Q0Joek9UcGFabDRUV0xSdTBnMDFNWUZNZ25pOUFMU1FQVFU2b083c1ZKSkNxQlhPTk81dnR6WUNQX1I2N0t3S3p2SHI1MVdNTEJPdl9pOXA3aTA?oc=5"
+   },
+   {
+    "kategori": "Türkiye",
+    "baslik": "Acil Servislerde Kış Yoğunluğu Artıyor",
+    "ozet": "Acil servislerde yaşanan kış yoğunluğunda her 10 hastadan yaklaşık 3'ünün influenza pozitif çıktığı belirtildi.",
+    "kaynak": "Cumhuriyet",
+    "zaman": "1 Ocak 10:03",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMzg3SVBrMXNZQi0wMHkzcHNQVDk4V3RGV0hGNDAySHdIb1hvODM5ME83UUJ5Q1llYnRCRWlWdEtDVjFQcUlzY3dGeVBvVlVleDRBQjE5Ql9mcnJ6VUx5WnFUdkhKdGx0MFRDNkJhaXB2OTBXUmJlTWdUbU9MQXN0QjB6cUEtVWZiR0E4MHphMzkwSExpalhVaXhEZ3d2SWJieXpDajRrSGszaUxBekp4YWlQb3l0LWpFT2hPbWtfa0k?oc=5"
    }
   ],
-  "ipucu": "Bu gelişmeler, yeni yılın ilk gününde vatandaşların günlük yaşamını, bütçesini ve kamusal yükümlülüklerini doğrudan etkileyen ekonomik ve sağlık odaklı kararların devreye girdiğini gösteriyor.",
+  "ipucu": "Yeni yılın ilk gününde yürürlüğe giren ekonomik kararlar ve uluslararası düzenlemeler, dönemin genel seyrini etkileme potansiyeline sahiptir.",
   "kaynaklar": []
  }
 }

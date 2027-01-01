@@ -2,56 +2,64 @@
  "tarih": "2027-01-01",
  "modul": "m-my0xtq9n",
  "kaynak": "zamanlanmis",
- "olusturma": "2027-01-01T10:38:33.939Z",
+ "olusturma": "2027-01-01T11:30:32.144Z",
  "veri": {
-  "baslik": "1 Ocak 2027 Küresel Güvenlik ve Terör Olayları Bülteni",
-  "giris": "Bugün dünya genelinde düzenlenen silahlı saldırılar ve terör davalarındaki son gelişmeler güvenlik gündemini belirlemektedir. Nijerya, Pakistan ve Hindistan'daki olaylar uluslararası raporlara yansımıştır.",
+  "baslik": "1 Ocak 2027 Küresel Güvenlik ve Terör Bülteni",
+  "giris": "Bugün dünya genelinde terör ve silahlı saldırılarla ilgili önemli hukuki gelişmeler ve güvenlik operasyonları öne çıkmaktadır. Pakistan'daki güvenlik noktası saldırısı ve Reina davasındaki karar günün en dikkat çeken başlıkları arasında yer alıyor.",
   "haberler": [
+   {
+    "kategori": "Güvenlik",
+    "onemli": true,
+    "baslik": "Reina Saldırısı Failine Verilen Cezalar Onandı",
+    "ozet": "Yargıtay 3. Ceza Dairesi, Reina saldırısının faili Abdulkadir Masharipov'a verilen 40 kez ağırlaştırılmış müebbet ve 1368 yıl hapis cezasını onadı.",
+    "kaynak": "Haberler.com",
+    "zaman": "1 Ocak 06:16",
+    "url": "https://www.haberler.com/guncel/reina-saldirisi-faili-masharipov-un-40-kez-20582153-haberi/"
+   },
+   {
+    "kategori": "Dünya",
+    "onemli": true,
+    "baslik": "Pakistan'da Güvenlik Noktasına Terör Saldırısı",
+    "ozet": "Pakistan'ın Belucistan eyaletindeki Noshki bölgesinde bir güvenlik noktasına düzenlenen terör saldırısında 18 asker hayatını kaybetti, çatışmada 13 terörist etkisiz hale getirildi.",
+    "kaynak": "Hürriyet on MSN",
+    "zaman": "31 Aralık 15:53",
+    "url": "https://www.msn.com/tr-tr/haber/other/pakistan-da-g%C3%BCvenlik-noktas%C4%B1na-ter%C3%B6r-sald%C4%B1r%C4%B1s%C4%B1-18-asker-%C3%B6ld%C3%BC/ar-AA2kHlGQ"
+   },
    {
     "kategori": "Dünya",
     "onemli": true,
     "baslik": "Pahalgam Terör Saldırısı Davası Başladı",
-    "ozet": "Hindistan Ulusal Soruşturma Ajansı (NIA), 26 kişinin ölümüne yol açan 2025 Pahalgam saldırısıyla ilgili olarak LeT lideri Hafiz Said ve Pakistan merkezli diğer sorumlular hakkında gıyaben yargılama sürecini başlattı.",
-    "kaynak": "Times Now on MSN",
-    "zaman": "1 Ocak 03:09",
-    "url": "https://www.msn.com/en-in/news/other/pahalgam-terror-attack-let-chief-hafiz-saeed-pakistan-based-terrorists-face-trial-in-absentia-by-nia/ar-AA2kIp06"
-   },
-   {
-    "kategori": "Güvenlik",
-    "onemli": true,
-    "baslik": "Belucistan'da Askeri Noktaya Saldırı",
-    "ozet": "Pakistan'ın Belucistan eyaletindeki Noshki bölgesinde bir güvenlik noktasına düzenlenen terör saldırısında 18 asker hayatını kaybetti. Ordu, düzenlenen operasyonlarda 23 teröristin etkisiz hale getirildiğini bildirdi.",
-    "kaynak": "Türkiye Gazetesi",
-    "zaman": "31 Aralık 18:00",
-    "url": "https://www.turkiyegazetesi.com.tr/dunya/belucistanda-kanli-saldiri-18-asker-oldu-23-terorist-etkisiz-hale-getirildi-1839705"
-   },
-   {
-    "kategori": "Dünya",
-    "baslik": "Nijerya'da Silahlı Saldırı",
-    "ozet": "Nijerya'nın Benue eyaletinde gerçekleştirilen silahlı saldırıda 10 kişi yaşamını yitirirken çok sayıda kişi yaralandı. Evlerin kundaklandığı bölgede halk güvenlik endişesiyle yerlerini terk etti.",
-    "kaynak": "Türkgün",
-    "zaman": "31 Aralık 09:15",
-    "url": "https://www.turkgun.com/dunya/nijeryada-silahli-saldiri-10-kisi-hayatini-kaybetti/431244"
+    "ozet": "Ulusal Soruşturma Ajansı (NIA), 26 kişinin ölümüne yol açan 2025 Pahalgam terör saldırısıyla ilgili olarak Lashkar-e-Taiba lideri Hafız Said ve diğer sanıklar hakkında gıyabi yargılamanın başladığını açıkladı.",
+    "kaynak": "India Today on MSN",
+    "zaman": "1 Ocak 05:30",
+    "url": "https://www.msn.com/en-in/news/other/hafiz-saeeds-trial-in-pahalgam-terror-attack-case-has-begun-says-nia/ar-AA2kIFLv"
    },
    {
     "kategori": "Son Dakika",
-    "onemli": true,
-    "baslik": "New York'ta Yılbaşı Öncesi Yüksek Alarm",
-    "ozet": "New York Polisi, artan terör tehdidi uyarıları ve yürütülen gerilimler nedeniyle Times Square'deki yılbaşı kutlamaları öncesinde güvenlik önlemlerini en üst düzeye çıkardı.",
+    "baslik": "New York'ta Yılbaşı Kutlamaları Öncesi Yüksek Alarm",
+    "ozet": "New York Polisi, artan terör tehdidi ve güvenlik endişeleri nedeniyle Times Square'deki yılbaşı kutlamaları öncesinde sıkı güvenlik önlemleri alarak yüksek alarma geçti.",
     "kaynak": "TRT Haber",
     "zaman": "31 Aralık 03:23",
     "url": "https://www.trthaber.com/haber/dunya/new-yorkta-teror-saldirisi-endisesiyle-times-squarede-siki-guvenlik-onlemleri-968549.html"
    },
    {
-    "kategori": "Güvenlik",
-    "baslik": "Iğdır'da Soruşturma ve Okul Risk Raporu",
-    "ozet": "Iğdır'da yürütülen bir soruşturma kapsamında hazırlanan emniyet raporunda okul saldırısı riskine dikkat çekildi.",
-    "kaynak": "abcgazetesi",
-    "zaman": "31 Aralık 08:22",
-    "url": "https://abcgazetesi.com.tr/gundem/igdirdaki-nihilizm-sorusturmasinin-ayrintilari-ortaya-cikti-okul-saldirisi-riski-881968"
+    "kategori": "Dünya",
+    "baslik": "Kayber Pahtunhva'da Silahlı Saldırı",
+    "ozet": "Kayber Pahtunhva bölgesinde düzenien silahlı saldırıda beş Pakistanlı polis memuru yaşamını yitirdi.",
+    "kaynak": "KabulNow",
+    "zaman": "30 Aralık 19:26",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNF9ad3R1ZHZraHZNeUpLdV81QzNTdjBhSUVEa0Q0UnhEQmJBdTgtYTlzUWNPR0Fpemk0MlRYSjJBSER5NnJidGpncDlPVHpta2hnSl9DSS1jU1BNdVYxaGdad0thV1hEWm8zZzBlNFZXLU5CUUVPYmJaOUlUeWU2Z0I5RGpRbzdnM1lMb0N6Tnp5WkN2UkpyVUdTc2xyenh1cF9PajJ3?oc=5"
+   },
+   {
+    "kategori": "Dünya",
+    "baslik": "Sudan Sınırında İHA Saldırısı",
+    "ozet": "Sudan'ın Gedaref bölgesinde gerçekleşen insansız hava aracı saldırısında bir Al Jazeera kameramanı hayatını kaybetti, çok sayıda kişi yaralandı.",
+    "kaynak": "Facebook",
+    "zaman": "31 Aralık 09:58",
+    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQZ09JTWVWTWMxVGpodTFlRjRaYmV1RVlpUGJBaVV4dFNHZk56OHRnWTJuaFNZdW5CN2hORHJ1ckl4a0psN3NfZjFycmRXZi1QTVY4XzQ0TnRPMXp4Z2VSNTFaWW03ZEFieVBZbURfbU9Xd2l1ZnhIdEhjZFAyYjVqOC1LY2FRQXJRblNPWE9fTzVzSjhhU0d0bHk2YXZUVmdDM0lwZkFjVUFPQWV5LUU5UGVDN0loblZ3SGMyZXBIcmp4S0tJZ3dzdzVWSFVlalNEVElIRExiSE5SVTBMSHRj?oc=5"
    }
   ],
-  "ipucu": "Bu gelişmeler, bölgesel çatışmaların ve uluslararası terör davalarının sınır ötesi güvenlik risklerini canlı tuttuğunu göstermektedir.",
+  "ipucu": "Bu gelişmeler, sınır ötesi terörle mücadele operasyonlarının ve uluslararası yargı süreçlerinin küresel güvenlik açısından hâlâ merkezi bir öneme sahip olduğunu göstermektedir. Ayrıca yılbaşı kutlamaları gibi toplu etkinlikler öncesindeki güvenlik önlemleri en üst seviyededir.",
   "kaynaklar": []
  }
 }
