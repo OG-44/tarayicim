@@ -1,0 +1,95 @@
+{
+ "tarih": "2027-01-01",
+ "modul": "m-my76vmkz",
+ "kaynak": "zamanlanmis",
+ "olusturma": "2027-01-01T07:55:03.079Z",
+ "veri": {
+  "baslik": "KPSS Tarih Günlük Modül: Türkiye Selçuklu Devleti Kültür ve Medeniyet",
+  "giris": "Bugünkü dersimizde Türkiye Selçuklu Devleti'nin yönetim, teşkilat ve kültür-medeniyet yapısını detaylıca ele alacağız. Sınavda doğrudan yorum ve bilgi olarak karşımıza çıkabilecek kurumları eksiksiz öğreneceğiz.",
+  "gorsel": {
+   "aciklama": "Türkiye Selçuklu İdari Teşkilatı",
+   "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 444' font-family='Segoe UI, Arial, sans-serif'><rect width='800' height='444' fill='#ffffff'/><rect width='800' height='8' fill='#1d2b3a'/><text x='40' y='50' font-size='22' font-weight='700' fill='#1d2b3a'>Türkiye Selçuklu İdari Teşkilatı</text><rect x='100' y='78' width='640' height='46' rx='12' fill='#f3f6f8' stroke='#1d2b3a' stroke-width='2'/><circle cx='62' cy='101' r='19' fill='#1d2b3a'/><text x='62' y='107' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>1</text><text x='120' y='107' font-size='16' fill='#1d2b3a'>Merkez Teşkilatı (Sultan ve Divan)</text><line x1='420' y1='126' x2='420' y2='142' stroke='#1d2b3a' stroke-width='3'/><polygon points='412,140 428,140 420,150' fill='#1d2b3a'/><rect x='100' y='152' width='640' height='46' rx='12' fill='#ffffff' stroke='#1d2b3a' stroke-width='2'/><circle cx='62' cy='175' r='19' fill='#1d2b3a'/><text x='62' y='181' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>2</text><text x='120' y='181' font-size='16' fill='#1d2b3a'>Taşra Teşkilatı (Melikler ve İkta Sistemi)</text><line x1='420' y1='200' x2='420' y2='216' stroke='#1d2b3a' stroke-width='3'/><polygon points='412,214 428,214 420,224' fill='#1d2b3a'/><rect x='100' y='226' width='640' height='46' rx='12' fill='#f3f6f8' stroke='#1d2b3a' stroke-width='2'/><circle cx='62' cy='249' r='19' fill='#1d2b3a'/><text x='62' y='255' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>3</text><text x='120' y='255' font-size='16' fill='#1d2b3a'>Toprak Yönetimi (Miri ve Mülk Topraklar)</text><line x1='420' y1='274' x2='420' y2='290' stroke='#1d2b3a' stroke-width='3'/><polygon points='412,288 428,288 420,298' fill='#1d2b3a'/><rect x='100' y='300' width='640' height='46' rx='12' fill='#ffffff' stroke='#1d2b3a' stroke-width='2'/><circle cx='62' cy='323' r='19' fill='#1d2b3a'/><text x='62' y='329' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>4</text><text x='120' y='329' font-size='16' fill='#1d2b3a'>Hukuk Sistemi (Şeri ve Örfi Yargı)</text><line x1='420' y1='348' x2='420' y2='364' stroke='#1d2b3a' stroke-width='3'/><polygon points='412,362 428,362 420,372' fill='#1d2b3a'/><rect x='100' y='374' width='640' height='46' rx='12' fill='#f3f6f8' stroke='#1d2b3a' stroke-width='2'/><circle cx='62' cy='397' r='19' fill='#1d2b3a'/><text x='62' y='403' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>5</text><text x='120' y='403' font-size='16' fill='#1d2b3a'>Ordu Teşkilatı (Gulam ve İkta Askerleri)</text></svg>"
+  },
+  "bolumler": [
+   {
+    "baslik": "Merkez ve Taşra Teşkilatı",
+    "maddeler": [
+     "Devletin başında 'Sultan' bulunur; yasama, yürütme ve yargı yetkileri elinde toplanırdı.",
+     "Divan-ı Âli, devlet işlerinin görüşüldüğü en yüksek karar organıydı ve üyelerine 'Nâib' denirdi.",
+     "Taşrada eyaletlerin başında askeri valiler olan 'Şıhne' veya 'Melik'ler bulunurdu.",
+     "İkta sistemi sayesinde hem memur maaşları ödenmiş hem de hazineden para çıkmadan hazır bir ordu yetiştirilmiştir."
+    ]
+   },
+   {
+    "baslik": "Toprak ve Ekonomi",
+    "maddeler": [
+     "Toprağın mülkiyeti devlete ait olan 'Miri Toprak', köylüye işletilmek üzere kiralanırdı.",
+     "Miri araziler arasında en önemli kısım gelirleri memur ve askerlere verilen 'İkta Toprakları' idi.",
+     "Ahilik teşkilatı esnaf ve sanatkarları denetler, mesleki eğitim verir ve fiyatları kontrol ederdi.",
+     "Uluslararası ticareti geliştirmek için kervansaraylar inşa edilmiş ve gümrük indirimleri uygulanmıştır."
+    ]
+   }
+  ],
+  "tablo": {
+   "ad": "Türkiye Selçuklu Dönemi Görevlileri",
+   "basliklar": [
+    "Görev Adı",
+    "Sorumluluk Alanı"
+   ],
+   "satirlar": [
+    [
+     "Pervaneci",
+     "İkta topraklarının dağıtımı ve kaydını tutan görevli"
+    ],
+    [
+     "Emir-i Âlem",
+     "Bayrak, sancak ve tören düzeninden sorumlu görevli"
+    ],
+    [
+     "Emir-i Dad",
+     "Adalet işlerine bakan ve suçluları mahkemeye sevk eden görevli"
+    ],
+    [
+     "Reisü'l-Bahr",
+     "Donanma komutanı (Melikü's-Sevahil de denir)"
+    ]
+   ]
+  },
+  "vaka": {
+   "soru": "Türkiye Selçuklu Devleti'nde toprağın boş bırakılması durumunda köylüden çiftbozan vergisi alınmıştır. Bu uygulamanın temel amacı nedir?",
+   "cevap": "Üretimde sürekliliği sağlamak, tarımsal ekonominin aksamasını önlemek ve vergi gelirlerinin düşmesini engellemektir."
+  },
+  "sorular": [
+   {
+    "soru": "Türkiye Selçuklu Devleti'nde ikta topraklarının dağıtımı, tescili ve kayıtlarının tutulmasından sorumlu divan görevlisi aşağıdakilerden hangisidir?",
+    "secenekler": [
+     "A) Pervaneci",
+     "B) Candandar",
+     "C) Emîr-i Ahûr",
+     "D) Mstevfi"
+    ],
+    "dogru": 0,
+    "aciklama": "Pervaneci, dirlik (ikta) sahiplerinin beratlarını veren ve toprak tevcih işlemlerini yürüten divan görevlisidir."
+   },
+   {
+    "soru": "Aşağıdakilerden hangisi Türkiye Selçuklu Devleti'nde ticareti geliştirmek amacıyla yapılan uygulamalardan biri değildir?",
+    "secenekler": [
+     "A) Kervansaraylar inşa edilmesi",
+     "B) Sigortacılık sisteminin ilk örneklerinin uygulanması",
+     "C) Ahilik teşkilatının kurulması",
+     "D) Toprakların mülk olarak köylülere dağıtılması"
+    ],
+    "dogru": 3,
+    "aciklama": "Türkiye Selçuklu Devleti'nde toprakların büyük kısmı miri (devlet) arazidir; köylülere mülk olarak dağıtılmamıştır."
+   }
+  ],
+  "ipucu": "Pervaneci kelimesini 'Pervane gibi toprakların üzerinde dönen memur' şeklinde kodlayarak ikta dağıtımı ile eşleştirebilirsin.",
+  "gorev": "Bugün işlenen Pervaneci, Emir-i Âlem gibi saray görevlilerinin tanımlarını tekrar et ve Ahilik teşkilatının özelliklerini not al.",
+  "kaynaklar": [
+   {
+    "ad": "İslamiyet Öncesi ve Türkiye Selçuklu Tarihi Ders Notları"
+   }
+  ],
+  "uyari": "ÖSYM, Türkiye Selçuklu medeniyeti sorularında Karahanlı ve Gazneli terimleriyle (örneğin gulam sistemi ile devşirme farkı) sıklıkla çeldirici hazırlar. Dikkat et."
+ }
+}

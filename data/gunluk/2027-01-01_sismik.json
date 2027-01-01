@@ -1,0 +1,69 @@
+{
+ "tarih": "2027-01-01",
+ "modul": "sismik",
+ "kaynak": "zamanlanmis",
+ "olusturma": "2027-01-01T07:54:04.991Z",
+ "veri": {
+  "baslik": "Deniz Sismiği Sektöründe Yeni Yıl Sözleşmeleri ve OBN Projeleri Hız Kesmiyor",
+  "giris": "2027 yılının ilk gününde deniz sismiği sektöründe TGS ve Viridien gibi büyük oyuncuların yeni sözleşmeleri ve OBN projeleri öne çıkıyor. Bölgesel deprem hareketliliği ise AFAD ve Kandilli Rasathanesi tarafından takip ediliyor.",
+  "haberler": [
+   {
+    "kategori": "Deniz sismiği",
+    "onemli": true,
+    "baslik": "TGS Batı Afrika'da Yeni Derin Deniz Sörvey Sözleşmesi Aldı",
+    "ozet": "Norveç merkezli TGS, Batı Afrika açıklarında 2027 programına yaklaşık dört aylık derin su sörvey çalışması ekleyen yeni bir sözleşme kazandı.",
+    "kaynak": "Splash247",
+    "zaman": "29 Aralık 19:00",
+    "url": "https://splash247.com/tgs-bags-fresh-west-african-seismic-work/"
+   },
+   {
+    "kategori": "Teknoloji",
+    "onemli": true,
+    "baslik": "Viridien Mısır Açıklarında İlk OBN Sismik Sörveyine Başladı",
+    "ozet": "Viridien, Mısır açıklarında Akdeniz'de EGAS anlaşması kapsamında 330 kilometrekarelik ilk çok müşterili OBN sismik sörvey çalışmalarına başladı.",
+    "kaynak": "oceannews",
+    "zaman": "29 Aralık 09:40",
+    "url": "https://oceannews.com/news/subsea-and-survey/viridien-launches-first-obn-seismic-survey-offshore-egypt-under-egas-agreement/"
+   },
+   {
+    "kategori": "Deniz sismiği",
+    "onemli": true,
+    "baslik": "TGS Latin Amerika'da OBN ve Görüntüleme Sözleşmesi Kazandı",
+    "ozet": "TGS, Latin Amerika'da saha geliştirme çalışmalarını desteklemek amacıyla yüksek çözünürlüklü 3D sismik sörvey içeren bir OBN edinimi ve görüntüleme sözleşmesi imzaladı.",
+    "kaynak": "MarketScreener",
+    "zaman": "30 Aralık 10:45",
+    "url": "https://www.marketscreener.com/news/tgs-announces-award-of-ocean-bottom-node-acquisition-and-imaging-contract-with-independent-oil-compa-ce7959d8df89f020"
+   },
+   {
+    "kategori": "Depremler",
+    "baslik": "M6.0 deprem: 144 km S of Boyolangu, Indonesia",
+    "ozet": "67 km derinlikte, 31 Aralık 05:17 (TSİ). Veri: USGS.",
+    "kaynak": "USGS",
+    "zaman": "31 Aralık 05:17",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9hv"
+   },
+   {
+    "kategori": "Depremler",
+    "baslik": "M6.0 deprem: 50 km WNW of San Antonio de los Cobres, Argentina",
+    "ozet": "187 km derinlikte, 30 Aralık 16:08 (TSİ). Veri: USGS.",
+    "kaynak": "USGS",
+    "zaman": "30 Aralık 16:08",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9d2"
+   },
+   {
+    "kategori": "Depremler",
+    "baslik": "M4.0 deprem: Ege Denizi - [135.92 km] Datça (Muğla)",
+    "ozet": "5 km derinlikte, 30 Aralık 09:25 (TSİ). Veri: AFAD.",
+    "kaynak": "AFAD",
+    "zaman": "30 Aralık 09:25",
+    "url": "https://deprem.afad.gov.tr/last-earthquakes"
+   }
+  ],
+  "ipucu": "Bu gelişmeler, deniz sismiği pazarında OBN teknolojisinin kullanım alanının genişlediğini ve şirketlerin 2027 yılı için yeni derin su projelerini güvence altına aldığını göstermektedir.",
+  "kaynaklar": [],
+  "gorsel": {
+   "aciklama": "Son 3 günde dünyada M6 ve üzeri, Türkiye çevresinde M4 ve üzeri depremler (USGS, AFAD)",
+   "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 300' font-family='Segoe UI, Arial, sans-serif'><rect width='800' height='300' fill='#ffffff'/><rect width='800' height='8' fill='#0e6e86'/><text x='30' y='48' font-size='22' font-weight='700' fill='#1d2b3a'>Son 3 günün önemli depremleri</text><text x='30' y='98' font-size='14' fill='#1d2b3a'>144 km S of Boyolangu, Indonesia</text><rect x='380' y='80' width='220' height='26' rx='6' fill='#c25e00'/><text x='608' y='99' font-size='15' font-weight='700' fill='#1d2b3a'>M6.0</text><text x='30' y='115' font-size='13' fill='#5a6470'>31 Aralık 05:17 · 67 km</text><text x='30' y='144' font-size='14' fill='#1d2b3a'>50 km WNW of San Antonio de los…</text><rect x='380' y='126' width='220' height='26' rx='6' fill='#c25e00'/><text x='608' y='145' font-size='15' font-weight='700' fill='#1d2b3a'>M6.0</text><text x='30' y='161' font-size='13' fill='#5a6470'>30 Aralık 16:08 · 187 km</text><text x='30' y='190' font-size='14' fill='#1d2b3a'>Ege Denizi - [135.92 km] Datça (Muğla)</text><rect x='380' y='172' width='147' height='26' rx='6' fill='#0e6e86'/><text x='535' y='191' font-size='15' font-weight='700' fill='#1d2b3a'>M4.0</text><text x='30' y='207' font-size='13' fill='#5a6470'>30 Aralık 09:25 · 5 km</text></svg>"
+  }
+ }
+}

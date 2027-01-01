@@ -1,0 +1,116 @@
+{
+ "tarih": "2027-01-01",
+ "modul": "m-my7682bh",
+ "kaynak": "zamanlanmis",
+ "olusturma": "2027-01-01T07:54:36.907Z",
+ "veri": {
+  "baslik": "Türkiye'nin Akarsuları ve Su Potansiyeli",
+  "giris": "Bugünkü dersimizde Türkiye'nin akarsularının genel özellikleri, rejimleri, döküldükleri yerler ve oluşturdukları akarsu tipleri incelenmektedir. KPSS'de sıklıkla soru gelen bu konuda akarsu havzaları ve denge profili kavramlarına özellikle dikkat edilmelidir.",
+  "gorsel": {
+   "aciklama": "Türkiye Akarsularının Genel Özellikleri",
+   "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 444' font-family='Segoe UI, Arial, sans-serif'><rect width='800' height='444' fill='#ffffff'/><rect width='800' height='8' fill='#1d2b3a'/><text x='40' y='50' font-size='22' font-weight='700' fill='#1d2b3a'>Türkiye Akarsularının Genel Özellikleri</text><rect x='100' y='78' width='640' height='46' rx='12' fill='#f3f6f8' stroke='#1d2b3a' stroke-width='2'/><circle cx='62' cy='101' r='19' fill='#1d2b3a'/><text x='62' y='107' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>1</text><text x='120' y='107' font-size='16' fill='#1d2b3a'>Kaynak kısımları yüksek ve engebelidir</text><line x1='420' y1='126' x2='420' y2='142' stroke='#1d2b3a' stroke-width='3'/><polygon points='412,140 428,140 420,150' fill='#1d2b3a'/><rect x='100' y='152' width='640' height='46' rx='12' fill='#ffffff' stroke='#1d2b3a' stroke-width='2'/><circle cx='62' cy='175' r='19' fill='#1d2b3a'/><text x='62' y='181' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>2</text><text x='120' y='181' font-size='16' fill='#1d2b3a'>Akış hızları ve su güçleri fazladır</text><line x1='420' y1='200' x2='420' y2='216' stroke='#1d2b3a' stroke-width='3'/><polygon points='412,214 428,214 420,224' fill='#1d2b3a'/><rect x='100' y='226' width='640' height='46' rx='12' fill='#f3f6f8' stroke='#1d2b3a' stroke-width='2'/><circle cx='62' cy='249' r='19' fill='#1d2b3a'/><text x='62' y='255' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>3</text><text x='120' y='255' font-size='16' fill='#1d2b3a'>Ulaşım ve taşımacılığa uygun değildirler</text><line x1='420' y1='274' x2='420' y2='290' stroke='#1d2b3a' stroke-width='3'/><polygon points='412,288 428,288 420,298' fill='#1d2b3a'/><rect x='100' y='300' width='640' height='46' rx='12' fill='#ffffff' stroke='#1d2b3a' stroke-width='2'/><circle cx='62' cy='323' r='19' fill='#1d2b3a'/><text x='62' y='329' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>4</text><text x='120' y='329' font-size='16' fill='#1d2b3a'>Rejimleri genellikle düzensizdir</text><line x1='420' y1='348' x2='420' y2='364' stroke='#1d2b3a' stroke-width='3'/><polygon points='412,362 428,362 420,372' fill='#1d2b3a'/><rect x='100' y='374' width='640' height='46' rx='12' fill='#f3f6f8' stroke='#1d2b3a' stroke-width='2'/><circle cx='62' cy='397' r='19' fill='#1d2b3a'/><text x='62' y='403' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>5</text><text x='120' y='403' font-size='16' fill='#1d2b3a'>Açık ve kapalı havza özellikleri gösterirler</text></svg>"
+  },
+  "bolumler": [
+   {
+    "baslik": "Türkiye Akarsularının Temel Özellikleri",
+    "maddeler": [
+     "Genellikle denge profiline ulaşmamışlardır, bu nedenle boyuna profillerinde yatak eğimi fazladır.",
+     "Akış hızlarının fazla olması aşındırma güçlerini artırırken hidroelektrik potansiyellerini de yükseltmiştir.",
+     "Yıl içindeki su seviyeleri düzensizdir çünkü beslenme kaynaklarında kar erimeleri ve yağış rejimi etkilidir.",
+     "Kısa boyludurlar ve vadileri genellikle V şekilli (boğaz vadi) derin yataklardan oluşur."
+    ]
+   },
+   {
+    "baslik": "Akarsu Havzaları ve Sınır Ötesi Sular",
+    "maddeler": [
+     "Üç tarafı denizlerle çevrili olduğu için açık havza alanı oldukça geniştir.",
+     "İç kesimlerdeki çanaklarda denizle bağlantı kurulamadığı için kapalı havzalar (Van Gölü ve Tuz Gölü çevresi) yaygındır.",
+     "Fırat ve Dicle gibi bazı önemli akarsular sınır ötesi nehirler statüsündedir ve ülke dışına çıkmaktadır.",
+     "Aras ve Kura nehirleri Türkiye'den doğup Hazar Denizi'ne dökülmektedir."
+    ]
+   }
+  ],
+  "tablo": {
+   "ad": "Türkiye'nin Önemli Akarsuları ve Döküldükleri Yerler",
+   "basliklar": [
+    "Akarsu",
+    "Doğduğu Yer",
+    "Döküldüğü Yer"
+   ],
+   "satirlar": [
+    [
+     "Kızılırmak",
+     "Kızıldağ",
+     "Karadeniz"
+    ],
+    [
+     "Yeşilırmak",
+     "Köse Dağları",
+     "Karadeniz"
+    ],
+    [
+     "Fırat",
+     "Dumlu Dağı",
+     "Basra Körfezi"
+    ],
+    [
+     "Çoruh",
+     "Mescit Dağları",
+     "Karadeniz"
+    ],
+    [
+     "Meriç",
+     "Bulgaristan",
+     "Ege Denizi"
+    ]
+   ]
+  },
+  "vaka": {
+   "soru": "Doğu Anadolu bölgesinden doğan bir akarsu, batıya doğru akarak Ege Denizi'ne dökülmektedir. Bu akarsuyun boyunun uzun olması ve yatak eğiminin azalması hangi temel yer şekli özelliğinden kaynaklanır?",
+   "cevap": "Türkiye'nin genel olarak dağların kıyıya dik uzandığı Ege bölgesinde doğu-batı yönlü uzanışa sahip olması ve bu doğrultuda akış göstermesinden kaynaklanır."
+  },
+  "sorular": [
+   {
+    "soru": "Aşağıdaki akarsulardan hangisi Türkiye'de doğup ülke dışına dökülen sınır ötesi akarsulardan biri değildir?",
+    "secenekler": [
+     "A) Fırat",
+     "B) Kızılırmak",
+     "C) Dicle",
+     "D) Aras"
+    ],
+    "dogru": 1,
+    "aciklama": "Kızılırmak tamamen Türkiye sınırları içerisinde doğar ve yine Türkiye sınırları içinde Karadeniz'e dökülür."
+   },
+   {
+    "soru": "Türkiye akarsularının genel özellikleri göz önüne alındığında aşağıdakilerden hangisi söylenemez?",
+    "secenekler": [
+     "A) Akış hızları fazladır",
+     "B) Ulaşım ve taşımacılıkta yaygın olarak kullanılırlar",
+     "C) Hidroelektrik potansiyelleri yüksektir",
+     "D) Rejimleri genellikle düzensizdir"
+    ],
+    "dogru": 1,
+    "aciklama": "Türkiye akarsuları denge profiline ulaşmadığı, yatak eğimi fazla ve rejimleri düzensiz olduğu için üzerlerinde nehir taşımacılığı yapılamaz."
+   },
+   {
+    "soru": "Aşağıdaki akarsulardan hangisinin suları Hazar Denizi'ne ulaşır?",
+    "secenekler": [
+     "A) Sakarya",
+     "B) Gediz",
+     "C) Aras",
+     "D) Seyhan"
+    ],
+    "dogru": 2,
+    "aciklama": "Aras ve Kura nehirleri Doğu Anadolu'dan doğarak Ermenistan ve Azerbaycan üzerinden Hazar Denizi'ne dökülür."
+   }
+  ],
+  "ipucu": "KPSS sorularında akarsuların denge profili, döküldükleri denizler ve rejimlerini etkileyen iklim özellikleri sıkça bir arada sorgulanır.",
+  "gorev": "Türkiye'nin akarsu havzaları haritasını inceleyerek açık ve kapalı havzaların sınırlarını defterinize çizin.",
+  "kaynaklar": [
+   {
+    "ad": "Türkiye Coğrafyası Ders Kitabı"
+   }
+  ],
+  "uyari": "Akarsuların doğduğu yer ile döküldüğü denizleri karıştırmamak için mutlaka harita üzerinde çalışın."
+ }
+}

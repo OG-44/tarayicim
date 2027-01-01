@@ -1,0 +1,120 @@
+{
+ "tarih": "2027-01-01",
+ "modul": "vet",
+ "kaynak": "zamanlanmis",
+ "olusturma": "2027-01-01T07:53:33.544Z",
+ "veri": {
+  "baslik": "Glukoz, fruktozamin ve diyabet takibi",
+  "giris": "Yeni mezun veteriner hekimler için kedi ve köpeklerde diabetes mellitus yönetiminde kan glukozu ve fruktozamin ölçümlerinin klinik yorumlanması hayati önem taşır. Akut stres hiperglisemisi ile gerçek diyabetik ketoasidoz vakalarını ayırt etmek doğru tedavi protokolü için şarttır.",
+  "gorsel": {
+   "aciklama": "Diyabet Takip Akışı",
+   "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 444' font-family='Segoe UI, Arial, sans-serif'><rect width='800' height='444' fill='#ffffff'/><rect width='800' height='8' fill='#0b7f82'/><text x='40' y='50' font-size='22' font-weight='700' fill='#0b7f82'>Diyabet Takip Akışı</text><rect x='100' y='78' width='640' height='46' rx='12' fill='#f3f6f8' stroke='#0b7f82' stroke-width='2'/><circle cx='62' cy='101' r='19' fill='#0b7f82'/><text x='62' y='107' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>1</text><text x='120' y='107' font-size='16' fill='#1d2b3a'>Anamnez ve klinik bulguları değerlendir</text><line x1='420' y1='126' x2='420' y2='142' stroke='#0b7f82' stroke-width='3'/><polygon points='412,140 428,140 420,150' fill='#0b7f82'/><rect x='100' y='152' width='640' height='46' rx='12' fill='#ffffff' stroke='#0b7f82' stroke-width='2'/><circle cx='62' cy='175' r='19' fill='#0b7f82'/><text x='62' y='181' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>2</text><text x='120' y='181' font-size='16' fill='#1d2b3a'>Kan glukoz ve fruktozamin düzeyini ölç</text><line x1='420' y1='200' x2='420' y2='216' stroke='#0b7f82' stroke-width='3'/><polygon points='412,214 428,214 420,224' fill='#0b7f82'/><rect x='100' y='226' width='640' height='46' rx='12' fill='#f3f6f8' stroke='#0b7f82' stroke-width='2'/><circle cx='62' cy='249' r='19' fill='#0b7f82'/><text x='62' y='255' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>3</text><text x='120' y='255' font-size='16' fill='#1d2b3a'>Stres hiperglisemisini dışla</text><line x1='420' y1='274' x2='420' y2='290' stroke='#0b7f82' stroke-width='3'/><polygon points='412,288 428,288 420,298' fill='#0b7f82'/><rect x='100' y='300' width='640' height='46' rx='12' fill='#ffffff' stroke='#0b7f82' stroke-width='2'/><circle cx='62' cy='323' r='19' fill='#0b7f82'/><text x='62' y='329' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>4</text><text x='120' y='329' font-size='16' fill='#1d2b3a'>Tedavi protokolünü ve dozajı güncelle</text><line x1='420' y1='348' x2='420' y2='364' stroke='#0b7f82' stroke-width='3'/><polygon points='412,362 428,362 420,372' fill='#0b7f82'/><rect x='100' y='374' width='640' height='46' rx='12' fill='#f3f6f8' stroke='#0b7f82' stroke-width='2'/><circle cx='62' cy='397' r='19' fill='#0b7f82'/><text x='62' y='403' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>5</text><text x='120' y='403' font-size='16' fill='#1d2b3a'>Düzenli aralıklarla hastayı izle</text></svg>"
+  },
+  "bolumler": [
+   {
+    "baslik": "Kan Glukozu ve Fruktozaminin Fizyopatolojisi",
+    "maddeler": [
+     "Kan glukozu anlık karbonhidrat metabolizmasını gösterir ancak kedi ve bazı köpeklerde stres (adrenalin ve kortizol) geçici hiperglisemiye yol açabilir.",
+     "Fruktozamin, glukozun serum proteinlerine (özellikle albümin) non-enzimatik glikozilasyonu ile oluşur.",
+     "Fruktozamin seviyesi son 1-3 haftalık ortalama kan glukoz konsantrasyonunu yansıtır ve kedilerde stres hiperglisemisinden etkilenmez."
+    ]
+   },
+   {
+    "baslik": "Klinik Yorum ve Ayırıcı Tanı",
+    "maddeler": [
+     "Sürekli hiperglisemi ile birlikte poliüri, polidipsi, polifaji ve kilo kaybı diyabet tanısını destekler.",
+     "Kedilerde klinikte yaşanan stres ve korku, kan glukozunu geçici olarak yükseltirken fruktozamin seviyesi normal kalır.",
+     "Ayırıcı tanı için tam kan sayımı, biyokimya paneli, idrar tahlisi (glukozüri, ketonüri) ve üriner sistem ultrasonografisi yapılmalıdır."
+    ]
+   },
+   {
+    "baslik": "Tedavi Yaklaşımı ve İnsülin Yönetimi",
+    "maddeler": [
+     "Köpeklerde genellikle günde iki kez Lente veya NPH insülin tercih edilirken, kedilerde uzun etkili insülinler (Glargin veya Protamin Çinko İnsülin) önerilir.",
+     "İnsülin tedavisine başlarken başlangıç dozu ve uygulama sıklığı hastanın durumuna ve kılavuzlara göre titizlikle ayarlanmalıdır.",
+     "Hipoglisemi acil bir durumdur; hafif vakalarda oral şeker/bal, şiddetli vakalarda IV %20-50 Dekstroz infüzyonu uygulanır."
+    ]
+   }
+  ],
+  "tablo": {
+   "ad": "Diyabet Takip ve Referans Parametreleri",
+   "basliklar": [
+    "Parametre",
+    "Tür",
+    "Referans Aralık / Değer",
+    "Klinik Anlamı"
+   ],
+   "satirlar": [
+    [
+     "Kan Glukozu",
+     "Köpek / Kedi",
+     "70 - 120 mg/dL",
+     "Anlık karbonhidrat metabolizması"
+    ],
+    [
+     "Fruktozamin",
+     "Köpek",
+     "170 - 275 µmol/L",
+     "1-3 haftalık ortalama glukoz kontrolü"
+    ],
+    [
+     "Fruktozamin",
+     "Kedi",
+     "190 - 365 µmol/L",
+     "1-3 haftalık ortalama glukoz kontrolü"
+    ]
+   ]
+  },
+  "vaka": {
+   "soru": "10 yaşında, kısırlaştırılmış dişi bir kedi polidipsi, poliüri ve kilo kaybı şikayetiyle getirildi. Klinik muayenede hırçın ve strese açık olan kedinin anlık kan glukozu 280 mg/dL (Referans: 70-120 mg/dL) çıktı. Stres hiperglisemisi ile gerçek diyabeti ayırmak için hangi testi öncelikli yapmalısınız?",
+   "cevap": "Fruktozamin testi yapılmalıdır. Fruktozamin son 1-3 haftanın ortalama glukoz düzeyini yansıttığı için kedilerdeki geçici stres hiperglisemisinden etkilenmez; eğer fruktozamin yüksek çıkarsa diabetes mellitus tanısı kesinleşir."
+  },
+  "sorular": [
+   {
+    "soru": "Aşağıdakilerden hangisi kedilerde fruktozamin ölçümünün en büyük avantajıdır?",
+    "secenekler": [
+     "Anlık böbrek fonksiyonunu göstermesi",
+     "Stres hiperglisemisinden etkilenmemesi",
+     "Sadece akut hipoglisemiyi teşhis etmesi",
+     "İdrar yolu enfeksiyonlarını belirlemesi"
+    ],
+    "dogru": 1,
+    "aciklama": "Kedilerde veteriner kliniğinde yaşanan stres, geçici hiperglisemiye neden olabilir. Fruktozamin proteinlere bağlı glukozu ölçtüğü için son 1-3 haftayı yansıtır ve stresten etkilenmez."
+   },
+   {
+    "soru": "Köpeklerde diyabet yönetiminde fruktozamin testi genellikle hangi zaman aralığındaki glukoz kontrolünü yansıtır?",
+    "secenekler": [
+     "Son 24 saat",
+     "Son 1-3 hafta",
+     "Son 3-4 ay",
+     "Son 1 yıl"
+    ],
+    "dogru": 1,
+    "aciklama": "Fruktozamin, serum proteinlerinin ömrüyle sınırlı olarak yaklaşık son 1 ila 3 haftalık ortalama kan glukoz konsantrasyonunu gösterir."
+   },
+   {
+    "soru": "Aşağıdaki bulgulardan hangisi diabetes mellitus hastasında acil müdahale gerektiren hipoglisemi tablosunu düşündürür?",
+    "secenekler": [
+     "Poliüri ve polidipsi",
+     "Kas titremeleri, ataxia ve koma",
+     "Polifaji ve kilo kaybı",
+     "Hafif hiperglisemi"
+    ],
+    "dogru": 1,
+    "aciklama": "Düşük kan glukozu (hipoglisemi) sinir sistemini etkileyerek kas titremeleri, halsizlik, ataxia, nöbetler ve komaya yol açabilir, acil müdahale gerektirir."
+   }
+  ],
+  "ipucu": "Kedilerde kan glukozu yüksekliğinde hemen insüline başlamadan önce fruktozamin bakarak stres hiperglisemisini mutlaka eleyin.",
+  "gorev": null,
+  "kaynaklar": [
+   {
+    "ad": "MSD Veterinary Manual",
+    "url": "https://www.msdvetmanual.com/"
+   },
+   {
+    "ad": "Plumb's Veterinary Drug Handbook"
+   }
+  ],
+  "uyari": "Referans aralıkları ve dozlar kullanılan laboratuvar cihazına, kite ve güncel veteriner kılavuzlarına göre değişiklik gösterebilir; her zaman üretici ve güncel literatür verilerini kontrol ediniz."
+ }
+}

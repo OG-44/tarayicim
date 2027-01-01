@@ -1,0 +1,125 @@
+{
+ "tarih": "2027-01-01",
+ "modul": "ingilizce",
+ "kaynak": "zamanlanmis",
+ "olusturma": "2027-01-01T07:53:38.524Z",
+ "veri": {
+  "baslik": "Liman ve Saha Operasyonları",
+  "giris": "Bu derste liman ve saha çalışmalarında sıkça kullanılan pratik İngilizce kalıpları öğreneceksiniz.",
+  "gorsel": {
+   "aciklama": "Operasyon Adımları",
+   "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 370' font-family='Segoe UI, Arial, sans-serif'><rect width='800' height='370' fill='#ffffff'/><rect width='800' height='8' fill='#2a55cc'/><text x='40' y='50' font-size='22' font-weight='700' fill='#2a55cc'>Operasyon Adımları</text><rect x='100' y='78' width='640' height='46' rx='12' fill='#f3f6f8' stroke='#2a55cc' stroke-width='2'/><circle cx='62' cy='101' r='19' fill='#2a55cc'/><text x='62' y='107' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>1</text><text x='120' y='107' font-size='16' fill='#1d2b3a'>Check the weather forecast</text><line x1='420' y1='126' x2='420' y2='142' stroke='#2a55cc' stroke-width='3'/><polygon points='412,140 428,140 420,150' fill='#2a55cc'/><rect x='100' y='152' width='640' height='46' rx='12' fill='#ffffff' stroke='#2a55cc' stroke-width='2'/><circle cx='62' cy='175' r='19' fill='#2a55cc'/><text x='62' y='181' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>2</text><text x='120' y='181' font-size='16' fill='#1d2b3a'>Inspect the heavy equipment</text><line x1='420' y1='200' x2='420' y2='216' stroke='#2a55cc' stroke-width='3'/><polygon points='412,214 428,214 420,224' fill='#2a55cc'/><rect x='100' y='226' width='640' height='46' rx='12' fill='#f3f6f8' stroke='#2a55cc' stroke-width='2'/><circle cx='62' cy='249' r='19' fill='#2a55cc'/><text x='62' y='255' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>3</text><text x='120' y='255' font-size='16' fill='#1d2b3a'>Store materials correctly</text><line x1='420' y1='274' x2='420' y2='290' stroke='#2a55cc' stroke-width='3'/><polygon points='412,288 428,288 420,298' fill='#2a55cc'/><rect x='100' y='300' width='640' height='46' rx='12' fill='#ffffff' stroke='#2a55cc' stroke-width='2'/><circle cx='62' cy='323' r='19' fill='#2a55cc'/><text x='62' y='329' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>4</text><text x='120' y='329' font-size='16' fill='#1d2b3a'>Report any sudden failure</text></svg>"
+  },
+  "kelimeler": [
+   {
+    "kelime": "forecast",
+    "okunus": "/ˈfɔːrkæst/",
+    "tur": "isim",
+    "anlam": "tahmin, hava raporu",
+    "ornek": "We must check the weather forecast before sailing.",
+    "ornek_tr": "Denize açılmadan önce hava tahminini kontrol etmeliyiz."
+   },
+   {
+    "kelime": "inspect",
+    "okunus": "/ɪnˈspekt/",
+    "tur": "fiil",
+    "anlam": "denetlemek, incelemek",
+    "ornek": "Engineers inspect the turbine every morning.",
+    "ornek_tr": "Mühendisler her sabah türbini denetliyor."
+   },
+   {
+    "kelime": "store",
+    "okunus": "/stɔːr/",
+    "tur": "fiil",
+    "anlam": "depolamak, saklamak",
+    "ornek": "Store the spare parts in a dry place.",
+    "ornek_tr": "Yedek parçaları kuru bir yerde depolayın."
+   },
+   {
+    "kelime": "material",
+    "okunus": "/məˈtɪriəl/",
+    "tur": "isim",
+    "anlam": "malzeme",
+    "ornek": "Raw material delivery is scheduled for Tuesday.",
+    "ornek_tr": "Hammadde teslimatı Salı günü için planlandı."
+   },
+   {
+    "kelime": "failure",
+    "okunus": "/ˈfeɪljər/",
+    "tur": "isim",
+    "anlam": "arıza, hata",
+    "ornek": "A sudden power failure stopped the pumps.",
+    "ornek_tr": "Ani bir elektrik kesintisi pompaları durdurdu."
+   }
+  ],
+  "cumleler": [
+   {
+    "en": "Can you check the weather forecast?",
+    "tr": "Hava tahminini kontrol edebilir misin?",
+    "not": "Günlük operasyonlarda hava durumunu sormak için kullanılır."
+   },
+   {
+    "en": "We need to inspect the heavy equipment.",
+    "tr": "Ağır ekipmanları denetlememiz gerekiyor.",
+    "not": "Saha güvenliği ve bakım öncesi zorunlu bir ifade."
+   },
+   {
+    "en": "Store these materials in the warehouse.",
+    "tr": "Bu malzemeleri depoda saklayın.",
+    "not": "Lojistik ve malzeme yerleşiminde talimat verirken kullanılır."
+   },
+   {
+    "en": "Did you report the machine failure?",
+    "tr": "Makine arızasını bildirdin mi?",
+    "not": "Teknik bir aksaklığı yöneticilere iletirken sorulur."
+   },
+   {
+    "en": "The raw material has arrived at the dock.",
+    "tr": "Hammadde iskeleye ulaştı.",
+    "not": "Kargo ve malzeme teslimatlarında durum bildirirken kullanılır."
+   }
+  ],
+  "alistirma": [
+   {
+    "tip": "bosluk",
+    "soru": "Please check the weather ___ before you go outside.",
+    "cevap": "forecast"
+   },
+   {
+    "tip": "bosluk",
+    "soru": "Mechanics need to ___ the engine carefully.",
+    "cevap": "inspect"
+   },
+   {
+    "tip": "bosluk",
+    "soru": "We must ___ the boxes in a safe corner.",
+    "cevap": "store"
+   },
+   {
+    "tip": "ceviri",
+    "soru": "Çevir: Bu malzemeler çok ağır.",
+    "cevap": "These materials are very heavy."
+   },
+   {
+    "tip": "ceviri",
+    "soru": "Çevir: Dün bir motor arızası yaşadık.",
+    "cevap": "We experienced an engine failure yesterday."
+   },
+   {
+    "tip": "ceviri",
+    "soru": "Çevir: Hava raporu yağmur gösteriyor.",
+    "cevap": "The weather forecast shows rain."
+   }
+  ],
+  "kaynaklar": [
+   {
+    "ad": "Cambridge Dictionary",
+    "url": "https://dictionary.cambridge.org/"
+   },
+   {
+    "ad": "Oxford Learner's Dictionaries",
+    "url": "https://www.oxfordlearnersdictionaries.com/"
+   }
+  ]
+ }
+}

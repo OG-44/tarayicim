@@ -1,0 +1,65 @@
+{
+ "tarih": "2027-01-01",
+ "modul": "gundem",
+ "kaynak": "zamanlanmis",
+ "olusturma": "2027-01-01T07:53:23.828Z",
+ "veri": {
+  "baslik": "1 Ocak 2027 Gündem Bülteni",
+  "giris": "Türkiye ve dünyadan son 24 saatin öne çıkan gelişmeleri, ekonomi kararları ve güncel olaylarla karşınızdayız. Yılın ilk gününde yaşanan önemli başlıkları derledik.",
+  "haberler": [
+   {
+    "kategori": "Türkiye",
+    "onemli": true,
+    "baslik": "Erzurum'da tur otobüsü devrildi",
+    "ozet": "Erzurum'da bir tur otobüsünün şarampole devrilmesi sonucu maalesef 23 kişi hayatını kaybetti, 26 kişi ise yaralandı.",
+    "kaynak": "Anadolu Ajansı",
+    "zaman": "31 Aralık 20:20",
+    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQR1E0OFBqbmxVR3RoSTk5SFlXRGRVMW5oX0dpQW12Rk9XeXZWOGtfVEs3SkpJOEU0VWhfcEV0eFVVb3p3eE5TUUNGd21IYUpzWktXN2FGZlBaZ1AtSDZVQU5YX0ZmNFdnSEJVRExoTm01bFc1bmI2dE1sMFdZako3dW9QTl9uREtoYW5NNUcxYXl5Q2FHM2pocDJCTE81b1hZMU5oZmNBWHdva3JqdG5fcFNETXI1SU9HYmlFNERsWXpLT2hRZGhNckttVGtCNEdsaVE?oc=5"
+   },
+   {
+    "kategori": "Ekonomi",
+    "onemli": true,
+    "baslik": "2027 gelir vergisi dilimleri açıklandı",
+    "ozet": "Yeni yılla birlikte 2027 yılı gelir vergisi dilimleri resmi olarak belirlendi ve duyuruldu.",
+    "kaynak": "Bloomberght",
+    "zaman": "31 Aralık 19:37",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNEY1Zk1HNEJBcENZUGhaWDVVN2dESEpoclhiWWJucEkxYjF0cF8xS2ZGSm1YbGY5dVB4NUJOZEhhTDZUMC1QZVcxWTZ0YXdveVJOTUVBN3VNbDlPZmZITXBwbW5DVkNQQlZYVTNmWmtHbjl5aFR3Nm05dnpXSkdGTw?oc=5"
+   },
+   {
+    "kategori": "Dünya",
+    "baslik": "ABD'den Kanada'ya yeni tarife kararı",
+    "ozet": "Amerika Birleşik Devletleri yönetimi, komşu ülke Kanada'ya yönelik yeni gümrük tarifesi kararı aldı.",
+    "kaynak": "Habertürk",
+    "zaman": "1 Ocak 09:23",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOa1dEX0hHZ2tjcFhsTENlMW9nTmxQQllNTFNpakZ5MkFLN2F3b244d2plbk1xTjh4OV9RY29xbVhRN25IcGNBc0VNV2M5aGdYYzdpNTdQZDB2eWhKS0JlZWRZRG1kdTZXZkZoTVRfX1o4Z2ZnUmVhREZxOFZQWV9DaF92dG4?oc=5"
+   },
+   {
+    "kategori": "Türkiye",
+    "baslik": "Denizli'de yangın faciası",
+    "ozet": "Denizli'de meydana gelen yangın olayında bir baba hayatını kaybederken, oğlu ise ağır yaralı olarak kurtarıldı.",
+    "kaynak": "Son Dakika",
+    "zaman": "1 Ocak 06:36",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTy1kM2Q0SEJ2OUlGY25NamhYZUkwRXdKcUtQdVFWR1RlMjZuWG8waFlsWUFYTVg1VkVVTENIeDZTVTdUdVBqR1htNFJXZHVwelJwbnBiN1NncmpCOHdvQTlHQVhRWC1neUEzNnY5cnY3VDZnelMteWNENnZ2OENadThQSjFXczBXdjNEa3NRMWJOR3BkbWV6ddIBkwFBVV95cUxNT0VOemprZ2dMcUN6N0hUSjlkbjlmakpSaWwzdE0xRjNSclhpV1dQaFJ2cVJEMGRxd2ptRFE4aTN4Nk9HR0l3ZTNHaGhweDRCR21wOG1PcUpjUFZHaWpXaWdteFBMRHMzUEM4VURxdVJLSDV2bG5Rdl9zT0pqU3k5LTlqdVV6MnZMYVl4VzkxbHRBeTQ?oc=5"
+   },
+   {
+    "kategori": "Ekonomi",
+    "baslik": "Güncel altın satış fiyatları",
+    "ozet": "1 Ocak 2027 tarihi itibarıyla çeyrek, gram ve yarım altın fiyatlarının güncel satış rakamları netleşti.",
+    "kaynak": "Ekonomim",
+    "zaman": "1 Ocak 08:54",
+    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPYk1lN3RxTGxKMFZ0WWRWQm9tLV83SXlkdFFVaUZLU0VhMFdZMzhHVHFnTWlrR2FPV0hNYU43V2RHeVJ3aEFPWWNNZHl3ejdTalEyM3J6aWtXQmNlaTFDUVZWeF9IbTVsMTNaUmg5bk8zdDVVR29iLUpVekdiS1VCeF8xd3hPTzR4eWt6MW1aNXRaQ3JMN0tsZ2dfcVV0ZjVqYUxBM2JuTHBITlA4a2diSncwS1ZqbHljb2NQM2lrUGY3S1lYWkx6bDRqRUpUVzhmOGxtaERqRlVySTktci1MTw?oc=5"
+   },
+   {
+    "kategori": "Bilim ve teknoloji",
+    "onemli": true,
+    "baslik": "Sadece sesten Alzheimer tespiti",
+    "ozet": "Geliştirilen yeni bir yöntem, kişilerin sadece sesini dinleyerek Alzheimer riskini yıllar öncesinden tespit edebiliyor.",
+    "kaynak": "Mynet",
+    "zaman": "31 Aralık 15:56",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQYWJqbDkyOUtzeFR3RFJwS1g2MTgxVTRNSVFCWFhicTJ4dEk5ZUM4OGJybnI1UzFaQ2lCUkF5RndlN0dJUzBqNG1KUlpaSmpYdGY0N3RuREtZeERKRlJDRHh5QXo2NkZwOTEySVhnc1ozU3ZNZ3Y0dWVKQ0FZcUd0Yi1uSG00a244MjFqSXZ4YzZ3WExVVlF4eVlBbjdTQnBGXzJhcnBBUldsR2xRNVJtNjdyY2bSAboBQVVfeXFMTkhlcGJyOVVJeGxpY1ZoV2w0ZkY2ZW5fMHE4OXo2bTZUeWxfZUpEeW5DVHA5SjlzeVQyaXJxb1ZvY2ZkbFFXRkRhYW1HNUNIcXdaSzF6MDBlbTV0aEJCTTJzWmNPMXFQaVNkRUNPSW1fQVQ4S1VEY2tkcFFpOHhiRTFFbDJoOTdkWjNqVlhsRzhJZF9CODFFQU9SVlIwMjVNVmJndHVndElLclJUZnpPU0xvcnZBV2hTSk1B?oc=5"
+   }
+  ],
+  "ipucu": "Bu gelişmeler, hem vatandaşların ekonomik planlamalarını doğrudan etkilemesi hem de kamu güvenliği ve sağlık alanındaki güncel riskler açısından yakından takip edilmektedir.",
+  "kaynaklar": []
+ }
+}

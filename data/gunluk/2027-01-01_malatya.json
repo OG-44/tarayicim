@@ -1,0 +1,64 @@
+{
+ "tarih": "2027-01-01",
+ "modul": "malatya",
+ "kaynak": "zamanlanmis",
+ "olusturma": "2027-01-01T07:54:12.551Z",
+ "veri": {
+  "baslik": "Malatya'da 2027 Yılı Hizmet ve Yatırımlarla Başladı",
+  "giris": "Malatya, yeni yılın ilk gününde açıklanan belediye yatırım bilançoları ve alınan güvenlik önlemleriyle güne başladı. Kent genelinde altyapı çalışmalarından yılbaşı tedbirlerine kadar birçok gelişme yakından takip ediliyor.",
+  "haberler": [
+   {
+    "kategori": "Hava ve hizmetler",
+    "onemli": true,
+    "baslik": "Dört İlçede Planlı Elektrik Kesintisi",
+    "ozet": "TEİAŞ tarafından gerçekleştirilecek çalışmalar nedeniyle 1 Ocak 2027 tarihinde Darende, Kuluncak, Akçadağ ve Hekimhan ilçelerindeki toplam 98 mahallede elektrik kesintisi uygulanacak. Kesintinin belirtilen saatler arasında tamamlanması bekleniyor.",
+    "kaynak": "malatyatime",
+    "zaman": "31 Aralık 09:16",
+    "url": "https://www.malatyatime.com/haber/malatyanin-dort-ilcesinde-1-ocak-gunu-saat-1000-ile-1300-arasinda-elektrik-kesilecek-120761"
+   },
+   {
+    "kategori": "Ekonomi ve kent",
+    "onemli": true,
+    "baslik": "Büyükşehir Belediyesi 2026 Yılı Yatırım Bilançosunu Açıkladı",
+    "ozet": "Malatya Büyükşehir Belediyesi, 2026 yılı boyunca gerçekleştirilen asfaltlama, içme suyu hattı ve altyapı çalışmalarının bilançosunu kamuoyuyla paylaştı. Açıklamada, kentin yeniden inşası için yıl boyunca önemli projelerin hayata geçirildiği belirtildi.",
+    "kaynak": "malatyadetay",
+    "zaman": "31 Aralık 12:59",
+    "url": "https://www.malatyadetay.com/malatya-buyuksehir-belediyesi-2026-bilancosunu-acikladi/12584/"
+   },
+   {
+    "kategori": "Yaşam",
+    "baslik": "Malatya'nın 2027 yılındaki ilk bebeği dünyaya geldi",
+    "ozet": "Malatya'da 2027 yılının ilk dakikalarında yeni bir bebek dünyaya geldi. Aile, yılın ilk gününde anne ve baba olmanın mutluluğunu yaşadı.",
+    "kaynak": "Gazete Pencere",
+    "zaman": "1 Ocak 02:54",
+    "url": "https://www.gazetepencere.com/gundem/malatyada-2027nin-ilk-bebegi-umay-bige-oldu-728596h"
+   },
+   {
+    "kategori": "Gündem",
+    "baslik": "Valilik ve Belediyeler Arasında Kurumsal Ziyaret",
+    "ozet": "Valilik makamı, Yeşilyurt Belediyesi'ne iadeyi ziyarette bulunarak deprem sonrası yeniden inşaa sürecini ve devam eden yatırımları değerlendirdi. Görüşmede kurumlar arası iş birliğinin önemine dikkat çekildi.",
+    "kaynak": "malatyanethaber",
+    "zaman": "31 Aralık 10:05",
+    "url": "https://www.malatyanethaber.com.tr/malatya-valisi-erin-den-yesilyurt-belediyesine-ziyaret/119136/"
+   },
+   {
+    "kategori": "Ekonomi ve kent",
+    "baslik": "MOTAŞ Personel Alımı İçin Kura Çekildi",
+    "ozet": "Malatya Büyükşehir Belediyesi bünyesindeki ulaşım kuruluşu MOTAŞ'ta istihdam edilecek 30 şoför için noter huzurunda kura çekimi gerçekleştirildi. Yetkililer, şeffaf süreçlerle personel alımlarının sürdüğünü ifade etti.",
+    "kaynak": "Son Dakika",
+    "zaman": "30 Aralık 15:27",
+    "url": "https://www.sondakika.com/malatya/haber-malatya-da-motas-a-30-sofor-alimi-icin-noter-20576815/"
+   },
+   {
+    "kategori": "Gündem",
+    "baslik": "Yılbaşı Tatili İçin Alınan Güvenlik Önlemleri Duyuruldu",
+    "ozet": "Malatya Valiliği, vatandaşların yılbaşı tatilini huzur ve güven içerisinde geçirebilmesi amacıyla ilgili tüm kurumların gerekli tedbirleri aldığını açıkladı. Ekipler kent genelinde denetimlerini sürdürüyor.",
+    "kaynak": "Malatya Sonsöz Haber",
+    "zaman": "31 Aralık 06:51",
+    "url": "https://malatyasonsoz.com.tr/haber/29429310/malatya-valiligi-yilbasi-tedbirlerini-acikladi"
+   }
+  ],
+  "ipucu": "Bu gelişmeler, Malatya'nın altyapı hedefleri, idari iş birliği ve yeni yıl tedbirlerinin şehir genelindeki günlük yaşamı nasıl etkilediğini göstermektedir.",
+  "kaynaklar": []
+ }
+}

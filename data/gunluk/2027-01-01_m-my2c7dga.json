@@ -1,0 +1,87 @@
+{
+ "tarih": "2027-01-01",
+ "modul": "m-my2c7dga",
+ "kaynak": "zamanlanmis",
+ "olusturma": "2027-01-01T07:54:28.712Z",
+ "veri": {
+  "baslik": "Sismik Navigasyonda Zamanlama, Senkronizasyon ve PPS Dağıtımı",
+  "giris": "Deniz sismik operasyonlarında hassas konumlandırma, milisaniyelik zaman senkronizasyonuna doğrudan bağlıdır. Bu derste, GNSS tabanlı PPS (Pulse Per Second) sinyalleri, NMEA zaman damgaları ve akustik/sismik kayıt sistemlerinin zaman senkronizasyonu incelenmektedir.",
+  "gorsel": {
+   "aciklama": "Zaman Senkronizasyon Akışı",
+   "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 466' font-family='Segoe UI, Arial, sans-serif'><rect width='800' height='466' fill='#ffffff'/><rect width='800' height='8' fill='#1d2b3a'/><text x='40' y='50' font-size='22' font-weight='700' fill='#1d2b3a'>Zaman Senkronizasyon Akışı</text><rect x='100' y='78' width='640' height='46' rx='12' fill='#f3f6f8' stroke='#1d2b3a' stroke-width='2'/><circle cx='62' cy='101' r='19' fill='#1d2b3a'/><text x='62' y='107' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>1</text><text x='120' y='107' font-size='16' fill='#1d2b3a'>Atomik saat veya GNSS uydularından sinyal alımı</text><line x1='420' y1='126' x2='420' y2='142' stroke='#1d2b3a' stroke-width='3'/><polygon points='412,140 428,140 420,150' fill='#1d2b3a'/><rect x='100' y='152' width='640' height='46' rx='12' fill='#ffffff' stroke='#1d2b3a' stroke-width='2'/><circle cx='62' cy='175' r='19' fill='#1d2b3a'/><text x='62' y='181' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>2</text><text x='120' y='181' font-size='16' fill='#1d2b3a'>Ana saat (Master Clock) ünitesine PPS girişi</text><line x1='420' y1='200' x2='420' y2='216' stroke='#1d2b3a' stroke-width='3'/><polygon points='412,214 428,214 420,224' fill='#1d2b3a'/><rect x='100' y='226' width='640' height='46' rx='12' fill='#f3f6f8' stroke='#1d2b3a' stroke-width='2'/><circle cx='62' cy='249' r='19' fill='#1d2b3a'/><text x='62' y='255' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>3</text><text x='120' y='255' font-size='16' fill='#1d2b3a'>Qinsy ve ORCA yazılımlarına zaman damgası aktarımı</text><line x1='420' y1='274' x2='420' y2='290' stroke='#1d2b3a' stroke-width='3'/><polygon points='412,288 428,288 420,298' fill='#1d2b3a'/><rect x='100' y='300' width='640' height='68' rx='12' fill='#ffffff' stroke='#1d2b3a' stroke-width='2'/><circle cx='62' cy='334' r='19' fill='#1d2b3a'/><text x='62' y='340' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>4</text><text x='120' y='329' font-size='16' fill='#1d2b3a'>Sismik kayıt üniteleri ile akustik ping</text><text x='120' y='351' font-size='16' fill='#1d2b3a'>senkronizasyonu</text><line x1='420' y1='370' x2='420' y2='386' stroke='#1d2b3a' stroke-width='3'/><polygon points='412,384 428,384 420,394' fill='#1d2b3a'/><rect x='100' y='396' width='640' height='46' rx='12' fill='#f3f6f8' stroke='#1d2b3a' stroke-width='2'/><circle cx='62' cy='419' r='19' fill='#1d2b3a'/><text x='62' y='425' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>5</text><text x='120' y='425' font-size='16' fill='#1d2b3a'>Veri kalitesi ve jitter (titreşim) kontrolü</text></svg>"
+  },
+  "bolumler": [
+   {
+    "baslik": "Zaman Senkronizasyonunun Önemi",
+    "maddeler": [
+     "Sismik kaynak patlaması (shot) ile akustik alım arasındaki süre hassasiyeti milisaniye mertebesindedir.",
+     "UTC zaman standardı kullanılmazsa, farklı sensörlerden gelen veriler çakışmaz.",
+     "Qinsy yazılımı, tüm sensör verilerini ortak bir zaman eksenine (Time Tagging) oturtur.",
+     "Zaman kaymaları (latency), derinlik ve konum hesaplamalarında büyük hatalara yol açar."
+    ]
+   },
+   {
+    "baslik": "Donanımsal Altyapı ve PPS Kullanımı",
+    "maddeler": [
+     "PPS (Pulse Per Second), saniyenin tam başlangıcını bildiren donanımsal bir darbe sinyalidir.",
+     "RS-232 veya Ethernet üzerinden gelen NMEA cümleleri ile PPS sinyali eşleştirilir.",
+     "Rubidyum veya GNSS tabanlı master saatler sistemin kalbini oluşturur.",
+     "Kablo uzunluklarından kaynaklanan sinyal gecikmeleri (cable delay) kalibre edilmelidir."
+    ]
+   }
+  ],
+  "tablo": {
+   "ad": "Zamanlama Parametreleri Karşılaştırması",
+   "basliklar": [
+    "Parametre",
+    "Açıklama",
+    "Kritik Değer"
+   ],
+   "satirlar": [
+    [
+     "PPS Hassasiyeti",
+     "Darbe kenar doğruluğu",
+     "± 1 mikro saniye"
+    ],
+    [
+     "NMEA Gecikmesi",
+     "Seri port veri iletim süresi",
+     "< 10 milisaniye"
+    ],
+    [
+     "Jitter",
+     "Zamanlama kararsızlığı",
+     "Minimum düzeyde"
+    ]
+   ]
+  },
+  "vaka": {
+   "soru": "Bir sismik operasyonda, multibeam derinlik verileri ile su altı akustik konum (USBL) verileri arasında 50 milisaniyelik bir zaman kayması tespit edildi. Bu durum haritalamayı nasıl etkiler?",
+   "cevap": "Bu kayma, geminin seyir hızı göz önüne alındığında metrelerce konumsal hataya ve deniz tabanı modellerinde (batimetri) yapay basamaklanmalara neden olur; PPS ve NMEA senkronizasyonu acilen kontrol edilmelidir."
+  },
+  "sorular": [
+   {
+    "soru": "Aşağıdakilerden hangisi sismik navigasyonda tam zaman senkronizasyonu sağlamak için kullanılan temel donanımsal sinyaldir?",
+    "secenekler": [
+     "PPS (Pulse Per Second)",
+     "Depth Sounder",
+     "Side Scan Sonar Trigger",
+     "Gyrocompass Heading"
+    ],
+    "dogru": 0,
+    "aciklama": "PPS, saniyenin başlangıcını tam olarak belirten ve tüm sistemleri senkronize eden donanımsal darbe sinyalidir."
+   }
+  ],
+  "ipucu": "Qinsy veya ORCA üzerinde zaman çakışması (Time Stamp Warning) alıyorsanız, öncelikle GNSS alıcısının PPS kablo bağlantılarını ve baud rate ayarlarını kontrol edin.",
+  "gorev": "Kullandığınız navigasyon yazılımında (örneğin Qinsy) zaman çubuğunu (Time Synchronization Status) inceleyerek olası gecikmeleri raporlayın.",
+  "kaynaklar": [
+   {
+    "ad": "Qinsy Online Help - Time Synchronization"
+   },
+   {
+    "ad": "IMCA Guidelines on Positioning Systems"
+   }
+  ],
+  "uyari": "Zaman damgası hataları (Time Lag), tüm jeofiziksel yorumlamayı geçersiz kılabilir; bu nedenle hatlar arası geçişte mutlaka QC yapılmalıdır."
+ }
+}

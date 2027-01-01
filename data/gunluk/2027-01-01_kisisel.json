@@ -1,0 +1,97 @@
+{
+ "tarih": "2027-01-01",
+ "modul": "kisisel",
+ "kaynak": "zamanlanmis",
+ "olusturma": "2027-01-01T07:53:46.673Z",
+ "veri": {
+  "baslik": "Beden dili: mülakatta oturuş ve jestler",
+  "giris": "Sismik araştırma gemisinde online navigatör olarak kariyer yaparken, kıyıdaki mülakatlarda ilk izlenim oturuş ve jestlerle kalıcı hale gelir. Amy Cuddy'nin Harvard araştırmaları, açık ve geniş oturuşun testosteronu artırıp kortizolü düşürerek özgüveni tetiklediğini kanıtlamıştır.",
+  "gorsel": {
+   "aciklama": "Mülakat Oturuş ve Jest Adımları",
+   "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 444' font-family='Segoe UI, Arial, sans-serif'><rect width='800' height='444' fill='#ffffff'/><rect width='800' height='8' fill='#2f8a4a'/><text x='40' y='50' font-size='22' font-weight='700' fill='#2f8a4a'>Mülakat Oturuş ve Jest Adımları</text><rect x='100' y='78' width='640' height='46' rx='12' fill='#f3f6f8' stroke='#2f8a4a' stroke-width='2'/><circle cx='62' cy='101' r='19' fill='#2f8a4a'/><text x='62' y='107' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>1</text><text x='120' y='107' font-size='16' fill='#1d2b3a'>Sandalyeye dik ve sırtı yaslayarak otur</text><line x1='420' y1='126' x2='420' y2='142' stroke='#2f8a4a' stroke-width='3'/><polygon points='412,140 428,140 420,150' fill='#2f8a4a'/><rect x='100' y='152' width='640' height='46' rx='12' fill='#ffffff' stroke='#2f8a4a' stroke-width='2'/><circle cx='62' cy='175' r='19' fill='#2f8a4a'/><text x='62' y='181' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>2</text><text x='120' y='181' font-size='16' fill='#1d2b3a'>Ayak tabanlarını yere tam basarak sabitle</text><line x1='420' y1='200' x2='420' y2='216' stroke='#2f8a4a' stroke-width='3'/><polygon points='412,214 428,214 420,224' fill='#2f8a4a'/><rect x='100' y='226' width='640' height='46' rx='12' fill='#f3f6f8' stroke='#2f8a4a' stroke-width='2'/><circle cx='62' cy='249' r='19' fill='#2f8a4a'/><text x='62' y='255' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>3</text><text x='120' y='255' font-size='16' fill='#1d2b3a'>Omuzları rahat bırak, elleri diz üzerine koy</text><line x1='420' y1='274' x2='420' y2='290' stroke='#2f8a4a' stroke-width='3'/><polygon points='412,288 428,288 420,298' fill='#2f8a4a'/><rect x='100' y='300' width='640' height='46' rx='12' fill='#ffffff' stroke='#2f8a4a' stroke-width='2'/><circle cx='62' cy='323' r='19' fill='#2f8a4a'/><text x='62' y='329' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>4</text><text x='120' y='329' font-size='16' fill='#1d2b3a'>Jestleri göğüs hizasında kontrollü kullan</text><line x1='420' y1='348' x2='420' y2='364' stroke='#2f8a4a' stroke-width='3'/><polygon points='412,362 428,362 420,372' fill='#2f8a4a'/><rect x='100' y='374' width='640' height='46' rx='12' fill='#f3f6f8' stroke='#2f8a4a' stroke-width='2'/><circle cx='62' cy='397' r='19' fill='#2f8a4a'/><text x='62' y='403' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>5</text><text x='120' y='403' font-size='16' fill='#1d2b3a'>Kapalı bacak bacak üstüne atmaktan kaçın</text></svg>"
+  },
+  "bolumler": [
+   {
+    "baslik": "Bilimsel Gerçekler ve Yaygın Mitler",
+    "maddeler": [
+     "Mit: Kollarını kavuşturmak her zaman savunmadır. Gerçek: Soğuk gemi köprüsünde kollar bazen sadece ısınma refleksi olabilir ancak mülakatta kapalılık sinyalidir.",
+     "Albert Mehrabian'ın iletişim modeline göre beden dili mülakat anında kararların büyük kısmını etkiler.",
+     "Geniş ve hakimiyet kuran oturuşlar yerine dengeli ve erişilebilir duruşlar işe alımda daha yüksek puan alır.",
+     "Online navigasyon ekranları başında kambur durma alışkanlığı mülakat masasına taşınmamalıdır."
+    ]
+   },
+   {
+    "baslik": "Gemi ve Vardiya Hayatından Örnekler",
+    "maddeler": [
+     "Vardiya değişim toplantısında kaptanın karşısında dik oturmak güvenilirlik hissi yaratır.",
+     "Sismik veri analiz mülakatında elleri masanın altında gizlemek yerine görünür kılmak şeffaflık göstergesidir.",
+     "Dar gemi kabinlerinde bacak bacak üstüne atarak alan işgal etmek yerine dengeli oturuş profesyonel duruştur."
+    ]
+   }
+  ],
+  "tablo": {
+   "ad": "Mülakatta Oturuş ve Jest Analizi",
+   "basliklar": [
+    "Beden Dili Sinyali",
+    "Mülakattaki Anlamı",
+    "Doğru Uygulama"
+   ],
+   "satirlar": [
+    [
+     "Kolları göğüste kavuşturmak",
+     "Savunma ve mesafe",
+     "Elleri diz üstünde açık tutmak"
+    ],
+    [
+     "Hafif öne eğilmek",
+     "İlgi ve odaklanma",
+     "Gövdeyi dik tutup başı eğmek"
+    ],
+    [
+     "Aşırı el kol hareketi",
+     "Kontrol kaybı ve kaygı",
+     "Göğüs hizasında sınırlı jestler"
+    ]
+   ]
+  },
+  "vaka": {
+   "soru": "Online navigasyon mülakatına giren bir aday, dar bir kabinde dizüstü bilgisayarla otururken kambur durmakta ve kollarını sıkıca bağlamaktadır. Bu durum mülakat ekibine nasıl yansır?",
+   "cevap": "Adayın kapalı ve güvensiz bir imaj çizmesine, stres altında zorlandığı algısının oluşmasına yol açar."
+  },
+  "sorular": [
+   {
+    "soru": "Amy Cuddy'nin güç pozları araştırması hangi hormonlar üzerindeki etkiyi inceler?",
+    "secenekler": [
+     "Adrenalin ve İnsülin",
+     "Testosteron ve Kortizol",
+     "Melatonin ve Dopamin",
+     "Östrojen ve Tiroksin"
+    ],
+    "dogru": 1,
+    "aciklama": "Güç pozları testosteronu artırıp stres hormonu kortizolü düşürür."
+   },
+   {
+    "soru": "Mülakat sırasında ellerin masanın üzerinde görünür olması neyi simgeler?",
+    "secenekler": [
+     "Tehdit",
+     "Şeffaflık ve güven",
+     "Kaygı",
+     "Uykusuzluk"
+    ],
+    "dogru": 1,
+    "aciklama": "Ellerin görünür olması dürüstlük ve açıklık sinyali verir."
+   }
+  ],
+  "ipucu": "Mülakata oturmadan önce omuzlarını geriye al ve derin bir nefes ver; bu bedenindeki gerginliği anında azaltır.",
+  "gorev": "Bugün ayna karşısında 2 dakikalık bir mülakat simülasyonu yap ve oturuşunu video ile kaydedip incele.",
+  "kaynaklar": [
+   {
+    "ad": "Presence: Bringing Your Boldest Self to Your Biggest Challenges"
+   },
+   {
+    "ad": "The Nonverbal Advantage"
+   }
+  ],
+  "uyari": null
+ }
+}
