@@ -2,64 +2,64 @@
  "tarih": "2027-01-01",
  "modul": "m-my0xtq9n",
  "kaynak": "zamanlanmis",
- "olusturma": "2027-01-01T09:34:19.379Z",
+ "olusturma": "2027-01-01T09:53:03.496Z",
  "veri": {
-  "baslik": "Dünya Genelinde Terör Saldırıları ve Yargı Gelişmeleri Gündemde",
-  "giris": "Pakistan'da bir kontrol noktasına düzenlenen terör saldırısında 18 asker hayatını kaybederken, bölgede düzenlenen operasyonlarda 23 militan etkisiz hale getirildi. Türkiye ve Hindistan'da ise geçmiş saldırılara ilişkin yürütülen kritik terör yargılamalarında önemli adımlar atıldı.",
+  "baslik": "1 Ocak 2027: Pakistan'da Terör Saldırısı ve Hindistan'da Yargı Süreci",
+  "giris": "Bugün, Pakistan'ın Belucistan bölgesinde güvenlik güçlerine yönelik düzenlenen ve 18 askerin hayatını kaybettiği saldırı ön plana çıkıyor. Ayrıca, Hindistan'da 2025 yılındaki terör saldırısıyla ilgili hukuki süreçler devam ediyor.",
   "haberler": [
    {
-    "kategori": "Son Dakika",
+    "kategori": "Dünya",
     "onemli": true,
-    "baslik": "Pakistan'da Güvenlik Noktasına Terör Saldırısı: 18 Asker Hayatını Kaybetti",
-    "ozet": "Belucistan eyaletine bağlı Noshki bölgesinde bir güvenlik noktasına düzenlenen saldırıda 18 asker yaşamını yitirdi. Pakistan ordusunun bölgedeki operasyonlarında 23 terörist etkisiz hale getirildi.",
-    "kaynak": "Türkiye Gazetesi",
-    "zaman": "31 Aralık 18:00",
-    "url": "https://www.turkiyegazetesi.com.tr/dunya/belucistanda-kanli-saldiri-18-asker-oldu-23-terorist-etkisiz-hale-getirildi-1839705"
-   },
-   {
-    "kategori": "Güvenlik",
-    "onemli": true,
-    "baslik": "Reina Saldırganının Cezası Yargıtay Tarafından Onandı",
-    "ozet": "Yargıtay 3. Ceza Dairesi, Reina saldırısının faili Abdulkadir Masharipov'a verilen 40 kez ağırlaştırılmış müebbet ve 1368 yıl hapis cezasını kesinleştirdi. Dosya kapsamındaki 31 sanığın süreli hapis cezaları da onaylandı.",
-    "kaynak": "Haberler.com",
-    "zaman": "31 Aralık 16:16",
-    "url": "https://www.haberler.com/guncel/reina-saldirisi-faili-masharipov-un-40-kez-20582153-haberi/"
+    "baslik": "Pakistan'da güvenlik noktasına saldırı",
+    "ozet": "Belucistan eyaletinin Noshki bölgesinde bir güvenlik noktasına düzenlenen terör saldırısında 18 asker hayatını kaybetti. Çıkan çatışmada 13 terörist etkisiz hale getirildi.",
+    "kaynak": "AKŞAM",
+    "zaman": "31 Aralık 15:47",
+    "url": "https://www.aksam.com.tr/dunya/pakistanda-guvenlik-noktasina-saldiri-18-asker-hayatini-kaybetti/haber-1726870"
    },
    {
     "kategori": "Dünya",
     "onemli": true,
-    "baslik": "Hindistan'da Pahalgam Saldırısı Failleri İçin Gıyabi Yargılama Başladı",
-    "ozet": "Ulusal Soruşturma Ajansı (NIA), 26 kişinin ölümüne yol açan 2025 yılındaki Pahalgam saldırısıyla ilgili LeT lideri Hafiz Saeed ve diğer şüpheliler hakkında gıyaben yargılama sürecini başlattı.",
-    "kaynak": "Times Now on MSN",
-    "zaman": "1 Ocak 03:09",
-    "url": "https://www.msn.com/en-in/news/other/pahalgam-terror-attack-let-chief-hafiz-saeed-pakistan-based-terrorists-face-trial-in-absentia-by-nia/ar-AA2kIp06"
-   },
-   {
-    "kategori": "Dünya",
-    "baslik": "Times Square'de Yılbaşı Öncesi Terör Tedbirleri Artırıldı",
-    "ozet": "New York Polisi, yüksek seyreden terör tehdidi nedeniyle Times Square'deki kutlamalar öncesinde güvenlik önlemlerini en üst seviyeye çıkardı.",
-    "kaynak": "TRT Haber",
-    "zaman": "31 Aralık 03:23",
-    "url": "https://www.trthaber.com/haber/dunya/new-yorkta-teror-saldirisi-endisesiyle-times-squarede-siki-guvenlik-onlemleri-968549.html"
+    "baslik": "Pahalgam saldırısı için gıyabi yargılama başladı",
+    "ozet": "Hindistan Ulusal Soruşturma Ajansı (NIA), 2025 yılında 26 kişinin hayatını kaybettiği Pahalgam saldırısı nedeniyle Hafız Saeed ve Pakistan merkezli diğer şüpheliler hakkında gıyabi yargılama başlattı.",
+    "kaynak": "Outlook India",
+    "zaman": "31 Aralık 17:34",
+    "url": "https://www.outlookindia.com/national/nia-begins-trial-in-absentia-against-hafiz-saeed-in-pahalgam-terror-attack-case"
    },
    {
     "kategori": "Güvenlik",
-    "baslik": "Iğdır'da Okul Saldırısı Riski Soruşturma Dosyasına Girdi",
-    "ozet": "Iğdır'da yürütülen nihilizm soruşturmasında tutuklanan şüpheliye yönelik emniyet raporunda olası bir okul saldırısı riskinin ayrıntıları yer aldı.",
+    "baslik": "Sarıyer'de silahlı saldırı soruşturması",
+    "ozet": "Rapçi Sagopa Kajmer'in eski menajeri Alican Parlak'ın evine yönelik 21 Aralık'ta gerçekleştirilen silahlı saldırı ile ilgili 5 şüpheli tutuklandı.",
+    "kaynak": "Son Dakika",
+    "zaman": "29 Aralık 11:09",
+    "url": "https://www.sondakika.com/3-sayfa/haber-sagopa-nin-eski-menajerinin-evine-saldiriyla-20572741/"
+   },
+   {
+    "kategori": "Güvenlik",
+    "baslik": "Iğdır'da okul saldırısı riski soruşturması",
+    "ozet": "Iğdır'da yürütülen bir nihilizm soruşturması kapsamında, bir okul saldırısı riskiyle bağlantılı olduğu değerlendirilen şüpheli çocuğa dair emniyet raporunun detayları ortaya çıktı.",
     "kaynak": "abcgazetesi",
     "zaman": "31 Aralık 08:22",
     "url": "https://abcgazetesi.com.tr/gundem/igdirdaki-nihilizm-sorusturmasinin-ayrintilari-ortaya-cikti-okul-saldirisi-riski-881968"
    },
    {
     "kategori": "Dünya",
-    "baslik": "Bourbon Street Saldırısının İkinci Yılında Kayıplar Anıldı",
-    "ozet": "New Orleans'ta gerçekleşen Bourbon Street terör saldırısının ikinci yıl dönümünde hayatını kaybedenler anılırken, bölgede alınan ilave güvenlik önlemleri değerlendirildi.",
-    "kaynak": "WDSU on MSN",
-    "zaman": "31 Aralık 18:50",
-    "url": "https://www.msn.com/en-us/news/other/two-years-later-new-orleans-continues-to-mourn-lives-lost-after-bourbon-street-terror-attack/ar-AA2kI5ME"
+    "baslik": "Fransa'da abaya yasağı tartışması",
+    "ozet": "Cumhurbaşkanı adayı David Lisnard, abaya yasağını gelecekte yaşanabilecek olası terör saldırıları ve siyasi koşullara bağlayan bir açıklama yaptı.",
+    "kaynak": "Son Dakika",
+    "zaman": "29 Aralık 18:13",
+    "url": "https://www.sondakika.com/guncel/haber-lisnard-abaya-yasagini-secilme-ve-yeni-teror-20573723/"
+   },
+   {
+    "kategori": "Dünya",
+    "onemli": true,
+    "baslik": "ABD'den Küba'ya yönelik tehditler",
+    "ozet": "Başkan Donald Trump, Küba'nın gizli silah programı yürüttüğünü iddia ederek askeri saldırıların artabileceği yönünde uyarılarda bulundu.",
+    "kaynak": "Mynet",
+    "zaman": "28 Aralık 13:37",
+    "url": "https://www.mynet.com/haber/son-dakika-trump-tan-kuba-ya-yeni-saldiri-tehdidi-gizlice-silah-programi-yurutuyordu-110107326996"
    }
   ],
-  "ipucu": "Pakistan ve Güney Asya'daki terör hareketliliği bölgesel kırılganlığı artırırken, uluslararası yargılamalar ve kesinleşen cezalar küresel terörle mücadelede hukuki yaptırımların kararlılıkla sürdüğünü göstermektedir.",
+  "ipucu": "Pakistan'daki saldırı bölgedeki güvenlik dengelerini sarsarken, Hindistan'daki yargı süreci uluslararası terörle mücadele iş birliği açısından kritik bir örnek teşkil ediyor.",
   "kaynaklar": []
  }
 }

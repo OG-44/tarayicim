@@ -2,80 +2,72 @@
  "tarih": "2027-01-01",
  "modul": "gundem",
  "kaynak": "zamanlanmis",
- "olusturma": "2027-01-01T09:24:56.008Z",
+ "olusturma": "2027-01-01T09:49:34.709Z",
  "veri": {
-  "baslik": "Yeni Yılın İlk Gününde Ekonomi Düzenlemeleri ve Dış Politika Gündemde",
-  "giris": "2027 yılına girilirken Türkiye'de vergi dilimleri ve yeni trafik sigortası zorunlulukları yürürlüğe girdi. Dış politikada Pentagon'un F-35 açıklaması öne çıkarken, Erzurum'daki otobüs kazası ve Gazze'deki saldırılar yeni yılın ilk gününe damga vurdu.",
+  "baslik": "1 Ocak 2027 Gündemi: Türkiye ve Dünyada Öne Çıkan Gelişmeler",
+  "giris": "Yeni yılın ilk gününde Gazze'deki gelişmeler ve toplumsal gösteriler öne çıkarken, Türkiye'de ulaşım ve kamu yönetimine dair yeni kararlar yürürlüğe girdi. Erzurum'da meydana gelen otobüs kazası ve sağlık alanındaki yenilikler günün diğer önemli başlıkları arasında yer aldı.",
   "haberler": [
    {
-    "kategori": "Ekonomi",
-    "onemli": true,
-    "baslik": "2027 Yılı Gelir Vergisi Dilimleri Belli Oldu",
-    "ozet": "Yeni yıla girilmesiyle birlikte 2027 yılı için uygulanacak gelir vergisi dilimleri netleşti.",
-    "kaynak": "Bloomberght",
-    "zaman": "31 Aralık 19:37",
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNEY1Zk1HNEJBcENZUGhaWDVVN2dESEpoclhiWWJucEkxYjF0cF8xS2ZGSm1YbGY5dVB4NUJOZEhhTDZUMC1QZVcxWTZ0YXdveVJOTUVBN3VNbDlPZmZITXBwbW5DVkNQQlZYVTNmWmtHbjl5aFR3Nm05dnpXSkdGTw?oc=5"
-   },
-   {
     "kategori": "Türkiye",
     "onemli": true,
-    "baslik": "Erzurum'da Tur Otobüsü Kazası: 23 Can Kaybı",
-    "ozet": "Erzurum'da şarampole devrilen tur otobüsünde 23 kişi hayatını kaybederken 26 kişi de yaralandı.",
-    "kaynak": "Anadolu Ajansı",
-    "zaman": "31 Aralık 20:20",
-    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQR1E0OFBqbmxVR3RoSTk5SFlXRGRVMW5oX0dpQW12Rk9XeXZWOGtfVEs3SkpJOEU0VWhfcEV0eFVVb3p3eE5TUUNGd21IYUpzWktXN2FGZlBaZ1AtSDZVQU5YX0ZmNFdnSEJVRExoTm01bFc1bmI2dE1sMFdZako3dW9QTl9uREtoYW5NNUcxYXl5Q2FHM2pocDJCTE81b1hZMU5oZmNBWHdva3JqdG5fcFNETXI1SU9HYmlFNERsWXpLT2hRZGhNckttVGtCNEdsaVE?oc=5"
+    "baslik": "Galata Köprüsü'nde Gazze'ye Destek Yürüyüşü",
+    "ozet": "Yüz binlerce kişi, Gazze'de yaşananlara dikkat çekmek ve destek vermek amacıyla Galata Köprüsü'nde bir araya geldi.",
+    "kaynak": "TRT Haber",
+    "zaman": "1 Ocak 08:12",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWmFHTW1jSkc3dHJTV2RVdFQ5ckJkZ3BmeHpKeDEyNTdzYVRfMElPVXdHQmxUZEgxM3VTU2FneDBCVTNyOWw1WXZBTFQ5Qmk1ajRpQUZ3cGNaZjVQZ24tbVA5Y0JpNXRzYzVLYVhuSXRIU1ZBc2RkU0FRU3RUUDNqdlV3TUdMOHloTVhNNTh0dUlHdU9FQXo2MkNFV1E0MHA2NlNiS01mRXlYQVRhWTYwVWNlNWc?oc=5"
    },
    {
     "kategori": "Dünya",
     "onemli": true,
-    "baslik": "Pentagon'dan Türkiye'ye F-35 Açıklaması",
-    "ozet": "ABD Savunma Bakanlığı, Türkiye'nin F-35 programına dönüşüyle ilgili soruya yeniden işbirliğinin önünün açıldığı yanıtını verdi.",
-    "kaynak": "Cumhuriyet",
-    "zaman": "31 Aralık 12:58",
-    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNSEl5ZTNOaVVwR2RycXRuaE50aXRkNVdkdW5NSHA2VTdJMElTWjFWWHV1MVBGOElyYzhiMzJEZ2NlZV9RV0IwanltS3Y3UXN5dklrTFEtbW5FWUpMMV9tWDI1S0wtTDZmUjZOQUlmX2dHSDRqUWtjNHFzSzl6d2E1S1huMHIyd3M0RV9QbENEZ0NmZkRqd093UnFEX2RpNjE3czZJeURGZWxabEIxU3VEQXAxMnA3SE9OQ2kyZjlNS2tYTTJuQkZCUFVEV0IzTHNDcFVPckp1S0VWbzBvREI1aDYySkdWTjBFUVE?oc=5"
-   },
-   {
-    "kategori": "Türkiye",
-    "baslik": "Elektrikli Bisikletlere Trafik Sigortası Zorunluluğu Başladı",
-    "ozet": "Motorlu bisiklet ve elektrikli bisikletler için zorunlu trafik sigortası uygulaması 1 Ocak itibarıyla devreye girdi.",
-    "kaynak": "NTV Haber",
-    "zaman": "1 Ocak 08:09",
-    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNeW1PWGFNVnhZT2xvdndMVjlPZnUyb1RGS2VhSzd3dHRyM1YtNFlkLV9acUFRd2Z4dURfaG05NGY3aVVZU2F5Tl90blZ3amVNdWdZUXZ2U243RFRaUWpGVnNNcjFzcllvM0MzUzJyaWdWczhPSTFCb1ltc0lfUUF0cGhpMGZlQUNNa3lDT19ycnZMaHJBdmtUTnJldGZnNkQyaXFJU3Q3ZlotbG5rellCaWtxRFpWdw?oc=5"
-   },
-   {
-    "kategori": "Dünya",
-    "baslik": "Gazze'de Yeni Yılın İlk Saldırıları: 6 Ölü",
-    "ozet": "Yeni yıla bombaların hedefinde giren Gazze'de gerçekleştirilen saldırılarda 6 kişi yaşamını yitirdi.",
+    "baslik": "Gazze Yeni Yıla Saldırılarla Girdi",
+    "ozet": "Yeni yılın ilk saatlerinde Gazze'ye düzenlenen bombalı saldırılar sonucunda 6 kişi hayatını kaybetti.",
     "kaynak": "Sözcü Gazetesi",
     "zaman": "1 Ocak 09:06",
     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQOUt2ZzZrcjUwR1cxeTBad2NmYVNGeTB6MTJ3RnFQUFJ1XzB3MnRxWWszSGJoM29GMXY3RU0xUmlOZDJ6VVJDMmpLVlNUMkRrTnlaRHVkeWkwSzJuQ1NKTkl3cXNCYkp0UE81bk5JaWlXdVdrb19qSEZ4UmtjVmJFbGo2Tk8?oc=5"
    },
    {
     "kategori": "Türkiye",
-    "baslik": "TBMM'de SMS Kararı: Milletvekili Verileri İmha Edilecek",
-    "ozet": "Fon vurgununun ardından Türkiye Büyük Millet Meclisi'nde alınan kararla milletvekillerine ait verilerin imha edileceği açıklandı.",
+    "onemli": true,
+    "baslik": "Erzurum'da Tur Otobüsü Kazası: 23 Ölü, 26 Yaralı",
+    "ozet": "Erzurum'da tur otobüsünün şarampole devrilmesi sonucu meydana gelen kazada 23 kişi yaşamını yitirdi, 26 kişi yaralandı.",
+    "kaynak": "Anadolu Ajansı",
+    "zaman": "31 Aralık 20:20",
+    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQR1E0OFBqbmxVR3RoSTk5SFlXRGRVMW5oX0dpQW12Rk9XeXZWOGtfVEs3SkpJOEU0VWhfcEV0eFVVb3p3eE5TUUNGd21IYUpzWktXN2FGZlBaZ1AtSDZVQU5YX0ZmNFdnSEJVRExoTm01bFc1bmI2dE1sMFdZako3dW9QTl9uREtoYW5NNUcxYXl5Q2FHM2pocDJCTE81b1hZMU5oZmNBWHdva3JqdG5fcFNETXI1SU9HYmlFNERsWXpLT2hRZGhNckttVGtCNEdsaVE?oc=5"
+   },
+   {
+    "kategori": "Türkiye",
+    "baslik": "TBMM'de Milletvekili SMS Verilerinin İmhası Kararı",
+    "ozet": "Gündeme gelen fon vurgunu olayının ardından TBMM yönetimi, milletvekillerine ait SMS verilerinin imha edilmesine karar verdi.",
     "kaynak": "Cumhuriyet",
     "zaman": "1 Ocak 11:03",
     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPT2xvVVQ1RS1jZTI5cGtTRG03TFRNSzdRUE5reDRQUUg2WTAzUUhFSGhGUFl6OUY4dl9uNWNmbDh0bGV4cDBqWE05QmRzM1lzbkh0V3ZtVnpuS01yVHhuMlZ2U0N6aWl6Tnl2SFFNRG1SUG84WWdlVE9kcFdxdnJ0ZV9Mc3VEVzZkZUdHOEZKMlZzWW5wZTlNUVh0ZFpoMXpCaXJmREx3MEFoMF9OR3JqZFBlQldvYVJDUGVuMXdRSjRvcmJIVExCN3pIREM?oc=5"
    },
    {
     "kategori": "Ekonomi",
-    "baslik": "Motorin Fiyatlarına İndirim Geldi",
-    "ozet": "Akaryakıt ürünlerinden motorinin pompa satış fiyatlarında indirime gidildi.",
-    "kaynak": "Diken",
-    "zaman": "31 Aralık 08:01",
-    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPSXJ4eTVyNk5zclZIMEdCWGhXeF9qNHcwZmZLdjdlaUM1R01SUi1JVTJJTWloRWhaeTRTR0FyMWV0MlpLeE40SEdrM1NFX1hhNTFkUUMwalpnNUJGX2ZOdW11MVNXeGx4MVVtU0twQ2JueVRIeGNqbzd2cldZZWdpbC00aWs?oc=5"
+    "baslik": "Motosikletlerde Zorunlu Sigorta Dönemi Başladı",
+    "ozet": "Trafik mevzuatında yapılan yeni düzenlemeyle kapsama alınan motosiklet türleri için zorunlu sigorta şartı yürürlüğe girdi.",
+    "kaynak": "Sözcü Gazetesi",
+    "zaman": "1 Ocak 11:24",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZzh3LTI3a3N2WVVKczhrM1NfX2x0QUVsbXBOQjBNOXR6RVlaVnBFS3MxTGVFb013RElJbkhab0tMSHN1cy10dElJZm01MU1hUUhaeFBudmtleGtUaFFveUxuS29sOG9ueS1Zd3I1SFAtalVFdk52bkdqUHBMUTZZdldzYlNJdE00YllKT0tDdFlxWWFycVRQZklxemlUUQ?oc=5"
+   },
+   {
+    "kategori": "Ekonomi",
+    "baslik": "Gümüş Fiyatlarında 2026 Yılında Sert Düşüş",
+    "ozet": "Gümüş fiyatları 2026 yılı genelinde yüzde 40,6 gerileyerek 1981 yılından bu yana en sert yıllık düşüşünü gerçekleştirdi.",
+    "kaynak": "Son Dakika",
+    "zaman": "1 Ocak 11:13",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUXhfdUVveDdMSUstd29yMDNjQTg2VTMwa05VcWpEQkdQLVh3V1dTeDVuUkV6MGpaeEdGLU1FZlV6SWtMbHVjODhoRDZaXzdWd2N5Z1kyeHVwaklORFlBRlpRZkxwMy01aVVKRHNHRWdMMkY3eUpOQjFaaXZhakNWM2hsZUNZcy1ZcWd1NjlhOUlScHJoLVZ1MTZrNEhzVEnSAZoBQVVfeXFMUDk5cl9yT3FpYUdhY3FLRFM5eWdKUGZrQjZmSi1hQ1JUUlJndDZUNkVTYVBETVkxUHdjRmxYUG9LS1ZlOXUtSDJJN18yZDJiaTZ5dFJSbWlsaURlNDJiQTJfc3p6ek1HalVYcXozWVJlY1ZuaERCSUVHM0JOYTFRTGlxdlZSVExBcFp5V3lfM0xBbEFCTjE5NE1lZw?oc=5"
    },
    {
     "kategori": "Bilim ve teknoloji",
-    "baslik": "Tek İğne Deliğinden Tümör Tedavisi Uygulandı",
-    "ozet": "Geliştirilen yeni yöntemle tümör tedavisi gören 8 hasta, operasyonun ardından aynı gün taburcu edildi.",
+    "baslik": "Tek İğne Deliğinden Tümör Tedavisinde Yeni Yöntem",
+    "ozet": "Geliştirilen yeni tıbbi yöntemle tek iğne deliğinden müdahale edilen 8 tümör hastası operasyonla aynı gün taburcu edildi.",
     "kaynak": "Hürriyet",
     "zaman": "1 Ocak 09:48",
     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZ1lXS3hVVjdrdDFGbFluUHVocHA3Uno0VmtXSUJILVpFcEdOVElsRmFiVVYzQ0lfczZqZWdwY0dOZnhTMlU5LV9JUEI1VXB1NURHRU1VRE80Q0Joek9UcGFabDRUV0xSdTBnMDFNWUZNZ25pOUFMU1FQVFU2b083c1ZKSkNxQlhPTk81dnR6WUNQX1I2N0t3S3p2SHI1MVdNTEJPdl9pOXA3aTA?oc=5"
    }
   ],
-  "ipucu": "Yeni yılın ilk gününde yürürlüğe giren mali ve yasal düzenlemeler vatandaşların bütçesini ve günlük yaşamını doğrudan etkilerken, savunma alanındaki uluslararası temaslar dış politikada yeni bir döneme işaret ediyor.",
+  "ipucu": "Yeni yılla birlikte yürürlüğe giren yeni mevzuatlar ve ekonomik veriler toplumsal hayatı şekillendirirken, Orta Doğu'daki insani kriz ve güvenlik gündemi önemini koruyor.",
   "kaynaklar": []
  }
 }
