@@ -1,0 +1,99 @@
+{
+ "tarih": "2027-01-02",
+ "modul": "m-my2c7dga",
+ "kaynak": "zamanlanmis",
+ "olusturma": "2027-01-02T07:44:36.131Z",
+ "veri": {
+  "baslik": "Deniz Altı Yapısal Jeolojisi ve Sismik Yorumlama Entegrasyonu",
+  "giris": "Bugünkü NAV modülümüzde, toplanan yüksek çözünürlüklü batimetrik ve akustik verilerin deniz altı yapısal jeolojisi ile nasıl bütünleştirildiğini inceliyoruz. Bu entegrasyon, sismik yorumlama aşamasında fay hatlarının, heyelan kütlelerinin ve potansiyel tehlikelerin milimetrik hassasiyetle haritalanmasını sağlar.",
+  "gorsel": {
+   "aciklama": "Jeofiziksel Veri Entegrasyon Akışı",
+   "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 466' font-family='Segoe UI, Arial, sans-serif'><rect width='800' height='466' fill='#ffffff'/><rect width='800' height='8' fill='#1d2b3a'/><text x='40' y='50' font-size='22' font-weight='700' fill='#1d2b3a'>Jeofiziksel Veri Entegrasyon Akışı</text><rect x='100' y='78' width='640' height='46' rx='12' fill='#f3f6f8' stroke='#1d2b3a' stroke-width='2'/><circle cx='62' cy='101' r='19' fill='#1d2b3a'/><text x='62' y='107' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>1</text><text x='120' y='107' font-size='16' fill='#1d2b3a'>Ham akustik ve batimetrik verinin toplanması</text><line x1='420' y1='126' x2='420' y2='142' stroke='#1d2b3a' stroke-width='3'/><polygon points='412,140 428,140 420,150' fill='#1d2b3a'/><rect x='100' y='152' width='640' height='46' rx='12' fill='#ffffff' stroke='#1d2b3a' stroke-width='2'/><circle cx='62' cy='175' r='19' fill='#1d2b3a'/><text x='62' y='181' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>2</text><text x='120' y='181' font-size='16' fill='#1d2b3a'>Veri temizleme, filtreleme ve QC süreçleri</text><line x1='420' y1='200' x2='420' y2='216' stroke='#1d2b3a' stroke-width='3'/><polygon points='412,214 428,214 420,224' fill='#1d2b3a'/><rect x='100' y='226' width='640' height='46' rx='12' fill='#f3f6f8' stroke='#1d2b3a' stroke-width='2'/><circle cx='62' cy='249' r='19' fill='#1d2b3a'/><text x='62' y='255' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>3</text><text x='120' y='255' font-size='16' fill='#1d2b3a'>Qinsy ve Nautilus ile koordinat sistemine oturtma</text><line x1='420' y1='274' x2='420' y2='290' stroke='#1d2b3a' stroke-width='3'/><polygon points='412,288 428,288 420,298' fill='#1d2b3a'/><rect x='100' y='300' width='640' height='68' rx='12' fill='#ffffff' stroke='#1d2b3a' stroke-width='2'/><circle cx='62' cy='334' r='19' fill='#1d2b3a'/><text x='62' y='340' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>4</text><text x='120' y='329' font-size='16' fill='#1d2b3a'>Sismik kesitler ile 3D batimetri modelinin</text><text x='120' y='351' font-size='16' fill='#1d2b3a'>çakıştırılması</text><line x1='420' y1='370' x2='420' y2='386' stroke='#1d2b3a' stroke-width='3'/><polygon points='412,384 428,384 420,394' fill='#1d2b3a'/><rect x='100' y='396' width='640' height='46' rx='12' fill='#f3f6f8' stroke='#1d2b3a' stroke-width='2'/><circle cx='62' cy='419' r='19' fill='#1d2b3a'/><text x='62' y='425' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>5</text><text x='120' y='425' font-size='16' fill='#1d2b3a'>Jeolojik yapıların yorumlanması ve raporlama</text></svg>"
+  },
+  "bolumler": [
+   {
+    "baslik": "Deniz Tabanı Morfolojisi ve Yapısal Unurlar",
+    "maddeler": [
+     "Multibeam ekosounder verileri kullanılarak deniz tabanındaki en küçük topoğrafik değişimler bile yüksek çözünürlükle modellenir.",
+     "Kıta sahanlığı eğimleri, kanyonlar ve deniz altı vadileri sismik navigasyon hatlarının planlanmasında kritik rol oynar.",
+     "Fay hatlarının deniz tabanındaki izleri (sarpklar ve ötelemeler) batimetrik haritalar üzerinden doğrudan tespit edilir.",
+     "Akustik backscatter (geri saçılım) verileri, tabanın sertlik derecesini ve sediman tipini (kum, çakıl, çamur) ortaya koyar."
+    ]
+   },
+   {
+    "baslik": "Sismik Yorumlama ile Navigasyonun Buluştuğu Noktalar",
+    "maddes": null,
+    "maddeler": [
+     "Streamer konumlandırma doğruluğu, sismik yansımaların derinlik ve konum eksenindeki hata payını doğrudan belirler.",
+     "Zaman-derinlik dönüşümlerinde kullanılan hız modelleri, akustik su sütunu profilleri ile sürekli olarak kalibre edilir.",
+     "Jeofiziksel anomaliler (gaz cepfleri, sığ gaz cepleri ve pockmark yapıları) sondaj güvenliği için önceden haritalandırılır.",
+     "QPS Qinsy yazılımı içerisinde gerçekleştirilen 3D görselleştirme, operasyon ekibine eş zamanlı karar alma yeteneği kazandırır."
+    ]
+   }
+  ],
+  "tablo": {
+   "ad": "Deniz Tabanı Özellikleri ve Akustik Karakteristikleri",
+   "basliklar": [
+    "Jeolojik Unur",
+    "Akustik Yanıt (Backscatter)",
+    "Navigasyonel Risk Seviyesi"
+   ],
+   "satirlar": [
+    [
+     "Yumuşak Çamur / Kil",
+     "Düşük (Koyu Renk / Zayıf Sinyal)",
+     "Düşük (Demirleme hariç)"
+    ],
+    [
+     "Kum Dalgaları",
+     "Orta (Değişken Sinyal)",
+     "Orta (Kablo sürtünmesi riski)"
+    ],
+    [
+     "Kayalık Zemin / Fay Sarpğı",
+     "Yüksek (Parlak / Güçlü Sinyal)",
+     "Yüksek (Ekipman takılma riski)"
+    ]
+   ]
+  },
+  "vaka": {
+   "soru": "Derin deniz sismik toplama operasyonu sırasında, multibeam backscatter verisinde ani bir yansıma değişimi ve dairesel çöküntüler (pockmark) tespit edilmiştir. Bu durum sismik navigasyon ve operasyon güvenliği açısından ne anlama gelir?",
+   "cevap": "Bu bulgu, bölgede sığ gaz sızıntıları veya akışkan expulsiyonu olabileceğini gösterir. Navigasyon ekibi, bu koordinatları tehlikeli alan olarak işaretlemeli, streamer ve OBS (Deniz Tabanı Sismometresi) konumlandırma hatlarını gaz ceplerine zarar vermeyecek veya yanlış akustik veriye yol açmayacak şekilde yeniden planlamalıdır."
+  },
+  "sorular": [
+   {
+    "soru": "Multibeam sistemlerinde akustik geri saçılım (backscatter) verisi en çok hangi amaç için kullanılır?",
+    "secenekler": [
+     "Sadece su sıcaklığını ölçmek için",
+     "Deniz tabanının sediman karakterini ve sertliğini belirlemek için",
+     "Gemi hızını Doppler etkisiyle bulmak için",
+     "Uydulardan konum düzeltmesi almak için"
+    ],
+    "dogru": 1,
+    "aciklama": "Backscatter verisi, deniz tabanından geri dönen akustik sinyalin şiddetini ölçerek tabanın yapısı (kum, kaya, çamur) hakkında bilgi verir."
+   },
+   {
+    "soru": "Sığ gaz cepheleri ve pockmark yapıları sismik operasyonlarda neden titizlikle haritalandırılmalıdır?",
+    "secenekler": [
+     "Sadece estetik haritalama için",
+     "Akustik sinyalleri güçlendirip menzili artırdıkları için",
+     "Sondaj güvenliği ve ekipman emniyeti açısından tehlike oluşturdukları için",
+     "Gemi yakıt tasarrufu sağlamak için"
+    ],
+    "dogru": 2,
+    "aciklama": "Sığ gaz ve benzeri jeolojik anomaliler, hem akustik propagasyonu bozabilir hem de deniz altı operasyonlarında ve sondajda büyük güvenlik riskleri yaratır."
+   }
+  ],
+  "ipucu": "Qinsy veya Nautilus üzerinde çalışırken, multibeam grid çözünürlüğünü deniz tabanı topoğrafyasına göre optimize edin; çok küçük gridler gürültüyü artırırken, çok büyük gridler kritik fay sarpaklarını gizleyebilir.",
+  "gorev": "Bugün kendi projende veya simülasyonda kullanılan bir batimetrik grid üzerinde, olası bir fay sarpğı veya pockmark yapısını Qinsy veya benzeri bir yazılım arayüzünde işaretleyerek raporla.",
+  "kaynaklar": [
+   {
+    "ad": "Manual of Methods in Aquatic Environment Research, FAO"
+   },
+   {
+    "ad": "High Resolution Seabed Mapping, QPS Training Documentation"
+   }
+  ],
+  "uyari": "Jeofiziksel verilerin yorumlanmasında tek bir sensöre güvenilmemeli; multibeam, side scan sonar ve sismik profiller mutlaka çapraz kontrolden geçirilmelidir."
+ }
+}

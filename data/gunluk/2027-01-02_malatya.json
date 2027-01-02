@@ -1,0 +1,65 @@
+{
+ "tarih": "2027-01-02",
+ "modul": "malatya",
+ "kaynak": "zamanlanmis",
+ "olusturma": "2027-01-02T07:44:19.047Z",
+ "veri": {
+  "baslik": "Malatya'da 2 Ocak 2027 Güncel Haberler ve Hava Durumu Gelişmeleri",
+  "giris": "Malatya genelinde 2 Ocak 2027 tarihinde hava sıcaklıkları sıfırın altına düşerken, çeşitli ilçelerde planlı elektrik kesintileri yaşanıyor. Kentte güvenlik ve altyapı çalışmaları aralıksız sürdürülüyor.",
+  "haberler": [
+   {
+    "kategori": "Hava ve hizmetler",
+    "onemli": true,
+    "baslik": "Malatya İçin Buzlanma ve Sis Uyarısı",
+    "ozet": "Meteoroloji raporlarına göre Malatya genelinde parçalı ve az bulutlu hava etkili olurken, gece ve sabah saatlerinde buzlanma, don, pus ve yer yer sis bekleniyor.",
+    "kaynak": "Malatya Sonsöz Haber",
+    "zaman": "1 Ocak 13:10",
+    "url": "https://malatyasonsoz.com.tr/haber/29438749/malatyada-hafta-sonu-hava-nasil-olacak"
+   },
+   {
+    "kategori": "Hava ve hizmetler",
+    "baslik": "Üç İlçede Elektrik Kesintisi Yapılacak",
+    "ozet": "Yeşilyurt, Akçadağ ve Arapgir ilçelerinde belirlenen mahallelerde ve saat aralıklarında elektrik kesintisi uygulanacak.",
+    "kaynak": "Malatya Olay Haber",
+    "zaman": "1 Ocak 19:33",
+    "url": "https://malatyaolay.com/malatyada-2-ocakta-3-ilcede-elektrik-kesintisi-yasanacak/"
+   },
+   {
+    "kategori": "Gündem",
+    "onemli": true,
+    "baslik": "Ruhsatsız Silah Ticaretine Operasyon: 10 Gözaltı",
+    "ozet": "İl Emniyet Müdürlüğü ekiplerinin gerçekleştirdiği operasyonda ruhsatsız silah ticaretiyle ilgili 10 şüpheli gözaltına alındı.",
+    "kaynak": "NTV",
+    "zaman": "1 Ocak 08:39",
+    "url": "https://www.ntv.com.tr/gundem/malatyada-ruhsatsiz-silah-ticaretine-operasyon-10-gozalti-1758251"
+   },
+   {
+    "kategori": "Hava ve hizmetler",
+    "baslik": "Sıcaklık Eksi 2,6 Dereceye Geriledi",
+    "ozet": "Sabah saatlerinde termometrelerin eksi 2,6 dereceyi gösterdiği kentte, gün içerisinde çok bulutlu havanın etkili olması bekleniyor.",
+    "kaynak": "malatyanethaber",
+    "zaman": "1 Ocak 19:01",
+    "url": "https://www.malatyanethaber.com.tr/malatya-buz-kesti-termometreler-eksi-2-6-dereceyi-gosterdi/119212/"
+   },
+   {
+    "kategori": "Ekonomi ve kent",
+    "onemli": true,
+    "baslik": "Büyükşehir Belediyesi 2026 Yatırım Bilançosunu Açıkladı",
+    "ozet": "Büyükşehir Belediyesi, 2026 yılında 916 kilometreyi aşkın asfalt çalışması ile 575 kilometre içme suyu hattının hayata geçirildiğini duyurdu.",
+    "kaynak": "malatyadetay",
+    "zaman": "31 Aralık 12:59",
+    "url": "https://www.malatyadetay.com/malatya-buyuksehir-belediyesi-2026-bilancosunu-acikladi/12584/"
+   },
+   {
+    "kategori": "Yaşam",
+    "baslik": "Yılbaşında Görev Başındaki Personele Ziyaret",
+    "ozet": "Malatya Valisi ve diğer il valileri, yılbaşı gecesinde görev başında olan personeli ziyaret ederek yeni yıllarını kutladı.",
+    "kaynak": "Son Dakika",
+    "zaman": "31 Aralık 18:14",
+    "url": "https://www.sondakika.com/guncel/haber-dort-ilin-valisi-yilbasinda-gorev-basindaki-20581073/"
+   }
+  ],
+  "ipucu": "Bu gelişmeler, Malatya'daki olumsuz hava koşullarına karşı vatandaşların dikkatli olması gerekliliğini ve yerel yönetimlerin hizmet ve güvenlik çalışmalarını özetlemektedir.",
+  "kaynaklar": []
+ }
+}

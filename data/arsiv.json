@@ -8,7 +8,8 @@
   "Böbrek parametreleri: üre, kreatinin, SDMA, idrar dansitesi",
   "Karaciğer enzimleri: ALT, AST, ALP, GGT",
   "Bilirubin, albümin, total protein ve globulin",
-  "Glukoz, fruktozamin ve diyabet takibi"
+  "Glukoz, fruktozamin ve diyabet takibi",
+  "Elektrolitler: Na, K, Cl ve sıvı tedavisi temelleri"
  ],
  "kisisel": [
   "Beden dili: ilk izlenimin ilk saniyeleri",
@@ -19,7 +20,8 @@
   "Kişisel gelişim: zaman yönetiminde önceliklendirme",
   "Beden dili: duruş ve güven algısı",
   "Kişisel gelişim: mülakatta kendini anlatma",
-  "Beden dili: mülakatta oturuş ve jestler"
+  "Beden dili: mülakatta oturuş ve jestler",
+  "Kişisel gelişim: hayır diyebilmek ve sınır koymak"
  ],
  "ingilizce": [
   "İş başvurusu ve mülakat",
@@ -30,7 +32,8 @@
   "Belediye İşlemleri ve Vatandaşlık Hizmetleri",
   "Belediye ve Resmi Kurumlarda İletişim",
   "Belediye ve Resmi Kurumlarda İletişim",
-  "Liman ve Saha Operasyonları"
+  "Liman ve Saha Operasyonları",
+  "İş Yerinde Toplantı ve Raporlama"
  ],
  "ingilizce_kelimeler": [
   "eligible",
@@ -77,7 +80,12 @@
   "inspect",
   "store",
   "material",
-  "failure"
+  "failure",
+  "agenda",
+  "discuss",
+  "priority",
+  "update",
+  "schedule"
  ],
  "gundem": [
   "24 Aralık 2026: Savunma Sanayisinde Tarihi Adımlar ve Kritik Diplomatik Gelişmeler",
@@ -88,7 +96,8 @@
   "29 Aralık 2026 Gündem: Savunma Sanayisinde Kritik Adım ve Siber Saldırı Şoku",
   "Savunma ve Uluslararası Diplomaside Kritik Gelişmeler",
   "31 Aralık 2026 Gündem Özel: Yılın Son Gününde Öne Çıkan Gelişmeler",
-  "1 Ocak 2027 Gündem Özeti: Ekonomi, Sağlık ve Dış Politika Gelişmeleri"
+  "1 Ocak 2027 Gündem Özeti: Ekonomi, Sağlık ve Dış Politika Gelişmeleri",
+  "İran Krizi ve Küresel Piyasalar Gündemin Merkezinde"
  ],
  "enerji": [
   "Küresel Enerjide Düşüş Eğilimi: Petrol ve Doğal Gaz Fiyatları Geriledi",
@@ -99,7 +108,8 @@
   "EPDK Tarifeler İçin Toplanıyor, YEKA İmzaları Atıldı",
   "EPDK Elektrikte Tavan Fiyatı 7.500 TL'ye Çıkardı, Küresel Enerji Piyasalarında Dalgalanma Sürüyor",
   "Yılın Son Güngesinde Enerji Piyasalarında Yoğun Hareketlilik: Orta Doğu Gerilimi Petrolü Yükseltti, 2027 Tarifeleri Netleşti",
-  "2027 Yılına Girerken Enerji Piyasalarında Yeni Tarifeler ve Küresel Yasaklar Yürürlüğe Girdi"
+  "2027 Yılına Girerken Enerji Piyasalarında Yeni Tarifeler ve Küresel Yasaklar Yürürlüğe Girdi",
+  "Jeopolitik Gerilimler Petrol Piyasasını Sarstı, AB'den Rus LNG'sine Yasak Geldi"
  ],
  "sismik": [
   "Deniz Sismiğinde Gemi Satışları ve Türkiye'nin Sondaj Hamleleri Öne Çıkıyor",
@@ -110,7 +120,8 @@
   "Küresel Deniz Sismiğinde Yeni OBN Sözleşmeleri ve Yurt İçinde Sismik Hareketlilik",
   "TGS Latin Amerika'da OBN Sözleşmesi Kazandı, Akdeniz'de Deprem Kaydedildi",
   "Sismik Sektöründe Yıl Sonu Sözleşmeleri ve Bölgesel Deprem Hareketliliği",
-  "Türk Araştırma Gemileri Pakistan ve Somali Açıklarında Kritik Sismik Görevlerini Sürdürüyor"
+  "Türk Araştırma Gemileri Pakistan ve Somali Açıklarında Kritik Sismik Görevlerini Sürdürüyor",
+  "Oruç Reis Pakistan Açıklarında Göreve Başladı ve TGS Yeni Sismik Sözleşmeler Kazandı"
  ],
  "malatya": [
   "Malatya'da İmar Çalışmaları, TOKİ Kurası ve Asayiş Gelişmeleri Öne Çıkıyor",
@@ -121,7 +132,8 @@
   "Malatya'da Günün Öne Çıkan Gelişmeleri",
   "Malatya'da Kar Nedeniyle 53 Mahalle Yolu Kapandı, Yılbaşı İçin Güvenlik Önlemleri Artırıldı",
   "Malatya'da 2026 Yılının Yatırım ve Hizmet Bilançosu Açıklandı",
-  "Malatya'da Yeni Yılın İlk Gününden Gelişmeler"
+  "Malatya'da Yeni Yılın İlk Gününden Gelişmeler",
+  "Malatya'da 2 Ocak 2027 Güncel Haberler ve Hava Durumu Gelişmeleri"
  ],
  "m-my0xtq9n": [
   "Pakistan'da Cenaze Törenine İntihar Saldırısı ve Bölgesel Terör Tehditleri",
@@ -132,7 +144,8 @@
   "29 Aralık 2026 Küresel ve Ulusal Terör ile Silahlı Eylem Bülteni",
   "Dünyada ve Türkiye'de Silahlı Eylemler ile Terör Tehditleri Sürüyor",
   "Yılbaşı Arifesinde Küresel Güvenlik Alarmı ve Silahlı Saldırılar",
-  "1 Ocak 2027 Küresel Güvenlik ve Terör Olayları Bülteni"
+  "1 Ocak 2027 Küresel Güvenlik ve Terör Olayları Bülteni",
+  "2 Ocak 2027 Küresel Güvenlik ve Terör Gündemi"
  ],
  "m-my2c7dga": [
   "Sismik Navigasyona Giriş ve Temel Akustik Konumlandırma",
@@ -142,25 +155,29 @@
   "Jeofiziksel Veri Entegrasyonu ve Deniz Tabanı Karakterizasyonu",
   "Deniz Jeolojisi ve Yanal Taramalı Sonar (Side Scan Sonar) Uygulamaları",
   "Sismik Navigasyonda Sonar ve Akustik Sinyal İşleme Teknolojileri",
-  "Sismik Navigasyonda Zamanlama, Senkronizasyon ve PPS Dağıtımı"
+  "Sismik Navigasyonda Zamanlama, Senkronizasyon ve PPS Dağıtımı",
+  "Deniz Altı Yapısal Jeolojisi ve Sismik Yorumlama Entegrasyonu"
  ],
  "m-my7682bh": [
   "Türkiye'nin Coğrafi Konumu: Matematiksel ve Özel Konum",
   "Türkiye'nin Yer Şekilleri: Dağlar ve Oluşum Kökenleri",
   "Türkiye'nin Yer Şekilleri: Platolar",
   "Türkiye'nin Yer Şekilleri: Ovalar ve Havzalar",
-  "Türkiye'nin Akarsuları ve Su Potansiyeli"
+  "Türkiye'nin Akarsuları ve Su Potansiyeli",
+  "Türkiye'nin Gölleri ve Sulak Alanları"
  ],
  "m-my76vmkz": [
   "İslamiyet Öncesi Türk Tarihi ve Kültür - Medeniyet",
   "Türk-İslam Tarihi: İlk Türk-İslam Devletleri ve Siyasi Gelişmeler",
   "KPSS Tarih Günlük Modül: Türk-İslam Devletlerinde Kültür ve Medeniyet",
   "KPSS Tarih Günlük Modül: Türkiye Selçuklu Devleti ve Beylikler Dönemi",
-  "KPSS Tarih Günlük Modül: Türkiye Selçuklu Devleti Kültür ve Medeniyet"
+  "KPSS Tarih Günlük Modül: Türkiye Selçuklu Devleti Kültür ve Medeniyet",
+  "KPSS Tarih Günlük Modül: Beyliklerden Devlete Osmanlı Siyasi Tarihi (Kuruluş)"
  ],
  "m-my9goxwy": [
   "1. Gün: Değişimin Başlangıcı ve Temel Adaptasyon",
   "Gün 2: Eklem Sağlığı ve Düşük Yoğunluklu Kardiyo (LISS)",
-  "Gün 3: Temel Kuvvet Mekaniği: Üst Vücut İtiş ve Çekiş Adaptasyonu"
+  "Gün 3: Temel Kuvvet Mekaniği: Üst Vücut İtiş ve Çekiş Adaptasyonu",
+  "Gün 4: Alt Vücut Temelleri ve Denge"
  ]
 }

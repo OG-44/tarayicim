@@ -1,0 +1,105 @@
+{
+ "tarih": "2027-01-02",
+ "modul": "m-my76vmkz",
+ "kaynak": "zamanlanmis",
+ "olusturma": "2027-01-02T07:44:49.045Z",
+ "veri": {
+  "baslik": "KPSS Tarih Günlük Modül: Beyliklerden Devlete Osmanlı Siyasi Tarihi (Kuruluş)",
+  "giris": "Bugünkü dersimizde Osmanlı Devleti'nin kuruluş sürecini, beylikten devlete geçiş aşamasını ve ana siyasi gelişmeleri ele alıyoruz. ÖSYM'nin lisans formatına uygun olarak stratejik savaşları ve dönemin diplomatik hamlelerini detaylandıracağız.",
+  "gorsel": {
+   "aciklama": "Kuruluş Dönemi Temel Siyasi Eşikler",
+   "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 444' font-family='Segoe UI, Arial, sans-serif'><rect width='800' height='444' fill='#ffffff'/><rect width='800' height='8' fill='#1d2b3a'/><text x='40' y='50' font-size='22' font-weight='700' fill='#1d2b3a'>Kuruluş Dönemi Temel Siyasi Eşikler</text><rect x='100' y='78' width='640' height='46' rx='12' fill='#f3f6f8' stroke='#1d2b3a' stroke-width='2'/><circle cx='62' cy='101' r='19' fill='#1d2b3a'/><text x='62' y='107' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>1</text><text x='120' y='107' font-size='16' fill='#1d2b3a'>Osman Bey Dönemi ve Bağımsızlık Adımları</text><line x1='420' y1='126' x2='420' y2='142' stroke='#1d2b3a' stroke-width='3'/><polygon points='412,140 428,140 420,150' fill='#1d2b3a'/><rect x='100' y='152' width='640' height='46' rx='12' fill='#ffffff' stroke='#1d2b3a' stroke-width='2'/><circle cx='62' cy='175' r='19' fill='#1d2b3a'/><text x='62' y='181' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>2</text><text x='120' y='181' font-size='16' fill='#1d2b3a'>Bursa&#39;nın Fethi ve Orhan Bey Siyaseti</text><line x1='420' y1='200' x2='420' y2='216' stroke='#1d2b3a' stroke-width='3'/><polygon points='412,214 428,214 420,224' fill='#1d2b3a'/><rect x='100' y='226' width='640' height='46' rx='12' fill='#f3f6f8' stroke='#1d2b3a' stroke-width='2'/><circle cx='62' cy='249' r='19' fill='#1d2b3a'/><text x='62' y='255' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>3</text><text x='120' y='255' font-size='16' fill='#1d2b3a'>I. Murat Dönemi ve Merkeziyetçi Adımlar</text><line x1='420' y1='274' x2='420' y2='290' stroke='#1d2b3a' stroke-width='3'/><polygon points='412,288 428,288 420,298' fill='#1d2b3a'/><rect x='100' y='300' width='640' height='46' rx='12' fill='#ffffff' stroke='#1d2b3a' stroke-width='2'/><circle cx='62' cy='323' r='19' fill='#1d2b3a'/><text x='62' y='329' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>4</text><text x='120' y='329' font-size='16' fill='#1d2b3a'>Yıldırım Bayezid ve Anadolu Türk Siyasi Birliği</text><line x1='420' y1='348' x2='420' y2='364' stroke='#1d2b3a' stroke-width='3'/><polygon points='412,362 428,362 420,372' fill='#1d2b3a'/><rect x='100' y='374' width='640' height='46' rx='12' fill='#f3f6f8' stroke='#1d2b3a' stroke-width='2'/><circle cx='62' cy='397' r='19' fill='#1d2b3a'/><text x='62' y='403' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>5</text><text x='120' y='403' font-size='16' fill='#1d2b3a'>Fetret Devri ve Siyasi Tıkanıklık</text></svg>"
+  },
+  "bolumler": [
+   {
+    "baslik": "Osman Bey Dönemi (1299 - 1324)",
+    "maddeler": [
+     "Ahi teşkilatının desteği alınarak bölgedeki Türkmen aşiretleri etrafında teşkilatlanıldı.",
+     "Bilecik alındı ve merkez yapıldı; Karacahisar, İnegöl ve Yarhisar fethedildi.",
+     "Koyunhisar Savaşı (1302) ile Bizans yenilgiye uğratıldı ve ilk kez vergi alındı.",
+     "Ahi lideri Şeyh Edebalı'nın kızıyla evlenerek siyasi ve manevi nüfuz artırıldı."
+    ]
+   },
+   {
+    "baslik": "Orhan Bey ve I. Murat Dönemleri",
+    "maddeler": [
+     "Bursa fethedilerek başkent yapıldı, Maltepe (Pelekanon) Savaşı ile Bizans ordusu dağıtıldı.",
+     "Karesioğulları Beyliği alınarak Anadolu Türk siyasi birliğinde ilk adım atıldı ve donanma sahibi olundu.",
+     "I. Murat döneminde Edirne fethedilerek başkent yapıldı ve Sazlıdere Savaşı gerçekleştirildi.",
+     "I. Kosova Savaşı ile ilk kez top kullanıldı ve I. Murat savaş meydanında şehit edildi."
+    ]
+   }
+  ],
+  "tablo": {
+   "ad": "Kuruluş Dönemi Önemli Savaşlar ve Sonuçları",
+   "basliklar": [
+    "Savaş Adı",
+    "Tarih",
+    "Rakip",
+    "Önemi"
+   ],
+   "satirlar": [
+    [
+     "Koyunhisar",
+     "1302",
+     "Bizans",
+     "İlk Osmanlı-Bizans savaşıdır."
+    ],
+    [
+     "Maltepe",
+     "1329",
+     "Bizans",
+     "İznik'in fethi kolaylaştı."
+    ],
+    [
+     "Sırpsındığı",
+     "1364",
+     "Haçlılar",
+     "İlk Haçlı savaşı ve zaferidir."
+    ],
+    [
+     "I. Kosova",
+     "1389",
+     "Haçlılar",
+     "İlk kez top kullanıldı, padişah şehit oldu."
+    ]
+   ]
+  },
+  "vaka": {
+   "soru": "Osmanlı Devleti'nin kısa sürede büyümesinde coğrafi konumun ve izlenen gaza-cihat politikasının rolü nedir?",
+   "cevap": "Bizans'ın siyasi ve ekonomik çöküşü, Balkanlardaki mezhep kavgaları ve Türkmen beyliklerine karşı hoşgörülü (istişmalet) politika izlenmesi hızlı büyümede etkili olmuştur."
+  },
+  "sorular": [
+   {
+    "soru": "Aşağıdakilerden hangisi Osmanlı Devleti'nin kuruluş döneminde Anadolu Türk siyasi birliğini sağlamak amacıyla son verdiği ilk beyliktir?",
+    "secenekler": [
+     "A) Karesioğulları",
+     "B) Germiyanoğulları",
+     "C) Candaroğulları",
+     "D) Aydınoğulları"
+    ],
+    "dogru": 0,
+    "aciklama": "Karesioğulları Beyliği, Orhan Bey döneminde alınmış ve bu sayede Osmanlı donanma gücü elde ederek Rumeli'ye geçiş kolaylaşmıştır."
+   },
+   {
+    "soru": "Osmanlı Devleti ile Bizans İmparatorluğu arasında yapılan ilk resmi savaş aşağıdakilerden hangisidir?",
+    "secenekler": [
+     "A) Malazgirt",
+     "B) Koyunhisar",
+     "C) Sazlıdere",
+     "D) Çirmen"
+    ],
+    "dogru": 1,
+    "aciklama": "1302 yılında yapılan Koyunhisar (Bapheus) Savaşı, Osmanlı ile Bizans arasındaki ilk savaştır."
+   }
+  ],
+  "ipucu": "Karesioğulları'nın alınması Anadolu Türk siyasi birliğinin (ATSİB) başlangıcıdır; fakat Rumeli'ye geçişi kolaylaştıran en önemli askeri gelişmedir.",
+  "gorev": "Kuruluş döneminde yapılan ilkleri (ilk vergi, ilk başkent, ilk Haçlı savaşı, ilk top kullanımı) not alarak tekrar et.",
+  "kaynaklar": [
+   {
+    "ad": "İslamiyet Sonrası Türk Tarihi - ÖSYM Soru Bankası"
+   }
+  ],
+  "uyari": "Osmanlı'nın kuruluş tarihi ve olayları bazı kronolojik tartışmalar içerir; ÖSYM'nin kabul ettiği klasik Halil İnalcık kronolojisini baz al."
+ }
+}

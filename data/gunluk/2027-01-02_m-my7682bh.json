@@ -1,0 +1,117 @@
+{
+ "tarih": "2027-01-02",
+ "modul": "m-my7682bh",
+ "kaynak": "zamanlanmis",
+ "olusturma": "2027-01-02T07:44:43.493Z",
+ "veri": {
+  "baslik": "Türkiye'nin Gölleri ve Sulak Alanları",
+  "giris": "Bugünkü dersimizde Türkiye'nin göllerini oluşum kökenlerine göre detaylı bir şekilde inceleyeceğiz. KPSS sınavında özellikle tektonik, karstik ve buzul göllerinin dağılışı ile özellikleri sıkça sorulmaktadır.",
+  "gorsel": {
+   "aciklama": "Göl Oluşum Türleri",
+   "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 370' font-family='Segoe UI, Arial, sans-serif'><rect width='800' height='370' fill='#ffffff'/><rect width='800' height='8' fill='#1d2b3a'/><text x='40' y='50' font-size='22' font-weight='700' fill='#1d2b3a'>Göl Oluşum Türleri</text><rect x='100' y='78' width='640' height='46' rx='12' fill='#f3f6f8' stroke='#1d2b3a' stroke-width='2'/><circle cx='62' cy='101' r='19' fill='#1d2b3a'/><text x='62' y='107' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>1</text><text x='120' y='107' font-size='16' fill='#1d2b3a'>Tektonik Göllerin Tespiti</text><line x1='420' y1='126' x2='420' y2='142' stroke='#1d2b3a' stroke-width='3'/><polygon points='412,140 428,140 420,150' fill='#1d2b3a'/><rect x='100' y='152' width='640' height='46' rx='12' fill='#ffffff' stroke='#1d2b3a' stroke-width='2'/><circle cx='62' cy='175' r='19' fill='#1d2b3a'/><text x='62' y='181' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>2</text><text x='120' y='181' font-size='16' fill='#1d2b3a'>Karstik Göllerin Ayrımı</text><line x1='420' y1='200' x2='420' y2='216' stroke='#1d2b3a' stroke-width='3'/><polygon points='412,214 428,214 420,224' fill='#1d2b3a'/><rect x='100' y='226' width='640' height='46' rx='12' fill='#f3f6f8' stroke='#1d2b3a' stroke-width='2'/><circle cx='62' cy='249' r='19' fill='#1d2b3a'/><text x='62' y='255' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>3</text><text x='120' y='255' font-size='16' fill='#1d2b3a'>Volkanik ve Krater Göller</text><line x1='420' y1='274' x2='420' y2='290' stroke='#1d2b3a' stroke-width='3'/><polygon points='412,288 428,288 420,298' fill='#1d2b3a'/><rect x='100' y='300' width='640' height='46' rx='12' fill='#ffffff' stroke='#1d2b3a' stroke-width='2'/><circle cx='62' cy='323' r='19' fill='#1d2b3a'/><text x='62' y='329' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>4</text><text x='120' y='329' font-size='16' fill='#1d2b3a'>Set Göllerinin Sınıflandırılması</text></svg>"
+  },
+  "bolumler": [
+   {
+    "baslik": "Tektonik Göller",
+    "maddeler": [
+     "Yer kabuğu hareketleri sonucu oluşan çukurlukların suyla dolmasıyla meydana gelir.",
+     "Türkiye'de en fazla bulunan göl türüdür ve genellikle Kuzey Anadolu Fay Hattı ile Batı Anadolu Fay Hattı üzerindedir.",
+     "Van Gölü, Tuz Gölü, Beyşehir, Eğirdir, Sapanca ve Acıgöl başlıca tektonik göllerdir."
+    ]
+   },
+   {
+    "baslik": "Karstik ve Volkanik Göller",
+    "maddeler": [
+     "Karstik göller, eriyebilen kayaçların bulunduğu Göller Yöresi'nde yaygındır (Kovada, Salda, Suğla, Avlan).",
+     "Volkanik göller, volkan konilerinin tepesindeki kraterlerin suyla dolmasıyla oluşur (Nemrut, Meke Maarı, Acıgöl).",
+     "Meke Maarı, volkanik patlama sonucu oluşan bir maar gölü olup 'Dünyanın Nazar Boncuğu' olarak bilinir."
+    ]
+   },
+   {
+    "baslik": "Set Göllerimiz",
+    "maddeler": [
+     "Alüvyon set gölleri akarsuların tabanlarını alüvyonla tıkamasıyla oluşur (Mogan, Eymir, Bafa).",
+     "Heyelan set gölleri dağ yamaçlarından inen kütlelerin vadiyi tıkamasıyla oluşur (Abant, Sera, Tortum, Uzungöl).",
+     "Kıyı set gölü (lagün), deniz kulaklarının alüvyonlarla kapanmasıyla oluşur (Terkos, Küçükçekmece, Büyükçekmece)."
+    ]
+   }
+  ],
+  "tablo": {
+   "ad": "Başlıca Göllerin Oluşum Kökenleri",
+   "basliklar": [
+    "Göl Adı",
+    "Oluşum Kökeni",
+    "Bulunduğu Bölge"
+   ],
+   "satirlar": [
+    [
+     "Van Gölü",
+     "Tektonik + Volkanik Set",
+     "Doğu Anadolu"
+    ],
+    [
+     "Salda Gölü",
+     "Karstik",
+     "Akdeniz"
+    ],
+    [
+     "Abant Gölü",
+     "Heyelan Set",
+     "Karadeniz"
+    ],
+    [
+     "Terkos Gölü",
+     "Kıyı Set (Lagün)",
+     "Marmara"
+    ]
+   ]
+  },
+  "vaka": {
+   "soru": "Göller Yöresi'nde karstik göllerin yoğun olarak bulunmasının temel coğrafi nedeni nedir?",
+   "cevap": "Bu bölgede kalker (kireçtaşı), jips ve kaya tuzu gibi kolay eriyebilen kayaçların yaygın olmasıdır."
+  },
+  "sorular": [
+   {
+    "soru": "Aşağıdaki göllerden hangisi oluşum kökeni bakımından diğerlerinden farklıdır?",
+    "secenekler": [
+     "A) Sapanca Gölü",
+     "B) Abant Gölü",
+     "C) Tuz Gölü",
+     "D) Burdur Gölü"
+    ],
+    "dogru": 1,
+    "aciklama": "Abant Gölü bir heyelan set gölüdür. Sapanca, Tuz ve Burdur gölleri ise tektonik kökenlidir."
+   },
+   {
+    "soru": "Türkiye'nin en büyük tektonik gölü aşağıdakilerden hangisidir?",
+    "secenekler": [
+     "A) Van Gölü",
+     "B) Tuz Gölü",
+     "C) Beyşehir Gölü",
+     "D) Eğirdir Gölü"
+    ],
+    "dogru": 0,
+    "aciklama": "Van Gölü, yüzölçümü bakımından Türkiye'nin en büyük gölü olup aynı zamanda tektonik kökenlidir."
+   },
+   {
+    "soru": "Aşağıdaki göllerden hangisi Göller Yöresi'nde yer almaz?",
+    "secenekler": [
+     "A) Salda Gölü",
+     "B) Beyşehir Gölü",
+     "C) Sapanca Gölü",
+     "D) Eğirdir Gölü"
+    ],
+    "dogru": 2,
+    "aciklama": "Sapanca Gölü Marmara Bölgesi'nde yer alırken, diğerleri Akdeniz Bölgesi'ndeki Göller Yöresi'ndedir."
+   }
+  ],
+  "ipucu": "Sınavda göl soruları gelirken giden ayağına dikkat edin; dışarıya su akıntısı (gideni) olan göllerin suyu tatlı, gideni olmayan kapalı havza göllerinin suyu ise acı veya tuzludur.",
+  "gorev": "Türkiye'deki kapalı havza göllerini ve sularının tatlı/acı olma durumlarını harita üzerinden tekrar et.",
+  "kaynaklar": [
+   {
+    "ad": "ÖSYM Coğrafi Soru Bankası"
+   }
+  ],
+  "uyari": "Karstik göller ile Göller Yöresi'ndeki tektonik gölleri birbirine karıştırmayın; her Göller Yöresi gölü karstik değildir."
+ }
+}

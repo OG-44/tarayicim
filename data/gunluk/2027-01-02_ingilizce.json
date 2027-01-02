@@ -1,0 +1,126 @@
+{
+ "tarih": "2027-01-02",
+ "modul": "ingilizce",
+ "kaynak": "zamanlanmis",
+ "olusturma": "2027-01-02T07:43:43.445Z",
+ "veri": {
+  "baslik": "İş Yerinde Toplantı ve Raporlama",
+  "giris": "Bu derste, iş yerinde toplantı yönetimi ve rapor hazırlama süreçlerinde sık kullanılan pratik ifadeleri öğreneceğiz.",
+  "gorsel": {
+   "aciklama": "Toplantı Akışı",
+   "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 370' font-family='Segoe UI, Arial, sans-serif'><rect width='800' height='370' fill='#ffffff'/><rect width='800' height='8' fill='#2a55cc'/><text x='40' y='50' font-size='22' font-weight='700' fill='#2a55cc'>Toplantı Akışı</text><rect x='100' y='78' width='640' height='46' rx='12' fill='#f3f6f8' stroke='#2a55cc' stroke-width='2'/><circle cx='62' cy='101' r='19' fill='#2a55cc'/><text x='62' y='107' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>1</text><text x='120' y='107' font-size='16' fill='#1d2b3a'>Toplantıyı başlatmak</text><line x1='420' y1='126' x2='420' y2='142' stroke='#2a55cc' stroke-width='3'/><polygon points='412,140 428,140 420,150' fill='#2a55cc'/><rect x='100' y='152' width='640' height='46' rx='12' fill='#ffffff' stroke='#2a55cc' stroke-width='2'/><circle cx='62' cy='175' r='19' fill='#2a55cc'/><text x='62' y='181' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>2</text><text x='120' y='181' font-size='16' fill='#1d2b3a'>Görüşleri paylaşmak</text><line x1='420' y1='200' x2='420' y2='216' stroke='#2a55cc' stroke-width='3'/><polygon points='412,214 428,214 420,224' fill='#2a55cc'/><rect x='100' y='226' width='640' height='46' rx='12' fill='#f3f6f8' stroke='#2a55cc' stroke-width='2'/><circle cx='62' cy='249' r='19' fill='#2a55cc'/><text x='62' y='255' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>3</text><text x='120' y='255' font-size='16' fill='#1d2b3a'>Not almak</text><line x1='420' y1='274' x2='420' y2='290' stroke='#2a55cc' stroke-width='3'/><polygon points='412,288 428,288 420,298' fill='#2a55cc'/><rect x='100' y='300' width='640' height='46' rx='12' fill='#ffffff' stroke='#2a55cc' stroke-width='2'/><circle cx='62' cy='323' r='19' fill='#2a55cc'/><text x='62' y='329' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>4</text><text x='120' y='329' font-size='16' fill='#1d2b3a'>Karara varmak</text></svg>"
+  },
+  "kelimeler": [
+   {
+    "kelime": "agenda",
+    "okunus": "/əˈdʒen.də/",
+    "tur": "isim",
+    "anlam": "gündem",
+    "ornek": "Let us review the agenda for today's meeting.",
+    "ornek_tr": "Bugünkü toplantının gündemini gözden geçirelim."
+   },
+   {
+    "kelime": "discuss",
+    "okunus": "/dɪˈskʌs/",
+    "tur": "fiil",
+    "anlam": "tartışmak, görüşmek",
+    "ornek": "We need to discuss the new project details.",
+    "ornek_tr": "Yeni proje detaylarını görüşmemiz gerekiyor."
+   },
+   {
+    "kelime": "priority",
+    "okunus": "/praɪˈɒr.ə.ti/",
+    "tur": "isim",
+    "anlam": "öncelik",
+    "ornek": "Finishing this report is our top priority.",
+    "ornek_tr": "Bu raporu bitirmek en önemli önceliğimizdir."
+   },
+   {
+    "kelime": "update",
+    "okunus": "/ʌpˈdeɪt/",
+    "tur": "fiil",
+    "anlam": "güncellemek",
+    "ornek": "Please update the spreadsheet by noon.",
+    "ornek_tr": "Lütfen elektronik tabloyu öğleye kadar güncelleyin."
+   },
+   {
+    "kelime": "schedule",
+    "okunus": "/ˈʃedʒ.uːl/",
+    "tur": "isim",
+    "anlam": "takvim, program",
+    "ornek": "Our schedule is very tight this week.",
+    "ornek_tr": "Bu hafta programımız oldukça yoğun."
+   }
+  ],
+  "cumleler": [
+   {
+    "en": "Can we move to the next item on the agenda?",
+    "tr": "Gündemdeki bir sonraki maddeye geçebilir miyiz?",
+    "not": "Toplantıda konuyu değiştirmek ve ilerlemek için kibar bir ifadedir."
+   },
+   {
+    "en": "I would like to share my thoughts on this topic.",
+    "tr": "Bu konu hakkındaki düşüncelerimi paylaşmak istiyorum.",
+    "en_tr": "Bu konu hakkındaki düşüncelerimi paylaşmak istiyorum.",
+    "not": "Toplantılarda söz almak ve fikir belirtmek için kullanılır."
+   },
+   {
+    "en": "What is the main priority for this week?",
+    "tr": "Bu hafta için ana öncelik nedir?",
+    "not": "İş akışında neye odaklanılması gerektiğini sormak için idealdir."
+   },
+   {
+    "en": "Let me give you a quick update on the project.",
+    "tr": "Size proje hakkında kısa bir güncelleme vereyim.",
+    "not": "Bir gelişmeyi aktarırken söze başlamak için kullanılır."
+   },
+   {
+    "en": "We should reschedule the meeting for tomorrow.",
+    "tr": "Toplantıyı yarına ertelemeliyiz / yeniden planlamalıyız.",
+    "not": "Zaman planlamasını değiştirmek gerektiğinde kullanılır."
+   }
+  ],
+  "alistirma": [
+   {
+    "tip": "bosluk",
+    "soru": "Please check the meeting ___ before we start.",
+    "cevap": "agenda"
+   },
+   {
+    "tip": "bosluk",
+    "soru": "Our main ___ today is cost reduction.",
+    "cevap": "priority"
+   },
+   {
+    "tip": "bosluk",
+    "soru": "We need to ___ the client list by Friday.",
+    "cevap": "update"
+   },
+   {
+    "tip": "ceviri",
+    "soru": "Çevir: Bu konu hakkında konuşmamız gerekiyor.",
+    "cevap": "We need to discuss this topic."
+   },
+   {
+    "tip": "ceviri",
+    "soru": "Çevir: Toplantı programımız çok yoğun.",
+    "cevap": "Our meeting schedule is very busy."
+   },
+   {
+    "tip": "ceviri",
+    "soru": "Çevir: Fikirlerini bizimle paylaşabilir misin?",
+    "cevap": "Can you share your thoughts with us?"
+   }
+  ],
+  "kaynaklar": [
+   {
+    "ad": "Cambridge Dictionary",
+    "url": "https://dictionary.cambridge.org/"
+   },
+   {
+    "ad": "Oxford Learner's Dictionaries",
+    "url": "https://www.oxfordlearnersdictionaries.com/"
+   }
+  ]
+ }
+}

@@ -1,0 +1,100 @@
+{
+ "tarih": "2027-01-02",
+ "modul": "m-my9goxwy",
+ "kaynak": "zamanlanmis",
+ "olusturma": "2027-01-02T07:44:55.466Z",
+ "veri": {
+  "baslik": "Gün 4: Alt Vücut Temelleri ve Denge",
+  "giris": "114 kilo ve 176 cm boyundaki 32 yaşında bir birey olarak, alt vücut kaslarını uyandırmak ve eklemleri korumak bugünkü önceliğimizdir. Büyük kas gruplarını çalıştırarak metabolizmayı hızlandıracak ve günlük hareket kalitemizi artıracağız.",
+  "gorsel": {
+   "aciklama": "Alt Vücut Antrenman Akışı",
+   "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 444' font-family='Segoe UI, Arial, sans-serif'><rect width='800' height='444' fill='#ffffff'/><rect width='800' height='8' fill='#1d2b3a'/><text x='40' y='50' font-size='22' font-weight='700' fill='#1d2b3a'>Alt Vücut Antrenman Akışı</text><rect x='100' y='78' width='640' height='46' rx='12' fill='#f3f6f8' stroke='#1d2b3a' stroke-width='2'/><circle cx='62' cy='101' r='19' fill='#1d2b3a'/><text x='62' y='107' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>1</text><text x='120' y='107' font-size='16' fill='#1d2b3a'>10 dk dinamik ısınma ve kalça aktivasyonu</text><line x1='420' y1='126' x2='420' y2='142' stroke='#1d2b3a' stroke-width='3'/><polygon points='412,140 428,140 420,150' fill='#1d2b3a'/><rect x='100' y='152' width='640' height='46' rx='12' fill='#ffffff' stroke='#1d2b3a' stroke-width='2'/><circle cx='62' cy='175' r='19' fill='#1d2b3a'/><text x='62' y='181' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>2</text><text x='120' y='181' font-size='16' fill='#1d2b3a'>Duvar desteği ile güvenli formda squat çalışması</text><line x1='420' y1='200' x2='420' y2='216' stroke='#1d2b3a' stroke-width='3'/><polygon points='412,214 428,214 420,224' fill='#1d2b3a'/><rect x='100' y='226' width='640' height='46' rx='12' fill='#f3f6f8' stroke='#1d2b3a' stroke-width='2'/><circle cx='62' cy='249' r='19' fill='#1d2b3a'/><text x='62' y='255' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>3</text><text x='120' y='255' font-size='16' fill='#1d2b3a'>Köprü hareketi ile arka bacak ve kalça çalışması</text><line x1='420' y1='274' x2='420' y2='290' stroke='#1d2b3a' stroke-width='3'/><polygon points='412,288 428,288 420,298' fill='#1d2b3a'/><rect x='100' y='300' width='640' height='46' rx='12' fill='#ffffff' stroke='#1d2b3a' stroke-width='2'/><circle cx='62' cy='323' r='19' fill='#1d2b3a'/><text x='62' y='329' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>4</text><text x='120' y='329' font-size='16' fill='#1d2b3a'>Düşük tempolu 15 dakika yürüyüş ile kapanış</text><line x1='420' y1='348' x2='420' y2='364' stroke='#1d2b3a' stroke-width='3'/><polygon points='412,362 428,362 420,372' fill='#1d2b3a'/><rect x='100' y='374' width='640' height='46' rx='12' fill='#f3f6f8' stroke='#1d2b3a' stroke-width='2'/><circle cx='62' cy='397' r='19' fill='#1d2b3a'/><text x='62' y='403' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>5</text><text x='120' y='403' font-size='16' fill='#1d2b3a'>Statik esneme ve derin nefes egzersizleri</text></svg>"
+  },
+  "bolumler": [
+   {
+    "baslik": "Alt Vücut Egzersizlerinin Önemi",
+    "maddeler": [
+     "Vücuttaki en büyük kas grupları bacaklar ve kalçada yer alır, bu da daha fazla kalori harcamasını sağlar.",
+     "Güçlü bacak kasları, diz ve bel eklemlerine binen yükü azaltarak sakatlık riskini önler.",
+     "Günlük yaşamdaki merdiven çıkma, eğilme ve kalkma gibi hareketleri çok daha kolay yapmanıza yardımcı olur.",
+     "Testosteron ve büyüme hormonu salınımını tetikleyerek genel kas gelişimini destekler."
+    ]
+   },
+   {
+    "baslik": "114 Kiloda Güvenli Squat (Çömelme) Teknikleri",
+    "maddeler": [
+     "Ayaklarınızı omuz genişliğinde açın ve parmak uçlarınız hafifçe dışarıyı gösterin.",
+     "Hareketi yaparken dizlerinizin ayak parmak ucunuzu geçmemesine ve içe doğru bükülmemesine dikkat edin.",
+     "Gövdenizi dik tutun, sırtınızı asla yuvarlamayın ve karşıya odaklanın.",
+     "Kilonuzun dizlerinize aşırı yük bindirmemesi için başlangıçta sadece sandalye yardımıyla oturup kalkın."
+    ]
+   }
+  ],
+  "tablo": {
+   "ad": "Gün 4 Alt Vücut Programı",
+   "basliklar": [
+    "Egzersiz",
+    "Set",
+    "Tekrar / Süre",
+    "Dinlenme"
+   ],
+   "satirlar": [
+    [
+     "Dinamik Isınma",
+     "1",
+     "10 Dakika",
+     "Yok"
+    ],
+    [
+     "Sandalye Squat",
+     "3",
+     "8 - 10 Tekrar",
+     "90 Saniye"
+    ],
+    [
+     "Glute Bridge (Köprü)",
+     "3",
+     "10 Tekrar",
+     "60 Saniye"
+    ],
+    [
+     "Ayakta Calf Raise (Baldır)",
+     "3",
+     "12 Tekrar",
+     "60 Saniye"
+    ],
+    [
+     "LISS Kardiyo (Yürüyüş)",
+     "1",
+     "15 Dakika",
+     "Yok"
+    ]
+   ]
+  },
+  "vaka": {
+   "soru": "32 yaşında ve 114 kilo olan Murat, squat yaparken dizlerinde hafif bir rahatsızlık hissediyor ve hareketten kaçınmak istiyor. Bu durumda ne yapmalıdır?",
+   "cevap": "Murat hareketi tamamen bırakmak yerine, hareket mesafesini (range of motion) kısaltmalı veya bir sandalyeye oturup kalkarak (box squat) eklem biniş yükünü azaltmalıdır. Ayrıca ısınma süresini uzatması ve formunu aynada kontrol etmesi gerekir."
+  },
+  "sorular": [
+   {
+    "soru": "Aşağıdakilerden hangisi alt vücut kaslarını çalıştırmanın temel faydalarından biri değildir?",
+    "secenekler": [
+     "Metabolizmayı hızlandırmak",
+     "Eklem yükünü tamamen sıfırlamak",
+     "Günlük hareket kalitesini artırmak",
+     "Büyük kas gruplarını aktive etmek"
+    ],
+    "dogru": 1,
+    "aciklama": "Hiçbir egzersiz eklem yükünü tamamen sıfırlamaz; amaç doğru form ile yükü kaslara yönlendirerek eklemleri korumaktır."
+   }
+  ],
+  "ipucu": "Squat yaparken ağırlığı topuklarına ver; parmak uçlarının yerden kalkmadığından emin ol.",
+  "gorev": "Bugün antrenman sonunda bacak ve kalça bölgen için 5'er dakikalık esneme hareketlerini eksiksiz yap.",
+  "kaynaklar": [
+   {
+    "ad": "ACSM's Guidelines for Exercise Testing and Prescription"
+   }
+  ],
+  "uyari": "Egzersiz sırasında diz veya bel bölgesinde keskin bir ağrı hissederseniz hareketi derhal durdurun."
+ }
+}

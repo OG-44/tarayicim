@@ -1,0 +1,77 @@
+{
+ "tarih": "2027-01-02",
+ "modul": "kisisel",
+ "kaynak": "zamanlanmis",
+ "olusturma": "2027-01-02T07:43:50.646Z",
+ "veri": {
+  "baslik": "Kişisel gelişim: hayır diyebilmek ve sınır koymak",
+  "giris": "Sismik araştırma gemisinde vardiya döngüleri ve dar alanlar, kişisel sınırları korumayı zorlaştırabilir. Bilimsel olarak 'hayır' diyebilmek, tükenmişliği önlerken profesyonel saygınlığı artırır; pasiflik ise stresi tetikler.",
+  "gorsel": {
+   "aciklama": "Sınır Koyma ve Hayır Deme Adımları",
+   "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 370' font-family='Segoe UI, Arial, sans-serif'><rect width='800' height='370' fill='#ffffff'/><rect width='800' height='8' fill='#2f8a4a'/><text x='40' y='50' font-size='22' font-weight='700' fill='#2f8a4a'>Sınır Koyma ve Hayır Deme Adımları</text><rect x='100' y='78' width='640' height='46' rx='12' fill='#f3f6f8' stroke='#2f8a4a' stroke-width='2'/><circle cx='62' cy='101' r='19' fill='#2f8a4a'/><text x='62' y='107' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>1</text><text x='120' y='107' font-size='16' fill='#1d2b3a'>Talebi tarafsızca dinle</text><line x1='420' y1='126' x2='420' y2='142' stroke='#2f8a4a' stroke-width='3'/><polygon points='412,140 428,140 420,150' fill='#2f8a4a'/><rect x='100' y='152' width='640' height='46' rx='12' fill='#ffffff' stroke='#2f8a4a' stroke-width='2'/><circle cx='62' cy='175' r='19' fill='#2f8a4a'/><text x='62' y='181' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>2</text><text x='120' y='181' font-size='16' fill='#1d2b3a'>Kısa ve net bir şekilde hayır de</text><line x1='420' y1='200' x2='420' y2='216' stroke='#2f8a4a' stroke-width='3'/><polygon points='412,214 428,214 420,224' fill='#2f8a4a'/><rect x='100' y='226' width='640' height='46' rx='12' fill='#f3f6f8' stroke='#2f8a4a' stroke-width='2'/><circle cx='62' cy='249' r='19' fill='#2f8a4a'/><text x='62' y='255' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>3</text><text x='120' y='255' font-size='16' fill='#1d2b3a'>Alternatif veya sınır sun</text><line x1='420' y1='274' x2='420' y2='290' stroke='#2f8a4a' stroke-width='3'/><polygon points='412,288 428,288 420,298' fill='#2f8a4a'/><rect x='100' y='300' width='640' height='46' rx='12' fill='#ffffff' stroke='#2f8a4a' stroke-width='2'/><circle cx='62' cy='323' r='19' fill='#2f8a4a'/><text x='62' y='329' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>4</text><text x='120' y='329' font-size='16' fill='#1d2b3a'>Suçluluk duymadan konuyu kapat</text></svg>"
+  },
+  "bolumler": [
+   {
+    "baslik": "Bilimsel Gerçekler ve Mitler",
+    "maddeler": [
+     "Mit: 'Hayır demek bencilce ve kaba bir davranıştır.' Gerçek: Bilimsel olarak sınırlar, uzun vadeli işbirliği ve sürdürülebilir performans sağlar.",
+     "Harvard Psikoloji araştırmalarına göre, sürekli 'evet' demek bilişsel yükü artırır ve hata oranını yükseltir.",
+     "Gemi ortamında 'hayır' diyememek, vardiya kalitesini düşürür ve sismik veri toplama sürecini tehlikeye atabilir."
+    ]
+   },
+   {
+    "baslik": "Gemi Hayatında ve İş Yerinde Uygulama",
+    "maddeler": [
+     "Dinlenme saatinde gelen ekstra görev talebine beden diliyle desteklenen net bir 'şu an dinlenmem gerekiyor' de.",
+     "Göz temasını bozmadan, sakin ve alçak tonlu bir sesle sınır koymak otorite ve özgüven yansıtır.",
+     "Mülakat veya performans değerlendirmelerinde kapasitenizin üzerindeki işleri profesyonelce reddedebilmek olgunluk göstergesidir."
+    ]
+   }
+  ],
+  "tablo": {
+   "ad": "Sınır Koyma Yaklaşımları",
+   "basliklar": [
+    "Davranış / Durum",
+    "Yap",
+    "Yapma"
+   ],
+   "satirlar": [
+    [
+     "Vardiya dışı iş teklifi",
+     "Net bir dille dinlenme ihtiyacını belirt",
+     "Suçluluk hissedip mazeret uydur"
+    ],
+    [
+     "Göz teması ve duruş",
+     "Dik dur, doğrudan göz teması kur",
+     "Göz kaçır, kambur durarak mırıldan"
+    ]
+   ]
+  },
+  "vaka": {
+   "soru": "Sismik operasyon yoğunken, dinlenme saatinde başka bir ekibin işini devralmanız isteniyor. Ne yapmalısınız?",
+   "cevap": "Sakin bir ses tonu ve dik bir duruşla, 'Şu an dinlenmem gerekiyor, vardiyamda yardımcı olabilirim' diyerek net bir sınır koymalısınız."
+  },
+  "sorular": [
+   {
+    "soru": "Sürekli 'evet' demenin bilimsel olarak en temel sonucu nedir?",
+    "secenekler": [
+     "Bilişsel yükün artması ve tükenmişlik",
+     "Ekip içinde sürekli popüler olmak",
+     "Hiçbir zaman hata yapmamak",
+     "Navigasyon sistemlerini daha iyi yönetmek"
+    ],
+    "dogru": 0,
+    "aciklama": "Sürekli 'evet' demek bilişsel kapasiteyi tüketir ve tükenmişliğe yol açar."
+   }
+  ],
+  "ipucu": "Hayır derken uzun mazeretler üretmeyin; kısa, net ve kararlı cümleler kurun.",
+  "gorev": "Bugün iş yerinde veya gemide size gelen küçük bir fazladan talebe, suçluluk hissetmeden 'hayır' deyin.",
+  "kaynaklar": [
+   {
+    "ad": "Sınırlar (Boundaries)"
+   }
+  ],
+  "uyari": null
+ }
+}

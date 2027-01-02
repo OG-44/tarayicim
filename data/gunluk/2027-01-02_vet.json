@@ -1,0 +1,129 @@
+{
+ "tarih": "2027-01-02",
+ "modul": "vet",
+ "kaynak": "zamanlanmis",
+ "olusturma": "2027-01-02T07:43:39.731Z",
+ "veri": {
+  "baslik": "Elektrolitler: Na, K, Cl ve sıvı tedavisi temelleri",
+  "giris": "Yeni mezun veteriner hekimler için elektrolit dengesizliklerinin hızlı tanısı ve akılcı sıvı tedavisi hayati önem taşır. Bu mini ders, temel iyonların fizyolojisini, bozuklukların ayırıcı tanılarını ve güvenli sağaltım ilkelerini özetler.",
+  "gorsel": {
+   "aciklama": "Sıvı ve Elektrolit Yaklaşım Algoritması",
+   "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 444' font-family='Segoe UI, Arial, sans-serif'><rect width='800' height='444' fill='#ffffff'/><rect width='800' height='8' fill='#0b7f82'/><text x='40' y='50' font-size='22' font-weight='700' fill='#0b7f82'>Sıvı ve Elektrolit Yaklaşım Algoritması</text><rect x='100' y='78' width='640' height='46' rx='12' fill='#f3f6f8' stroke='#0b7f82' stroke-width='2'/><circle cx='62' cy='101' r='19' fill='#0b7f82'/><text x='62' y='107' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>1</text><text x='120' y='107' font-size='16' fill='#1d2b3a'>Anamnez ve fiziksel muayene ile dehidrasyonu sapta</text><line x1='420' y1='126' x2='420' y2='142' stroke='#0b7f82' stroke-width='3'/><polygon points='412,140 428,140 420,150' fill='#0b7f82'/><rect x='100' y='152' width='640' height='46' rx='12' fill='#ffffff' stroke='#0b7f82' stroke-width='2'/><circle cx='62' cy='175' r='19' fill='#0b7f82'/><text x='62' y='181' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>2</text><text x='120' y='181' font-size='16' fill='#1d2b3a'>Kan gazı ve biyokimya ile elektrolitleri ölç</text><line x1='420' y1='200' x2='420' y2='216' stroke='#0b7f82' stroke-width='3'/><polygon points='412,214 428,214 420,224' fill='#0b7f82'/><rect x='100' y='226' width='640' height='46' rx='12' fill='#f3f6f8' stroke='#0b7f82' stroke-width='2'/><circle cx='62' cy='249' r='19' fill='#0b7f82'/><text x='62' y='255' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>3</text><text x='120' y='255' font-size='16' fill='#1d2b3a'>Akut eksikleri ve idame gereksinimini hesapla</text><line x1='420' y1='274' x2='420' y2='290' stroke='#0b7f82' stroke-width='3'/><polygon points='412,288 428,288 420,298' fill='#0b7f82'/><rect x='100' y='300' width='640' height='46' rx='12' fill='#ffffff' stroke='#0b7f82' stroke-width='2'/><circle cx='62' cy='323' r='19' fill='#0b7f82'/><text x='62' y='329' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>4</text><text x='120' y='329' font-size='16' fill='#1d2b3a'>Uygun kristaloid sıvıyı seç ve hızını ayarla</text><line x1='420' y1='348' x2='420' y2='364' stroke='#0b7f82' stroke-width='3'/><polygon points='412,362 428,362 420,372' fill='#0b7f82'/><rect x='100' y='374' width='640' height='46' rx='12' fill='#f3f6f8' stroke='#0b7f82' stroke-width='2'/><circle cx='62' cy='397' r='19' fill='#0b7f82'/><text x='62' y='403' text-anchor='middle' font-size='17' font-weight='700' fill='#ffffff'>5</text><text x='120' y='403' font-size='16' fill='#1d2b3a'>Klinik yanıtı ve elektrolitleri tekrar kontrol et</text></svg>"
+  },
+  "bolumler": [
+   {
+    "baslik": "Sodyum (Na) ve Klor (Cl) Dengesi",
+    "maddeler": [
+     "Sodyum ekstraselüler sıvının temel katyonudur ve su dengesini doğrudan belirler.",
+     "Hipernatremi genellikle saf su kaybı (kusma, diyare, poliüri) veya hipotonik sıvı kayıplarından kaynaklanır.",
+     "Hiponatremi Addison hastalığı, diüretik kullanımı, kusma veya aşırı su tüketimi ile görülür.",
+     "Klor (Cl) sıklıkla sodyum ile birlikte hareket eder; metabolik asidoz veya alkaloz vakalarında asit-baz dengesinin kilit göstergesidir."
+    ]
+   },
+   {
+    "baslik": "Potasyum (K) Patofizyolojisi",
+    "maddeler": [
+     "Potasyum vücuttaki en temel intraselüler katyondur ve miyokardiyal elektrofizyoloji için kritiktir.",
+     "Hiperkalemiürik üretral tıkanıklık, akut böbrek yetmezliği ve hipoadrenokortisizm (Addison) durumlarında gelişir; EKG'de sivri T dalgaları ve bradikardi yapar.",
+     "Hipokalemi iştahsızlık, kronik kusma, aşırı diürez ve kedilerde ventrokolis (boyun bükülmesi) tablosuna yol açar.",
+     "Potasyum takviyesi intravenöz yolla asla 0.5 mEq/kg/saat hızını aşmamalıdır, aksi takdirde fatal kardiyak arrest kaçınılmazdır."
+    ]
+   },
+   {
+    "baslik": "Sıvı Tedavisi Temelleri",
+    "maddeler": [
+     "İzotonik kristaloidler (%0.9 NaCl, İzotonik, Laktatlı Ringer) ekstraselüler hacim restorasyonunda ilk tercihtir.",
+     "Şok dozunda sıvı replasmanı köpelerde 80-90 mL/kg/saat, kedilerde 45-60 mL/kg/saat olarak fraksiyone şekilde uygulanabilir.",
+     "İdame sıvı ihtiyacı genellikle köpekler ve kediler için 40-60 mL/kg/gün olarak hesaplanır.",
+     "Devam eden kayıplar (kusma, ishalle atılan sıvı) saatlik veya günlük olarak hesaba eklenmelidir."
+    ]
+   }
+  ],
+  "tablo": {
+   "ad": "Köpek ve Kedi Referans Aralıkları ve Önemli Dozlar",
+   "basliklar": [
+    "Parametre / İlaç",
+    "Köpek Referans",
+    "Kedi Referans",
+    "Klinik Doz ve Uygulama"
+   ],
+   "satirlar": [
+    [
+     "Sodyum (Na)",
+     "144 - 160 mmol/L",
+     "150 - 165 mmol/L",
+     "Sıvı açığı ve idame hesaplarına göre"
+    ],
+    [
+     "Potasyum (K)",
+     "3.5 - 5.8 mmol/L",
+     "3.5 - 5.8 mmol/L",
+     "IV ekleme max 0.5 mEq/kg/saat"
+    ],
+    [
+     "Klor (Cl)",
+     "105 - 120 mmol/L",
+     "110 - 125 mmol/L",
+     "Sodyum ile birlikte değerlendirilir"
+    ],
+    [
+     "Potasyum Klorür (KCl)",
+     "-",
+     "-",
+     "Sıvı içine maksimum 40 mEq/L katılır"
+    ]
+   ]
+  },
+  "vaka": {
+   "soru": "3 yaşlı erkek kastre British Shorthair kedi, 3 gündür idrar yapamama ve kusma şikayetiyle getirildi. Depresif, bradikardik, mesane sert ve büyük. Biyokimyada K: 8.2 mmol/L (Yüksek), BUN ve Kreatinin aşırı yüksek. Acil yaklaşımınız nedir?",
+   "cevap": "Öncelikle idrar yolu tıkanıklığı sistosentez ile acilen rahatlatılmalı ve idrar sondası takılmalıdır. Hiperkalemiyi ve miyokardiyal toksisiteyi önlemek için %0.9 NaCl veya İzotonik sıvı tedavisi başlanmalı, potasyum düşürücü olarak düzenli insülin+glikoz veya kalsiyum glukonat (%10, 0.5-1 mL/kg IV yavaşça) EKG monitörizasyonu eşliğinde uygulanmalıdır."
+  },
+  "sorular": [
+   {
+    "soru": "Aşağıdaki elektrolitlerden hangisinin hücre içi konsantrasyonu en yüksektir ve hızlı IV replasmanı fatal aritmilere yol açabilir?",
+    "secenekler": [
+     "Sodyum",
+     "Klor",
+     "Potasyum",
+     "Kalsiyum"
+    ],
+    "dogru": 2,
+    "aciklama": "Potasyum temel hücre içi katyondur; hızlı ve kontrolsüz IV infüzyonu kardiyak arrest ve diastolik durmaya neden olur."
+   },
+   {
+    "soru": "Üretral tıkanıklık yaşayan bir kedide en sık görülen yaşamı tehdit eden elektrolit bozukluğu aşağıdakilerden hangisidir?",
+    "secenekler": [
+     "Hiponatremi",
+     "Hiperkalemi",
+     "Hipokloremi",
+     "Hipernatremi"
+    ],
+    "dogru": 1,
+    "aciklama": "Post-renal azotemi ve idrar atılamaması nedeniyle potasyum böbrekler yoluyla atılamaz ve hızla hiperkalemi gelişir."
+   },
+   {
+    "soru": "İzotonik bir kristaloid sıvı olan Laktatlı Ringer solüsyonu (LR) hangi durumda dikkatli kullanılmalıdır?",
+    "secenekler": [
+     "Hafif dehidrasyon",
+     "Şok tablosu",
+     "Şiddetli karaciğer yetmezliği veya metabolik alkaloz",
+     "Akut böbrek yetmezliği"
+    ],
+    "dogru": 2,
+    "aciklama": "Laktatlı Ringer karaciğerde metabolize olarak bikarbonata dönüşür; şiddetli karaciğer yetmezliğinde laktat metabolize olamayacağı için asidoz/alkaloz yönetimi zorlaşır."
+   }
+  ],
+  "ipucu": "Sıvı tedavisi reçete ederken hastanın dehidrasyon yüzdesini, günlük idame ihtiyacını ve devam eden kayıpları mutlaka ayrı ayrı hesaplayın.",
+  "gorev": null,
+  "kaynaklar": [
+   {
+    "ad": "Merck Veterinary Manual",
+    "url": "https://www.merckvetmanual.com/"
+   },
+   {
+    "ad": "Plumb's Veterinary Drug Handbook"
+   }
+  ],
+  "uyari": "Referans aralıkları ve tedavi dozları kullanılan laboratuvar cihazına, hastanın yaşına ve güncel klinik kılavuzlara göre değişiklik gösterebilir; uygulamadan önce mutlaka güncel kaynaklardan teyit ediniz."
+ }
+}
