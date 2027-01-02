@@ -2,33 +2,34 @@
  "tarih": "2027-01-02",
  "modul": "m-my0xtq9n",
  "kaynak": "zamanlanmis",
- "olusturma": "2027-01-02T07:44:25.604Z",
+ "olusturma": "2027-01-02T11:18:49.368Z",
  "veri": {
-  "baslik": "2 Ocak 2027 Küresel Güvenlik ve Terör Gündemi",
-  "giris": "Bugünkü bültende, İran'a yönelik son saldırılar, Suriye'de engellenen terör girişimi ve uluslararası davalardaki son gelişmeler yer alıyor. Güvenlik güçlerinin operasyonları ve yargı kararları gündemi şekillendiriyor.",
+  "baslik": "2 Ocak 2027 Küresel Güvenlik ve Terör Olayları Bülteni",
+  "giris": "Son 24 saat içinde dünya genelinde yaşanan terör saldırıları, operasyonlar ve güvenlik tehditleri gün yüzüne çıkmaktadır. Uluslararası güvenlik güçleri çeşitli bölgelerde önlemlerini artırmıştır.",
   "haberler": [
    {
     "kategori": "Dünya",
     "onemli": true,
-    "baslik": "İngiltere'den İran'daki Personeli İçin Çekilme Kararı",
-    "ozet": "ABD basınında yer alan iddialar üzerine İngiltere, kötüleşen güvenlik gerekçesiyle büyükelçilik personelini İran'dan çekti.",
+    "baslik": "ABD ve İran Arasındaki Gerilim Tırmanıyor",
+    "ozet": "ABD basınında yer alan haberlere göre Trump, İran'a yönelik yeni saldırı seçeneklerini değerlendiriyor. Bu gelişmenin ardından İngiltere, güvenlik gerekçesiyle büyükelçilik personelini İran'dan çekti.",
     "kaynak": "Sözcü Gazetesi",
     "zaman": "1 Ocak 15:57",
     "url": "https://www.sozcu.com.tr/son-dakika-abd-basini-yazdi-trump-iran-a-saldiracak-ingiltere-buyukelcilik-personelini-iran-dan-p395534"
    },
    {
-    "kategori": "Güvenlik",
+    "kategori": "Son Dakika",
+    "onemli": true,
     "baslik": "Reina Saldırısı Failinin Cezası Onandı",
-    "ozet": "Yargıtay 3. Ceza Dairesi, Reina saldırısı faili Abdulkadir Masharipov'a verilen 40 kez ağırlaştırılmış müebbet ve 1368 yıl hapis cezasını onadı.",
+    "ozet": "Yargıtay 3. Ceza Dairesi, Reina saldırısının faili Abdulkadir Masharipov'a verilen 40 kez ağırlaştırılmış müebbet ve 1368 yıl hapis cezasını onadı. Daire ayrıca davadaki diğer sanıkların cezalarında onama kararları verdi.",
     "kaynak": "Haberler.com",
     "zaman": "1 Ocak 06:16",
     "url": "https://www.haberler.com/guncel/reina-saldirisi-faili-masharipov-un-40-kez-20582153-haberi/"
    },
    {
-    "kategori": "Son Dakika",
+    "kategori": "Dünya",
     "onemli": true,
     "baslik": "İran'a Yönelik Üçüncü Saldırı Dalgası",
-    "ozet": "ABD ve İsrail'in İran'a yönelik saldırılarında Tahran dahil yaklaşık 20 kent hedef alınırken, en az 10 kişi hayatını kaybetti.",
+    "ozet": "ABD ve İsrail'in İran'a yönelik üçüncü saldırı dalgasında Tahran dahil yaklaşık 20 kent hedef alındı. Saldırılarda en az 10 kişi hayatını kaybederken Mücteba Hamaney'in öldürüldüğü iddiaları gündeme geldi.",
     "kaynak": "Sözcü Gazetesi",
     "zaman": "2 Ocak 02:17",
     "url": "https://www.sozcu.com.tr/son-dakika-abd-ve-israil-iran-i-vurdu-p395571"
@@ -36,22 +37,29 @@
    {
     "kategori": "Güvenlik",
     "baslik": "Suriye'de Terör Saldırısı Girişimi Engellendi",
-    "ozet": "İç Güvenlik Güçleri ve terörle mücadele ekipleri, devrik rejimin kalıntılarıyla bağlantılı bir hücrenin saldırı planını ortaya çıkardı.",
+    "ozet": "Suriye'de İç Güvenlik Güçleri ile terörle mücadele ekiplerinin ortak çalışmaları sonucunda devrik rejimin kalıntılarıyla bağlantılı bir hücrenin saldırı planı deşifre edilerek engellendi.",
     "kaynak": "AKŞAM",
     "zaman": "1 Ocak 11:37",
     "url": "https://www.aksam.com.tr/dunya/suriyede-teror-saldirisi-girisimi-engellendi/haber-1727002"
    },
    {
     "kategori": "Dünya",
-    "onemli": true,
-    "baslik": "Pahalgam Terör Saldırısı Davası Başladı",
-    "ozet": "NIA, 26 kişinin ölümüne yol açan 2025 Pahalgam terör saldırısı davasında Hafiz Saeed ve Sajid Jatt hakkında gıyabi yargılamaya başladı.",
+    "baslik": "Pakistan'da Askeri Noktaya Terör Saldırısı",
+    "ozet": "Pakistan'ın Belucistan eyaletindeki Noshki bölgesinde bir güvenlik noktasına düzenlenen terör saldırısında 18 asker hayatını kaybetti. Düzenlenen operasyonlarda ise 23 terörist etkisiz hale getirildi.",
+    "kaynak": "Türkiye Gazetesi",
+    "zaman": "31 Aralık 18:00",
+    "url": "https://www.turkiyegazetesi.com.tr/dunya/belucistanda-kanli-saldiri-18-asker-oldu-23-terorist-etkisiz-hale-getirildi-1839705"
+   },
+   {
+    "kategori": "Dünya",
+    "baslik": "Hafiz Saeed Hakkında Pahalgam Davası Başladı",
+    "ozet": "Ulusal Soruşturma Ajansı (NIA), 26 kişinin ölümüne yol açan 2025 Pahalgam terör saldırısı davasında Lashkar-e-Taiba kurucusu Hafiz Saeed ve Pakistanlı yönlendirici Sajid Jatt hakkında gıyabi duruşma başlattı.",
     "kaynak": "Oneindia",
     "zaman": "1 Ocak 11:25",
     "url": "https://www.oneindia.com/india/nia-begins-trial-against-hafiz-saeed-in-pahalgam-terror-attack-case-heres-what-section-356-says-8305845.html"
    }
   ],
-  "ipucu": "Bu gelişmeler, Orta Doğu'daki çatışmaların bölgesel ve küresel güvenlik risklerini artırdığını gösteriyor. Yargı kararları ve engellenen saldırılar ise terörle mücadelede uluslararası iş birliğinin önemini ortaya koyuyor.",
+  "ipucu": "Bu gelişmeler, bölgesel çatışmaların ve terör tehditlerinin uluslararası Diplomasi ve güvenlik dengelerini doğrudan etkilediğini göstermektedir. Güvenlik önlemleri küresel çapta en üst seviyeye çıkarılmıştır.",
   "kaynaklar": []
  }
 }

@@ -2,36 +2,36 @@
  "tarih": "2027-01-02",
  "modul": "sismik",
  "kaynak": "zamanlanmis",
- "olusturma": "2027-01-02T07:44:11.559Z",
+ "olusturma": "2027-01-02T11:18:34.957Z",
  "veri": {
-  "baslik": "Oruç Reis Pakistan Açıklarında Göreve Başladı ve TGS Yeni Sismik Sözleşmeler Kazandı",
-  "giris": "2 Ocak 2027 itibarıyla deniz sismiği sektöründe Türk araştırma gemisi Oruç Reis'in Pakistan'daki operasyonları ve TGS'nin yeni küresel sözleşmeleri öne çıkmaktadır. Sektör, yeni dönem sörvey projeleriyle hareketliliğini sürdürmektedir.",
+  "baslik": "Sismik Sektöründe Yeni Yıl Sözleşmeleri ve Oruç Reis'in Pakistan Görevi Başladı",
+  "giris": "2 Ocak 2027 itibarıyla deniz sismiği sektöründe küresel sözleşmeler hız kazanırken, Türk araştırma gemisi Oruç Reis Pakistan açıklarındaki görevine resmen başladı. Akdeniz ve Ege'de ise çeşitli büyüklüklerde sismik sarsıntılar kaydedildi.",
   "haberler": [
    {
     "kategori": "Deniz sismiği",
-    "onemli": true,
-    "baslik": "Oruç Reis Pakistan Açıklarında Göreve Başladı",
-    "ozet": "Enerji Bakanı Alparslan Bayraktar tarafından Karaçi Limanı'nda karşılanan Oruç Reis, Pakistan açıklarında 670 km² 3B ve 2.353 km 2B sismik veri toplama faaliyetlerine başlayacak.",
-    "kaynak": "habergo.com.tr",
-    "zaman": "1 Ocak 04:54",
-    "url": "https://www.habergo.com.tr/haber/oruc-reis-karaci-de-torenle-karsilandi-pakistan-aciklarinda-iki-asamali-sismik-gorev"
+    "baslik": "TGS'ye Batı Afrika Açıklarında Yeni Sismik Sözleşmesi",
+    "ozet": "Norveç merkezli sismik uzmanı TGS, Batı Afrika açıklarında 2027 programına yaklaşık dört aylık derin su sörvey çalışması ekleyen yeni bir sözleşme imzaladı.",
+    "kaynak": "Splash247",
+    "zaman": "29 Aralık 19:00",
+    "url": "https://splash247.com/tgs-bags-fresh-west-african-seismic-work/"
    },
    {
-    "kategori": "Deniz sismiği",
+    "kategori": "Teknoloji",
     "onemli": true,
-    "baslik": "TGS Latin Amerika'da OBN ve Görüntüleme Sözleşmesi Aldı",
-    "ozet": "TGS, Latin Amerika'da saha geliştirmeyi desteklemek amacıyla yüksek çözünürlüklü bir okyanus tabanı düğümü (OBN) ve sismik görüntüleme sözleşmesi kazandığını duyurdu.",
+    "baslik": "Latin Amerika'da OBN ve Görüntüleme Sözleşmesi",
+    "ozet": "TGS, bağımsız bir petrol şirketi ile Latin Amerika'da okyanus tabanlı düğüm (OBN) toplama ve görüntüleme sözleşmesi imzalayarak yüksek çözünürlüklü 3B sismik sörvey çalışması üstlendi.",
     "kaynak": "MarketScreener",
     "zaman": "30 Aralık 10:45",
     "url": "https://www.marketscreener.com/news/tgs-announces-award-of-ocean-bottom-node-acquisition-and-imaging-contract-with-independent-oil-compa-ce7959d8df89f020"
    },
    {
     "kategori": "Deniz sismiği",
-    "baslik": "TGS Batı Afrika'da Yeni Sismik Çalışmalar Üstlendi",
-    "ozet": "Norveçli sismik uzmanı TGS, Batı Afrika açıklarında 2027 programına yaklaşık dört aylık derin su sörvey çalışması ekleyen yeni bir sözleşme imzaladı.",
-    "kaynak": "Splash247",
-    "zaman": "29 Aralık 19:00",
-    "url": "https://splash247.com/tgs-bags-fresh-west-african-seismic-work/"
+    "onemli": true,
+    "baslik": "Oruç Reis Pakistan Açıklarında Törenle Karşılandı",
+    "ozet": "Enerji Bakanı Alparslan Bayraktar'ın Karaçi Limanı'nda karşıladığı Oruç Reis, Pakistan açıklarında iki aşamalı olarak 670 km² 3B ve 2.353 km 2B sismik veri toplama görevine başladı.",
+    "kaynak": "habergo.com.tr",
+    "zaman": "1 Ocak 04:54",
+    "url": "https://www.habergo.com.tr/haber/oruc-reis-karaci-de-torenle-karsilandi-pakistan-aciklarinda-iki-asamali-sismik-gorev"
    },
    {
     "kategori": "Depremler",
@@ -50,7 +50,7 @@
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9d2"
    }
   ],
-  "ipucu": "Deniz sismiği sektöründeki yeni küresel sözleşmeler ve Türk araştırma gemilerinin uluslararası sahadaki operasyonları, 2027 yılı pazar hareketliliğinin yönünü belirlemektedir.",
+  "ipucu": "Küresel enerji şirketlerinin deniz tabanı düğüm (OBN) ve derin su teknolojilerine yatırım yapması, sörvey pazarının 2027 projeksiyonlarında büyüme trendini sürdürdüğünü gösteriyor. Türkiye'nin araştırma gemileriyle uluslararası sahada yürüttüğü operasyonlar ise stratejik kapasiteyi artırıyor.",
   "kaynaklar": [],
   "gorsel": {
    "aciklama": "Son 3 günde dünyada M6 ve üzeri, Türkiye çevresinde M4 ve üzeri depremler (USGS, AFAD)",
