@@ -2,80 +2,79 @@
  "tarih": "2027-01-02",
  "modul": "malatya",
  "kaynak": "zamanlanmis",
- "olusturma": "2027-01-02T15:27:05.577Z",
+ "olusturma": "2027-01-02T19:26:47.121Z",
  "veri": {
-  "baslik": "Malatya'da Hizmet, Destek ve Yatırım Çalışmaları Öne Çıkıyor",
-  "giris": "Malatya'da 2 Ocak 2027 itibarıyla Van'daki deprem bölgesine yardım sevk edilirken kentin yeni konut alanlarına ulaşım hizmetleri başlatıldı. Ayrıca belediyenin yıllık yatırım değerlendirmeleri ve iş yeri kiralarına yönelik düzenleme adımları öne çıkan başlıklar arasında yer alıyor.",
+  "baslik": "Malatya'da Kent Yaşamı, Altyapı Çalışmaları ve Güvenlik Önlemleri Öne Çıkıyor",
+  "giris": "2 Ocak 2027 tarihinde Malatya'da iş yeri kiralarının makul seviyeye çekilmesi adımları ve asayiş operasyonları ön plana çıkıyor. Bunun yanı sıra kentteki altyapı ve elektrik kesintisi duyuruları ile hava durumu tahminleri de vatandaşların takibinde yer alıyor.",
   "haberler": [
    {
-    "kategori": "Gündem",
-    "onemli": true,
-    "baslik": "Malatya'dan Van'a 700 Konteyner ve İnsani Yardım Gönderildi",
-    "ozet": "Van'ın Muradiye ilçesindeki depremler sonrası Malatya Valiliği ve AFAD koordinesinde bölgeye 700 yaşam konteyneri, 30 ticari konteyner ve 18 TIR yardım ulaştırıldı.",
-    "kaynak": "malatyanethaber",
-    "zaman": "2 Ocak 10:18",
-    "url": "https://www.malatyanethaber.com.tr/malatya-dan-van-a-700-konteyner-ve-18-tir-yardim-gonderildi/119226/"
-   },
-   {
     "kategori": "Ekonomi ve kent",
     "onemli": true,
-    "baslik": "Büyükşehir Belediyesi 2026 Yılı Yatırımlarını Değerlendirdi",
-    "ozet": "Deprem sonrası yeniden yapılanma sürecinin sürdüğü Malatya'da, Büyükşehir Belediyesi 2026 yılı boyunca kent genelinde yürüttüğü yatırım ve hizmetleri açıkladı.",
-    "kaynak": "Busabah Malatya",
-    "zaman": "2 Ocak 07:40",
-    "url": "https://www.busabahmalatya.com/malatya-buyuksehir-belediyesi-2026da-yatirim-ve-hizmetleriyle-one-cikti"
-   },
-   {
-    "kategori": "Ekonomi ve kent",
-    "onemli": true,
-    "baslik": "Yüksek İş Yeri Kiraları İçin Çalışma Başlatılıyor",
-    "ozet": "Kentte iş yeri kiralarını makul seviyeye çekmek amacıyla konteyner çarşıların kaldırılması ve esnafın kalıcı iş yerlerine geçirilmesi hedefleniyor.",
+    "baslik": "Malatya'da Yüksek Kira Sorununa Karşı Adımlar Atılıyor",
+    "ozet": "Kentte iş yeri kiralarının makul seviyelere çekilmesi amacıyla konteyner çarşıların kaldırılması ve esnafın kalıcı iş yerlerine geçişi hedefleniyor.",
     "kaynak": "Malatya Sonsöz Haber",
-    "zaman": "1 Ocak 21:00",
+    "zaman": "2 Ocak 10:59",
     "url": "https://malatyasonsoz.com.tr/haber/29439292/malatyada-yuksek-kiralar-icin-valilik-devreye-girecek"
    },
    {
-    "kategori": "Hava ve hizmetler",
-    "baslik": "Malatya Genelinde Sis ve Buzlanma Uyarısı",
-    "ozet": "2 Ocak tarihli hava tahmin raporuna göre kentte parçalı ve az bulutlu hava beklenirken, gece ve sabah saatlerinde don, buzlanma ve yer yer sis görülecek.",
-    "kaynak": "Malatya Sonsöz Haber",
-    "zaman": "2 Ocak 03:09",
-    "url": "https://malatyasonsoz.com.tr/haber/29438749/malatyada-hafta-sonu-hava-nasil-olacak"
-   },
-   {
-    "kategori": "Hava ve hizmetler",
-    "baslik": "Bahçebaşı TOKİ Konutlarına Otobüs Seferleri Başlatıldı",
-    "ozet": "Malatya Büyükşehir Belediyesi Ulaşım Hizmetleri, Bahçebaşı TOKİ bölgesinde ulaşımı sağlamak amacıyla iki yeni otobüs hattını devreye aldı.",
-    "kaynak": "Busabah Malatya",
-    "zaman": "1 Ocak 23:20",
-    "url": "https://www.busabahmalatya.com/malatyada-yeni-yapilan-bahcebasi-konutlarina-toplu-tasima-hizmeti-basladi"
-   },
-   {
     "kategori": "Gündem",
-    "baslik": "Ruhsatsız Silah Operasyonunda 10 Kişi Gözaltına Alındı",
-    "ozet": "İl Emniyet Müdürlüğü ekiplerince kentteki silahlı olayların faillerini tespit etmek ve yeni olayların önüne geçmek amacıyla düzenlenen operasyonda 10 şüpheli yakalandı.",
+    "onemli": true,
+    "baslik": "Ruhsatsız Silah Ticareti Operasyonunda 10 Gözaltı",
+    "ozet": "İl Emniyet Müdürlüğü ekiplerinin silahlı olayların önüne geçmek amacıyla yürüttüğü çalışmalar kapsamında düzenlenen operasyonda 10 şüpheli yakalandı.",
     "kaynak": "NTV",
     "zaman": "1 Ocak 08:39",
     "url": "https://www.ntv.com.tr/gundem/malatyada-ruhsatsiz-silah-ticaretine-operasyon-10-gozalti-1758251"
    },
    {
     "kategori": "Hava ve hizmetler",
-    "baslik": "Üç İlçede Planlı Elektrik Kesintisi Yapılacak",
-    "ozet": "2 Ocak 2027 tarihinde Yeşilyurt, Akçadağ ve Arapgir ilçelerindeki belirlenen mahallelerde elektrik kesintileri uygulanacak.",
-    "kaynak": "Malatya Olay Haber",
-    "zaman": "1 Ocak 19:33",
-    "url": "https://malatyaolay.com/malatyada-2-ocakta-3-ilcede-elektrik-kesintisi-yasanacak/"
+    "baslik": "3 İlçe ve 22 Mahallede Elektrik Kesintisi Uygulanacak",
+    "ozet": "Yeşilyurt, Battalgazi ve Arapgir ilçelerinde 3 Ocak Pazar günü bazı mahallelerde elektrik kesintisi 8 saate kadar sürecek.",
+    "kaynak": "Güneş Tv",
+    "zaman": "2 Ocak 14:22",
+    "url": "https://www.gunestv.com/malatyada-gece-yarisi-baslayacak-22-mahallede-elektrik-kesintisi-bazi-bolgelerde-8-saat-surecek"
+   },
+   {
+    "kategori": "Gündem",
+    "baslik": "Kazan Dairesinde Çıkan Yangın Nedeniyle Apartman Tahliye Edildi",
+    "ozet": "Malatya'da bir apartmanın kazan dairesinde çıkan yangın sonucu oluşan duman nedeniyle bina boşaltıldı, dumandan etkilenen vatandaşlara ambulansta müdahale edildi.",
+    "kaynak": "İhlas Haber Ajansı on MSN",
+    "zaman": "2 Ocak 11:17",
+    "url": "https://www.msn.com/tr-tr/haber/turkiye/malatya-da-apartmanda-yang%C4%B1n-pani%C4%9Fi-bina-tahliye-edildi/ar-AA2kOB93"
    },
    {
     "kategori": "Yaşam",
-    "baslik": "Malatya Yeşilyurtspor 2026 Yılı Forma Satış Raporunu Yayımladı",
-    "ozet": "TFF 3. Lig'de ilk yarıyı lider tamamlayan Malatya Yeşilyurtspor'un beş aylık süreçte 400 forma satış sayısına ulaşamadığı açıklandı.",
+    "baslik": "Malatya Yeşilyurtspor Türkiye Liglerinin En Golcü Takımı Oldu",
+    "ozet": "TFF 3. Lig'de mücadele eden Malatya temsilcisi, 17 haftada kaydettiği 56 golle Türkiye profesyonel liglerinin en fazla gol atan takımı ünvanını kazandı.",
+    "kaynak": "Haberler.com on MSN",
+    "zaman": "2 Ocak 05:44",
+    "url": "https://www.msn.com/tr-tr/spor/futbol/ne-gsaray-ne-fbah%C3%A7e-ne-be%C5%9Fikta%C5%9F-t%C3%BCrkiye-nin-gol-makinesi-bu-tak%C4%B1m/ar-AA2kN5zK"
+   },
+   {
+    "kategori": "Ekonomi ve kent",
+    "baslik": "Büyükşehir Belediyesi 2026 Yılı Yatırım Değerlendirmesini Paylaştı",
+    "ozet": "6 Şubat depremlerinin ardından şehrin yeniden yapılanma sürecinde Büyükşehir Belediyesi 2026 yılında yapılan yatırım ve hizmetlerle öne çıktı.",
+    "kaynak": "Busabah Malatya",
+    "zaman": "2 Ocak 07:40",
+    "url": "https://www.busabahmalatya.com/malatya-buyuksehir-belediyesi-2026da-yatirim-ve-hizmetleriyle-one-cikti"
+   },
+   {
+    "kategori": "Hava ve hizmetler",
+    "baslik": "Hafta Sonu Malatya'da Sis ve Buzlanma Uyarısı Yapıldı",
+    "ozet": "Meteoroloji raporlarına göre kent genelinde parçalı ve az bulutlu hava beklenirken, gece ve sabah saatlerinde buzlanma, don ve yer yer sis etkili olacak.",
+    "kaynak": "Malatya Sonsöz Haber",
+    "zaman": "2 Ocak 03:09",
+    "url": "https://malatyasonsoz.com.tr/haber/29438749/malatyada-hafta-sonu-hava-nasil-olacak"
+   },
+   {
+    "kategori": "Yaşam",
+    "baslik": "Lider Malatya Yeşilyurtspor Forma Satış Raporunu Açıkladı",
+    "ozet": "TFF 3. Lig'de ilk yarıyı lider tamamlayan Malatya Yeşilyurtspor, beş aylık süreçte forma satışının 400 adede ulaşamadığını kamuoyuyla paylaştı.",
     "kaynak": "İhlas Haber Ajansı on MSN",
     "zaman": "2 Ocak 06:42",
     "url": "https://www.msn.com/tr-tr/yasam/other/malatya-n%C4%B1n-%C5%9Fampiyonluk-aday%C4%B1-be%C5%9F-ayda-400-forma-sat%C4%B1%C5%9F%C4%B1na-bile-ula%C5%9Famad%C4%B1/ar-AA2kN9ry"
    }
   ],
-  "ipucu": "Bu gelişmeler, deprem sonrası kentsel altyapı ve sosyal düzenlemelerin hız kazandığını ve komşu illere yönelik insani yardım koordinasyonunun sürdüğünü göstermektedir.",
+  "ipucu": "Esnafın kalıcı iş yerlerine geçişi ve kira düzenlemeleri deprem sonrası ekonomik toparlanmayı hızlandırırken, emniyet tedbirleri de kentteki huzur ortamının korunmasına katkı sağlıyor.",
   "kaynaklar": []
  }
 }

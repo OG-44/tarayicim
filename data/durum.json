@@ -1,14 +1,14 @@
 {
- "sonTarama": "2027-01-02T15:28:05.792Z",
- "sonOzet": "Yeni iş ilanı yok, 0 yeni arsa ilanı, 0 başvuru sonucu; haberler güncellendi",
+ "sonTarama": "2027-01-02T19:28:08.983Z",
+ "sonOzet": "1 yeni iş ilanı (1 veteriner), 0 yeni arsa ilanı, 0 başvuru sonucu; haberler güncellendi",
  "yapayZeka": {
-  "model": "gemini-3.5-flash-lite",
-  "cagri": 11
+  "model": "gemini-3.6-flash",
+  "cagri": 13
  },
  "arama": {
-  "bing": 653,
-  "google": 134,
-  "ddg": 20,
+  "bing": 617,
+  "google": 135,
+  "ddg": 50,
   "hata": 0
  }
 }

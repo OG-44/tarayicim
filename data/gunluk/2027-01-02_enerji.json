@@ -2,76 +2,84 @@
  "tarih": "2027-01-02",
  "modul": "enerji",
  "kaynak": "zamanlanmis",
- "olusturma": "2027-01-02T15:26:05.637Z",
+ "olusturma": "2027-01-02T19:21:28.339Z",
  "veri": {
-  "baslik": "Orta Doğu Gerilimi Petrolü Tırmandırırken AB'nin Rus Gazı Yasağı Yürürlüğe Girdi",
-  "giris": "ABD ve İsrail'in İran'a yönelik hava saldırıları küresel petrol arzına ilişkin kaygıları artırarak Brent petrol fiyatını 90 doların üzerine taşıdı. Aynı zamanda Avrupa Birliği'nin Rus gazı ve LNG'sine yönelik ithalat kısıtlamaları resmen başlarken, Türkiye 2027'nin ilk çeyreğinde gerçekleştireceği ilk deniz üstü rüzgar enerjisi ihalesine odaklandı.",
+  "baslik": "Orta Doğu'da Tırmanan Gerilim ve AB'nin Rus LNG Yasağı Enerji Piyasalarını Sarstı",
+  "giris": "ABD ve İsrail'in İran'a yönelik saldırıları küresel petrol ve doğal gaz arzı endişelerini tırmandırırken, Hürmüz Boğazı'ndaki riskler fiyatları yukarı yönlü tetikledi. Öte yandan Avrupa Birliği'nin Rus LNG'sine yönelik ithalat yasağı resmen yürürlüğe girerken, Türkiye 2027'nin ilk çeyreğinde gerçekleştireceği 1.000 megavatlık ilk deniz üstü rüzgar enerjisi ihalesine odaklandı.",
   "haberler": [
    {
     "kategori": "Petrol",
     "onemli": true,
-    "baslik": "Hürmüz Boğazı Riskiyle Brent Petrol 90 Doları Aştı",
-    "ozet": "ABD ve İsrail'in İran'a yönelik hava saldırılarının ardından küresel enerji piyasalarında arz endişeleri yeniden tırmandı. 2026'nın son işlem gününü %7,1 artışla 90,33 dolardan kapatan Brent petrolün yanı sıra WTI tipi ham petrol fiyatları da hafta sonu işlemlerinde %8'e yakın yükseliş kaydetti.",
-    "kaynak": "Cumhuriyet",
-    "zaman": "2 Ocak 05:51",
-    "url": "https://www.cumhuriyet.com.tr/ekonomi/brent-petrol-100-dolar-olur-mu-hurmuz-bogazi-riski-ve-2027-petrol-beklentileri-2570013"
+    "baslik": "İran Gerilimi ve Hürmüz Boğazı Endişesi Petrol Fiyatlarını Sıçrattı",
+    "ozet": "ABD ve İsrail'in İran'a yönelik saldırıları küresel piyasalarda arz endişelerini yeniden tetikledi. Hafta sonu işlemlerinde WTI tipi ham petrolün fiyatı yüzde 8'e yakın artış kaydetti.",
+    "kaynak": "Sabah",
+    "zaman": "2 Ocak 03:46",
+    "url": "https://www.sabah.com.tr/ekonomi/son-dakika-petrolde-yukselis-hizlandi-hurmuz-bogazi-endisesi-fiyatlari-tetikledibrent-ne-kadar-oldu-7734731"
    },
    {
     "kategori": "Petrol",
-    "baslik": "İran Petrol Tesislerine Saldırılar Sonrası Misilleme Uyarısı Yapıldı",
-    "ozet": "İran'daki petrol rafinerileri ve petrokimya tesislerinin hedef alınması üzerine İran Devrim Muhafızları Ordusu misilleme mesajı yayımladı. Orta Doğu'da tırmanan çatışmalar petrol piyasalarında 100 dolar seviyesine ulaşılabileceği yönündeki kaygıları güçlendirdi.",
-    "kaynak": "Mynet Finans",
-    "zaman": "2 Ocak 10:09",
-    "url": "https://finans.mynet.com/haber/detay/ekonomi/iran-dan-petrol-ve-petrokimya-tesisleri-icin-misilleme-mesaji-petrol-fiyatlarinda-100-dolar-alarmi/588104/"
+    "baslik": "İran Meclis Başkanı'ndan Petrol Fiyatı Uyarısı",
+    "ozet": "İran Meclis Başkanı Muhammed Bakır Kalibaf, ABD ve İsrail saldırılarının ardından petrol fiyatlarının en az 130 dolara çıkacağını belirterek 160 doların üzerini hedeflediklerini açıkladı.",
+    "kaynak": "Haberler.com on MSN",
+    "zaman": "2 Ocak 12:48",
+    "url": "https://www.msn.com/tr-tr/haber/diger/%C4%B0randan-piyasalar%C4%B1-sarsacak-petrol-tehdidi/ar-AA2kOLTw"
    },
    {
     "kategori": "Doğal gaz ve LNG",
     "onemli": true,
-    "baslik": "AB'nin Rus Gazına Yönelik İthalat Yasağı Yürürlüğe Girdi",
-    "ozet": "Avrupa Birliği, Rusya'ya olan boru hattı ve LNG bağımlılığını sonlandırmak ile Moskova'nın gelirlerini kısıtlamak amacıyla hazırladığı gaz ithalat kısıtlamalarını uygulamaya koydu. Alınan karar küresel doğal gaz ticaret rotalarının değişmesine neden oluyor.",
+    "baslik": "Orta Doğu'daki Çatışmalar Küresel Doğal Gaz Piyasalarını Yeniden Tedirgin Etti",
+    "ozet": "İran ile tırmanan savaş, kış ortasında Asya ve Avrupa'da doğal gaz fiyatlarını yukarı taşıma riski yaratırken Orta Doğu tedarikindeki toparlanmayı tehdit ediyor. Katar'dan yapılan LNG arzındaki belirsizlikler ithalatçı ülkeleri alarma geçirdi.",
+    "kaynak": "The Wall Street Journal",
+    "zaman": "2 Ocak 10:34",
+    "url": "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/renewed-war-puts-global-gas-markets-back-on-edge-oL1oOUqWClNoZ0zJj5UV"
+   },
+   {
+    "kategori": "Doğal gaz ve LNG",
+    "onemli": true,
+    "baslik": "AB'nin Rus LNG'sine Yönelik İthalat Yasağı Yürürlüğe Girdi",
+    "ozet": "Avrupa Birliği'nin uzun vadeli sözleşmeler kapsamındaki Rus LNG'si ithalatına yönelik yasağı resmiyet kazandı. Karara Moskova'dan sert tepki gelirken küresel LNG ticaretinde tedarik rotalarının değişmesi bekleniyor.",
     "kaynak": "CNBC-e",
     "zaman": "2 Ocak 10:11",
     "url": "https://www.cnbce.com/enerji/abnin-rus-gazi-yasagi-basladi-moskovadan-sert-tepki-h45320"
    },
    {
     "kategori": "Yenilenebilir",
-    "onemli": true,
-    "baslik": "Türkiye İlk Deniz Üstü Rüzgar Enerjisi İhalesine Hazırlanıyor",
-    "ozet": "Türkiye, yenilenebilir enerji alanındaki ilk deniz üstü rüzgar enerjisine dayalı YEKA ihalesini 2027 yılının ilk çeyreğinde gerçekleştirecek. Proje kapsamında 1.000 megavatlık kapasite yarışması yapılması öngörülüyor.",
-    "kaynak": "AA on MSN",
-    "zaman": "2 Ocak 07:06",
-    "url": "https://www.msn.com/tr-tr/teknoloji/yenilenebilir-enerji/t%C3%BCrkiye-2027-de-ilk-deniz-%C3%BCst%C3%BC-r%C3%BCzgar-enerjisi-santrali-ihalesine-haz%C4%B1rlan%C4%B1yor/ar-AA2kMZRv"
-   },
-   {
-    "kategori": "Elektrik",
-    "baslik": "EPDK Akıllı Sayaç İhalelerinde Kural Değişikliğine Gitti",
-    "ozet": "EPDK, 31 Aralık 2028 tarihine kadar yapılacak Akıllı Sayaç Eko, Pro ve modem ihalelerinde yüzde 65-20-15 paylaşım kuralını ve yalnızca üretici firmaların katılım sağlayabilmesi şartını getirdi.",
-    "kaynak": "habermemur.net",
-    "zaman": "2 Ocak 05:01",
-    "url": "https://www.habermemur.net/epdk-ihale-kuralini-degistirdi-akilli-sayac-alimlarinda-yuzde-65-20-15-nasil-uygulanacak/"
-   },
-   {
-    "kategori": "Türkiye",
-    "baslik": "Akaryakıt Fiyatları 2 Ocak İtibarıyla Seviyesini Koruyor",
-    "ozet": "1 Ocak'ta motorin fiyatlarına yapılan indirimin ardından 2 Ocak Cumartesi günü akaryakıt pompa fiyatlarında yeni bir zam veya indirim yapılmadı. Fiyatlar yeni yılın ilk gününde belirlenen seviyelerde kaldı.",
-    "kaynak": "KARAR",
-    "zaman": "2 Ocak 05:20",
-    "url": "https://www.karar.com/ekonomi-haberleri/akaryakitta-fiyatlar-degisti-benzin-motorin-ve-lpg-ne-kadar-2094129"
+    "baslik": "Türkiye'den 1.000 Megavatlık İlk Deniz Üstü RES İhalesi Hamlesi",
+    "ozet": "Türkiye, ülkenin ilk deniz üstü rüzgar enerjisi santrali (Denizüstü RES) ihalesini 2027 yılının ilk çeyreğinde gerçekleştirecek. Proje, 1.000 megavatlık YEKA yarışması kapsamında hayata geçirilecek.",
+    "kaynak": "EmlakDream",
+    "zaman": "2 Ocak 05:26",
+    "url": "https://www.emlakdream.com/turkiye-ilk-deniz-ustu-ruzgar-enerjisi-ihalesine-hazirlaniyor-2027de-1-000-megavatlik-yeka-yarismasi-yapilacak/"
    },
    {
     "kategori": "Doğal gaz ve LNG",
     "baslik": "Petronet LNG Katar Sevkiyatları İçin Mücbir Sebep İlan Etti",
-    "ozet": "Hürmüz Boğazı'ndaki deniz trafiğinin aksaması ve Katar'ın LNG üretim altyapısında oluşan hasarlar nedeniyle Petronet LNG mücbir sebep bildiriminde bulundu. Gelişmeler Asya pazarlarındaki gaz tedarik güvenliğini tehdit ediyor.",
+    "ozet": "Hürmüz Boğazı'ndaki deniz taşımacılığı aksamaları ve Katar'ın LNG altyapısına yönelik hasarlar nedeniyle Petronet LNG mücbir sebep ilan etti. Gelişme, Hindistan'ın doğal gaz tedarikinde ciddi endişeler yaratıyor.",
     "kaynak": "Live Mint on MSN",
     "zaman": "1 Ocak 07:16",
     "url": "https://www.msn.com/en-in/news/other/petronet-lng-invokes-force-majeure-qatar-supply-uncertainty-raises-concerns-over-indias-gas-imports/ar-AA2kJl0p"
+   },
+   {
+    "kategori": "Doğal gaz ve LNG",
+    "baslik": "Çin'den Rekor Düzeyde LNG Yeniden Satışı",
+    "ozet": "Katar arzındaki aksamalar nedeniyle Hindistan ve Pakistan'da gaz kesintileri yaşanırken, Çin savaş öncesi fiyatların yaklaşık iki katına çıkan seviyelerden rekor miktarda LNG yeniden satışı gerçekleştirdi.",
+    "kaynak": "Yahoo Finance",
+    "zaman": "2 Ocak 02:51",
+    "url": "https://finance.yahoo.com/energy/articles/china-resells-record-lng-volumes-075115362.html"
+   },
+   {
+    "kategori": "Türkiye",
+    "baslik": "2027'nin İlk Gününde Motorine İndirim Uygulandı",
+    "ozet": "Yeni yılın ilk günüyle birlikte motorin litre fiyatına 1 lira 60 kuruş indirim yapıldı. Benzin ve LPG fiyatlarında ise herhangi bir değişiklik kaydedilmedi.",
+    "kaynak": "nefes",
+    "zaman": "1 Ocak 05:16",
+    "url": "https://www.nefes.com.tr/2027nin-ilk-gunu-akaryakit-fiyatlari-degisti-174933"
    }
   ],
-  "ipucu": "Orta Doğu'da askeri gerilimin petrol altyapılarını hedef alması fiyatlarda sert yükselişleri tetiklerken, AB'nin Rus enerjisine getirdiği kısıtlamalar küresel tedarik zincirlerinin yeniden yapılandırılmasını zorunlu kılıyor.",
+  "ipucu": "Orta Doğu'da Hürmüz Boğazı hattını tehlikeye atan sıcak çatışmalar ve AB'nin Rus LNG'sini yasaklaması, hem petrol hem de küresel gaz piyasalarında ciddi arz sıkıntıları ve ani fiyat sıçramaları yaratma potansiyeli taşıyor.",
   "kaynaklar": [],
   "gorsel": {
    "aciklama": "Haberlerde geçen güncel enerji göstergeleri",
-   "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 328' font-family='Segoe UI, Arial, sans-serif'><rect width='800' height='328' fill='#ffffff'/><rect width='800' height='8' fill='#c25e00'/><text x='30' y='48' font-size='22' font-weight='700' fill='#1d2b3a'>Günün enerji göstergeleri</text><rect x='30' y='72' width='360' height='108' rx='12' fill='#f6f4f1' stroke='#e2dcd3'/><text x='48' y='100' font-size='15' fill='#5a6470'>Brent Petrol</text><text x='48' y='136' font-size='26' font-weight='700' fill='#c25e00'>90,33 $/varil</text><text x='48' y='164' font-size='13' fill='#5a6470'>2026 son işlem günü kapanış fiyatı</text><rect x='410' y='72' width='360' height='108' rx='12' fill='#f6f4f1' stroke='#e2dcd3'/><text x='428' y='100' font-size='15' fill='#5a6470'>Benzin Litre Fiyatı</text><text x='428' y='136' font-size='26' font-weight='700' fill='#c25e00'>77,54 TL</text><text x='428' y='164' font-size='13' fill='#5a6470'>1 Ocak 2027 itibarıyla güncel fiyat</text><rect x='30' y='196' width='360' height='108' rx='12' fill='#f6f4f1' stroke='#e2dcd3'/><text x='48' y='224' font-size='15' fill='#5a6470'>Motorin Litre Fiyatı</text><text x='48' y='260' font-size='26' font-weight='700' fill='#c25e00'>84,39 TL</text><text x='48' y='288' font-size='13' fill='#5a6470'>1 Ocak 2027 itibarıyla güncel fiyat</text></svg>"
+   "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 328' font-family='Segoe UI, Arial, sans-serif'><rect width='800' height='328' fill='#ffffff'/><rect width='800' height='8' fill='#c25e00'/><text x='30' y='48' font-size='22' font-weight='700' fill='#1d2b3a'>Günün enerji göstergeleri</text><rect x='30' y='72' width='360' height='108' rx='12' fill='#f6f4f1' stroke='#e2dcd3'/><text x='48' y='100' font-size='15' fill='#5a6470'>WTI ham petrol</text><text x='48' y='136' font-size='26' font-weight='700' fill='#c25e00'>%8 artış</text><text x='48' y='164' font-size='13' fill='#5a6470'>Hafta sonu işlemlerinde kaydedilen yükseliş…</text><rect x='410' y='72' width='360' height='108' rx='12' fill='#f6f4f1' stroke='#e2dcd3'/><text x='428' y='100' font-size='15' fill='#5a6470'>Benzin litre fiyatı</text><text x='428' y='136' font-size='26' font-weight='700' fill='#c25e00'>77,5425 TL</text><text x='428' y='164' font-size='13' fill='#5a6470'>1 Ocak 2027 itibarıyla kaydedilen fiyat</text><rect x='30' y='196' width='360' height='108' rx='12' fill='#f6f4f1' stroke='#e2dcd3'/><text x='48' y='224' font-size='15' fill='#5a6470'>Motorin litre fiyatı</text><text x='48' y='260' font-size='26' font-weight='700' fill='#c25e00'>84,3925 TL</text><text x='48' y='288' font-size='13' fill='#5a6470'>1 Ocak 2027 itibarıyla kaydedilen fiyat</text><rect x='410' y='196' width='360' height='108' rx='12' fill='#f6f4f1' stroke='#e2dcd3'/><text x='428' y='224' font-size='15' fill='#5a6470'>Denizüstü RES YEKA kapasitesi</text><text x='428' y='260' font-size='26' font-weight='700' fill='#c25e00'>1.000 MW</text><text x='428' y='288' font-size='13' fill='#5a6470'>2027&#39;nin ilk çeyreğinde ihaleye çıkacak kurulu…</text></svg>"
   }
  }
 }

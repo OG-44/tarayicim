@@ -2,36 +2,28 @@
  "tarih": "2027-01-02",
  "modul": "sismik",
  "kaynak": "zamanlanmis",
- "olusturma": "2027-01-02T15:26:39.586Z",
+ "olusturma": "2027-01-02T19:24:15.229Z",
  "veri": {
-  "baslik": "Oruç Reis Pakistan'da Göreve Başlarken Sismik Sektörde Yeni Küresel Sözleşmeler İmzalandı",
-  "giris": "Türk araştırma gemisi Oruç Reis, Pakistan açıklarında sismik veri toplama görevine başlayarak bölgedeki hidrokarbon arama faaliyetlerini hareketlendirdi. Öte yandan küresel sismik veri şirketi TGS, Latin Amerika ve Batı Afrika'da yeni OBN ve derin deniz veri toplama projelerini duyurdu.",
+  "baslik": "Oruç Reis Pakistan Açıklarında Göreve Başlıyor, TGS Latin Amerika'da Yeni OBN Sözleşmesi İmzaladı",
+  "giris": "Türk sismik araştırma gemisi Oruç Reis, Pakistan açıklarındaki veri toplama görevi için Karaçi Limanı'na ulaştı. Küresel deniz sismiği sektöründe TGS yeni bir OBN sözleşmesi kazanırken, Ege ve Akdeniz açıklarında hafif şiddette sarsıntılar kaydedildi.",
   "haberler": [
    {
     "kategori": "Deniz sismiği",
     "onemli": true,
-    "baslik": "Oruç Reis Araştırma Gemisi Pakistan Açıklarında Göreve Başladı",
-    "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar'ın Karaçi Limanı'nda karşıladığı Oruç Reis, Pakistan açıklarında 670 km² 3B ve 2.353 km 2B sismik veri toplama çalışması yürütecek.",
+    "baslik": "Oruç Reis Pakistan Açıklarındaki Sismik Görevine Başlıyor",
+    "ozet": "Enerji Bakanı Alparslan Bayraktar tarafından Karaçi Limanı'nda törenle karşılanan Oruç Reis araştırma gemisi, Pakistan açıklarında 670 kilometrekare 3B ve 2.353 kilometre 2B sismik veri toplayacak.",
     "kaynak": "habergo.com.tr",
     "zaman": "1 Ocak 04:54",
     "url": "https://www.habergo.com.tr/haber/oruc-reis-karaci-de-torenle-karsilandi-pakistan-aciklarinda-iki-asamali-sismik-gorev"
    },
    {
-    "kategori": "Teknoloji",
+    "kategori": "Deniz sismiği",
     "onemli": true,
-    "baslik": "TGS, Latin Amerika'da OBN Veri Toplama Sözleşmesi İmzaladı",
-    "ozet": "TGS, Latin Amerika'da saha geliştirmeyi desteklemek amacıyla bağımsız bir petrol şirketi ile yüksek çözünürlüklü 3B OBN sismik veri toplama ve görüntüleme sözleşmesi kazandığını duyurdu.",
+    "baslik": "TGS'den Latin Amerika'da OBN Toplama ve Görüntüleme Sözleşmesi",
+    "ozet": "TGS, bağımsız bir petrol şirketiyle Latin Amerika'da yüksek çözünürlüklü 3B okyanus dibi düğümü (OBN) veri toplama ve görüntüleme sözleşmesi imzaladığını duyurdu. Proje saha geliştirme çalışmalarını desteklemek üzere tasarlandı.",
     "kaynak": "MarketScreener",
     "zaman": "30 Aralık 10:45",
     "url": "https://www.marketscreener.com/news/tgs-announces-award-of-ocean-bottom-node-acquisition-and-imaging-contract-with-independent-oil-compa-ce7959d8df89f020"
-   },
-   {
-    "kategori": "Deniz sismiği",
-    "baslik": "TGS, Batı Afrika Açıklarında Derin Deniz Sismik Projesi Üstlendi",
-    "ozet": "Norveçli sismik veri şirketi TGS, Batı Afrika açıklarında 2027 programına yaklaşık dört aylık derin deniz sörvey çalışması ekleyen yeni bir sözleşme imzaladı.",
-    "kaynak": "Splash247",
-    "zaman": "29 Aralık 19:00",
-    "url": "https://splash247.com/tgs-bags-fresh-west-african-seismic-work/"
    },
    {
     "kategori": "Depremler",
@@ -42,7 +34,7 @@
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9hv"
    }
   ],
-  "ipucu": "Oruç Reis'in yurtdışı görevi Türkiye'nin deniz arama ve sismik veri toplama kapasitesini uluslararası alana taşıdığını gösteriyor. Küresel pazarda ise OBN teknolojisine dayalı yüksek çözünürlüklü veri toplama projelerine olan talep artmaya devam ediyor.",
+  "ipucu": "Oruç Reis'in uluslararası sulardaki sismik araştırma görevi Türkiye'nin deniz arama kabiliyetlerinin sınır ötesine taşınması açısından kritik önemdedir. TGS'nin Latin Amerika'daki OBN sözleşmesi ise karmaşık deniz sahalarının geliştirilmesinde dip düğümü teknolojilerine yönelik küresel talebin sürdüğünü göstermektedir.",
   "kaynaklar": [],
   "gorsel": {
    "aciklama": "Son 3 günde dünyada M6 ve üzeri, Türkiye çevresinde M4 ve üzeri depremler (USGS, AFAD)",

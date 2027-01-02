@@ -2,72 +2,72 @@
  "tarih": "2027-01-02",
  "modul": "m-my0xtq9n",
  "kaynak": "zamanlanmis",
- "olusturma": "2027-01-02T15:27:48.405Z",
+ "olusturma": "2027-01-02T19:27:17.918Z",
  "veri": {
-  "baslik": "Orta Doğu ve Küresel Güvenlikte Kritik Gelişmeler",
-  "giris": "2 Ocak 2027 itibarıyla ABD ve İsrail'in İran'a yönelik hava saldırıları genişlerken, uluslararası alanda diplomatik tepkiler ve güvenlik önlemleri artıyor. Çeşitli ülkelerden gelen operasyon, tutuklama ve çatışma haberleri küresel gündemi meşgul ediyor.",
+  "baslik": "2 Ocak 2027 Terör ve Silahlı Eylemler Gündemi",
+  "giris": "ABD'nin İran'a yönelik hava saldırıları küresel gündemin odağında yer alırken, Polonya ve Ekvador'da çok sayıda kişinin ölümüne yol açan silahlı eylemler meydana geldi. Dünya genelinde güvenlik güçleri operasyonlarını sürdürürken geçmiş terör saldırılarına ilişkin yargı süreçleri de devam ediyor.",
   "haberler": [
    {
     "kategori": "Son Dakika",
     "onemli": true,
-    "baslik": "Güney Kıbrıs'ta Patlamalar ve İran'a Yönelik Yeni Saldırı Dalgası",
-    "ozet": "ABD ve İsrail’in İran’a yönelik üçüncü saldırı dalgasında Tahran dahil yaklaşık 20 kent hedef alındı. Güney Kıbrıs'ta da art arda patlamalar meydana geldi.",
-    "kaynak": "Sözcü Gazetesi",
-    "zaman": "2 Ocak 02:17",
-    "url": "https://www.sozcu.com.tr/son-dakika-abd-ve-israil-iran-i-vurdu-p395571"
+    "baslik": "Trump'tan İran Saldırılarına İlişkin Açıklama",
+    "ozet": "ABD Başkanı Donald Trump, İran'a yönelik verilen saldırı emrinin ardından benzeri görülmemiş bir operasyon gerçekleştirdiklerini duyurdu.",
+    "kaynak": "Cumhuriyet",
+    "zaman": "2 Ocak 12:44",
+    "url": "https://www.cumhuriyet.com.tr/dunya/son-dakika-iran-a-saldirilar-sonrasi-abd-baskani-trump-tan-yeni-aciklama-benzeri-gorulmemis-bir-saldiri-gerceklestirdik-2570134"
    },
    {
     "kategori": "Dünya",
     "onemli": true,
-    "baslik": "İngiltere İran'daki Personelini Çekti",
-    "ozet": "ABD basını, Başkan Donald Trump'ın İran'a yeniden saldırı seçeneklerini değerlendirdiğini yazdı. Bu gelişmelerin ardından İngiltere, kötüleşen güvenlik gerekçesiyle büyükelçilik personelini İran'dan tahliye etti.",
-    "kaynak": "Sözcü Gazetesi",
-    "zaman": "1 Ocak 15:57",
-    "url": "https://www.sozcu.com.tr/son-dakika-abd-basini-yazdi-trump-iran-a-saldiracak-ingiltere-buyukelcilik-personelini-iran-dan-p395534"
+    "baslik": "Fort Hood Saldırganı Nidal Hasan İdam Edildi",
+    "ozet": "Fort Hood saldırısının faili Nidal Hasan kurşuna dizilerek idam edildi. Hasan, ABD'de uzun yıllar sonra idam edilen ilk askeri personel oldu.",
+    "kaynak": "ABC News - Breaking News, Latest News and Videos",
+    "zaman": "2 Ocak 13:06",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOeVhmLU94aGx1VlU5R0RQMnZKVzJISnJZckpWcDFyYUFLWUplaTdNVjZZcFJ6eFhYLUEzUXFwaVdnRzYwTXlBdThXb21BOW5YajZRUUJRNEZfMVpiYWU2elZCdWZrSndadGZMYUp3ZlFRSmdHa1Y2WXhqUkNfMXFvNXdhR3d6MjZzNy11Q283NFVjZ2RSMm440gGcAUFVX3lxTFBaSFJnNUVId194a2wwMTB0RENlTEZlTkhNTXJTeUR2QUIxcDh6ZFVnTFdsZW9EYTFDUWNicldodW4zaVZiLVRrUzVjSVpvcEJwMGVnOVA2YmtiZFZCNXkzUl93a0JuZVdqb0xndXVaaFBBMnJxeGVoZHR0R2Q0aldfa0NrNUZEdXE0RV9veV9XdGhIcVpleDVQekRJLQ?oc=5"
+   },
+   {
+    "kategori": "Son Dakika",
+    "onemli": true,
+    "baslik": "Polonya'da Pazar Yerinde Silahlı Saldırı: En Az 6 Ölü",
+    "ozet": "Polonya'daki bir pazar yerinde düzenlenen silahlı saldırıda en az 6 kişi hayatını kaybetti, birden fazla kişi yaralandı.",
+    "kaynak": "ABC News - Breaking News, Latest News and Videos",
+    "zaman": "1 Ocak 16:40",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNTRKanQ2WnJGUDc4cWc3bjM5TU9CX1AybDFYNHVQMUhIV1dOamIxZ3pwc3k0aWt6MW5LWll6dmJRWUdNalFob19CWkJhLUpOejhyQnQxWmZfaFpubGVJOWh5RnlXLTVDbmVqOXhRZmNKcGVza096OWs3MmpabTRfMWdQN2RIcTM4eU4wMnVJMVRQVkl5SVZzODg2cXc5YkY40gGmAUFVX3lxTE5SckpHX3FqLVpRSFBUeU56SFFGbm00aG1pbXltRExOaHhyWHo4Y3BScHJsQ0ZsMU9WLW5PQmdmVElva1dvRnJmblY4bFZmbUIycVBNWFFoS0VRSUlCdTVsU1hJZVE3S2xoQ3dsM1hMWC1pckJCb0pRYTRhUFFQb2tOX0Q5WjZkMTB1TTd5NVROcTdudkFYdXlCX2twM2FjNE5sVENXVlE?oc=5"
    },
    {
     "kategori": "Dünya",
-    "baslik": "Belçika'dan Siyasi Diyalog Çağrısı",
-    "ozet": "Belçika Dışişleri Bakanı Maxime Prevot, ABD'nin İran'a yönelik saldırısı sonrasında siyasi diyalog çağrısında bulundu. Prevot, yeni saldırıların kalıcı bir çözüm getirip getiremeyeceğini sorgulamanın meşru olduğunu belirtti.",
+    "baslik": "Futbolcu Jordy Alcívar'ın Eşi Silahlı Saldırıda Öldürüldü",
+    "ozet": "Ekvadorlu futbolcu Jordy Alcívar'ın eşi Georka Martínez, düğünlerinden 15 gün sonra Manta'da gerçekleşen silahlı saldırıda yaşamını yitirdi.",
+    "kaynak": "Indiatimes",
+    "zaman": "2 Ocak 08:31",
+    "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxPUnkwMW9obW90WXYwUExOM1NsZXpoc3pjcUhDU1B1RkdqaG9Rd2xoMFBMY1hET0hRdzhFdnVjZ3JrT0gzRTF6RkMtM00zRFpwMDZQMDJJazRnLThxa1I2b2VRaTZEV2NDN0VGNnVfb015MG1qU1BnVUlhTHFpcVBoY2VySUJadXJyQ2ZUU000OWUxYnFvUnhSYmNXQW5vYXBsUUlreE1wQmVlQmkyVVBMQVlleHFRem9US0FHMWJ5Q2dfc0pvb1dNWV8wODJiaW5sVjV2Q1JBeEZabmNfakdlOWtsLWQ3MXU2X2xiQ25mVVFROVRUanhrcldaQmFCWC1kYm5KdzAyUFVCdTZ3djNtcmEwVW80UVE3b3pvMkR30gGjAkFVX3lxTE82ZjNvRHRId09ucldNclFxN2VTeEN0eENlSk1vUkEyb2RvUjJXYWFPTnh6eEI3T3M5YVgwd0tyUGlOWnpqeXcxak1CdVlhQkpvaWtqQkF6Y0Q0NDRHTy1LV21DMXh4Q2tuNFJZU3RXSFVFRUp4ZWNSbXQyNXdkYVJyNTJPWDFDd0FlSDRVcHNjXzhXazliSkc4OC1zVlpHQmhqTHVMal9xbjVLeDREZEtfNHBQczk4TUJRV3dISjNhN3FPaTE4THNMSTN3MVd5RnZiQ2xEcWc4OHRiV2VranNZTU5ZenloVXFObzVwZU0ybGdBcDZmbWRKTmhKZXVmSzViOTJSVTJ1LWtBSGl2ZS0zcGxqNVE4QXk4c1RLYjNfTU1Oaw?oc=5"
+   },
+   {
+    "kategori": "Güvenlik",
+    "baslik": "Kanada'daki Silahlı Saldırı Şüphelisi Yakalandı",
+    "ozet": "Kuzey Alberta'da yaşanan silahlı saldırıların ardından başlatılan insan avı sonucunda şüpheli şahıs güvenlik güçlerince tutuklandı.",
+    "kaynak": "CityNews Edmonton",
+    "zaman": "2 Ocak 03:43",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQN2ZnZVBmU1JMQjMxN1pQUHNKM2FrZG1STXk3LXEtTXZGdk0tM3dncV9xcXNrWHN5S0ZQR3FFa2RUQjdZUkFXTVNaRkpmdk5rZTBzZXVrdWR4UnFaVV96NmxWZ1pwbWt6eHBKVW0tM0Rqejd0T2VfczVNYV9pcU9ZVm9HNXNVa3d4LWV3MFJfUENqTGVJNElF?oc=5"
+   },
+   {
+    "kategori": "Güvenlik",
+    "baslik": "Pahalgam Saldırısı Davasında Hafiz Saeed İçin Gıyabi Yargılama",
+    "ozet": "Hindistan Ulusal Soruşturma Ajansı (NIA), 26 kişinin öldüğü 2025 Pahalgam terör saldırısıyla ilgili LeT kurucusu Hafiz Saeed hakkında gıyabi yargılama başlattı.",
+    "kaynak": "Oneindia",
+    "zaman": "1 Ocak 11:25",
+    "url": "https://www.oneindia.com/india/nia-begins-trial-against-hafiz-saeed-in-pahalgam-terror-attack-case-heres-what-section-356-says-8305845.html"
+   },
+   {
+    "kategori": "Güvenlik",
+    "baslik": "İstanbul'da Saldırı Hazırlığındaki Şüpheliler Yakalandı",
+    "ozet": "İstanbul'da silahlı eylem hazırlığında olduğu tespit edilen şahıslar, polisin takibi ve kovalama sonucunda yakalandı.",
     "kaynak": "Haberler.com",
-    "zaman": "2 Ocak 09:14",
-    "url": "https://www.haberler.com/politika/belcika-disisleri-bakani-prevot-abd-nin-iran-20585287-haberi/"
-   },
-   {
-    "kategori": "Dünya",
-    "baslik": "Eski Bakan Katz'dan İran Operasyonuna Destek",
-    "ozet": "Eski İsrail Savunma Bakanı Katz, İran'a yönelik saldırı kararını destekleyerek Eisenkot hükümetini ve ABD Başkanı Donald Trump'ı kutladı. Katz, bu hamlenin kimyasal silah tehdidini ortadan kaldırmayı amaçladığını savundu.",
-    "kaynak": "Son Dakika",
-    "zaman": "2 Ocak 07:40",
-    "url": "https://www.sondakika.com/guncel/haber-eski-bakan-katz-iran-saldiri-kararini-destekleyip-20584962/"
-   },
-   {
-    "kategori": "Güvenlik",
-    "baslik": "Katar'dan Hava Saldırılarına Karşı Koyma Açıklaması",
-    "ozet": "Katar silahlı kuvvetleri, ülkeyi hedef alan düşman hava saldırılarına karşı koyduğunu duyurdu. Savunma Bakanlığı, halkı yetkililerin güvenlik talimatlarına uymaya çağırdı.",
-    "kaynak": "Son Dakika",
-    "zaman": "2 Ocak 01:18",
-    "url": "https://www.sondakika.com/guncel/haber-katar-silahli-kuvvetlerinin-hava-saldirilarina-20584085/"
-   },
-   {
-    "kategori": "Güvenlik",
-    "onemli": true,
-    "baslik": "İstanbul'da Silahlı Saldırı Hazırlığındaki Şüpheliler Yakalandı",
-    "ozet": "İstanbul'un Çekmeköy ilçesinde polis ekiplerinin 'dur' ihtarına uymayarak kaçan 3 şüpheli, servis minibüsüne çarparak yakalandı. Şüphelilerin silahlı saldırı hazırlığında olduğu belirlendi.",
-    "kaynak": "CNN TÜRK",
-    "zaman": "1 Ocak 12:09",
-    "url": "https://www.cnnturk.com/turkiye/istanbulda-silahli-saldiri-hazirligindaki-3-supheli-yakalandi-3519813"
-   },
-   {
-    "kategori": "Dünya",
-    "baslik": "ABD İstihbaratından İran İddiası",
-    "ozet": "ABD'de gizliliği kaldırılan bir istihbarat raporunda, İran'ın kimyasal ve biyolojik silah kapasitesini geliştirmeye yönelik çalışmalarını sürdürdüğü öne sürüldü.",
-    "kaynak": "AA on MSN",
-    "zaman": "2 Ocak 05:05",
-    "url": "https://www.msn.com/tr-tr/haber/dunya/abd-istihbarat-raporunda-%C4%B0ran%C4%B1n-kimyasal-ve-biyolojik-silah-kapasitesini-geli%C5%9Ftirmeye-%C3%A7al%C4%B1%C5%9Ft%C4%B1%C4%9F%C4%B1-%C3%B6ne-s%C3%BCr%C3%BCld%C3%BC/ar-AA2kNkJT"
+    "zaman": "1 Ocak 20:09",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOT1p5ZkptWW9TVlJld3NXWk9DdlBzbkdfUTBCY1gwUnJ5enBFNE1YZnpreVl2TlpqaGlyT19wRU12ZHJ5T3BJNFh6OG5lT3FxT3E3ODNPLXJUYWdtLWxPLXByNHBNQ3lJZHZTTHdRejd6SldCTVpxcDltTzVzTVMtdVpyYkIyUDI2UGc?oc=5"
    }
   ],
-  "ipucu": "Bu gelişmeler, Orta Doğu'daki çatışmaların bölgesel ve küresel çapta diplomatik krizlere yol açtığını ve güvenlik önlemlerinin en üst seviyeye çıkarıldığını göstermektedir. İstihbarat raporları ve uluslararası tepkiler krizin seyrini belirlemede kritik rol oynamaktadır.",
+  "ipucu": "Askeri müdahaleler ile sivil alanları hedef alan şiddet eylemlerinin eş zamanlı tırmanması, uluslararası güvenlik önlemlerinin ve hukuki süreçlerin sıkılaştırılmasına yol açmaktadır.",
   "kaynaklar": []
  }
 }

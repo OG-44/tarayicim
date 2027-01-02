@@ -2,72 +2,88 @@
  "tarih": "2027-01-02",
  "modul": "gundem",
  "kaynak": "zamanlanmis",
- "olusturma": "2027-01-02T11:18:17.424Z",
+ "olusturma": "2027-01-02T19:20:49.013Z",
  "veri": {
-  "baslik": "2027'ye Girerken Küresel Gerilimler ve Ekonomik Gündem Öne Çıkıyor",
-  "giris": "2 Ocak 2027 itibarıyla dünya genelinde jeopolitik gelişmeler ve bölgesel çatışmalar dikkat çekerken, iç politikada ve ekonomide yeni yıl tedbirleri ile zamlar konuşuluyor. Son 24 saatin öne çıkan haberleri arasında uluslararası güvenlik ve finansal düzenlemeler başı çekiyor.",
+  "baslik": "Orta Doğu'da Tırmanan Sıcak Çatışma ve Küresel Piyasalara Yansımaları",
+  "giris": "2 Ocak 2027 itibarıyla Orta Doğu'da ABD-İsrail ve İran arasındaki karşılıklı askeri saldırılar bölgesel krizi derinleştirdi. Artan gerilimin küresel enerji piyasalarında oluşturduğu risklerin yanı sıra yurt içinde ulaşım ve ekonomi başlıkları öne çıktı.",
   "haberler": [
    {
     "kategori": "Dünya",
     "onemli": true,
-    "baslik": "Trump'tan İran Açıklaması",
-    "ozet": "ABD Başkanı Trump, İran'ın dini lideri Mücteba Hamaney'in durumuna ilişkin çarpıcı açıklamalarda bulundu.",
-    "kaynak": "TRT Haber",
-    "zaman": "2 Ocak 06:07",
-    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbExPMm1vZE1OdEtrb1ppeWJYYVc5b1VzZVh2NWtOdkpnUWYzazliNlpiV3BpU0VkaXlmN1JDa1hBcElMbXUtNnNNZnFodWUzWFlkUG9BeGlxbG5tclJKWUZoYkZYS3E1VlJ6c01FUmVGZldncE0zVk5MOU9Fb21GczFnQUFjNmI5ZTlVU0cyNnZzSEdMTlRaMVhPRzZfQ0FNeUZIYWFlN0wyU2NjTllGRFlhUXc0M3ZoaTc0ZVRR?oc=5"
+    "baslik": "ABD ve İsrail'in İran'a Yönelik Saldırısı Bölgede Gerilimi Artırdı",
+    "ozet": "ABD ve İsrail tarafından İran'a düzenlenen saldırılarda Hamaney'in binasının vurulduğu belirtildi. İran Cumhurbaşkanı Pezeşkiyan saldırılara karşı sert açıklamalarda bulundu.",
+    "kaynak": "Hürriyet",
+    "zaman": "2 Ocak 21:55",
+    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNZ0RGZFo3VndYN2RKMWJadGQ1UUdJX1E4R29fY2pMMExKU1RackJxWVFpbkEwYktUR3JrMHNaaTNxdzZsR29hQUtNdlZiamZDaHc4c2Vma0Zid0w0Y0JxZFVGNGRsXzF5SllkOWdjZExxcXRUV3BJSFhkZUx1ODU4ZWJsRFNPOVhWUUFybEJsNnZTWGM3QmJpVXdVVXRsN1c3UWQzbFF1UUxjSDFWTGlkWWdGLTY0VlJ3U1ZhM3k5WDhjM2xGcFJxcmVBTkhIZlZDa1ZyTEROcXpPN1VrQjI4?oc=5"
    },
    {
     "kategori": "Dünya",
     "onemli": true,
-    "baslik": "İran'a Yönelik Saldırılar Havacılığı Etkiledi",
-    "ozet": "İran'a yönelik saldırılar sebebiyle bölgedeki hava sahaları kapanırken, uçaklar İstanbul'a geri döndü.",
-    "kaynak": "Hürriyet",
-    "zaman": "2 Ocak 10:36",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcE9YNXM1RkhEbHhXSkpHWDRnLWRjRzd5MUc1ck9PX0lXbEw3OUYweFdQd3MxVEY0VlpyRi1OeWJaWjFEc0U0QkxoT1dZTklqblRYQmc3elhSLXpTTGt0NlRMSzYtdk9DeUxhV0Q3WFBFNjdEeWtEMjdrOVhTaG1wcngyRlljUjR4eWRJemhIM1AtLTFXLW5nT1hJX3pEYlFIMUEwOG14ckhqV2o4MVZMUGRVMGY?oc=5"
+    "baslik": "İran ABD Tesislerine Karşılık Verdi",
+    "ozet": "İran'ın misilleme olarak bölgedeki Amerikan tesislerini hedef aldığı ve Irak'taki ABD Büyükelçiliği'nin vurulduğu bildirildi.",
+    "kaynak": "Sözcü Gazetesi",
+    "zaman": "2 Ocak 16:38",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQYzI4WUwxZGFCX0lHOGg4WTN3STZaNW43Zy14c3hhYjFXZ2RGMnk5VzRkVERMaHVxY0h6ZTdjTTBtTnBmaE90ck01TmdFTWNXRUZ5Z29EcnlCNk9GQ2xzVVN0Z0ZUbVFLSmE1aHd1UEJkUWlzTGNnLVJWTUJJVnlTaTV30gGHAUFVX3lxTE1rem5IekQyYnRzV0syUGJPZXZkcnVRQWd6ZFREVldqSVZhdDBKaG1mTU12TllmeTJMejRwbjVXSmVnVVB1MGlOdE55dnR5RUZVU0N3bWppX29FV3piSHlzM2xkV0hTSHBmMnhPZVFmWVNRcGkyOEhZNk14VmNBa1hDRzhfZV8yUQ?oc=5"
    },
    {
     "kategori": "Ekonomi",
-    "baslik": "Bloomberg'den Petrol Uyarısı",
-    "ozet": "Bloomberg analizine göre, savaşın tırmanması durumunda petrol fiyatları 130 doları görebilir.",
+    "onemli": true,
+    "baslik": "Savaşın Tırmanması Halinde Petrol 130 Doları Görebilir",
+    "ozet": "Bloomberg analizine göre, Orta Doğu'daki askeri çatışmaların genişlemesi durumunda brent petrolün varil fiyatının 130 dolara tırmanabileceği kaydedildi.",
     "kaynak": "Bloomberght",
     "zaman": "2 Ocak 11:41",
     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOck5XSzF2ZmMwVzQwNXhlYlg1U2lNMUdGdjlTajZKS3ZXVmVNNDFHc0RuZ05samxXTzdnTFlXZjZiV3ltVm1lcFJsb2tIdkcwWS1ITVU1S0dWelNDVEdEWFJCWHdCTjkwNXhYNGJTTFhSSWtWbi11Y2gxZTcwWUJabllOelctRXNodE1ZUFJGbGNWSkZ5b25FY3dRWVd2RWs?oc=5"
    },
    {
-    "kategori": "Ekonomi",
-    "onemli": true,
-    "baslik": "Bakan Şimşek'ten Emekli Vurgusu",
-    "ozet": "Hazine ve Maliye Bakanı Mehmet Şimşek, 2027 yılında önceliklerinin emeklilerin alım gücünü artırmak olduğunu belirtti.",
-    "kaynak": "BLOOMBERG HT",
-    "zaman": "1 Ocak 11:12",
-    "url": "https://www.bloomberght.com/haberleri/ekonomi"
-   },
-   {
-    "kategori": "Spor",
-    "baslik": "Süper Kupa Hakemleri Açıklandı",
-    "ozet": "Süper Kupa yarı final maçlarında görev yapacak hakemler kamuoyuna duyuruldu.",
-    "kaynak": "Hürriyet",
-    "zaman": "2 Ocak 12:05",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVmduX3hxV19iRGxmOHpzNUlvWUVCQWdZcld1MXNLSUhnT09acEwwZ3BDRXVyaXd6ODJSU3AyTl8tUXY0T2g3WjhKWWFhbVFEeDNGakdfU2N4SWZaUGJJd01NLWtJSXFCZmJTTDlLU1ZYM3RuUmlWd05la29PZkk4RHlFWGlMTGhTZzdDZzNXOXJMaHJWMHQ1amxtVGJVdnUy?oc=5"
-   },
-   {
-    "kategori": "Bilim ve teknoloji",
-    "baslik": "2026 Yılında Bilim Dünyasında Önemli Gelişmeler Yaşandı",
-    "ozet": "Yarım asırlık aranın ardından Ay'a yeniden yolculuk yapılan 2026'da kanser tedavisi ve uzay araştırmalarında mühim adımlar atıldı.",
+    "kategori": "Türkiye",
+    "baslik": "İstanbul ve Esenboğa Havalimanlarında 74 Uçuş İptal Edildi",
+    "ozet": "İstanbul ve Ankara Esenboğa havalimanlarında operasyonel süreçler ve gelişmeler doğrultusunda toplam 74 uçak seferi iptal edildi.",
     "kaynak": "Cumhuriyet",
-    "zaman": "1 Ocak 16:29",
-    "url": "https://www.cumhuriyet.com.tr/bilim-teknoloji/2026-yilinda-bilim-dunyasinda-onemli-gelismeler-yasandi-2569928"
+    "zaman": "2 Ocak 20:31",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRFZtX3hLdEg5Y1Jkb2xKNzI4Mk9MSHV4YnItaWM0a3pKSkJoNGtYUFptSHJNRFZjNm9ObUhRODJzb2JYaXByVHNXb0pwR1ZjMVZOd2JNT0pMaXRpeHY2UzBmYl9PdFZQM1ZqMEQ4aHFxdUdSUTM3dmJOeHJmVXJEZjl0VTIzT1BlQy11c2dRanFZelVCZ2h6emhCb1ZrOG9sTUZpZFNkTE83TzFQSmp5ZEJLV3N6Zw?oc=5"
    },
    {
     "kategori": "Türkiye",
-    "baslik": "Türkiye'de Salgın Alarmı",
-    "ozet": "Hastalığın pik yapmasıyla acil servislerin dolup taştığı belirtilirken, uzmanlar izolasyon uyarısında bulundu.",
+    "baslik": "İran'daki Türk Öğrenciler İçin Yeni Başvuru Süreci Başlatıldı",
+    "ozet": "Bölgede artan gerilimin ardından İran'da öğrenim gören Türk öğrencilere yönelik yeni bir karar alınarak resmi başvuruların kabulüne başlandı.",
+    "kaynak": "Sözcü Gazetesi",
+    "zaman": "2 Ocak 21:15",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPOUtGSnFtZ09uYWQwbEdjUXdBMlk5cmxfZ2FnRjFtQnIxeVVOVEpjbTNIYlYzcDMzSUV4M1hSWVRhZXV4VE01WW96ajJ1Yk1Qa0Fxb19QTkd3NEQ4YXZkVW80bG1zcmJ2OUZjY1JuNzkyQlhaUDk5aXdQTkhUd2FldzNMLTNTbXhxbXNKZUtYeThPLUxwdF9hYQ?oc=5"
+   },
+   {
+    "kategori": "Ekonomi",
+    "baslik": "Bankalarda 2027 Yılı EFT ve FAST Ücretleri Belirlendi",
+    "ozet": "Yeni yıla girilmesiyle birlikte bankacılık işlemlerinde geçerli olacak 2027 yılı EFT ve FAST transfer tarifeleri güncellendi.",
+    "kaynak": "Uzmanpara",
+    "zaman": "2 Ocak 15:36",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMWVDaDRpc2IyUUJPcGxQZXQ2bjhvcTZMV2NkcWJjNDBuMFlONndMWlRWZ05ad0UtNWtWYTViTHZTOUpneUhYTTZDUW5vXzQ5WlVNN0VWaVZJUjNrMmo4dkhCaVExM25RZS1iRWhlZGxnUDVSUjZBM1FreGZ0YkktSXo4MTN5UGRKSFlLQ3hSRmhXSVBLVzJ6VTJfbjJRc0VDc1RJR1JQSVNTQ3NxelBMYTNVOHAycE9wUGU4?oc=5"
+   },
+   {
+    "kategori": "Bilim ve teknoloji",
+    "baslik": "Samsung'dan Android Tabanlı Galaxy Book Dizüstü Modeli",
+    "ozet": "Samsung'un bilgisayar pazarında Android işletim sistemini temel alan yeni bir Galaxy Book modeli üzerinde çalıştığı bildirildi.",
+    "kaynak": "LOG",
+    "zaman": "2 Ocak 11:38",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOcjJobXI0M3dEM2ZXZEhmelVDVGk5Wlp4c2g0Z0ZDR1dOb1ZudllybGlCMjVkN2doTC1wc0d5NG1sLXJoMW14Y0JYRENLN0J5aDZVOUJuc2RuUmUxR1FGX3ZHZk5yRE5YNFNjcU8yMjZVeS1vVy16TWdsMzhKZDc3cFpESlZJSDIweWpzYUpCN3I1dGM?oc=5"
+   },
+   {
+    "kategori": "Spor",
+    "baslik": "Fenerbahçe Basketbolda Galatasaray'ı Mağlup Etti",
+    "ozet": "Basketbol derbisinde Fenerbahçe Tarfin, rakibi Galatasaray MCT Technic'i 93-80'lik skorla geçti.",
+    "kaynak": "Fenerbahce.org",
+    "zaman": "2 Ocak 17:35",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQWFOaGE2bm9Fd1hqb2gxcHpIQXM3bGxXR04tWkVUWllYb1FQc18yYUxWU0pKdlhJRlRYNmVkSWxnUHBQeXpYNWNnMS0xVFFtNV9JbW93NDFEQUZjTS0wNDNkSnhxUW1SWVlIVkZ4WjNhOXFLUlJFcDJRM3FfbVEyM2kxanRtdUtlUXA4TTQtNnRRbW5abUtwZlFBRzhqYUFnSEY0Qm5JYUZ5UQ?oc=5"
+   },
+   {
+    "kategori": "Türkiye",
+    "baslik": "Salgın Nedeniyle Acil Servislerde Yoğunluk Yaşanıyor",
+    "ozet": "Kış hastalıklarının pik noktaya ulaşmasıyla acil servislerde artan yoğunluğa dikkat çeken uzmanlar, vatandaşlara izole olmaları uyarısında bulundu.",
     "kaynak": "Halk TV",
     "zaman": "2 Ocak 10:47",
     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOenlzaUc5QVBIV3BnNnFBZTNrcFVDWHBpaXpUM1JsbUVIMW8xbUpENGpIZzZ3UzBvV2xvTDBCYkduQjNDbllCcl9hNm9RNjFWU2luNU51X25FTU9xSHdBakJoTmRwdDFDLVdUUC1rTmFoaHNiM0o0MVRDeWdOandiRk5mcUMtWkRYNnF1SEczWE9jUEF4UGNpdnBlN2lONmtDYVpEdzU4LXowZi14UmkwR2ZBeTNidnF6T01wU013bWxieXVtYUlBWkxFb1NOcjhF?oc=5"
    }
   ],
-  "ipucu": "Bu gelişmeler, küresel çaptaki güvenlik krizlerinin ekonomik piyasaları doğrudan etkilediğini ve iç politikada sağlık ile geçim sıkıntılarının öncelikli gündem maddeleri olduğunu gösteriyor.",
+  "ipucu": "Bölgesel askeri çatışmalar yalnızca sınır hattındaki güvenliği değil, doğrudan enerji arzını ve küresel emtia fiyatlarını etkileyerek dünya ekonomisini baskı altına almaktadır.",
   "kaynaklar": []
  }
 }
