@@ -2,64 +2,72 @@
  "tarih": "2027-01-02",
  "modul": "m-my0xtq9n",
  "kaynak": "zamanlanmis",
- "olusturma": "2027-01-02T11:18:49.368Z",
+ "olusturma": "2027-01-02T15:27:48.405Z",
  "veri": {
-  "baslik": "2 Ocak 2027 Küresel Güvenlik ve Terör Olayları Bülteni",
-  "giris": "Son 24 saat içinde dünya genelinde yaşanan terör saldırıları, operasyonlar ve güvenlik tehditleri gün yüzüne çıkmaktadır. Uluslararası güvenlik güçleri çeşitli bölgelerde önlemlerini artırmıştır.",
+  "baslik": "Orta Doğu ve Küresel Güvenlikte Kritik Gelişmeler",
+  "giris": "2 Ocak 2027 itibarıyla ABD ve İsrail'in İran'a yönelik hava saldırıları genişlerken, uluslararası alanda diplomatik tepkiler ve güvenlik önlemleri artıyor. Çeşitli ülkelerden gelen operasyon, tutuklama ve çatışma haberleri küresel gündemi meşgul ediyor.",
   "haberler": [
-   {
-    "kategori": "Dünya",
-    "onemli": true,
-    "baslik": "ABD ve İran Arasındaki Gerilim Tırmanıyor",
-    "ozet": "ABD basınında yer alan haberlere göre Trump, İran'a yönelik yeni saldırı seçeneklerini değerlendiriyor. Bu gelişmenin ardından İngiltere, güvenlik gerekçesiyle büyükelçilik personelini İran'dan çekti.",
-    "kaynak": "Sözcü Gazetesi",
-    "zaman": "1 Ocak 15:57",
-    "url": "https://www.sozcu.com.tr/son-dakika-abd-basini-yazdi-trump-iran-a-saldiracak-ingiltere-buyukelcilik-personelini-iran-dan-p395534"
-   },
    {
     "kategori": "Son Dakika",
     "onemli": true,
-    "baslik": "Reina Saldırısı Failinin Cezası Onandı",
-    "ozet": "Yargıtay 3. Ceza Dairesi, Reina saldırısının faili Abdulkadir Masharipov'a verilen 40 kez ağırlaştırılmış müebbet ve 1368 yıl hapis cezasını onadı. Daire ayrıca davadaki diğer sanıkların cezalarında onama kararları verdi.",
-    "kaynak": "Haberler.com",
-    "zaman": "1 Ocak 06:16",
-    "url": "https://www.haberler.com/guncel/reina-saldirisi-faili-masharipov-un-40-kez-20582153-haberi/"
-   },
-   {
-    "kategori": "Dünya",
-    "onemli": true,
-    "baslik": "İran'a Yönelik Üçüncü Saldırı Dalgası",
-    "ozet": "ABD ve İsrail'in İran'a yönelik üçüncü saldırı dalgasında Tahran dahil yaklaşık 20 kent hedef alındı. Saldırılarda en az 10 kişi hayatını kaybederken Mücteba Hamaney'in öldürüldüğü iddiaları gündeme geldi.",
+    "baslik": "Güney Kıbrıs'ta Patlamalar ve İran'a Yönelik Yeni Saldırı Dalgası",
+    "ozet": "ABD ve İsrail’in İran’a yönelik üçüncü saldırı dalgasında Tahran dahil yaklaşık 20 kent hedef alındı. Güney Kıbrıs'ta da art arda patlamalar meydana geldi.",
     "kaynak": "Sözcü Gazetesi",
     "zaman": "2 Ocak 02:17",
     "url": "https://www.sozcu.com.tr/son-dakika-abd-ve-israil-iran-i-vurdu-p395571"
    },
    {
+    "kategori": "Dünya",
+    "onemli": true,
+    "baslik": "İngiltere İran'daki Personelini Çekti",
+    "ozet": "ABD basını, Başkan Donald Trump'ın İran'a yeniden saldırı seçeneklerini değerlendirdiğini yazdı. Bu gelişmelerin ardından İngiltere, kötüleşen güvenlik gerekçesiyle büyükelçilik personelini İran'dan tahliye etti.",
+    "kaynak": "Sözcü Gazetesi",
+    "zaman": "1 Ocak 15:57",
+    "url": "https://www.sozcu.com.tr/son-dakika-abd-basini-yazdi-trump-iran-a-saldiracak-ingiltere-buyukelcilik-personelini-iran-dan-p395534"
+   },
+   {
+    "kategori": "Dünya",
+    "baslik": "Belçika'dan Siyasi Diyalog Çağrısı",
+    "ozet": "Belçika Dışişleri Bakanı Maxime Prevot, ABD'nin İran'a yönelik saldırısı sonrasında siyasi diyalog çağrısında bulundu. Prevot, yeni saldırıların kalıcı bir çözüm getirip getiremeyeceğini sorgulamanın meşru olduğunu belirtti.",
+    "kaynak": "Haberler.com",
+    "zaman": "2 Ocak 09:14",
+    "url": "https://www.haberler.com/politika/belcika-disisleri-bakani-prevot-abd-nin-iran-20585287-haberi/"
+   },
+   {
+    "kategori": "Dünya",
+    "baslik": "Eski Bakan Katz'dan İran Operasyonuna Destek",
+    "ozet": "Eski İsrail Savunma Bakanı Katz, İran'a yönelik saldırı kararını destekleyerek Eisenkot hükümetini ve ABD Başkanı Donald Trump'ı kutladı. Katz, bu hamlenin kimyasal silah tehdidini ortadan kaldırmayı amaçladığını savundu.",
+    "kaynak": "Son Dakika",
+    "zaman": "2 Ocak 07:40",
+    "url": "https://www.sondakika.com/guncel/haber-eski-bakan-katz-iran-saldiri-kararini-destekleyip-20584962/"
+   },
+   {
     "kategori": "Güvenlik",
-    "baslik": "Suriye'de Terör Saldırısı Girişimi Engellendi",
-    "ozet": "Suriye'de İç Güvenlik Güçleri ile terörle mücadele ekiplerinin ortak çalışmaları sonucunda devrik rejimin kalıntılarıyla bağlantılı bir hücrenin saldırı planı deşifre edilerek engellendi.",
-    "kaynak": "AKŞAM",
-    "zaman": "1 Ocak 11:37",
-    "url": "https://www.aksam.com.tr/dunya/suriyede-teror-saldirisi-girisimi-engellendi/haber-1727002"
+    "baslik": "Katar'dan Hava Saldırılarına Karşı Koyma Açıklaması",
+    "ozet": "Katar silahlı kuvvetleri, ülkeyi hedef alan düşman hava saldırılarına karşı koyduğunu duyurdu. Savunma Bakanlığı, halkı yetkililerin güvenlik talimatlarına uymaya çağırdı.",
+    "kaynak": "Son Dakika",
+    "zaman": "2 Ocak 01:18",
+    "url": "https://www.sondakika.com/guncel/haber-katar-silahli-kuvvetlerinin-hava-saldirilarina-20584085/"
+   },
+   {
+    "kategori": "Güvenlik",
+    "onemli": true,
+    "baslik": "İstanbul'da Silahlı Saldırı Hazırlığındaki Şüpheliler Yakalandı",
+    "ozet": "İstanbul'un Çekmeköy ilçesinde polis ekiplerinin 'dur' ihtarına uymayarak kaçan 3 şüpheli, servis minibüsüne çarparak yakalandı. Şüphelilerin silahlı saldırı hazırlığında olduğu belirlendi.",
+    "kaynak": "CNN TÜRK",
+    "zaman": "1 Ocak 12:09",
+    "url": "https://www.cnnturk.com/turkiye/istanbulda-silahli-saldiri-hazirligindaki-3-supheli-yakalandi-3519813"
    },
    {
     "kategori": "Dünya",
-    "baslik": "Pakistan'da Askeri Noktaya Terör Saldırısı",
-    "ozet": "Pakistan'ın Belucistan eyaletindeki Noshki bölgesinde bir güvenlik noktasına düzenlenen terör saldırısında 18 asker hayatını kaybetti. Düzenlenen operasyonlarda ise 23 terörist etkisiz hale getirildi.",
-    "kaynak": "Türkiye Gazetesi",
-    "zaman": "31 Aralık 18:00",
-    "url": "https://www.turkiyegazetesi.com.tr/dunya/belucistanda-kanli-saldiri-18-asker-oldu-23-terorist-etkisiz-hale-getirildi-1839705"
-   },
-   {
-    "kategori": "Dünya",
-    "baslik": "Hafiz Saeed Hakkında Pahalgam Davası Başladı",
-    "ozet": "Ulusal Soruşturma Ajansı (NIA), 26 kişinin ölümüne yol açan 2025 Pahalgam terör saldırısı davasında Lashkar-e-Taiba kurucusu Hafiz Saeed ve Pakistanlı yönlendirici Sajid Jatt hakkında gıyabi duruşma başlattı.",
-    "kaynak": "Oneindia",
-    "zaman": "1 Ocak 11:25",
-    "url": "https://www.oneindia.com/india/nia-begins-trial-against-hafiz-saeed-in-pahalgam-terror-attack-case-heres-what-section-356-says-8305845.html"
+    "baslik": "ABD İstihbaratından İran İddiası",
+    "ozet": "ABD'de gizliliği kaldırılan bir istihbarat raporunda, İran'ın kimyasal ve biyolojik silah kapasitesini geliştirmeye yönelik çalışmalarını sürdürdüğü öne sürüldü.",
+    "kaynak": "AA on MSN",
+    "zaman": "2 Ocak 05:05",
+    "url": "https://www.msn.com/tr-tr/haber/dunya/abd-istihbarat-raporunda-%C4%B0ran%C4%B1n-kimyasal-ve-biyolojik-silah-kapasitesini-geli%C5%9Ftirmeye-%C3%A7al%C4%B1%C5%9Ft%C4%B1%C4%9F%C4%B1-%C3%B6ne-s%C3%BCr%C3%BCld%C3%BC/ar-AA2kNkJT"
    }
   ],
-  "ipucu": "Bu gelişmeler, bölgesel çatışmaların ve terör tehditlerinin uluslararası Diplomasi ve güvenlik dengelerini doğrudan etkilediğini göstermektedir. Güvenlik önlemleri küresel çapta en üst seviyeye çıkarılmıştır.",
+  "ipucu": "Bu gelişmeler, Orta Doğu'daki çatışmaların bölgesel ve küresel çapta diplomatik krizlere yol açtığını ve güvenlik önlemlerinin en üst seviyeye çıkarıldığını göstermektedir. İstihbarat raporları ve uluslararası tepkiler krizin seyrini belirlemede kritik rol oynamaktadır.",
   "kaynaklar": []
  }
 }

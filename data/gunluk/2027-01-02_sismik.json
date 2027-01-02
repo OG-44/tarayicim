@@ -2,36 +2,36 @@
  "tarih": "2027-01-02",
  "modul": "sismik",
  "kaynak": "zamanlanmis",
- "olusturma": "2027-01-02T11:18:34.957Z",
+ "olusturma": "2027-01-02T15:26:39.586Z",
  "veri": {
-  "baslik": "Sismik Sektöründe Yeni Yıl Sözleşmeleri ve Oruç Reis'in Pakistan Görevi Başladı",
-  "giris": "2 Ocak 2027 itibarıyla deniz sismiği sektöründe küresel sözleşmeler hız kazanırken, Türk araştırma gemisi Oruç Reis Pakistan açıklarındaki görevine resmen başladı. Akdeniz ve Ege'de ise çeşitli büyüklüklerde sismik sarsıntılar kaydedildi.",
+  "baslik": "Oruç Reis Pakistan'da Göreve Başlarken Sismik Sektörde Yeni Küresel Sözleşmeler İmzalandı",
+  "giris": "Türk araştırma gemisi Oruç Reis, Pakistan açıklarında sismik veri toplama görevine başlayarak bölgedeki hidrokarbon arama faaliyetlerini hareketlendirdi. Öte yandan küresel sismik veri şirketi TGS, Latin Amerika ve Batı Afrika'da yeni OBN ve derin deniz veri toplama projelerini duyurdu.",
   "haberler": [
    {
     "kategori": "Deniz sismiği",
-    "baslik": "TGS'ye Batı Afrika Açıklarında Yeni Sismik Sözleşmesi",
-    "ozet": "Norveç merkezli sismik uzmanı TGS, Batı Afrika açıklarında 2027 programına yaklaşık dört aylık derin su sörvey çalışması ekleyen yeni bir sözleşme imzaladı.",
-    "kaynak": "Splash247",
-    "zaman": "29 Aralık 19:00",
-    "url": "https://splash247.com/tgs-bags-fresh-west-african-seismic-work/"
+    "onemli": true,
+    "baslik": "Oruç Reis Araştırma Gemisi Pakistan Açıklarında Göreve Başladı",
+    "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar'ın Karaçi Limanı'nda karşıladığı Oruç Reis, Pakistan açıklarında 670 km² 3B ve 2.353 km 2B sismik veri toplama çalışması yürütecek.",
+    "kaynak": "habergo.com.tr",
+    "zaman": "1 Ocak 04:54",
+    "url": "https://www.habergo.com.tr/haber/oruc-reis-karaci-de-torenle-karsilandi-pakistan-aciklarinda-iki-asamali-sismik-gorev"
    },
    {
     "kategori": "Teknoloji",
     "onemli": true,
-    "baslik": "Latin Amerika'da OBN ve Görüntüleme Sözleşmesi",
-    "ozet": "TGS, bağımsız bir petrol şirketi ile Latin Amerika'da okyanus tabanlı düğüm (OBN) toplama ve görüntüleme sözleşmesi imzalayarak yüksek çözünürlüklü 3B sismik sörvey çalışması üstlendi.",
+    "baslik": "TGS, Latin Amerika'da OBN Veri Toplama Sözleşmesi İmzaladı",
+    "ozet": "TGS, Latin Amerika'da saha geliştirmeyi desteklemek amacıyla bağımsız bir petrol şirketi ile yüksek çözünürlüklü 3B OBN sismik veri toplama ve görüntüleme sözleşmesi kazandığını duyurdu.",
     "kaynak": "MarketScreener",
     "zaman": "30 Aralık 10:45",
     "url": "https://www.marketscreener.com/news/tgs-announces-award-of-ocean-bottom-node-acquisition-and-imaging-contract-with-independent-oil-compa-ce7959d8df89f020"
    },
    {
     "kategori": "Deniz sismiği",
-    "onemli": true,
-    "baslik": "Oruç Reis Pakistan Açıklarında Törenle Karşılandı",
-    "ozet": "Enerji Bakanı Alparslan Bayraktar'ın Karaçi Limanı'nda karşıladığı Oruç Reis, Pakistan açıklarında iki aşamalı olarak 670 km² 3B ve 2.353 km 2B sismik veri toplama görevine başladı.",
-    "kaynak": "habergo.com.tr",
-    "zaman": "1 Ocak 04:54",
-    "url": "https://www.habergo.com.tr/haber/oruc-reis-karaci-de-torenle-karsilandi-pakistan-aciklarinda-iki-asamali-sismik-gorev"
+    "baslik": "TGS, Batı Afrika Açıklarında Derin Deniz Sismik Projesi Üstlendi",
+    "ozet": "Norveçli sismik veri şirketi TGS, Batı Afrika açıklarında 2027 programına yaklaşık dört aylık derin deniz sörvey çalışması ekleyen yeni bir sözleşme imzaladı.",
+    "kaynak": "Splash247",
+    "zaman": "29 Aralık 19:00",
+    "url": "https://splash247.com/tgs-bags-fresh-west-african-seismic-work/"
    },
    {
     "kategori": "Depremler",
@@ -40,21 +40,13 @@
     "kaynak": "USGS",
     "zaman": "31 Aralık 05:17",
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9hv"
-   },
-   {
-    "kategori": "Depremler",
-    "baslik": "M6.0 deprem: 50 km WNW of San Antonio de los Cobres, Argentina",
-    "ozet": "187 km derinlikte, 30 Aralık 16:08 (TSİ). Veri: USGS.",
-    "kaynak": "USGS",
-    "zaman": "30 Aralık 16:08",
-    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9d2"
    }
   ],
-  "ipucu": "Küresel enerji şirketlerinin deniz tabanı düğüm (OBN) ve derin su teknolojilerine yatırım yapması, sörvey pazarının 2027 projeksiyonlarında büyüme trendini sürdürdüğünü gösteriyor. Türkiye'nin araştırma gemileriyle uluslararası sahada yürüttüğü operasyonlar ise stratejik kapasiteyi artırıyor.",
+  "ipucu": "Oruç Reis'in yurtdışı görevi Türkiye'nin deniz arama ve sismik veri toplama kapasitesini uluslararası alana taşıdığını gösteriyor. Küresel pazarda ise OBN teknolojisine dayalı yüksek çözünürlüklü veri toplama projelerine olan talep artmaya devam ediyor.",
   "kaynaklar": [],
   "gorsel": {
    "aciklama": "Son 3 günde dünyada M6 ve üzeri, Türkiye çevresinde M4 ve üzeri depremler (USGS, AFAD)",
-   "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 300' font-family='Segoe UI, Arial, sans-serif'><rect width='800' height='300' fill='#ffffff'/><rect width='800' height='8' fill='#0e6e86'/><text x='30' y='48' font-size='22' font-weight='700' fill='#1d2b3a'>Son 3 günün önemli depremleri</text><text x='30' y='98' font-size='14' fill='#1d2b3a'>144 km S of Boyolangu, Indonesia</text><rect x='380' y='80' width='220' height='26' rx='6' fill='#c25e00'/><text x='608' y='99' font-size='15' font-weight='700' fill='#1d2b3a'>M6.0</text><text x='30' y='115' font-size='13' fill='#5a6470'>31 Aralık 05:17 · 67 km</text><text x='30' y='144' font-size='14' fill='#1d2b3a'>50 km WNW of San Antonio de los…</text><rect x='380' y='126' width='220' height='26' rx='6' fill='#c25e00'/><text x='608' y='145' font-size='15' font-weight='700' fill='#1d2b3a'>M6.0</text><text x='30' y='161' font-size='13' fill='#5a6470'>30 Aralık 16:08 · 187 km</text></svg>"
+   "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 300' font-family='Segoe UI, Arial, sans-serif'><rect width='800' height='300' fill='#ffffff'/><rect width='800' height='8' fill='#0e6e86'/><text x='30' y='48' font-size='22' font-weight='700' fill='#1d2b3a'>Son 3 günün önemli depremleri</text><text x='30' y='98' font-size='14' fill='#1d2b3a'>144 km S of Boyolangu, Indonesia</text><rect x='380' y='80' width='220' height='26' rx='6' fill='#c25e00'/><text x='608' y='99' font-size='15' font-weight='700' fill='#1d2b3a'>M6.0</text><text x='30' y='115' font-size='13' fill='#5a6470'>31 Aralık 05:17 · 67 km</text></svg>"
   }
  }
 }
